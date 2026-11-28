@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "곰곰 국내산 딸기, 500g(중과), 1팩",
+          "price": "12,800원",
+          "discount_rate": 23,
+          "priceAt": "11.29 07:24",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3378442993477919-fb776395-1b79-4df9-a7f0-268cd6cfd092.jpg",
+          "url": "https://link.coupang.com/a/i3HYGqDhds",
+          "_ts": 1795904656.565762
+        },
+        {
           "name": "밀카 요거트, 100g, 12개",
           "price": "24,340원",
           "discount_rate": 50,
@@ -1428,24 +1437,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/87713753486968-d0920993-d501-4b0a-b89b-70dcbf697a71.jpg",
           "url": "https://link.coupang.com/a/iVq0JUi4dM",
           "_ts": 1795473957.8784
-        },
-        {
-          "name": "일본 롯데 SASHA 사샤 초콜릿 69g, 69g, 10개",
-          "price": "22,880원",
-          "discount_rate": 23,
-          "priceAt": "11.24 07:23",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/9d37/bab18e38868f521c70d1af9c80a9c8288a06a7404b26fccc4bebcea153a1.jpg",
-          "url": "https://link.coupang.com/a/iVpneYv9bw",
-          "_ts": 1795472583.339112
-        },
-        {
-          "name": "스카치브라이트 베이킹소다 톡톡 크린스틱 시트타입 본품, 90 x 120 m..., 1개, 90 x 120 mm",
-          "price": "13,420원",
-          "discount_rate": 40,
-          "priceAt": "11.24 07:05",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3489079584027342-88c3ce9e-553a-48ba-aa95-7b5183d4afe7.png",
-          "url": "https://link.coupang.com/a/iVn66VZsFE",
-          "_ts": 1795471524.21824
         }
       ]
     },
