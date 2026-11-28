@@ -1437,15 +1437,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/047e/4cf786e98fa56b7bea4c486ede83c08d19682f591a2e3da993fe394d37c4.jpg",
           "url": "https://link.coupang.com/a/iVsBfGBywe",
           "_ts": 1795475291.605937
-        },
-        {
-          "name": "크라운제과 참쌀 선과, 253g, 2개",
-          "price": "5,460원",
-          "discount_rate": 26,
-          "priceAt": "11.24 08:01",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/dfa2/9640da7513fa9cd0789933232510f33ec7d1a54aac1b94b9662a2231efc5.jpg",
-          "url": "https://link.coupang.com/a/iVr6IqHdD2",
-          "_ts": 1795474877.6012669
         }
       ]
     },
@@ -1454,6 +1445,39 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "청우 계란과자, 40g, 24개",
+          "price": "12,710원",
+          "discount_rate": 66,
+          "priceAt": "11.29 08:03",
+          "image": "https://shopping.toss.im/live/temp/2026-08-11/30cdc86a-1b83-4453-b6d8-10e6202b16ce.jpeg",
+          "url": "https://toss.shopping/_m/zJFT25zt",
+          "_ts": 1795906996.922451,
+          "_flash": true,
+          "_product_id": "2601874047"
+        },
+        {
+          "name": "슈가로로 애사비 스파클링 배, 달콤상콤 시원한맛, 350ml, 24개",
+          "price": "14,500원",
+          "discount_rate": 75,
+          "priceAt": "11.29 08:03",
+          "image": "https://shopping.toss.im/live/temp/2026-06-23/bea6149a-499b-48f2-8265-ecf59fb47569.jpeg",
+          "url": "https://toss.shopping/_m/nuWwUOtb",
+          "_ts": 1795906996.922425,
+          "_flash": true,
+          "_product_id": "1408656745"
+        },
+        {
+          "name": "마이산 정기담은 메추리알 장조림, 1kg, 2개",
+          "price": "9,900원",
+          "discount_rate": 50,
+          "priceAt": "11.29 08:03",
+          "image": "https://shopping.toss.im/live/temp/2026-03-24/2eca8ca1-f347-4ec1-bbfa-56e8042f5e2d.jpeg",
+          "url": "https://toss.shopping/_m/p6unodAt",
+          "_ts": 1795906996.922393,
+          "_flash": true,
+          "_product_id": "1239471885"
+        },
         {
           "name": "던킨 미니 글레이즈드, 15g, 10개, 3팩",
           "price": "10,900원",
