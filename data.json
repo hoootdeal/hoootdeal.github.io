@@ -1446,6 +1446,39 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "메디팟 동전패치, 150매, 3개",
+          "price": "15,390원",
+          "discount_rate": 77,
+          "priceAt": "11.29 08:03",
+          "image": "https://shopping.toss.im/live/temp/2025-07-23/8cebcaf3-f2cd-439f-b5fa-9e0cf53558d0.jpeg",
+          "url": "https://toss.shopping/_m/XsO0hEKm",
+          "_ts": 1795907025.2917771,
+          "_flash": true,
+          "_product_id": "146691635"
+        },
+        {
+          "name": "헤어유레카 CLPP 단백질 트리트먼트, 1L, 1개",
+          "price": "12,525원",
+          "discount_rate": 74,
+          "priceAt": "11.29 08:03",
+          "image": "https://shopping.toss.im/live/temp/2025-12-16/1aad062f-3026-4675-9b87-15aa042d873f.jpeg",
+          "url": "https://toss.shopping/_m/lKWvsYU3",
+          "_ts": 1795907025.291756,
+          "_flash": true,
+          "_product_id": "178529915"
+        },
+        {
+          "name": "마이크로 미셀라 휩 폼클렌저, 500ml, 2개",
+          "price": "12,910원",
+          "discount_rate": 56,
+          "priceAt": "11.29 08:03",
+          "image": "https://shopping.toss.im/live/temp/2026-11-04/8b3c6191-1d4b-4fec-8fac-228de808c4f2.jpeg",
+          "url": "https://toss.shopping/_m/taabDZvb",
+          "_ts": 1795907025.291724,
+          "_flash": true,
+          "_product_id": "12869677"
+        },
+        {
           "name": "청우 계란과자, 40g, 24개",
           "price": "12,710원",
           "discount_rate": 66,
@@ -2257,39 +2290,6 @@
           "_ts": 1795475033.2222028,
           "_flash": true,
           "_product_id": "2528146429"
-        },
-        {
-          "name": "이롬 황성주박사의 국산콩 두유, 검은콩 고칼슘, 190ml, 32개",
-          "price": "15,530원",
-          "discount_rate": 53,
-          "priceAt": "11.24 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/v2/YzdlNzVk/QU5rLzBodXROTlpvdkMxcHROYlB2Y2ZqY2ZMeDJjRnhpOWlVcHd1bkVRNTI.png",
-          "url": "https://toss.shopping/_m/n6UM92mp",
-          "_ts": 1795475003.744433,
-          "_flash": true,
-          "_product_id": "560732633"
-        },
-        {
-          "name": "나우그린 블랙마카 맥스 66000, 120정, 3개",
-          "price": "19,780원",
-          "discount_rate": 78,
-          "priceAt": "11.24 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-07-31/a8a3f8c9-01c3-41d7-b522-d888d8564d03.png",
-          "url": "https://toss.shopping/_m/tvEzvJf1",
-          "_ts": 1795475003.744388,
-          "_flash": true,
-          "_product_id": "2140743431"
-        },
-        {
-          "name": "유별난 이북식 왕만두, 1kg, 2봉",
-          "price": "14,920원",
-          "discount_rate": 57,
-          "priceAt": "11.24 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-06-22/58ae19b7-3542-4464-9218-1a922979f224.jpeg",
-          "url": "https://toss.shopping/_m/JXdpfqKm",
-          "_ts": 1795475003.7443562,
-          "_flash": true,
-          "_product_id": "2310519841"
         }
       ]
     },
