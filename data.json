@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "라브아 퍼퓸 섬유유연제 화이트머스크앤앰버, 4L, 1개",
+          "price": "15,000원",
+          "discount_rate": 31,
+          "priceAt": "11.29 10:57",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/07/10/15/5/452f7a8e-1c08-4ece-bc8a-9a1ac0396669.png",
+          "url": "https://link.coupang.com/a/i3XbuC2T5U",
+          "_ts": 1795917422.6403232
+        },
+        {
           "name": "썬키스트 애사비 제로 탄산음료, 500ml, 20개",
           "price": "14,360원",
           "discount_rate": 25,
@@ -1446,24 +1455,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/01/11/19/7/693aafa9-7637-4761-9601-33932992193d.jpg",
           "url": "https://link.coupang.com/a/iVFPctLcM8",
           "_ts": 1795486395.704916
-        },
-        {
-          "name": "오아 듀얼 히팅 뷰러 속눈썹 고데기, OHEC-001WH, 화이트",
-          "price": "17,900원",
-          "discount_rate": 32,
-          "priceAt": "11.24 10:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/168864939765205-79e1ab68-b763-4ff0-9cce-9a2fe575edaf.jpg",
-          "url": "https://link.coupang.com/a/iVC5aSIqKy",
-          "_ts": 1795484093.791927
-        },
-        {
-          "name": "크리스찬한센 덴마크 유산균 이야기, 30정, 1개",
-          "price": "11,460원",
-          "discount_rate": 26,
-          "priceAt": "11.24 10:32",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/511160217661541-bfe75eba-82ed-4818-a882-87c611299cab.jpg",
-          "url": "https://link.coupang.com/a/iVCVMg2Zgq",
-          "_ts": 1795483965.395982
         }
       ]
     },
@@ -2282,16 +2273,6 @@
           "url": "https://toss.shopping/_m/LJegcafw",
           "_ts": 1795493921.353555,
           "_product_id": "2461151269"
-        },
-        {
-          "name": "일양약품 눈건강 루테인 골드, 500mg, 30캡슐, 3박스",
-          "price": "10,900원",
-          "discount_rate": 92,
-          "priceAt": "11.24 10:53",
-          "image": "https://shopping.toss.im/live/taca/ai/YmM1MzJh/ZDZ2OFBMMnBiVDZtWERQeDJ4eWQ1eno4OU9tRnpUV0RyekFLZEM3UitoND0.png",
-          "url": "https://toss.shopping/_m/dP7JpdJb",
-          "_ts": 1795485197.7446778,
-          "_product_id": "1121458403"
         }
       ]
     },
