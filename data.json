@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "닥터방기원 탈모증상완화 슈퍼 랩 샴푸, 1L, 2개",
+          "price": "23,860원",
+          "discount_rate": 60,
+          "priceAt": "11.29 17:03",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1ce749ff-249b-4e3f-acc4-e2ff5aabc3f62505246719425424186.png",
+          "url": "https://link.coupang.com/a/i4noHWb1MG",
+          "_ts": 1795939431.37869
+        },
+        {
           "name": "널담 고단백 저당 네모바게트 치즈올리브 (냉동), 90g, 20개, 1개입",
           "price": "16,710원",
           "discount_rate": 30,
@@ -1410,15 +1419,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/286457068923048-4b796e26-1da7-40d5-9aae-6cbd3f1faad1.jpg",
           "url": "https://link.coupang.com/a/iV603ChFp7",
           "_ts": 1795509226.415352
-        },
-        {
-          "name": "곰곰 냉동 망고, 1kg, 2개",
-          "price": "11,170원",
-          "discount_rate": 28,
-          "priceAt": "11.24 16:50",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/406307212563506-7904dcd2-9581-46f1-a329-8645b4b6ba69.jpg",
-          "url": "https://link.coupang.com/a/iV3V2CmCxE",
-          "_ts": 1795506639.5371242
         }
       ]
     },
@@ -2225,18 +2225,6 @@
           "url": "https://toss.shopping/_m/9shjEXqt",
           "_ts": 1795516114.357086,
           "_product_id": "2566320999"
-        },
-        {
-          "name": "고기중독 통삼겹살, 구이용, 보쌈용, 2kg, 1개",
-          "price": "15,400원",
-          "discount_rate": 69,
-          "priceAt": "11.24 16:48",
-          "image": "https://shopping.toss.im/live/taca/ai/ZTI0ZDUx/YWFWL0Z1YkRUVHpKSnNXVHVUeVRiTWVHZVR6Q2NRK0diUzJscnBhVTBsaz0.png",
-          "url": "https://toss.shopping/_m/BWLzhqkr",
-          "_ts": 1795506513.409827,
-          "_product_id": "675441533",
-          "sold_out": true,
-          "_sold_at": 1795935617.0
         }
       ]
     },
