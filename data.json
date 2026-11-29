@@ -1419,6 +1419,39 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "살라메르 살몬톡스 연어 PDRN 콜라겐 재생 크림, 50ml, 2개",
+          "price": "9,900원",
+          "discount_rate": 80,
+          "priceAt": "11.30 00:02",
+          "image": "https://shopping.toss.im/live/temp/2025-07-09/70b7a624-1919-4a19-9bba-ee505e5b1956.jpeg",
+          "url": "https://toss.shopping/_m/npysOD0k",
+          "_ts": 1795964528.832381,
+          "_flash": true,
+          "_product_id": "139002449"
+        },
+        {
+          "name": "오가닉가든 맑은하루 작두콩도라지배 스틱, 10g, 100포, 1개",
+          "price": "19,900원",
+          "discount_rate": 71,
+          "priceAt": "11.30 00:02",
+          "image": "https://shopping.toss.im/live/product/5926069/5833889d-2c76-457d-a516-7c52e5e85796.jpeg",
+          "url": "https://toss.shopping/_m/jISHn6Ln",
+          "_ts": 1795964528.832347,
+          "_flash": true,
+          "_product_id": "25313383"
+        },
+        {
+          "name": "전라도 알타리 총각김치, 2kg, 1개",
+          "price": "10,900원",
+          "discount_rate": 66,
+          "priceAt": "11.30 00:02",
+          "image": "https://shopping.toss.im/live/temp/2026-09-15/6584c797-e740-4ea7-9872-65183f7f5327.png",
+          "url": "https://toss.shopping/_m/14zojXaw",
+          "_ts": 1795964528.832315,
+          "_flash": true,
+          "_product_id": "2656271025"
+        },
+        {
           "name": "꿀Brix 초고당도 호풍미 호박고구마, 3kg, 1박스",
           "price": "8,900원",
           "discount_rate": 69,
@@ -2199,39 +2232,6 @@
           "_ts": 1795561378.837719,
           "_flash": true,
           "_product_id": "92159825"
-        },
-        {
-          "name": "슈퍼우먼 에너지바, 35g, 12개입, 3박스",
-          "price": "17,900원",
-          "discount_rate": 66,
-          "priceAt": "11.25 00:02",
-          "image": "https://shopping.toss.im/live/taca/ai/NWRiNWYy/ZE5LbHJ2c3lSdFowT3hWbVBQa1I4c2VjTDJMNVJKL2g5VFNyb1VBTVV1RT0.png",
-          "url": "https://toss.shopping/_m/7fIMo5T3",
-          "_ts": 1795532521.3279428,
-          "_flash": true,
-          "_product_id": "189563595"
-        },
-        {
-          "name": "국산 영천 깐마늘, 중, 3kg, 1팩",
-          "price": "21,480원",
-          "discount_rate": 55,
-          "priceAt": "11.25 00:02",
-          "image": "https://shopping.toss.im/live/taca/ai/NmRhZTA2/UVMwNDJFOW4xYXh5UGpKcWpUSzNYcmFaWGRDUk1BUXRpZDVzM1FwV3dIST0.png",
-          "url": "https://toss.shopping/_m/z74pP7Cw",
-          "_ts": 1795532521.327915,
-          "_flash": true,
-          "_product_id": "1037092141"
-        },
-        {
-          "name": "리벤스 오리지널 플러스 대용량 엠보싱 캡형 물티슈, 100매, 10팩",
-          "price": "9,800원",
-          "discount_rate": 58,
-          "priceAt": "11.25 00:02",
-          "image": "https://shopping.toss.im/live/temp/2026-09-29/90012618-46f3-469c-acfa-bb93e3cbd914.jpeg",
-          "url": "https://toss.shopping/_m/xGxrktyn",
-          "_ts": 1795532521.327882,
-          "_flash": true,
-          "_product_id": "121687325"
         }
       ]
     },
