@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "양반 올리브김, 4g, 54개",
+          "price": "11,710원",
+          "discount_rate": 26,
+          "priceAt": "11.30 07:33",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/278799750220658-5eacc3e2-cd7d-451e-89ff-cd39f985580a.jpg",
+          "url": "https://link.coupang.com/a/i5ny85fVlY",
+          "_ts": 1795991629.09428
+        },
+        {
           "name": "뽀시래기 든든한 고양이 짜먹는 간식 스틱 대용량, 참치, 1.2kg, 1개",
           "price": "15,980원",
           "discount_rate": 51,
@@ -1419,15 +1428,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/291737475829197-d6747d13-6255-44b0-b72d-b1916d6e587c.jpg",
           "url": "https://link.coupang.com/a/iW5ymIklmC",
           "_ts": 1795560055.1285381
-        },
-        {
-          "name": "가그린 어린이용 구강세정제 딸기향 랜덤발송, 380ml, 3개",
-          "price": "6,530원",
-          "discount_rate": 35,
-          "priceAt": "11.25 07:21",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/20662392623637-2cf199de-49f6-405b-bf72-3b339b50b1b5.jpg",
-          "url": "https://link.coupang.com/a/iW4aeryWVo",
-          "_ts": 1795558888.996119
         }
       ]
     },
