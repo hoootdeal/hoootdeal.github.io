@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "닥터스베스트 마그네슘, 240정, 1개",
+          "price": "15,850원",
+          "discount_rate": 35,
+          "priceAt": "11.30 07:41",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/f840/fbd69e4f74d016d89d7d9c878b67c2ceadeb0698054fc60ae05d41a47dcf.png",
+          "url": "https://link.coupang.com/a/i5n7ZeWzmu",
+          "_ts": 1795992100.0213802
+        },
+        {
           "name": "양반 올리브김, 4g, 54개",
           "price": "11,710원",
           "discount_rate": 26,
@@ -1419,15 +1428,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2260842643302439-05c517ca-5fbe-46f7-a7be-b27642f16b11.jpg",
           "url": "https://link.coupang.com/a/iW82eSWlRQ",
           "_ts": 1795562976.5660899
-        },
-        {
-          "name": "소와나무 동원 쿨피스 파인애플, 190ml, 45개",
-          "price": "11,670원",
-          "discount_rate": 78,
-          "priceAt": "11.25 07:40",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/291737475829197-d6747d13-6255-44b0-b72d-b1916d6e587c.jpg",
-          "url": "https://link.coupang.com/a/iW5ymIklmC",
-          "_ts": 1795560055.1285381
         }
       ]
     },
