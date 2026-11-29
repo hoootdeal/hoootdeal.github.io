@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "하로로 알루 사와컵, 450ml, 2개",
+          "price": "10,070원",
+          "discount_rate": 37,
+          "priceAt": "11.29 12:52",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/09/23/14/7/ecff0222-8001-4354-b6e4-9d66926272aa.jpg",
+          "url": "https://link.coupang.com/a/i35st8lIsu",
+          "_ts": 1795924369.708093
+        },
+        {
           "name": "다슈 데일리 비타플렉스 올인원 바디워시, 500ml, 1개",
           "price": "7,210원",
           "discount_rate": 36,
@@ -1437,15 +1446,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/c477/8f98ed314012390ad2bcc98d3b211a0d4675eb6a8a842b2735dda1fa00c8.jpg",
           "url": "https://link.coupang.com/a/iVNBRgb0CW",
           "_ts": 1795492932.202261
-        },
-        {
-          "name": "바브키즈 아동용 기본 컬러 맨투맨, 9호, 노랑",
-          "price": "4,870원",
-          "discount_rate": 30,
-          "priceAt": "11.24 12:38",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/nt0dbfop/55bbc6bac71d4ccfa58d72a29feb8a2e.jpg",
-          "url": "https://link.coupang.com/a/iVLUCJdEyG",
-          "_ts": 1795491507.283087
         }
       ]
     },
