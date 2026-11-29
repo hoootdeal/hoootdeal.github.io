@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "JILLSTUART ACC 보우 소가죽 카드지갑 + 참 장식 키링 세트, 카드지갑(10 x 7 x 1 cm), 블랙",
+          "price": "29,600원",
+          "discount_rate": 22,
+          "priceAt": "11.29 18:17",
+          "image": "https://image14.coupangcdn.com/image/rs_quotation_api/bnol730k/91cbd70aa9354d1baf6e931330c222d6.jpg",
+          "url": "https://link.coupang.com/a/i4sCRc6Ur6",
+          "_ts": 1795943820.352067
+        },
+        {
           "name": "닥터방기원 탈모증상완화 슈퍼 랩 샴푸, 1L, 2개",
           "price": "23,860원",
           "discount_rate": 60,
@@ -1401,15 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/advertiser/1754036582901/67a8d346-2822-44ae-b4e4-de2ad8582473.jpg",
           "url": "https://link.coupang.com/a/iWcNMrH4ay",
           "_ts": 1795514085.362622
-        },
-        {
-          "name": "맛선생 꽃게 새우 국물내기 한알 30개입, 120g, 2개",
-          "price": "7,300원",
-          "discount_rate": 42,
-          "priceAt": "11.24 18:12",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/d65ce1fc-d1b0-4530-8210-bb44f4eb2d0e2248746895160608102.png",
-          "url": "https://link.coupang.com/a/iV9L5vvfBA",
-          "_ts": 1795511544.610301
         }
       ]
     },
