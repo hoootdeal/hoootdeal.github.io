@@ -1410,15 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/d1u3djic/caca1a23a83b4fa8b80957451336ee9b.jpg",
           "url": "https://link.coupang.com/a/iWp76SaYAS",
           "_ts": 1795525275.676743
-        },
-        {
-          "name": "이니스프리 히알루론 수분 선크림 기획 세트 50ml + 20ml SPF50+ PA++++, 2개",
-          "price": "15,440원",
-          "discount_rate": 65,
-          "priceAt": "11.24 21:20",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/342983939354563-7e1b3e7a-9ca7-4362-a465-730d28718f77.jpg",
-          "url": "https://link.coupang.com/a/iWndTlu4Rg",
-          "_ts": 1795522832.6296608
         }
       ]
     },
@@ -1427,6 +1418,16 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "꿀Brix 초고당도 호풍미 호박고구마, 3kg, 1박스",
+          "price": "8,900원",
+          "discount_rate": 69,
+          "priceAt": "11.29 21:50",
+          "image": "https://shopping.toss.im/live/temp/2026-10-22/7d387633-d8f7-43a9-8dfd-2ae63f23b189.png",
+          "url": "https://toss.shopping/_m/xIhvYXSo",
+          "_ts": 1795956651.6482408,
+          "_product_id": "2694960991"
+        },
         {
           "name": "지그비 더블 라인 마이크로 치실 더블민트, 369개입, 8cm, 1세트",
           "price": "9,120원",
@@ -2227,16 +2228,6 @@
           "_ts": 1795532521.327882,
           "_flash": true,
           "_product_id": "121687325"
-        },
-        {
-          "name": "배터지는 고기듬뿍 감자탕, 5kg, 1개",
-          "price": "19,800원",
-          "discount_rate": 50,
-          "priceAt": "11.24 21:38",
-          "image": "https://shopping.toss.im/live/taca/ai/Y2M5ODkw/QVBHTWRuemkyY3NQenVCck0rb1ovRDZHUlkvejk5eWVEM1g2L3ZpTkF2bmc.png",
-          "url": "https://toss.shopping/_m/TiGqZpP4",
-          "_ts": 1795523900.809417,
-          "_product_id": "7787115"
         }
       ]
     },
