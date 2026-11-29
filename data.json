@@ -1419,15 +1419,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/201175068160268-574761d0-ff88-49e2-91d4-1ac1c8f7d41d.jpg",
           "url": "https://link.coupang.com/a/iVXlqVdcCy",
           "_ts": 1795501105.15394
-        },
-        {
-          "name": "이치란 라멘 하카타 가는 면 5개입, 1개",
-          "price": "16,740원",
-          "discount_rate": 32,
-          "priceAt": "11.24 14:43",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/f4d6/d664df3e45a1cd45f4a23285fc73cba5abbae019f1a8e823e58892512922.jpg",
-          "url": "https://link.coupang.com/a/iVURLdDsfA",
-          "_ts": 1795499025.22891
         }
       ]
     },
@@ -1436,6 +1427,16 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "클린아일랜드 섬백리향 플로럴 향수, 50ml, 1개",
+          "price": "8,907원",
+          "discount_rate": 74,
+          "priceAt": "11.29 14:54",
+          "image": "https://shopping.toss.im/live/temp/2025-08-07/6d7789b7-b1ab-4267-b759-df9611394291.jpeg",
+          "url": "https://toss.shopping/_m/HybwXdnv",
+          "_ts": 1795931699.052802,
+          "_product_id": "156698597"
+        },
         {
           "name": "대박농수산 제주 햇 브로콜리, 특품, 1kg, 1박스",
           "price": "7,150원",
