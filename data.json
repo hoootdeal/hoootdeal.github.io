@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "롬앤 제로 벨벳틴트, 21 빌런베스트, 1개",
+          "price": "5,450원",
+          "discount_rate": 51,
+          "priceAt": "11.30 08:59",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/556540649407481-6eeb7d13-c303-4a60-af4e-386449ca76e7.jpg",
+          "url": "https://link.coupang.com/a/i5tHe7HHVY",
+          "_ts": 1795996777.203758
+        },
+        {
           "name": "패밀리아 무슬리 베리 크런치, 500g, 1개",
           "price": "5,830원",
           "discount_rate": 40,
@@ -1428,15 +1437,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/517971499537263-81e14816-95a1-473d-b4e1-79299a286053.jpg",
           "url": "https://link.coupang.com/a/iXbA0mYmzs",
           "_ts": 1795565128.611443
-        },
-        {
-          "name": "아라리 투명 맥세이프 범퍼 휴대폰 케이스 듀플 M, 아이폰 15 프로, 클리어",
-          "price": "5,700원",
-          "discount_rate": 87,
-          "priceAt": "11.25 08:29",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2260842643302439-05c517ca-5fbe-46f7-a7be-b27642f16b11.jpg",
-          "url": "https://link.coupang.com/a/iW82eSWlRQ",
-          "_ts": 1795562976.5660899
         }
       ]
     },
