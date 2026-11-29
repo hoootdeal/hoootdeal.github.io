@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "르샤트라1802 스타일러시트 피오니부케 본품, 20매, 1개",
+          "price": "4,980원",
+          "discount_rate": 32,
+          "priceAt": "11.29 21:19",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2e30/4227a7c627b1ec94354a98995dd2011cc53eb23f671fe5ec3e61b26a21f1.jpg",
+          "url": "https://link.coupang.com/a/i4FEAV9J4C",
+          "_ts": 1795954759.472708
+        },
+        {
           "name": "화이트 스테이쿨 생리대 날개형, 대형, 22개입, 1세트",
           "price": "4,200원",
           "discount_rate": 65,
@@ -1401,24 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/342983939354563-7e1b3e7a-9ca7-4362-a465-730d28718f77.jpg",
           "url": "https://link.coupang.com/a/iWndTlu4Rg",
           "_ts": 1795522832.6296608
-        },
-        {
-          "name": "데체코 올리오 엑스트라 버진 디 올리바 올리브오일, 1L, 2개",
-          "price": "27,300원",
-          "discount_rate": 24,
-          "priceAt": "11.24 20:45",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/178010960546961-475e128c-a538-4263-93ad-352e96fe7906.jpg",
-          "url": "https://link.coupang.com/a/iWkGsS0sW4",
-          "_ts": 1795520700.9684632
-        },
-        {
-          "name": "아메리칸투어리스터 HUNDO 경량 PP 캐리어 20인치 25인치 30인치, FLINTSTONE, 20인치 (36 x 24 x 55 cm)",
-          "price": "59,760원",
-          "discount_rate": 43,
-          "priceAt": "11.24 20:20",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/eb5qyrs3/3ff881e877864282a3d62f144377afae.jpg",
-          "url": "https://link.coupang.com/a/iWiUQjTBi8",
-          "_ts": 1795519217.315905
         }
       ]
     },
