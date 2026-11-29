@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "썬키스트 애사비 제로 탄산음료, 500ml, 20개",
+          "price": "14,360원",
+          "discount_rate": 25,
+          "priceAt": "11.29 10:23",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/33557631508380-04f90630-479b-4eb0-b536-30ac608bcd90.jpg",
+          "url": "https://link.coupang.com/a/i3UN37ZX64",
+          "_ts": 1795915426.611903
+        },
+        {
           "name": "뉴트리케이 식물성 멜라토닌 식약청 인증 HACCP 1정당 2mg, 60정, 3개",
           "price": "26,740원",
           "discount_rate": 43,
