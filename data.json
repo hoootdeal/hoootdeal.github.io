@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "맥심 모카골드 마일드 커피믹스, 12g, 250개입, 2박스",
+          "price": "45,900원",
+          "discount_rate": 50,
+          "priceAt": "11.29 14:34",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/573d/5c69b68cc34283063c4a9125926c4f3a6772f435b906cdb3b56d8d2daef3.jpeg",
+          "url": "https://link.coupang.com/a/i4cHVReFkO",
+          "_ts": 1795930455.4757419
+        },
+        {
           "name": "듀이트리 울트라 S4 인텐시브 스네일 크림, 80ml, 1개",
           "price": "9,530원",
           "discount_rate": 35,
@@ -1419,15 +1428,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/f4d6/d664df3e45a1cd45f4a23285fc73cba5abbae019f1a8e823e58892512922.jpg",
           "url": "https://link.coupang.com/a/iVURLdDsfA",
           "_ts": 1795499025.22891
-        },
-        {
-          "name": "엠앤엠즈 밀크 초콜릿 펀사이즈, 798g, 1개",
-          "price": "11,950원",
-          "discount_rate": 26,
-          "priceAt": "11.24 14:10",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/3df2/29b7457798f7435a8a6839469b769feba328b8604c029e8acef6bda1ca02.jpg",
-          "url": "https://link.coupang.com/a/iVSuMcKxQ4",
-          "_ts": 1795497034.138356
         }
       ]
     },
