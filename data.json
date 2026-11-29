@@ -1464,6 +1464,16 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "소소락 우리쌀 일반미 쌀떡국떡, 1kg, 3개",
+          "price": "7,900원",
+          "discount_rate": 62,
+          "priceAt": "11.29 09:53",
+          "image": "https://shopping.toss.im/live/temp/2026-09-14/80982e90-0995-4885-9ae8-b6c6c43c1066.jpeg",
+          "url": "https://toss.shopping/_m/3krNmRhi",
+          "_ts": 1795913636.5319428,
+          "_product_id": "39181651"
+        },
+        {
           "name": "메디팟 동전패치, 150매, 3개",
           "price": "15,390원",
           "discount_rate": 77,
