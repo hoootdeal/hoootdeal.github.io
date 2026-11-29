@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "패밀리아 무슬리 베리 크런치, 500g, 1개",
+          "price": "5,830원",
+          "discount_rate": 40,
+          "priceAt": "11.30 08:15",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1732619613239502-50b083b6-610c-4b34-8a02-7c47fcc6999b.jpg",
+          "url": "https://link.coupang.com/a/i5qvXcZk6K",
+          "_ts": 1795994103.922983
+        },
+        {
           "name": "닥터스베스트 마그네슘, 240정, 1개",
           "price": "15,850원",
           "discount_rate": 35,
