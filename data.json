@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "동원 노르웨이 두툼한 생연어회, 200g, 1개",
+          "price": "11,810원",
+          "discount_rate": 23,
+          "priceAt": "11.29 18:59",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/49143098862047-d3dddaef-807e-4895-b779-22db7864bd28.jpg",
+          "url": "https://link.coupang.com/a/i4vDR94uzY",
+          "_ts": 1795946353.289887
+        },
+        {
           "name": "TBK 백종원 고기짬뽕 컵라면 105g, 16개",
           "price": "20,180원",
           "discount_rate": 32,
@@ -1419,15 +1428,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/5978501180526379-b3d36d38-933e-40da-9094-8c13d806625f.jpg",
           "url": "https://link.coupang.com/a/iWe99gsvvM",
           "_ts": 1795516065.048376
-        },
-        {
-          "name": "테리파머 호텔 수건 200g 30수 면사 2종 x 5p 세트, 베이비블루 + 베이..., 10개, 베이비블루 + 베이비핑크",
-          "price": "26,260원",
-          "discount_rate": 35,
-          "priceAt": "11.24 18:54",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/advertiser/1754036582901/67a8d346-2822-44ae-b4e4-de2ad8582473.jpg",
-          "url": "https://link.coupang.com/a/iWcNMrH4ay",
-          "_ts": 1795514085.362622
         }
       ]
     },
