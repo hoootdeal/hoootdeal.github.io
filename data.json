@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "남성 베이직 이중보열 플리스 자켓 점퍼 양털 후리스 집업 빅사이즈 Sevenmoon, 네이비, L",
+          "price": "9,990원",
+          "discount_rate": 33,
+          "priceAt": "11.29 11:33",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/48e8/53ad49b384d96481e5837db9b67ca656d12da4e0ae59c5c6c872047d9108.png",
+          "url": "https://link.coupang.com/a/i3ZL9RRQXc",
+          "_ts": 1795919598.230077
+        },
+        {
           "name": "라브아 퍼퓸 섬유유연제 화이트머스크앤앰버, 4L, 1개",
           "price": "15,000원",
           "discount_rate": 31,
@@ -1437,24 +1446,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/96405894147996-458e5580-fd46-45a7-adc0-b4852e75b948.png",
           "url": "https://link.coupang.com/a/iVJzbu1rRA",
           "_ts": 1795489537.319649
-        },
-        {
-          "name": "마른파이브 아동용 히트터치 발열내의 기모 내복 세트, 80, 블랙",
-          "price": "8,150원",
-          "discount_rate": 30,
-          "priceAt": "11.24 11:31",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9103607264743533-f29c42b4-c877-4072-bd62-352b450e004f.jpg",
-          "url": "https://link.coupang.com/a/iVG68GTOOy",
-          "_ts": 1795487478.093181
-        },
-        {
-          "name": "더페이스샵 더테라피 세럼 인 오일 클렌저, 225ml, 1개",
-          "price": "9,240원",
-          "discount_rate": 46,
-          "priceAt": "11.24 11:13",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/01/11/19/7/693aafa9-7637-4761-9601-33932992193d.jpg",
-          "url": "https://link.coupang.com/a/iVFPctLcM8",
-          "_ts": 1795486395.704916
         }
       ]
     },
