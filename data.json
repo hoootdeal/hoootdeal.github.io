@@ -1446,6 +1446,16 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "리벤스 로얄플러스 물티슈, 캡형, 70매, 10팩",
+          "price": "10,800원",
+          "discount_rate": 65,
+          "priceAt": "11.30 16:57",
+          "image": "https://shopping.toss.im/live/temp/2026-09-29/e8f34ed3-7acd-4ed0-89c7-10071eff0f2c.jpeg",
+          "url": "https://toss.shopping/_m/F3DtSOw6",
+          "_ts": 1796025453.333762,
+          "_product_id": "122659625"
+        },
+        {
           "name": "웰메이드 올스텐 진공 주걱, 21cm, 1개",
           "price": "5,910원",
           "discount_rate": 50,
