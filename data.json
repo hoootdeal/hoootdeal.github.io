@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "마니커 닭터의자연 무항생제 인증 1등급 닭백숙용 11호 (냉장), 1050g, 1개",
+          "price": "6,280원",
+          "discount_rate": 33,
+          "priceAt": "11.30 14:56",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/v0sb8cle/697b377bcddb4618b94d8773ee3313c4.jpg",
+          "url": "https://link.coupang.com/a/i5TaF9G7tk",
+          "_ts": 1796018168.523154
+        },
+        {
           "name": "오늘부터 즉석 현미 발효 간편 조리 실온 1분 비빔 곤약밥 김간장맛, 110g, 6개",
           "price": "14,790원",
           "discount_rate": 45,
@@ -1437,15 +1446,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1217201666088-bbe458c9-4e11-42e2-860b-7bd56fdfac03.jpg",
           "url": "https://link.coupang.com/a/iXBfuXFDno",
           "_ts": 1795586666.8786292
-        },
-        {
-          "name": "버블업 딥 클린 초고농축 캡슐세탁세제 120개입, 120개입, 1개",
-          "price": "6,800원",
-          "discount_rate": 66,
-          "priceAt": "11.25 14:31",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2ee7/0ba45e66fcb51b1e862aa7614b46dcc778f054188945628e80f127252f46.PNG",
-          "url": "https://link.coupang.com/a/iXyUPHIuv6",
-          "_ts": 1795584705.826602
         }
       ]
     },
