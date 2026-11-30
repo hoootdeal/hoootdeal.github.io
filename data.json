@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "보르니에르 홀그레인 머스타드, 210g, 2개",
+          "price": "8,490원",
+          "discount_rate": 26,
+          "priceAt": "12.01 08:47",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/37142157700402-c3e21f6f-9dea-4191-9132-8e52d246158c.jpg",
+          "url": "https://link.coupang.com/a/i67LPUXaDc",
+          "_ts": 1796082478.31377
+        },
+        {
           "name": "오휘 데이쉴드 퍼펙트 선크림 블랙 SPF50+ PA++++ 1 + 1, 30ml, 2개",
           "price": "23,680원",
           "discount_rate": 32,
@@ -1419,15 +1428,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2086a568-c3bf-4cb7-96d3-e5247f63948d6760688178313545018.png",
           "url": "https://link.coupang.com/a/iYPMQINsiG",
           "_ts": 1795650939.0155141
-        },
-        {
-          "name": "호재준 칠레산 블루베리 (냉동), 1kg, 1개",
-          "price": "5,900원",
-          "discount_rate": 44,
-          "priceAt": "11.26 08:23",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2022/09/02/14/6/61dbbab1-9fe2-4b16-b70f-6b8edea27f7f.jpg",
-          "url": "https://link.coupang.com/a/iYNuYF5XGu",
-          "_ts": 1795649006.629733
         }
       ]
     },
