@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "연두 요리에센스 청양초, 275ml, 5개",
+          "price": "14,280원",
+          "discount_rate": 52,
+          "priceAt": "11.30 10:01",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/315397415320444-0960e41d-a150-4234-a710-12ebf42eaee9.jpg",
+          "url": "https://link.coupang.com/a/i5x6GVsfZY",
+          "_ts": 1796000477.532592
+        },
+        {
           "name": "충남오감 세도농협 GAP 인증 대추방울토마토, 1kg, 3박스",
           "price": "13,020원",
           "discount_rate": 40,
