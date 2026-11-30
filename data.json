@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "글래드 프레스앤씰 매직랩, 미니(20cm x 40m), 12개",
+          "price": "89,790원",
+          "discount_rate": 38,
+          "priceAt": "11.30 17:55",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/b7890f42-0e97-4329-a680-f4659803095f11727097434269684623.png",
+          "url": "https://link.coupang.com/a/i55YjAhNq8",
+          "_ts": 1796028912.6762938
+        },
+        {
           "name": "하이뮨 아미노포텐 에너지젤, 400g, 1개",
           "price": "7,730원",
           "discount_rate": 55,
@@ -1410,33 +1419,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/59fb7b97-7e3a-4feb-90af-7df85fe125301329704263252028768.png",
           "url": "https://link.coupang.com/a/iXPnN9VWer",
           "_ts": 1795598531.329642
-        },
-        {
-          "name": "솔루시안 PDRN + EGF 리바이탈라이징 크림, 50ml, 3개",
-          "price": "22,230원",
-          "discount_rate": 69,
-          "priceAt": "11.25 17:48",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/12148673372002-d639c7f2-90ce-4607-9b01-017316d756d1.jpg",
-          "url": "https://link.coupang.com/a/iXMX60s8EC",
-          "_ts": 1795596505.867498
-        },
-        {
-          "name": "띵크유어도그티 강아지 딩고껌 소형 15P, 연어, 240g, 2개",
-          "price": "4,660원",
-          "discount_rate": 67,
-          "priceAt": "11.25 17:40",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/6f0b8dfd-28a5-497c-980b-76e22bf9da868387786596460846895.png",
-          "url": "https://link.coupang.com/a/iXMp63yqRM",
-          "_ts": 1795596042.8159082
-        },
-        {
-          "name": "바브키즈 주니어 아동용 후리스 상하의 세트, 11호, 핑크",
-          "price": "16,120원",
-          "discount_rate": 69,
-          "priceAt": "11.25 17:40",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/602563292440371-b26a4606-9873-4e1d-9695-4fbf69bae605.jpg",
-          "url": "https://link.coupang.com/a/iXMoC3oABp",
-          "_ts": 1795596022.5792599
         }
       ]
     },
