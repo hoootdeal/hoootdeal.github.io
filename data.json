@@ -1455,6 +1455,16 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "생칼국수면, 6인분, 멸치스프 6봉, 1개",
+          "price": "6,550원",
+          "discount_rate": 51,
+          "priceAt": "11.30 14:59",
+          "image": "https://shopping.toss.im/live/taca/ai/OTk2MjAx/TS9MSTJHaHFtQVBvQzJFNE9laFBBbkZ2QmcrVnJjL29QNkQydlp3ZFdsQT0.png",
+          "url": "https://toss.shopping/_m/tJ1Oupek",
+          "_ts": 1796018386.981659,
+          "_product_id": "31934587"
+        },
+        {
           "name": "웰쉐프 훈제 닭다리, 180g, 10개",
           "price": "21,900원",
           "discount_rate": 53,
