@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "올바르고 반듯한 함박스테이크, 160g, 12입",
+          "price": "23,330원",
+          "discount_rate": 46,
+          "priceAt": "11.30 11:07",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/4982295038344315-d50b78d0-047d-4a12-97f2-1ccb28c0e37b.jpg",
+          "url": "https://link.coupang.com/a/i5CPKeCoN2",
+          "_ts": 1796004447.982312
+        },
+        {
           "name": "마더케이 아기 지퍼백 4종 세트 S 15매입 + M 15매입 + L 15매입 + XL 15매입, S, M, L, XL, 1세트",
           "price": "11,110원",
           "discount_rate": 36,
@@ -1446,15 +1455,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/10/27/15/2/4cee8b07-0d22-4a7b-b6d0-ddb459761837.jpg",
           "url": "https://link.coupang.com/a/iXlOK2fub6",
           "_ts": 1795573710.337621
-        },
-        {
-          "name": "디에스도씨 남성용 피치기모 긴팔 카라 잠옷 상하의 세트, FREE, 타탄",
-          "price": "11,400원",
-          "discount_rate": 40,
-          "priceAt": "11.25 10:50",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/c4db/f49b0adee8ce96c6068a1cdd62362729a835b1017732fbcc3e9cf400d525.jpg",
-          "url": "https://link.coupang.com/a/iXi6MZFOfY",
-          "_ts": 1795571437.887087
         }
       ]
     },
