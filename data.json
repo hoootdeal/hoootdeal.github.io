@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "하이뮨 아미노포텐 에너지젤, 400g, 1개",
+          "price": "7,730원",
+          "discount_rate": 55,
+          "priceAt": "11.30 17:22",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/41151692902082-9551fe58-9205-4cf4-bb48-d44e8dc5841c.jpg",
+          "url": "https://link.coupang.com/a/i53EvrQhSC",
+          "_ts": 1796026965.094114
+        },
+        {
           "name": "마니커에프앤지 버팔로봉골드 (냉동), 400g, 1개",
           "price": "4,480원",
           "discount_rate": 45,
@@ -2258,16 +2267,6 @@
           "url": "https://toss.shopping/_m/bHi6PwVp",
           "_ts": 1795603416.193703,
           "_product_id": "2534121637"
-        },
-        {
-          "name": "스파클 생수, 무라벨, 2L, 24개",
-          "price": "11,400원",
-          "discount_rate": 43,
-          "priceAt": "11.25 17:12",
-          "image": "https://shopping.toss.im/live/temp/2026-03-18/268e4c6a-1595-43e9-9c1b-f101e5774429.jpeg",
-          "url": "https://toss.shopping/_m/pLXEPmv9",
-          "_ts": 1795594378.67892,
-          "_product_id": "108753687"
         }
       ]
     },
