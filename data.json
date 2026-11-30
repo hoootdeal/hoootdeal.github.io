@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "아로마티카 멜로우니스 바디오일 매그놀리아 & 샌달우드향, 100ml, 1개",
+          "price": "10,000원",
+          "discount_rate": 38,
+          "priceAt": "11.30 20:58",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/bd80/99c0c71a4f42cb090e420897a1f0ffc3a57884396bf92e8eeaabe8f23ecd.jpg",
+          "url": "https://link.coupang.com/a/i6i4gnxAfk",
+          "_ts": 1796039908.0127091
+        },
+        {
           "name": "마이셰프 알찬 고기마파두부 2인분, 719g, 2개",
           "price": "10,470원",
           "discount_rate": 27,
@@ -1419,24 +1428,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/40173191390201-0fd57159-2cd9-4486-9994-7f4405c268ba.jpg",
           "url": "https://link.coupang.com/a/iX2Qd2oLU4",
           "_ts": 1795609831.981833
-        },
-        {
-          "name": "곰곰 대추방울토마토, 750g, 1개",
-          "price": "4,080원",
-          "discount_rate": 35,
-          "priceAt": "11.25 20:56",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3634332787567614-6b53a5da-bb72-4a60-84a1-952bfe99dd1f.jpg",
-          "url": "https://link.coupang.com/a/iX0pnbo3EG",
-          "_ts": 1795607791.055983
-        },
-        {
-          "name": "보솜이 리얼코튼 오가니크 밴드형 기저귀 남여공용, 2단계, 528매",
-          "price": "111,760원",
-          "discount_rate": 41,
-          "priceAt": "11.25 20:20",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/78e46817-b8f5-4345-8b24-ec5af18375453050873645379611149.png",
-          "url": "https://link.coupang.com/a/iXXPfP63Mq",
-          "_ts": 1795605621.2762518
         }
       ]
     },
@@ -2267,16 +2258,6 @@
           "_ts": 1795618919.616481,
           "_flash": true,
           "_product_id": "2155181513"
-        },
-        {
-          "name": "프로프룻 햇 부사사과, 최대15brix, 5kg, 1박스",
-          "price": "11,900원",
-          "discount_rate": 85,
-          "priceAt": "11.25 20:46",
-          "image": "https://shopping.toss.im/live/temp/2026-10-27/7d371d2d-be93-4ec4-b802-87c03a98c5eb.jpeg",
-          "url": "https://toss.shopping/_m/XVlEOiS4",
-          "_ts": 1795607167.723426,
-          "_product_id": "2701355367"
         }
       ]
     },
