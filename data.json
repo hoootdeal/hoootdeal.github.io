@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "마더케이 아기 지퍼백 4종 세트 S 15매입 + M 15매입 + L 15매입 + XL 15매입, S, M, L, XL, 1세트",
+          "price": "11,110원",
+          "discount_rate": 36,
+          "priceAt": "11.30 10:27",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/217366144424295-0448a8a6-0a17-43f8-8044-1f23ceac4571.jpg",
+          "url": "https://link.coupang.com/a/i5z0Kfb1qe",
+          "_ts": 1796002077.443072
+        },
+        {
           "name": "피지오겔 콜라겐 에센스 수딩 마스크 팩, 10개입, 2개",
           "price": "18,250원",
           "discount_rate": 30,
@@ -1446,15 +1455,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/c4db/f49b0adee8ce96c6068a1cdd62362729a835b1017732fbcc3e9cf400d525.jpg",
           "url": "https://link.coupang.com/a/iXi6MZFOfY",
           "_ts": 1795571437.887087
-        },
-        {
-          "name": "홍영의 금참치액, 480ml, 1개",
-          "price": "6,650원",
-          "discount_rate": 26,
-          "priceAt": "11.25 10:12",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/172813169066104-25fc18af-84e9-41c1-8b94-80eb2bc989b4.jpg",
-          "url": "https://link.coupang.com/a/iXgnurzddY",
-          "_ts": 1795569144.497586
         }
       ]
     },
@@ -2261,16 +2261,6 @@
           "url": "https://toss.shopping/_m/RAeiY5Ov",
           "_ts": 1795580344.5835588,
           "_product_id": "34107997"
-        },
-        {
-          "name": "꿀이구마 맛병아리콩, 20g, 20개입, 2개",
-          "price": "12,010원",
-          "discount_rate": 44,
-          "priceAt": "11.25 10:25",
-          "image": "https://shopping.toss.im/fc9/live/product/848052255/fc930015-b552-453e-999d-d2e266011bac.jpg",
-          "url": "https://toss.shopping/_m/FIiPVP3i",
-          "_ts": 1795569910.441314,
-          "_product_id": "2681063325"
         }
       ]
     },
