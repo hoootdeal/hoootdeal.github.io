@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "홍영의 붉은대게 백간장, 1.5L, 1개",
+          "price": "14,930원",
+          "discount_rate": 28,
+          "priceAt": "11.30 09:21",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/172812595128413-f1dc48cb-af14-4c59-a372-38f31a3dee9e.jpg",
+          "url": "https://link.coupang.com/a/i5vgmeNvi0",
+          "_ts": 1795998088.7659929
+        },
+        {
           "name": "롬앤 제로 벨벳틴트, 21 빌런베스트, 1개",
           "price": "5,450원",
           "discount_rate": 51,
@@ -1428,15 +1437,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/bde5/0eea262a3c9d95a167dfa163245cb9c3f3e2971abba61d6882f5971a6e2a.png",
           "url": "https://link.coupang.com/a/iXdr3TVOHQ",
           "_ts": 1795566684.770046
-        },
-        {
-          "name": "비비고 든든 한섬만두 (냉동), 384g, 12개",
-          "price": "32,670원",
-          "discount_rate": 48,
-          "priceAt": "11.25 09:05",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/517971499537263-81e14816-95a1-473d-b4e1-79299a286053.jpg",
-          "url": "https://link.coupang.com/a/iXbA0mYmzs",
-          "_ts": 1795565128.611443
         }
       ]
     },
