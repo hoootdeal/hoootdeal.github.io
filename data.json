@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "마이셰프 알찬 고기마파두부 2인분, 719g, 2개",
+          "price": "10,470원",
+          "discount_rate": 27,
+          "priceAt": "11.30 20:15",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/254676193617892-4ce7493c-99ce-4504-896f-ec8a77fea3cf.jpg",
+          "url": "https://link.coupang.com/a/i6f1C9dqOy",
+          "_ts": 1796037358.280104
+        },
+        {
           "name": "멕시카나 매콤달콤 닭강정 (냉동), 500g, 4개",
           "price": "20,740원",
           "discount_rate": 29,
