@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "대상 종가 파김치 비닐, 900g, 1개",
+          "price": "12,450원",
+          "discount_rate": 45,
+          "priceAt": "11.30 12:18",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/877208659314960-5dce924e-8cda-420a-afa5-7b8f106f92bd.jpg",
+          "url": "https://link.coupang.com/a/i5HUKBlTki",
+          "_ts": 1796008713.606775
+        },
+        {
           "name": "아이오페 에어 쿠션 파운데이션 리필 15g, 21N 바닐라, 1개",
           "price": "7,830원",
           "discount_rate": 51,
@@ -1437,15 +1446,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/d6y0piyl/91c204c74ec44889aa04378edd42ac35.jpg",
           "url": "https://link.coupang.com/a/iXr5Ud5CeW",
           "_ts": 1795578981.185386
-        },
-        {
-          "name": "밀크앤허니 스위트크림 치즈케익 (냉동), 520g, 1개",
-          "price": "8,950원",
-          "discount_rate": 31,
-          "priceAt": "11.25 12:15",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1883556596983-d595d3bc-9400-46b7-944b-553f2300e0f6.jpg",
-          "url": "https://link.coupang.com/a/iXpcc66V0C",
-          "_ts": 1795576545.531352
         }
       ]
     },
