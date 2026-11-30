@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "닥터지 레드 블레미쉬 시카 클렌징 폼 더블, 120ml, 2개",
+          "price": "11,400원",
+          "discount_rate": 47,
+          "priceAt": "11.30 15:27",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/26291280966451-d8b666f9-e889-471b-8726-c075720b796a.jpg",
+          "url": "https://link.coupang.com/a/i5VqbRKeuO",
+          "_ts": 1796020053.278472
+        },
+        {
           "name": "마니커 닭터의자연 무항생제 인증 1등급 닭백숙용 11호 (냉장), 1050g, 1개",
           "price": "6,280원",
           "discount_rate": 33,
@@ -1437,15 +1446,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/12153415420725-f6fed3a1-49e1-4184-9819-dc5126db1fe6.jpg",
           "url": "https://link.coupang.com/a/iXD6wgBWI8",
           "_ts": 1795589064.737174
-        },
-        {
-          "name": "에스트라 테라크네365 액티브 세럼, 30ml, 1개",
-          "price": "16,800원",
-          "discount_rate": 34,
-          "priceAt": "11.25 15:04",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1217201666088-bbe458c9-4e11-42e2-860b-7bd56fdfac03.jpg",
-          "url": "https://link.coupang.com/a/iXBfuXFDno",
-          "_ts": 1795586666.8786292
         }
       ]
     },
