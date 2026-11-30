@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오늘부터 즉석 현미 발효 간편 조리 실온 1분 비빔 곤약밥 김간장맛, 110g, 6개",
+          "price": "14,790원",
+          "discount_rate": 45,
+          "priceAt": "11.30 14:21",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/264454618737038-2d7e6b5e-d87f-42fd-88f1-064683a50b0a.jpg",
+          "url": "https://link.coupang.com/a/i5QHA513YG",
+          "_ts": 1796016088.6448
+        },
+        {
           "name": "주부구단 목우촌 살코기햄, 840g, 4개",
           "price": "25,880원",
           "discount_rate": 33,
@@ -1437,24 +1446,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2ee7/0ba45e66fcb51b1e862aa7614b46dcc778f054188945628e80f127252f46.PNG",
           "url": "https://link.coupang.com/a/iXyUPHIuv6",
           "_ts": 1795584705.826602
-        },
-        {
-          "name": "루나 픽서 파우더팩트 8g, 뉴트럴 베이지, 1개",
-          "price": "4,950원",
-          "discount_rate": 57,
-          "priceAt": "11.25 14:14",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1115931204872428-7bd68c96-7d65-4214-b09f-bdcf2e22eb7e.jpg",
-          "url": "https://link.coupang.com/a/iXxHUZ740W",
-          "_ts": 1795583691.849347
-        },
-        {
-          "name": "앤쿡 어린이 한우 사골 곰국 (냉동), 200g, 8개",
-          "price": "10,350원",
-          "discount_rate": 26,
-          "priceAt": "11.25 13:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/70766934530670-05dbd27d-8791-4c30-bfb7-352c31fadc13.jpg",
-          "url": "https://link.coupang.com/a/iXuQhRxj2W",
-          "_ts": 1795581286.092194
         }
       ]
     },
@@ -2271,16 +2262,6 @@
           "url": "https://toss.shopping/_m/lD9lW7A5",
           "_ts": 1795589593.652822,
           "_product_id": "106842105"
-        },
-        {
-          "name": "앙쥬 24K 골드 앤 펄 하이드로겔 아이패치, 60매입, 1개",
-          "price": "7,720원",
-          "discount_rate": 77,
-          "priceAt": "11.25 13:19",
-          "image": "https://shopping.toss.im/live/temp/2026-03-11/7a7005c7-e09f-4cf9-83cb-d430299d7419.png",
-          "url": "https://toss.shopping/_m/RAeiY5Ov",
-          "_ts": 1795580344.5835588,
-          "_product_id": "34107997"
         }
       ]
     },
