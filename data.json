@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "호주산 부채살 플랫아이언 힘줄손질(냉장), 300g, 1팩",
+          "price": "12,370원",
+          "discount_rate": 49,
+          "priceAt": "11.30 19:40",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/326797732771232-a87641c9-e204-458f-88bb-49922e225e6a.jpg",
+          "url": "https://link.coupang.com/a/i6dwuE7nbg",
+          "_ts": 1796035253.2936509
+        },
+        {
           "name": "메가 빌리언즈 츄이캔디, 480g, 1박스",
           "price": "6,900원",
           "discount_rate": 35,
@@ -1419,15 +1428,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2862116800539061-675dc0a9-6416-4ba9-ad46-2c21233b0877.jpg",
           "url": "https://link.coupang.com/a/iXVcTDDPau",
           "_ts": 1795603434.023417
-        },
-        {
-          "name": "삼립 밀크후레쉬팡, 560g, 1개입, 1개",
-          "price": "4,460원",
-          "discount_rate": 28,
-          "priceAt": "11.25 19:09",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1866850292393449-1f1435ed-90a1-4bd3-ba27-55d56562e770.jpg",
-          "url": "https://link.coupang.com/a/iXSJm1DzuC",
-          "_ts": 1795601342.35589
         }
       ]
     },
