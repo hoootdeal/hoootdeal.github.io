@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "주부구단 목우촌 살코기햄, 840g, 4개",
+          "price": "25,880원",
+          "discount_rate": 33,
+          "priceAt": "11.30 13:06",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9382a009-d747-4715-9656-5142d4708bf03973128513579178072.png",
+          "url": "https://link.coupang.com/a/i5LjbvuPDg",
+          "_ts": 1796011564.072132
+        },
+        {
           "name": "모윰 소프트 윙 쪽쪽이 + 전용케이스 세트, 3단계, 미드나잇 블루, 1세트",
           "price": "9,510원",
           "discount_rate": 39,
@@ -1446,15 +1455,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/70766934530670-05dbd27d-8791-4c30-bfb7-352c31fadc13.jpg",
           "url": "https://link.coupang.com/a/iXuQhRxj2W",
           "_ts": 1795581286.092194
-        },
-        {
-          "name": "스노우밸리 심플프라이 슈스트링 감자튀김 (냉동), 2kg, 1개",
-          "price": "7,080원",
-          "discount_rate": 35,
-          "priceAt": "11.25 12:56",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/d6y0piyl/91c204c74ec44889aa04378edd42ac35.jpg",
-          "url": "https://link.coupang.com/a/iXr5Ud5CeW",
-          "_ts": 1795578981.185386
         }
       ]
     },
