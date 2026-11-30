@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "메가 빌리언즈 츄이캔디, 480g, 1박스",
+          "price": "6,900원",
+          "discount_rate": 35,
+          "priceAt": "11.30 19:07",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/stage/manual/2b29ffaf56e8551b72f58dbcffcd5da99c882b96410a86b1ab9c6e8d1de3_1762243009551.jpg",
+          "url": "https://link.coupang.com/a/i6bayFDOdE",
+          "_ts": 1796033276.3711832
+        },
+        {
           "name": "곰곰 호주산 소고기 안창살 구이용 (냉장), 300g, 2개",
           "price": "20,160원",
           "discount_rate": 27,
@@ -1419,24 +1428,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1866850292393449-1f1435ed-90a1-4bd3-ba27-55d56562e770.jpg",
           "url": "https://link.coupang.com/a/iXSJm1DzuC",
           "_ts": 1795601342.35589
-        },
-        {
-          "name": "첵스초코 오곡으로 만든 스노우초코볼 시리얼, 420g, 2개",
-          "price": "6,780원",
-          "discount_rate": 37,
-          "priceAt": "11.25 19:01",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/112424934310863-562c7453-2d90-434f-90e6-d1e72aa23192.jpg",
-          "url": "https://link.coupang.com/a/iXSbrUfU7M",
-          "_ts": 1795600881.618803
-        },
-        {
-          "name": "청춘농장 오직 약콩두유, 190ml, 40개",
-          "price": "22,680원",
-          "discount_rate": 41,
-          "priceAt": "11.25 18:55",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1a2a83e4-d9ab-4f9e-9bb6-beedf46f696b5891149035577258729.png",
-          "url": "https://link.coupang.com/a/iXRMu0mBe8",
-          "_ts": 1795600544.907903
         }
       ]
     },
