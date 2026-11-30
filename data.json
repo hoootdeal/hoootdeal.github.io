@@ -1437,6 +1437,39 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "배스킨라빈스 패션푸르트 워터젤리, 100ml, 20개",
+          "price": "10,210원",
+          "discount_rate": 65,
+          "priceAt": "12.01 08:03",
+          "image": "https://shopping.toss.im/live/temp/2026-08-18/c15411d1-c447-4b35-a129-e08369fe16da.png",
+          "url": "https://toss.shopping/_m/Hx8B4rMf",
+          "_ts": 1796079780.364416,
+          "_flash": true,
+          "_product_id": "2557944583"
+        },
+        {
+          "name": "오즈랜드 리얼 생감자스틱, 20g, 18봉, 1박스",
+          "price": "6,900원",
+          "discount_rate": 56,
+          "priceAt": "12.01 08:03",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/MWU3ZjEy/Y2VRNW1qTFozck91YkszaEhXbXpjYWFSMXFOVDBsOGVKS1Y2SExWTTk3UT0.png",
+          "url": "https://toss.shopping/_m/tDqRa7my",
+          "_ts": 1796079780.3643909,
+          "_flash": true,
+          "_product_id": "2521451623"
+        },
+        {
+          "name": "못난이 모짜렐라치즈, 800g, 1개",
+          "price": "11,150원",
+          "discount_rate": 55,
+          "priceAt": "12.01 08:03",
+          "image": "https://shopping.toss.im/live/taca/ai/MWRhMzcw/QUtTenNzMlUyY0tFZ0tsZlNZY0FPeGtlZEJ1YWZIUDFUS3JUUitjdFR4dzg.png",
+          "url": "https://toss.shopping/_m/xyYtbYt7",
+          "_ts": 1796079780.3643572,
+          "_flash": true,
+          "_product_id": "2287297175"
+        },
+        {
           "name": "웨이크비 콜드브루 원액 브라질 세하도, 1L, 1병",
           "price": "6,200원",
           "discount_rate": 51,
@@ -2229,39 +2262,6 @@
           "_ts": 1795647801.4450529,
           "_flash": true,
           "_product_id": "2673259789"
-        },
-        {
-          "name": "심플쿡 냉동밥 전자레인지 용기, 인디핑크, 400ml, 24개",
-          "price": "8,340원",
-          "discount_rate": 77,
-          "priceAt": "11.26 08:02",
-          "image": "https://shopping.toss.im/live/taca/ai/ODgyNTc4/QU4vNEhXaGdRNlFIcFFjOGcrUERlZTNId3planBRcXVGdzVhNjNWWVdCZVU.png",
-          "url": "https://toss.shopping/_m/fiOSQYu2",
-          "_ts": 1795647771.9674308,
-          "_flash": true,
-          "_product_id": "356154683"
-        },
-        {
-          "name": "베트남 고산지대 자연산 토종 생꿀, 2.4kg, 1병",
-          "price": "25,910원",
-          "discount_rate": 78,
-          "priceAt": "11.26 08:02",
-          "image": "https://shopping.toss.im/live/temp/2026-09-01/2c8e9ede-72dc-44f3-80bb-f752f1a43806.jpeg",
-          "url": "https://toss.shopping/_m/f02nc00A",
-          "_ts": 1795647771.967405,
-          "_flash": true,
-          "_product_id": "2123292339"
-        },
-        {
-          "name": "팬택 25W 2포트 파스텔 충전기 + 45W 2m C to C 케이블 세트, 핑크, 1개",
-          "price": "8,040원",
-          "discount_rate": 59,
-          "priceAt": "11.26 08:02",
-          "image": "https://shopping.toss.im/live/taca/ai/NzI0N2Mx/R2RxdVV2TFNYSzF5NlFYNVR3T2ZVcUhZYm1GK1BadkhEeVNITEpEUjhMND0.png",
-          "url": "https://toss.shopping/_m/BJz5zMeg",
-          "_ts": 1795647771.967374,
-          "_flash": true,
-          "_product_id": "684220355"
         }
       ]
     },
