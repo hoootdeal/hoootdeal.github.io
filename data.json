@@ -1437,6 +1437,39 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "동구밭 올인원 식기세척기 세제 타블렛, 240g, 2개",
+          "price": "9,900원",
+          "discount_rate": 72,
+          "priceAt": "12.01 08:03",
+          "image": "https://shopping.toss.im/live/temp/2026-06-18/33e44606-b749-4079-b050-d0d8be35a84f.jpeg",
+          "url": "https://toss.shopping/_m/p0grpcq9",
+          "_ts": 1796079806.942241,
+          "_flash": true,
+          "_product_id": "2288159669"
+        },
+        {
+          "name": "앙쥬 24K 골드 비비크림, 50g, 2개",
+          "price": "8,930원",
+          "discount_rate": 82,
+          "priceAt": "12.01 08:03",
+          "image": "https://shopping.toss.im/live/taca/ai/OWM5ZWIz/QUlZek9ZeDJRY21HTU80MU9jZGVKWUg0TTNlSjNpRW5nVmllbm5vQjN0bzI.png",
+          "url": "https://toss.shopping/_m/XhC0YEQ6",
+          "_ts": 1796079806.9422138,
+          "_flash": true,
+          "_product_id": "125049727"
+        },
+        {
+          "name": "아이엠 그린, 1L, 3개",
+          "price": "16,900원",
+          "discount_rate": 65,
+          "priceAt": "12.01 08:03",
+          "image": "https://shopping.toss.im/live/temp/2026-07-27/aaf7048f-354d-4953-b5f0-14f115c685f6.jpeg",
+          "url": "https://toss.shopping/_m/NVBfkZJi",
+          "_ts": 1796079806.942179,
+          "_flash": true,
+          "_product_id": "387162889"
+        },
+        {
           "name": "배스킨라빈스 패션푸르트 워터젤리, 100ml, 20개",
           "price": "10,210원",
           "discount_rate": 65,
@@ -2229,39 +2262,6 @@
           "url": "https://toss.shopping/_m/fuxTFRo1",
           "_ts": 1795656397.7310898,
           "_product_id": "2641067443"
-        },
-        {
-          "name": "샘표 차오차이 전자레인지용, 짜장 5종 + 마파두부 3종, 1세트",
-          "price": "12,150원",
-          "discount_rate": 61,
-          "priceAt": "11.26 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/OTc4MGU4/QUtPK3lxSEp2eHAyc241bHhrWHJwQzFwNmZ5MGY4QlZRaDlRUVd3dkVhclQ.png",
-          "url": "https://toss.shopping/_m/x7jNnB5o",
-          "_ts": 1795647801.4451132,
-          "_flash": true,
-          "_product_id": "444132281"
-        },
-        {
-          "name": "청년참기름, 350ml, 2개",
-          "price": "14,420원",
-          "discount_rate": 51,
-          "priceAt": "11.26 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/MTZjZjg1/VmlsV2ZqWDJkVFM3VmF0Rm1rbVM2MWVwVnJRNlZrcTJhcmFxdWxXcGxVcz0.png",
-          "url": "https://toss.shopping/_m/71sJqTis",
-          "_ts": 1795647801.445087,
-          "_flash": true,
-          "_product_id": "152109761"
-        },
-        {
-          "name": "전라도 사계절 겉절이, 2kg, 1팩",
-          "price": "9,000원",
-          "discount_rate": 70,
-          "priceAt": "11.26 08:03",
-          "image": "https://shopping.toss.im/live/temp/2025-11-13/2aac205a-6390-43fc-b3b7-bf5262418de0.jpeg",
-          "url": "https://toss.shopping/_m/JCw2Oz0b",
-          "_ts": 1795647801.4450529,
-          "_flash": true,
-          "_product_id": "2673259789"
         }
       ]
     },
