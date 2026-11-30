@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "벨킨 쉐어포스 마그네틱 케이스, 아이폰 17 프로, 투명",
+          "price": "10,540원",
+          "discount_rate": 38,
+          "priceAt": "11.30 16:05",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/09/16/15/9/c1906828-7f33-4a15-b531-0f4ed617cd0d.jpg",
+          "url": "https://link.coupang.com/a/i5X7qnfbX2",
+          "_ts": 1796022317.8122308
+        },
+        {
           "name": "닥터지 레드 블레미쉬 시카 클렌징 폼 더블, 120ml, 2개",
           "price": "11,400원",
           "discount_rate": 47,
@@ -1437,15 +1446,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/334781607563747-8010ac96-0292-4380-871d-3e7fec380a7f.png",
           "url": "https://link.coupang.com/a/iXFYNezV8K",
           "_ts": 1795590638.122251
-        },
-        {
-          "name": "동구밭 설거지 워싱바, 500g, 1개",
-          "price": "9,100원",
-          "discount_rate": 35,
-          "priceAt": "11.25 15:44",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/12153415420725-f6fed3a1-49e1-4184-9819-dc5126db1fe6.jpg",
-          "url": "https://link.coupang.com/a/iXD6wgBWI8",
-          "_ts": 1795589064.737174
         }
       ]
     },
@@ -2262,16 +2262,6 @@
           "url": "https://toss.shopping/_m/pLXEPmv9",
           "_ts": 1795594378.67892,
           "_product_id": "108753687"
-        },
-        {
-          "name": "셰프초이스 한입 치즈 너비아니, 700g, 1개",
-          "price": "8,210원",
-          "discount_rate": 47,
-          "priceAt": "11.25 15:53",
-          "image": "https://shopping.toss.im/live/taca/ai/YmU2MmZm/QU1EUE9aUWJiWDZhWUJKRmRqUDdqUEg4THRrYzJkNjRoSStCRnpKYW1zck0.png",
-          "url": "https://toss.shopping/_m/lD9lW7A5",
-          "_ts": 1795589593.652822,
-          "_product_id": "106842105"
         }
       ]
     },
