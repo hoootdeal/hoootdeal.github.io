@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "켈로그 담백한 현미 푸레이크 시리얼, 550g, 1개",
+          "price": "4,400원",
+          "discount_rate": 56,
+          "priceAt": "12.01 07:39",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/02/11/17/5/9138d29d-a056-4939-8a72-690cb386dd76.jpg",
+          "url": "https://link.coupang.com/a/i62T1LOUs8",
+          "_ts": 1796078391.1707132
+        },
+        {
           "name": "메이튼 차량용 양면 햇빛가리개 성에방지커버, M(186 x 117 cm), 컨텐츠 참조, 1세트",
           "price": "4,730원",
           "discount_rate": 56,
@@ -1419,15 +1428,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/03/23/16/9/3e230f8e-e2da-4fcc-924e-f0a8ee282248.jpg",
           "url": "https://link.coupang.com/a/iYKS4wWJ8m",
           "_ts": 1795646809.778136
-        },
-        {
-          "name": "스니커즈 미니스 초코바, 1.098kg, 1개",
-          "price": "12,570원",
-          "discount_rate": 31,
-          "priceAt": "11.26 07:04",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/49b5/c29ee2867fe57eca8b642274470022a4d946e78494cff41827f56d560959.jpg",
-          "url": "https://link.coupang.com/a/iYHPCMrvFs",
-          "_ts": 1795644250.423906
         }
       ]
     },
