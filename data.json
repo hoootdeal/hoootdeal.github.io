@@ -1428,15 +1428,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1a2a83e4-d9ab-4f9e-9bb6-beedf46f696b5891149035577258729.png",
           "url": "https://link.coupang.com/a/iXRMu0mBe8",
           "_ts": 1795600544.907903
-        },
-        {
-          "name": "라라스윗 저당 딥크림 웨하스 헤이즐넛 초코바, 26g, 5개",
-          "price": "7,500원",
-          "discount_rate": 26,
-          "priceAt": "11.25 18:22",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/59fb7b97-7e3a-4feb-90af-7df85fe125301329704263252028768.png",
-          "url": "https://link.coupang.com/a/iXPnN9VWer",
-          "_ts": 1795598531.329642
         }
       ]
     },
@@ -1445,6 +1436,16 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "그린너트 두쫀쿠 스프레드, 180g, 1개",
+          "price": "6,900원",
+          "discount_rate": 78,
+          "priceAt": "11.30 18:34",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/YzkyMjg2/QUpiUDVadXNwSnJIZm1UYTlITlRhNXZyV3kxUGxZL1c3RVNrYVZGeWRLYW0.png",
+          "url": "https://toss.shopping/_m/P8FSMebC",
+          "_ts": 1796031294.395005,
+          "_product_id": "2487393443"
+        },
         {
           "name": "리벤스 로얄플러스 물티슈, 캡형, 70매, 10팩",
           "price": "10,800원",
