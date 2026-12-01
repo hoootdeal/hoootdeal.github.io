@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "목우촌 주부 9단 살코기햄, 600g, 6개",
+          "price": "27,880원",
+          "discount_rate": 48,
+          "priceAt": "12.01 16:55",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/254980313249988-0591f768-c548-4cc7-957c-b01aad84830a.jpg",
+          "url": "https://link.coupang.com/a/i7GAtGVQc0",
+          "_ts": 1796111712.324866
+        },
+        {
           "name": "바겐슈타이거 슈미트 올스텐 나이프 3종 세트, 1세트, 과도 + 산도쿠 + 쉐프",
           "price": "20,900원",
           "discount_rate": 32,
@@ -1392,15 +1401,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/03/26/10/9/3a238da5-35ce-47f4-a716-1d0b4ea8b347.jpg",
           "url": "https://link.coupang.com/a/iZo0JxQ27E",
           "_ts": 1795680505.769543
-        },
-        {
-          "name": "초정탄산수, 190ml, 150개",
-          "price": "47,510원",
-          "discount_rate": 24,
-          "priceAt": "11.26 16:52",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/724003135016313-a613b344-b9f1-44f7-9039-200fe353fe25.jpg",
-          "url": "https://link.coupang.com/a/iZnT9POCzs",
-          "_ts": 1795679575.028987
         }
       ]
     },
@@ -2251,16 +2251,6 @@
           "url": "https://toss.shopping/_m/7qWDn8lt",
           "_ts": 1795681353.423278,
           "_product_id": "109824065"
-        },
-        {
-          "name": "산들에담다 GAP 제주 노지 감귤, 특품, 대과, 5kg, 1박스",
-          "price": "6,910원",
-          "discount_rate": 88,
-          "priceAt": "11.26 16:49",
-          "image": "https://shopping.toss.im/live/temp/2026-08-28/12aca3f7-0d09-47b5-bcb8-a9dc0453c75d.png",
-          "url": "https://toss.shopping/_m/f82h54nz",
-          "_ts": 1795679364.318788,
-          "_product_id": "2637785483"
         }
       ]
     },
