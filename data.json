@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "듀오락 10억 생유산균 초코볼 55p, 165g, 2개",
+          "price": "30,000원",
+          "discount_rate": 37,
+          "priceAt": "12.01 21:56",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/146128794864766-f8cd0f95-9aa7-4b49-97d9-84fc02cf4631.jpg",
+          "url": "https://link.coupang.com/a/i718oWx0zA",
+          "_ts": 1796129802.419338
+        },
+        {
           "name": "셀렉트팜 못난이 사과 얌, 1.5kg(중과, 5~7입), 1개",
           "price": "5,980원",
           "discount_rate": 25,
@@ -2210,16 +2219,6 @@
           "_product_id": "78459747",
           "sold_out": true,
           "_sold_at": 1796125402.0
-        },
-        {
-          "name": "대짜홍가리비, 대짜, 5kg, 1박스",
-          "price": "15,840원",
-          "discount_rate": 68,
-          "priceAt": "11.26 21:24",
-          "image": "https://shopping.toss.im/live/taca/ai/MWMyODEw/RkRtenZqTXBZa0pPVnlQeEpNSWRobnlaOG1sSHViK0JaQWZNQXdCK0d4MD0.png",
-          "url": "https://toss.shopping/_m/pCM8sEXn",
-          "_ts": 1795695870.2837481,
-          "_product_id": "927455673"
         }
       ]
     },
