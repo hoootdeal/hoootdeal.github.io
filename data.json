@@ -1374,24 +1374,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1616288289751830-a408ecf2-0e7c-44c4-8d0d-797b2e1802f5.jpg",
           "url": "https://link.coupang.com/a/iZAYhKaYfI",
           "_ts": 1795690542.730439
-        },
-        {
-          "name": "호밍스 사골진곰탕, 500g, 5개",
-          "price": "4,360원",
-          "discount_rate": 24,
-          "priceAt": "11.26 19:20",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/805524090597350-fcd44cc2-2a1b-46c6-a23f-d2798915f5c4.jpg",
-          "url": "https://link.coupang.com/a/iZyt8Fk4UC",
-          "_ts": 1795688459.681511
-        },
-        {
-          "name": "CJ제일제당 소바바 황금홀릭 후라이드 뼈있는 치킨 반마리양 (냉동), 410g, 2개",
-          "price": "9,980원",
-          "discount_rate": 45,
-          "priceAt": "11.26 19:19",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/163363727487659-949a582f-da5c-4686-8318-ccd506be8f16.png",
-          "url": "https://link.coupang.com/a/iZym1H3UJw",
-          "_ts": 1795688362.8025112
         }
       ]
     },
@@ -1400,6 +1382,16 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "푸릇담 젊은농부 양배추즙, 100ml, 30팩",
+          "price": "8,970원",
+          "discount_rate": 73,
+          "priceAt": "12.01 19:23",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/Y2VjZDA0/QU0zUE1sbU83WnJNYzlITWJKdE1PMndsdzBsdFdFeHprN1cwNWowT0xJM1Q.png",
+          "url": "https://toss.shopping/_m/HcEDASsr",
+          "_ts": 1796120602.489287,
+          "_product_id": "2523489535"
+        },
         {
           "name": "레이데이 히알루로닉 수분크림, 100ml, 1개",
           "price": "5,300원",
@@ -2220,18 +2212,6 @@
           "url": "https://toss.shopping/_m/pCM8sEXn",
           "_ts": 1795695870.2837481,
           "_product_id": "927455673"
-        },
-        {
-          "name": "예진원 국내산 ABC주스, 80ml, 35개",
-          "price": "8,900원",
-          "discount_rate": 55,
-          "priceAt": "11.26 19:20",
-          "image": "https://shopping.toss.im/live/temp/2026-08-28/780143de-df4a-49b0-9700-2d92628fb408.jpeg",
-          "url": "https://toss.shopping/_m/zJSqrz5u",
-          "_ts": 1795688407.042791,
-          "_product_id": "2637055651",
-          "sold_out": true,
-          "_sold_at": 1796110978.0
         }
       ]
     },
