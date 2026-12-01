@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "NUNUHANA여성 볼륨감 데일리 패딩 점퍼 빅사이즈 숏 퀼팅점퍼, 블랙, M(52~60kg)",
+          "price": "12,900원",
+          "discount_rate": 52,
+          "priceAt": "12.01 10:34",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/84e9/91c1293056e90114bc840833925b63d95f9a99da94abacde4161822d7a3d.png",
+          "url": "https://link.coupang.com/a/i7fm46iupU",
+          "_ts": 1796088861.853191
+        },
+        {
           "name": "딜라잇가든 망고 (냉동), 1kg, 2봉",
           "price": "6,900원",
           "discount_rate": 30,
@@ -1410,33 +1419,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/974107322920568-42b6cd0f-e5fc-467b-bbd4-00826cbba45c.jpg",
           "url": "https://link.coupang.com/a/iYW6CytYjI",
           "_ts": 1795657074.201259
-        },
-        {
-          "name": "롯데웰푸드 에이비씨 초콜릿, 72g, 6개",
-          "price": "9,530원",
-          "discount_rate": 26,
-          "priceAt": "11.26 10:13",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/337794751939174-62910d40-d3a0-4576-8cdc-c8beb9b457f5.png",
-          "url": "https://link.coupang.com/a/iYVkzGVbxc",
-          "_ts": 1795655582.8547142
-        },
-        {
-          "name": "모리나가 솔티드 캐러멜, 83g, 3개",
-          "price": "7,040원",
-          "discount_rate": 57,
-          "priceAt": "11.26 10:09",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/1f65/88527861cf9f7c88a5fb5c4e7f5979704330e5a00f8169512627d419d3eb.png",
-          "url": "https://link.coupang.com/a/iYU54gLeou",
-          "_ts": 1795655386.278861
-        },
-        {
-          "name": "히말라야 립 밤, 무색, 10g, 2개",
-          "price": "3,900원",
-          "discount_rate": 37,
-          "priceAt": "11.26 10:07",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/388129544321648-3201fbd8-abf5-481d-8ba7-1f5e34f9c1ba.jpg",
-          "url": "https://link.coupang.com/a/iYUTKV8o9Y",
-          "_ts": 1795655222.8796318
         }
       ]
     },
@@ -2261,16 +2243,6 @@
           "url": "https://toss.shopping/_m/9LwhkWEy",
           "_ts": 1795664869.682506,
           "_product_id": "101753995"
-        },
-        {
-          "name": "애슐리 인기 볶음밥 3종, 갈릭스테이크볶음밥 + 케이준볶음밥 + 통새우볶음밥, 12인분, 920g, 3개",
-          "price": "21,893원",
-          "discount_rate": 33,
-          "priceAt": "11.26 10:26",
-          "image": "https://shopping.toss.im/live/temp/2025-12-24/56f05f67-ab78-4f4e-840f-8b47b74a0761.jpeg",
-          "url": "https://toss.shopping/_m/fuxTFRo1",
-          "_ts": 1795656397.7310898,
-          "_product_id": "2641067443"
         }
       ]
     },
