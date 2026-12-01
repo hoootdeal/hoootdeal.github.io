@@ -1383,6 +1383,16 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "반할만떡 당면만두, 420g, 4개",
+          "price": "11,900원",
+          "discount_rate": 30,
+          "priceAt": "12.01 20:44",
+          "image": "https://shopping.toss.im/live/temp/2026-03-10/ea282bd6-b38e-44fe-9916-b3f864460b0b.jpeg",
+          "url": "https://toss.shopping/_m/JxTO3G1g",
+          "_ts": 1796125450.4800892,
+          "_product_id": "12182259"
+        },
+        {
           "name": "푸릇담 젊은농부 양배추즙, 100ml, 30팩",
           "price": "8,970원",
           "discount_rate": 73,
