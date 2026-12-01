@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "아리얼 엑스퍼트 비타 엑소좀 콜라겐 하이드로겔 마스크, 1개입, 4개",
+          "price": "10,540원",
+          "discount_rate": 40,
+          "priceAt": "12.01 10:41",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/01/19/16/4/50f0946c-f479-4af5-bbbe-e16425a16852.jpg",
+          "url": "https://link.coupang.com/a/i7fUnbHZhA",
+          "_ts": 1796089311.310806
+        },
+        {
           "name": "NUNUHANA여성 볼륨감 데일리 패딩 점퍼 빅사이즈 숏 퀼팅점퍼, 블랙, M(52~60kg)",
           "price": "12,900원",
           "discount_rate": 52,
@@ -1410,15 +1419,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/173081404242015-2be99b98-c6f3-4490-8aae-264d5d59e187.jpg",
           "url": "https://link.coupang.com/a/iYYaKkeRMG",
           "_ts": 1795657970.523307
-        },
-        {
-          "name": "러버랩 국내산 손목 고무장갑, 그레이, 중(M), 5개",
-          "price": "4,870원",
-          "discount_rate": 30,
-          "priceAt": "11.26 10:37",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/974107322920568-42b6cd0f-e5fc-467b-bbd4-00826cbba45c.jpg",
-          "url": "https://link.coupang.com/a/iYW6CytYjI",
-          "_ts": 1795657074.201259
         }
       ]
     },
