@@ -1401,15 +1401,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/724003135016313-a613b344-b9f1-44f7-9039-200fe353fe25.jpg",
           "url": "https://link.coupang.com/a/iZnT9POCzs",
           "_ts": 1795679575.028987
-        },
-        {
-          "name": "엘라스틴 시그니처 극손상 헤어팩 트리트먼트 생화향, 1L, 1개",
-          "price": "7,870원",
-          "discount_rate": 47,
-          "priceAt": "11.26 16:19",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/ea37/4457146c906c2e8594e27757e3f8a48cd3407e98f32b2f74236b40dfd548.jpg",
-          "url": "https://link.coupang.com/a/iZlwlAXW8b",
-          "_ts": 1795677571.771978
         }
       ]
     },
@@ -1418,6 +1409,16 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "레이데이 히알루로닉 수분크림, 100ml, 1개",
+          "price": "5,300원",
+          "discount_rate": 86,
+          "priceAt": "12.01 16:43",
+          "image": "https://shopping.toss.im/live/temp/2025-04-18/ad2e5ffd-b1e0-43b8-8a0d-ac2ae186dfa1.png",
+          "url": "https://toss.shopping/_m/fzXM1ZAb",
+          "_ts": 1796111015.157202,
+          "_product_id": "92131369"
+        },
         {
           "name": "대한농부들 일품삼겹, 구이용, 3kg, 1팩",
           "price": "26,035원",
