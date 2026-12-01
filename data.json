@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "비비고 왕교자 (냉동), 1.05kg, 8개",
+          "price": "49,280원",
+          "discount_rate": 46,
+          "priceAt": "12.02 08:58",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/134470995635877-96f9df2d-e6a8-46d9-b058-a5a81ee7ff43.jpg",
+          "url": "https://link.coupang.com/a/i8NqA2kmNo",
+          "_ts": 1796169510.824867
+        },
+        {
           "name": "청정원순창 미소된장 가쓰오 앤 다시마, 450g, 1개",
           "price": "2,990원",
           "discount_rate": 57,
@@ -1410,15 +1419,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/07/16/15/1/014177d0-7fff-4d7c-a6f1-d6ea81ebc051.jpg",
           "url": "https://link.coupang.com/a/i0vNUt0XDM",
           "_ts": 1795738260.771429
-        },
-        {
-          "name": "에뛰드 마이 쁘띠 팔레트 7.2g, 04 넌 나만 바라..., 1개, 04 넌 나만 바라밤",
-          "price": "9,100원",
-          "discount_rate": 45,
-          "priceAt": "11.27 08:57",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/01/28/17/2/044bab1b-bd6d-4d28-97e0-1188122c257a.jpg",
-          "url": "https://link.coupang.com/a/i0uNJNeoX6",
-          "_ts": 1795737421.03603
         }
       ]
     },
