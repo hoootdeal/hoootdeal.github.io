@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "풀무원자연건면 고추기름 로스팅 짜장면 102.5g, 4개",
+          "price": "2,980원",
+          "discount_rate": 29,
+          "priceAt": "12.01 14:28",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/7bb7/4a1391de2c27a36c8985a217a12a371ea44e1d00dfd4b51663cda4ec41a2.jpg",
+          "url": "https://link.coupang.com/a/i7v77czvAO",
+          "_ts": 1796102933.464164
+        },
+        {
           "name": "AHC 프로 샷 콜라 쥬비네이션 리프트 4 인트라 세럼, 40ml, 1개",
           "price": "10,000원",
           "discount_rate": 45,
@@ -1410,15 +1419,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/925859633293643-50ab81f4-1584-4e3f-8543-cfdb6f5a0f0f.jpg",
           "url": "https://link.coupang.com/a/iZfXKSYRS8",
           "_ts": 1795672905.453731
-        },
-        {
-          "name": "아라리 듀플M 아머 변색에 강한 맥세이프 범퍼 휴대폰 케이스, 아이폰 16 프로, 화이트",
-          "price": "7,950원",
-          "discount_rate": 86,
-          "priceAt": "11.26 14:23",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1068351599212243-8fb81872-eba2-4345-b927-62d02f9c756d.jpg",
-          "url": "https://link.coupang.com/a/iZdfnn1cBM",
-          "_ts": 1795670624.3836958
         }
       ]
     },
