@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "비로르 304 스텐 핀셋 주방 집게 + 삼각 가위 고기 요리 집게, 단일 색상 + 단일 색상, 1세트",
+          "price": "4,690원",
+          "discount_rate": 47,
+          "priceAt": "12.01 20:37",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1707147241109161-45251db8-d093-4951-86bc-6489121cf3fc.jpg",
+          "url": "https://link.coupang.com/a/i7WsUI87X2",
+          "_ts": 1796125045.325814
+        },
+        {
           "name": "청정원 고소한 마요네즈, 300g, 2개",
           "price": "3,660원",
           "discount_rate": 40,
@@ -1365,24 +1374,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/116652212814260-e99c814a-6833-4f75-a0ce-76c108d4918f.jpg",
           "url": "https://link.coupang.com/a/iZGCbIfHgW",
           "_ts": 1795695286.686007
-        },
-        {
-          "name": "벨킨 어린이용 사운드폼 미니 무선 온이어 헤드폰, 화이트, AUD002",
-          "price": "22,400원",
-          "discount_rate": 33,
-          "priceAt": "11.26 20:37",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/07/23/15/0/64e438be-8295-4a12-a054-8d27c7147143.jpg",
-          "url": "https://link.coupang.com/a/iZDU78bhVQ",
-          "_ts": 1795693023.545182
-        },
-        {
-          "name": "개성 감자만두 (냉동), 400g, 2개",
-          "price": "5,980원",
-          "discount_rate": 37,
-          "priceAt": "11.26 20:31",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1326698982312748-eb1ad7bc-e02c-406e-8465-a565c338e5f0.jpg",
-          "url": "https://link.coupang.com/a/iZDvpfA9lc",
-          "_ts": 1795692672.233866
         }
       ]
     },
