@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "딜라잇가든 망고 (냉동), 1kg, 2봉",
+          "price": "6,900원",
+          "discount_rate": 30,
+          "priceAt": "12.01 09:59",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/428838329857429-3788555b-608f-4c92-bd88-0f8d365ee4d5.jpg",
+          "url": "https://link.coupang.com/a/i7cUPnTTNs",
+          "_ts": 1796086796.728229
+        },
+        {
           "name": "생생포크 한돈 뒷다리살 불고기용 (냉장), 1000g, 1개",
           "price": "8,740원",
           "discount_rate": 29,
