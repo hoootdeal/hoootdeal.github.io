@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "하림 맛있어서 훌라면 112g, 16개",
+          "price": "10,880원",
+          "discount_rate": 51,
+          "priceAt": "12.01 11:52",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/19023929871999-13024b0f-e9ad-4583-9409-b24831dd3305.jpg",
+          "url": "https://link.coupang.com/a/i7kVzth2s0",
+          "_ts": 1796093525.235732
+        },
+        {
           "name": "아로셀 시카 리페어 판테놀 마스크, 7개입, 1개",
           "price": "12,910원",
           "discount_rate": 33,
