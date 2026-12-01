@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "나우푸드 마그네슘 글리시네이트 타블렛, 180정, 2개",
+          "price": "31,160원",
+          "discount_rate": 23,
+          "priceAt": "12.02 07:41",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/3ae1/a88813af9c82ce0dc60b44d1d6b5da8f485d1bd3a58963c79ff5fcda3864.jpg",
+          "url": "https://link.coupang.com/a/i8HUB3XjY4",
+          "_ts": 1796164878.2282891
+        },
+        {
           "name": "토레타 제로 이온음료, 500ml, 24개",
           "price": "11,990원",
           "discount_rate": 29,
@@ -1383,15 +1392,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/21204668580410-d3220bec-0d1a-4793-a2db-11d2d8b7b9b7.jpg",
           "url": "https://link.coupang.com/a/i0rYwRzQDQ",
           "_ts": 1795735049.682522
-        },
-        {
-          "name": "퀘이커 마시는 오트밀 오트&우리쌀, 50g, 20개",
-          "price": "17,440원",
-          "discount_rate": 38,
-          "priceAt": "11.27 07:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/03/09/9/2/e40308c8-23ca-48ca-ab55-8cfef4132f42.png",
-          "url": "https://link.coupang.com/a/i0pghwgEfc",
-          "_ts": 1795732770.255811
         }
       ]
     },
