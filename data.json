@@ -1410,6 +1410,16 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "대한농부들 일품삼겹, 구이용, 3kg, 1팩",
+          "price": "26,035원",
+          "discount_rate": 68,
+          "priceAt": "12.01 16:15",
+          "image": "https://shopping.toss.im/live/temp/2026-07-20/7b04afd4-2cee-48aa-b2ff-242c7f95039b.png",
+          "url": "https://toss.shopping/_m/NetAWUjw",
+          "_ts": 1796109314.547331,
+          "_product_id": "2669125469"
+        },
+        {
           "name": "독일 콕스타 아델라 인덕션 프라이팬, 26cm, 1개",
           "price": "14,900원",
           "discount_rate": 78,
