@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "풀무원 한끼 계란 연두부, 118g, 2개",
+          "price": "1,980원",
+          "discount_rate": 47,
+          "priceAt": "12.01 17:26",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/bwa9bwsk/4c61562fe8ad4ed48b4eac5bb0957739.jpg",
+          "url": "https://link.coupang.com/a/i7IN0w4J4e",
+          "_ts": 1796113573.381962
+        },
+        {
           "name": "목우촌 주부 9단 살코기햄, 600g, 6개",
           "price": "27,880원",
           "discount_rate": 48,
@@ -1383,24 +1392,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/58900039452819-1029701b-29d2-4edd-963c-7f04cb8c9f05.jpg",
           "url": "https://link.coupang.com/a/iZsVnZDJLw",
           "_ts": 1795683791.1507561
-        },
-        {
-          "name": "깨끗한나라 데일리 천연펄프 키친타올, 200매, 12개",
-          "price": "9,270원",
-          "discount_rate": 31,
-          "priceAt": "11.26 17:24",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/127465352445926-2bbd59ba-ce63-477d-a5bd-cba52585e425.jpg",
-          "url": "https://link.coupang.com/a/iZp956M896",
-          "_ts": 1795681471.865236
-        },
-        {
-          "name": "팔도 뽀로로 제로 딸기맛, 235ml, 24개",
-          "price": "10,900원",
-          "discount_rate": 23,
-          "priceAt": "11.26 17:08",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/03/26/10/9/3a238da5-35ce-47f4-a716-1d0b4ea8b347.jpg",
-          "url": "https://link.coupang.com/a/iZo0JxQ27E",
-          "_ts": 1795680505.769543
         }
       ]
     },
@@ -2241,16 +2232,6 @@
           "_product_id": "2637055651",
           "sold_out": true,
           "_sold_at": 1796110978.0
-        },
-        {
-          "name": "퍼기 3중 밀폐 실리콘 지퍼백, 화이트, 500ml, 1개 + 850ml, 1개 + 1.5L, 1개, 1세트",
-          "price": "9,900원",
-          "discount_rate": 86,
-          "priceAt": "11.26 17:22",
-          "image": "https://shopping.toss.im/live/temp/2025-05-30/253859c4-f7b7-4544-ab9b-1a4cf95786c5.jpeg",
-          "url": "https://toss.shopping/_m/7qWDn8lt",
-          "_ts": 1795681353.423278,
-          "_product_id": "109824065"
         }
       ]
     },
