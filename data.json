@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "스토리빙 프리미엄 지우개 청소기, 블랙, 2개",
+          "price": "6,900원",
+          "discount_rate": 42,
+          "priceAt": "12.01 12:57",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/57c0a8a8-e059-4d42-8a5f-68a069d229516826285746639936278.png",
+          "url": "https://link.coupang.com/a/i7pzCfe3Wu",
+          "_ts": 1796097425.873705
+        },
+        {
           "name": "부착형 강화섬쑥 온열팩 60g, 30개",
           "price": "10,940원",
           "discount_rate": 35,
@@ -2246,16 +2255,6 @@
           "url": "https://toss.shopping/_m/jk7yuZHB",
           "_ts": 1795668269.1977441,
           "_product_id": "79405673"
-        },
-        {
-          "name": "계혁명 염지통닭, 600g, 4마리",
-          "price": "12,700원",
-          "discount_rate": 58,
-          "priceAt": "11.26 12:47",
-          "image": "https://shopping.toss.im/live/taca/ai/NTk4ZjMw/VGgvK2F5eFAzaEdMVnM5QU4xNWNiamViak9Dbk1CMkJCK3h3UWZRQzhEOD0.png",
-          "url": "https://toss.shopping/_m/9LwhkWEy",
-          "_ts": 1795664869.682506,
-          "_product_id": "101753995"
         }
       ]
     },
