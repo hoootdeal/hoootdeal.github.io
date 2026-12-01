@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "바세린 립 테라피 어드밴스드 하이드레이션 립밤, 무색, 3g, 3개",
+          "price": "10,080원",
+          "discount_rate": 48,
+          "priceAt": "12.01 13:46",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/7fb2f5d7-6357-4d70-a20c-d18ff022c5cd4683498695393452094.png",
+          "url": "https://link.coupang.com/a/i7s4IELua4",
+          "_ts": 1796100364.724562
+        },
+        {
           "name": "훈와리메이진 인절미 스낵, 75g, 1개",
           "price": "2,950원",
           "discount_rate": 50,
@@ -1401,15 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1068351599212243-8fb81872-eba2-4345-b927-62d02f9c756d.jpg",
           "url": "https://link.coupang.com/a/iZdfnn1cBM",
           "_ts": 1795670624.3836958
-        },
-        {
-          "name": "[2026년산 햅쌀][당일도정] 하동통합 별천지 하동쌀 영호진미 상등급, 10kg, 1개",
-          "price": "25,900원",
-          "discount_rate": 47,
-          "priceAt": "11.26 13:43",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/c91c/0038844e6196d7db4c48946e0e1231351fbfbfa39289be843ba8dc79b7d5.jpg",
-          "url": "https://link.coupang.com/a/iZaoIS7R6G",
-          "_ts": 1795668233.439312
         }
       ]
     },
@@ -2246,16 +2246,6 @@
           "url": "https://toss.shopping/_m/f82h54nz",
           "_ts": 1795679364.318788,
           "_product_id": "2637785483"
-        },
-        {
-          "name": "메르헨트 볼륨업 리페어 컬크림, 150ml, 4개",
-          "price": "14,610원",
-          "discount_rate": 67,
-          "priceAt": "11.26 13:44",
-          "image": "https://shopping.toss.im/live/temp/2025-01-31/4cd34d71-8dcd-4e85-83a0-b9e1fc13506b.jpeg",
-          "url": "https://toss.shopping/_m/jk7yuZHB",
-          "_ts": 1795668269.1977441,
-          "_product_id": "79405673"
         }
       ]
     },
