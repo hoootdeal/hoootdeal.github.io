@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "부착형 강화섬쑥 온열팩 60g, 30개",
+          "price": "10,940원",
+          "discount_rate": 35,
+          "priceAt": "12.01 12:33",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/101544558078418-2c1d9d06-bafb-4bb7-873d-140afecce27e.jpg",
+          "url": "https://link.coupang.com/a/i7nRdmT7KK",
+          "_ts": 1796095988.066139
+        },
+        {
           "name": "하림 맛있어서 훌라면 112g, 16개",
           "price": "10,880원",
           "discount_rate": 51,
@@ -1401,24 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/mhiljqdx/a8e1320ef7cf4f44a1b8fdb596aaf2f7.jpg",
           "url": "https://link.coupang.com/a/iY7c3Y4FTE",
           "_ts": 1795665559.393481
-        },
-        {
-          "name": "피죤 레귤러 섬유유연제 블루비앙카 리필, 2.3L, 2개",
-          "price": "4,920원",
-          "discount_rate": 30,
-          "priceAt": "11.26 12:32",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/135b/f02d7afc86b52b61c7b429ec524db425134afe0895746b8430d3c4429fe0.jpg",
-          "url": "https://link.coupang.com/a/iY5jdXfoce",
-          "_ts": 1795663961.237031
-        },
-        {
-          "name": "오리온 포카칩 어니언맛, 66g, 5개",
-          "price": "4,320원",
-          "discount_rate": 33,
-          "priceAt": "11.26 12:31",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/7979557210513-573e637b-cdcb-41c0-9878-1551750e164c.jpg",
-          "url": "https://link.coupang.com/a/iY5eGke0rs",
-          "_ts": 1795663899.883024
         }
       ]
     },
