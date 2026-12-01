@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "좋은느낌 입는 오버나이트, 대형, 8개입, 6개",
+          "price": "27,610원",
+          "discount_rate": 25,
+          "priceAt": "12.01 18:07",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/460175238752488-e5b23ef4-b231-4d09-91b8-d546f909b8b9.jpg",
+          "url": "https://link.coupang.com/a/i7LKnVxFVk",
+          "_ts": 1796116040.840907
+        },
+        {
           "name": "풀무원 한끼 계란 연두부, 118g, 2개",
           "price": "1,980원",
           "discount_rate": 47,
@@ -1383,15 +1392,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2022/09/29/13/8/3c5b48ab-1e77-4e5d-b999-a493bd7c37b1.jpg",
           "url": "https://link.coupang.com/a/iZvymvvZ36",
           "_ts": 1795685996.976943
-        },
-        {
-          "name": "광식이 농장 완숙 토마토, 2kg, 1팩",
-          "price": "7,180원",
-          "discount_rate": 42,
-          "priceAt": "11.26 18:03",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/58900039452819-1029701b-29d2-4edd-963c-7f04cb8c9f05.jpg",
-          "url": "https://link.coupang.com/a/iZsVnZDJLw",
-          "_ts": 1795683791.1507561
         }
       ]
     },
