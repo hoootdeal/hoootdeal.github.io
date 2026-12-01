@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "헤링본 루즈핏 긴팔 래쉬가드 RE325, M, 아이보리",
+          "price": "13,100원",
+          "discount_rate": 46,
+          "priceAt": "12.01 18:44",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/h2coexp3/c1812a2c03144435b8b0ef6e3f959545.jpg",
+          "url": "https://link.coupang.com/a/i7OqwPvIIu",
+          "_ts": 1796118293.947233
+        },
+        {
           "name": "좋은느낌 입는 오버나이트, 대형, 8개입, 6개",
           "price": "27,610원",
           "discount_rate": 25,
@@ -1374,24 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/163363727487659-949a582f-da5c-4686-8318-ccd506be8f16.png",
           "url": "https://link.coupang.com/a/iZym1H3UJw",
           "_ts": 1795688362.8025112
-        },
-        {
-          "name": "프레샤인 못난이사과, 3kg, 1개",
-          "price": "11,830원",
-          "discount_rate": 31,
-          "priceAt": "11.26 18:42",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/548721561247931-060cd3ee-a574-4dc6-81a1-dbb08c2031fe.jpg",
-          "url": "https://link.coupang.com/a/iZvJc3qZ64",
-          "_ts": 1795686145.269939
-        },
-        {
-          "name": "PSK 칠레산 블루베리, 125g, 1팩",
-          "price": "3,980원",
-          "discount_rate": 34,
-          "priceAt": "11.26 18:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2022/09/29/13/8/3c5b48ab-1e77-4e5d-b999-a493bd7c37b1.jpg",
-          "url": "https://link.coupang.com/a/iZvymvvZ36",
-          "_ts": 1795685996.976943
         }
       ]
     },
