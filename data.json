@@ -1410,15 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/07/20/17/0/c05541a1-35a6-47fa-b3ae-4db233c50277.png",
           "url": "https://link.coupang.com/a/iY9shkSpIP",
           "_ts": 1795667442.6046422
-        },
-        {
-          "name": "POM 원더풀 석류 프레시컷, 120g, 1개",
-          "price": "3,480원",
-          "discount_rate": 30,
-          "priceAt": "11.26 12:59",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/mhiljqdx/a8e1320ef7cf4f44a1b8fdb596aaf2f7.jpg",
-          "url": "https://link.coupang.com/a/iY7c3Y4FTE",
-          "_ts": 1795665559.393481
         }
       ]
     },
@@ -1427,6 +1418,16 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "독일 콕스타 아델라 인덕션 프라이팬, 26cm, 1개",
+          "price": "14,900원",
+          "discount_rate": 78,
+          "priceAt": "12.01 13:11",
+          "image": "https://shopping.toss.im/live/taca/ai/YjZiZTcy/QU1sT1kvR3hKZHllVHQ3emNhazVIS1kySk92WlNOazFwclVyNnRsS3hQKy8.png",
+          "url": "https://toss.shopping/_m/hswiF9Yd",
+          "_ts": 1796098274.952738,
+          "_product_id": "168785371"
+        },
         {
           "name": "코아마켓 돼지갈비 10대, 3.8kg, 1팩",
           "price": "33,750원",
