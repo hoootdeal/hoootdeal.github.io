@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "아로셀 시카 리페어 판테놀 마스크, 7개입, 1개",
+          "price": "12,910원",
+          "discount_rate": 33,
+          "priceAt": "12.01 11:18",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/7373/da83e96666ddb6b880bb43e3f525fe7500639591622933d1a6d0d9530cab.jpg",
+          "url": "https://link.coupang.com/a/i7iuYYT5gW",
+          "_ts": 1796091485.884779
+        },
+        {
           "name": "이가자연면 고소한 서리태 콩국수 상온보관_6인분, 960g, 1개",
           "price": "7,040원",
           "discount_rate": 41,
@@ -1410,24 +1419,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/03/06/18/0/a9e0a897-6e9d-4253-a86f-6afc98dc3904.jpg",
           "url": "https://link.coupang.com/a/iY2GW1QCRM",
           "_ts": 1795661763.690916
-        },
-        {
-          "name": "칙필에이 소스, 473ml, 1개",
-          "price": "8,220원",
-          "discount_rate": 23,
-          "priceAt": "11.26 11:17",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/282c/7b824a7aaf75f07ee9e4652885f6cba91e7c84bf733a0fe2a13acc29aba3.jpg",
-          "url": "https://link.coupang.com/a/iYZXilZaYm",
-          "_ts": 1795659465.603008
-        },
-        {
-          "name": "상하목장 유기농 멸균우유 딸기맛, 125ml, 144개",
-          "price": "71,530원",
-          "discount_rate": 27,
-          "priceAt": "11.26 10:52",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/173081404242015-2be99b98-c6f3-4490-8aae-264d5d59e187.jpg",
-          "url": "https://link.coupang.com/a/iYYaKkeRMG",
-          "_ts": 1795657970.523307
         }
       ]
     },
