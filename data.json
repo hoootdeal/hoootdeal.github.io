@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "청정원 고소한 마요네즈, 300g, 2개",
+          "price": "3,660원",
+          "discount_rate": 40,
+          "priceAt": "12.01 20:15",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/26674457403634-682a2b13-d058-40b7-ba87-9dde83a40e37.jpg",
+          "url": "https://link.coupang.com/a/i7UQYU79Ou",
+          "_ts": 1796123732.5456378
+        },
+        {
           "name": "미니 꿀 꽈배기 자색고구마, 1kg, 1개",
           "price": "6,730원",
           "discount_rate": 38,
@@ -1374,15 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1326698982312748-eb1ad7bc-e02c-406e-8465-a565c338e5f0.jpg",
           "url": "https://link.coupang.com/a/iZDvpfA9lc",
           "_ts": 1795692672.233866
-        },
-        {
-          "name": "첵스초코 스노우 초코볼 시리얼, 420g, 2개",
-          "price": "6,780원",
-          "discount_rate": 53,
-          "priceAt": "11.26 19:55",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1616288289751830-a408ecf2-0e7c-44c4-8d0d-797b2e1802f5.jpg",
-          "url": "https://link.coupang.com/a/iZAYhKaYfI",
-          "_ts": 1795690542.730439
         }
       ]
     },
