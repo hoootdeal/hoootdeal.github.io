@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "엠디프라임 황토 냉온 찜질팩, 2개",
+          "price": "5,000원",
+          "discount_rate": 40,
+          "priceAt": "12.02 07:01",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/357230619005468-d07ee99f-a9de-4c9d-a3fa-cbde992f7b27.jpg",
+          "url": "https://link.coupang.com/a/i8E5H4NxrE",
+          "_ts": 1796162509.572924
+        },
+        {
           "name": "몰티져스 펀사이즈 믹스팩, 600g, 1개",
           "price": "10,910원",
           "discount_rate": 33,
