@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "몰티져스 펀사이즈 믹스팩, 600g, 1개",
+          "price": "10,910원",
+          "discount_rate": 33,
+          "priceAt": "12.02 07:01",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/1c34/d178d5bedde2f92f42ffc83d0f30120bf085a91f09a9a8d56010b5064477.jpg",
+          "url": "https://link.coupang.com/a/i8E2uzzTci",
+          "_ts": 1796162465.7884102
+        },
+        {
           "name": "듀오락 10억 생유산균 초코볼 55p, 165g, 2개",
           "price": "30,000원",
           "discount_rate": 37,
@@ -1356,15 +1365,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/03/09/9/2/e40308c8-23ca-48ca-ab55-8cfef4132f42.png",
           "url": "https://link.coupang.com/a/i0pghwgEfc",
           "_ts": 1795732770.255811
-        },
-        {
-          "name": "오리온 오감자 감자그라탕맛, 95g, 3개",
-          "price": "3,950원",
-          "discount_rate": 32,
-          "priceAt": "11.27 07:00",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/340491695397345-665fbbdc-9dcf-4563-8a96-9e6d7ae9bc83.jpg",
-          "url": "https://link.coupang.com/a/i0muP5X4H6",
-          "_ts": 1795730449.434825
         }
       ]
     },
