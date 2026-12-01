@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "훈와리메이진 인절미 스낵, 75g, 1개",
+          "price": "2,950원",
+          "discount_rate": 50,
+          "priceAt": "12.01 13:36",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3287844460178-e07045ff-76e9-4754-8603-0a86fb9ebc9d.jpg",
+          "url": "https://link.coupang.com/a/i7snojmM4O",
+          "_ts": 1796099779.8586738
+        },
+        {
           "name": "스토리빙 프리미엄 지우개 청소기, 블랙, 2개",
           "price": "6,900원",
           "discount_rate": 42,
@@ -1401,15 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/c91c/0038844e6196d7db4c48946e0e1231351fbfbfa39289be843ba8dc79b7d5.jpg",
           "url": "https://link.coupang.com/a/iZaoIS7R6G",
           "_ts": 1795668233.439312
-        },
-        {
-          "name": "테이크얼라이브 망고 멸균, 200ml, 24개",
-          "price": "7,900원",
-          "discount_rate": 39,
-          "priceAt": "11.26 13:30",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/07/20/17/0/c05541a1-35a6-47fa-b3ae-4db233c50277.png",
-          "url": "https://link.coupang.com/a/iY9shkSpIP",
-          "_ts": 1795667442.6046422
         }
       ]
     },
