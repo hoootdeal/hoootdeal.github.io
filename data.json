@@ -1401,6 +1401,39 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오가닉가든 초유 산양유 프로틴 골드, 100포",
+          "price": "15,470원",
+          "discount_rate": 84,
+          "priceAt": "12.03 08:03",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/MDkyNGRj/QUtuTGw3VGVQMmp2OFc1bkc4TW1ETytjcG85VDhQd1NpeXRHc1BEazhjOG0.png",
+          "url": "https://toss.shopping/_m/HOZx5z6e",
+          "_ts": 1796252605.332421,
+          "_flash": true,
+          "_product_id": "92983131"
+        },
+        {
+          "name": "할리스 바닐라 딜라이트 로우슈거, 450ml, 12개 + 시그니처 아메리카노, 550ml, 12개",
+          "price": "22,010원",
+          "discount_rate": 71,
+          "priceAt": "12.03 08:03",
+          "image": "https://shopping.toss.im/live/temp/2025-07-21/a07805d8-7cf1-4d0f-b65e-4228f99c906e.jpeg",
+          "url": "https://toss.shopping/_m/Di1hq274",
+          "_ts": 1796252605.332392,
+          "_flash": true,
+          "_product_id": "149285763"
+        },
+        {
+          "name": "앙쥬 블랙스네일 각질싹 필링젤, 180ml, 1+1+1 구성, 총 3개",
+          "price": "9,090원",
+          "discount_rate": 89,
+          "priceAt": "12.03 08:03",
+          "image": "https://shopping.toss.im/live/temp/2025-10-27/d740c6bf-59a4-4f4a-af47-79bb8b10bb24.jpeg",
+          "url": "https://toss.shopping/_m/t8blbOyv",
+          "_ts": 1796252605.332365,
+          "_flash": true,
+          "_product_id": "34110239"
+        },
+        {
           "name": "아침에 좋은빵 통밀식빵, 630g, 2개",
           "price": "7,410원",
           "discount_rate": 73,
@@ -2228,39 +2261,6 @@
           "_ts": 1795820611.056863,
           "_flash": true,
           "_product_id": "2263944785"
-        },
-        {
-          "name": "앙쥬 나의 시카토너, 500ml, 1+1 구성, 총 2개",
-          "price": "11,630원",
-          "discount_rate": 87,
-          "priceAt": "11.28 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-02-19/7a3b8720-5513-44d6-8360-09a1bdaf8365.jpeg",
-          "url": "https://toss.shopping/_m/ZYZrUAFh",
-          "_ts": 1795820583.551116,
-          "_flash": true,
-          "_product_id": "147499563"
-        },
-        {
-          "name": "유한메디카 당케어 엔 탑 혈당&유산균, 350mg, 30캡슐, 3개",
-          "price": "14,330원",
-          "discount_rate": 88,
-          "priceAt": "11.28 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/OWViMjQx/WHBhRFJMWTBMekdlSmJ4dHVHV3c4TGNsZWo0OXBYVEIxaFpOa1dxU2trND0.png",
-          "url": "https://toss.shopping/_m/TOKqWI8z",
-          "_ts": 1795820583.551092,
-          "_flash": true,
-          "_product_id": "54176823"
-        },
-        {
-          "name": "할리스 블랙아리아 아메리카노, 550ml, 12개",
-          "price": "11,900원",
-          "discount_rate": 69,
-          "priceAt": "11.28 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/NTQ2MThi/RXBuNDAybHMxaHpUUEs5TXhQTmE0NC9FK0R4cm0zcFRsYVNIc1pwY2FlWT0.png",
-          "url": "https://toss.shopping/_m/PTHB1HWm",
-          "_ts": 1795820583.551059,
-          "_flash": true,
-          "_product_id": "106743491"
         }
       ]
     },
