@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "아로마티카 어웨이크닝 바디오일 페퍼민트 앤 유칼립투스, 100ml, 1개",
+          "price": "9,900원",
+          "discount_rate": 35,
+          "priceAt": "12.02 14:24",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/620682505586973-c5bef8fc-1565-4581-8330-2a211202818d.jpg",
+          "url": "https://link.coupang.com/a/i9aHmAYWwC",
+          "_ts": 1796189051.201004
+        },
+        {
           "name": "몽베스트 위드어스 무라벨 생수, 2L, 12개",
           "price": "6,000원",
           "discount_rate": 33,
@@ -1374,24 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2023/02/08/18/8/3df670e3-d2f8-4022-9e65-8ec19effd618.jpg",
           "url": "https://link.coupang.com/a/i0TP4q0B7Q",
           "_ts": 1795758444.373613
-        },
-        {
-          "name": "레오나르디 모데나산 콘디멘토 화이트 발사믹, 250ml, 2개",
-          "price": "24,410원",
-          "discount_rate": 42,
-          "priceAt": "11.27 14:10",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/bca5/f063cfddafad404b4429fbf370924a5e62d0cb0d19fb33557af5d94d9492.png",
-          "url": "https://link.coupang.com/a/i0RcBkkFJA",
-          "_ts": 1795756228.73243
-        },
-        {
-          "name": "조금호화로운커피숍 블랙 스페셜 블렌드 스틱, 1개, 44g, 22개입",
-          "price": "6,920원",
-          "discount_rate": 36,
-          "priceAt": "11.27 14:06",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/635f/76e2c632cc10526d431fab45ebd6d89014254353d104cf519d707cc0cc27.jpg",
-          "url": "https://link.coupang.com/a/i0QVX0wk0q",
-          "_ts": 1795756004.613256
         }
       ]
     },
