@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "맘스쿠킹 아가밥 15개월부터, 140g, 2개, 소고기라따뚜이",
+          "price": "3,600원",
+          "discount_rate": 49,
+          "priceAt": "12.02 17:18",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/b48d1304-6b77-47c3-96cf-f587c7b7cff713693827062441336803.png",
+          "url": "https://link.coupang.com/a/i9m8Gh3S4i",
+          "_ts": 1796199493.0523012
+        },
+        {
           "name": "하이뮨 프로틴 밸런스 액티브 딸기, 250ml, 36개",
           "price": "38,860원",
           "discount_rate": 27,
@@ -1365,15 +1374,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2022/09/28/10/8/08fc9116-60b5-41be-881c-cfef090f0a7b.jpg",
           "url": "https://link.coupang.com/a/i06T5wIe72",
           "_ts": 1795769414.1473448
-        },
-        {
-          "name": "돈시몬 생과일 착즙 100% 오렌지주스, 200ml, 15개",
-          "price": "14,820원",
-          "discount_rate": 29,
-          "priceAt": "11.27 17:17",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1216397295573561-764c9d2e-e5a2-4203-b1d4-b3bfd7386135.png",
-          "url": "https://link.coupang.com/a/i04xP1ooYS",
-          "_ts": 1795767432.806002
         }
       ]
     },
