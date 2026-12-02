@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "두리 BAO 3.0 트리플 유아변기커버, 퓨어화이트",
+          "price": "31,320원",
+          "discount_rate": 34,
+          "priceAt": "12.02 10:46",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/owljffzk/5e21f58b8b8c4ab9bed5c0cef348606b.jpg",
+          "url": "https://link.coupang.com/a/i8U73CwwOi",
+          "_ts": 1796175976.785114
+        },
+        {
           "name": "비비드키친 저당 치폴레소스, 265g, 1개",
           "price": "3,050원",
           "discount_rate": 29,
@@ -1401,33 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/17631002849801-30392558-ddcc-45aa-922a-e03f3fbce3d8.jpg",
           "url": "https://link.coupang.com/a/i0CKzW0fFQ",
           "_ts": 1795744097.0786052
-        },
-        {
-          "name": "배스킨라빈스 쫀떡궁합 파이, 264g, 3개",
-          "price": "9,520원",
-          "discount_rate": 23,
-          "priceAt": "11.27 10:36",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/4881928846197-bb4409ef-c57b-4301-8b2f-5d8ea7fdc53a.jpg",
-          "url": "https://link.coupang.com/a/i0BSnyCpz2",
-          "_ts": 1795743363.048194
-        },
-        {
-          "name": "덴마크 테이크 얼라이브 머스캣 청포도 주스, 120ml, 24개",
-          "price": "6,900원",
-          "discount_rate": 30,
-          "priceAt": "11.27 10:16",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/209329245141448-e1cc2ab1-c8db-4835-aa6e-48049bdafaec.jpg",
-          "url": "https://link.coupang.com/a/i0AsF8mDgy",
-          "_ts": 1795742175.713095
-        },
-        {
-          "name": "얼라이브 멀티 비타 구미, 60정, 2개",
-          "price": "28,280원",
-          "discount_rate": 24,
-          "priceAt": "11.27 10:01",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/67259350191769-f5276818-c54b-441f-bfd5-ac813c1a4e8f.jpg",
-          "url": "https://link.coupang.com/a/i0zoQm8zG8",
-          "_ts": 1795741282.708879
         }
       ]
     },
