@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "비비드키친 저당 치폴레소스, 265g, 1개",
+          "price": "3,050원",
+          "discount_rate": 29,
+          "priceAt": "12.02 10:00",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/uetnlpey/f8164e439b45442187cdcf0af67afe7e.jpg",
+          "url": "https://link.coupang.com/a/i8RPSEcH3A",
+          "_ts": 1796173212.674738
+        },
+        {
           "name": "장충동왕족발 찰순대, 1kg, 1개",
           "price": "5,500원",
           "discount_rate": 27,
@@ -2241,16 +2250,6 @@
           "url": "https://toss.shopping/_m/xP5s5W7r",
           "_ts": 1795751371.357994,
           "_product_id": "2442898037"
-        },
-        {
-          "name": "훈훈수산 깐새우장, 간장 2통 + 양념 1통, 300g, 1개",
-          "price": "19,990원",
-          "discount_rate": 35,
-          "priceAt": "11.27 09:58",
-          "image": "https://shopping.toss.im/live/taca/ai/YjAzOWRh/WG13ejlIdDV4aC81UFMvNW9URjk4eFhrZm84K3RjSGI3aFhlN0ZWU3ZUUT0.png",
-          "url": "https://toss.shopping/_m/t3gTTqNx",
-          "_ts": 1795741086.0272489,
-          "_product_id": "85123293"
         }
       ]
     },
