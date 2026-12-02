@@ -1401,6 +1401,39 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "아침에 좋은빵 통밀식빵, 630g, 2개",
+          "price": "7,410원",
+          "discount_rate": 73,
+          "priceAt": "12.03 08:02",
+          "image": "https://shopping.toss.im/live/temp/2025-09-11/e6997ced-4107-49b3-947c-6213e668d801.jpeg",
+          "url": "https://toss.shopping/_m/9NokFr6q",
+          "_ts": 1796252577.9633548,
+          "_flash": true,
+          "_product_id": "1923969451"
+        },
+        {
+          "name": "아이리버 ANC 노이즈캔슬링 무선 블루투스 6.0 이어폰, IB-PX3, 화이트, 1개",
+          "price": "17,600원",
+          "discount_rate": 64,
+          "priceAt": "12.03 08:02",
+          "image": "https://shopping.toss.im/live/taca/ai/NTgxYjZi/UnlGT1dyY2M4QTNjc1lIaFdOdlBITE1IUG9mVXRqaDdibW5IalRTME9uWT0.png",
+          "url": "https://toss.shopping/_m/5vu7YIPe",
+          "_ts": 1796252577.96333,
+          "_flash": true,
+          "_product_id": "2658524621"
+        },
+        {
+          "name": "설수련 우레아 풋세럼, 100g, 3개",
+          "price": "6,240원",
+          "discount_rate": 89,
+          "priceAt": "12.03 08:02",
+          "image": "https://shopping.toss.im/live/temp/2024-06-26/0951601f-1851-4ce9-9aea-47827ddf2710.jpeg",
+          "url": "https://toss.shopping/_m/5IFzmw2o",
+          "_ts": 1796252577.963289,
+          "_flash": true,
+          "_product_id": "138986475"
+        },
+        {
           "name": "동구밭 샴푸 앤 트리트먼트바 세트, 로즈마리향 100g 2개 + 네롤리향 100g 2개, 1세트",
           "price": "13,900원",
           "discount_rate": 76,
