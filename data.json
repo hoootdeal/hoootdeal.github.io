@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "풀무원 제대로 채운 김치왕만두 (냉동), 1개, 1.4kg",
+          "price": "7,770원",
+          "discount_rate": 38,
+          "priceAt": "12.02 19:42",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/523c/fd011684a16d72cc6ce1d42cd9365dac1cf0170a87461ad60504d1cc63e7.jpg",
+          "url": "https://link.coupang.com/a/i9xq9AJOXA",
+          "_ts": 1796208139.092006
+        },
+        {
           "name": "더바른 카스테라 호박 인절미 (냉동), 1kg, 1개입, 1개",
           "price": "11,900원",
           "discount_rate": 24,
@@ -1365,15 +1374,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/328551902478867-2ee87809-6398-408f-b19d-decd963be2f1.jpg",
           "url": "https://link.coupang.com/a/i1hpRdQumi",
           "_ts": 1795778240.095293
-        },
-        {
-          "name": "곰곰 완숙 토마토, 1kg, 1개",
-          "price": "3,950원",
-          "discount_rate": 37,
-          "priceAt": "11.27 19:36",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/712722502290473-7cd913a1-5d74-470c-aea5-e74f54190a8d.jpg",
-          "url": "https://link.coupang.com/a/i1evxoeFbM",
-          "_ts": 1795775798.821271
         }
       ]
     },
