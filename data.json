@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "몽베스트 위드어스 무라벨 생수, 2L, 12개",
+          "price": "6,000원",
+          "discount_rate": 33,
+          "priceAt": "12.02 14:04",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/869652116750459-a439c95e-a3c2-45fa-9f61-b78d7da5617a.jpg",
+          "url": "https://link.coupang.com/a/i89kpIcCMS",
+          "_ts": 1796187899.844266
+        },
+        {
           "name": "씨알로 뽀로로 콘플레져 시리얼, 560g, 1개",
           "price": "3,710원",
           "discount_rate": 30,
@@ -1383,15 +1392,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/635f/76e2c632cc10526d431fab45ebd6d89014254353d104cf519d707cc0cc27.jpg",
           "url": "https://link.coupang.com/a/i0QVX0wk0q",
           "_ts": 1795756004.613256
-        },
-        {
-          "name": "비비고 초사리곱창돌김, 5g, 40개",
-          "price": "16,900원",
-          "discount_rate": 28,
-          "priceAt": "11.27 13:35",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/178734457224389-54f0e3cd-c3a6-419f-b41e-9793c6929862.png",
-          "url": "https://link.coupang.com/a/i0OFsE0ChE",
-          "_ts": 1795754103.988985
         }
       ]
     },
