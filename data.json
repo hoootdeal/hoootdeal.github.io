@@ -1383,6 +1383,16 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "서귀포 조생 감귤, 최고15Brix, 10kg, 1개",
+          "price": "11,800원",
+          "discount_rate": 70,
+          "priceAt": "12.02 17:25",
+          "image": "https://shopping.toss.im/live/temp/2026-11-12/825daeff-7676-4ebe-9877-62eea3834a46.jpeg",
+          "url": "https://toss.shopping/_m/HB6xA0zn",
+          "_ts": 1796199931.372662,
+          "_product_id": "2725837549"
+        },
+        {
           "name": "20년 장인김치 전라도식 배추김치, 10kg, 1박스",
           "price": "25,080원",
           "discount_rate": 61,
