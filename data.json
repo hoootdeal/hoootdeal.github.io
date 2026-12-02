@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "CJ 바삭칩 고소한맛 고단백 쌀과자, 2개, 45g",
+          "price": "2,500원",
+          "discount_rate": 44,
+          "priceAt": "12.02 20:04",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/47062458201596-1f274955-018d-4d82-9ab8-c028cd5f7971.jpg",
+          "url": "https://link.coupang.com/a/i9yZLMgNu8",
+          "_ts": 1796209451.214015
+        },
+        {
           "name": "풀무원 제대로 채운 김치왕만두 (냉동), 1개, 1.4kg",
           "price": "7,770원",
           "discount_rate": 38,
@@ -2212,16 +2221,6 @@
           "url": "https://toss.shopping/_m/j9x9hg4",
           "_ts": 1795779804.893059,
           "_product_id": "2684601477"
-        },
-        {
-          "name": "크리넥스 마이비데 클린케어 화장실용 물티슈, 리필형, 46매, 12팩",
-          "price": "14,500원",
-          "discount_rate": 48,
-          "priceAt": "11.27 19:51",
-          "image": "https://shopping.toss.im/live/taca/ai/OTE2ODdj/QVBLMDVtYmpreHk2UWJxYzZhd2NtTzIrTTNubGxNa3BoRXRPRWxMa3RnMHA.png",
-          "url": "https://toss.shopping/_m/30Iuy9Ev",
-          "_ts": 1795776701.394509,
-          "_product_id": "135271905"
         }
       ]
     },
