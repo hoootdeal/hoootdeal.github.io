@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "코코라 올레즈 초코 파티 크래커, 120개, 10g",
+          "price": "8,450원",
+          "discount_rate": 44,
+          "priceAt": "12.03 08:55",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/29147623042514-8492f848-cc8b-499f-8fb3-857cb28754e5.jpg",
+          "url": "https://link.coupang.com/a/jar83cf1VY",
+          "_ts": 1796255757.82017
+        },
+        {
           "name": "롯데웰푸드 등심통돈까스 (냉동), 300g, 2개",
           "price": "9,480원",
           "discount_rate": 28,
@@ -1374,15 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/111258267379491-51259327-3b88-408a-8da6-dcfcc7b61ec6.jpg",
           "url": "https://link.coupang.com/a/i2bqdEXSlU",
           "_ts": 1795825264.3158212
-        },
-        {
-          "name": "티젠 에너지티 부스트 스틱, 5g, 30개",
-          "price": "5,750원",
-          "discount_rate": 52,
-          "priceAt": "11.28 08:46",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/97e4740d-f0d9-4e14-97bd-29aa7c45538e511973556622544544.png",
-          "url": "https://link.coupang.com/a/i18WNOe9oO",
-          "_ts": 1795823187.025116
         }
       ]
     },
