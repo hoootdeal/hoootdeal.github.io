@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "롯데웰푸드 등심통돈까스 (냉동), 300g, 2개",
+          "price": "9,480원",
+          "discount_rate": 28,
+          "priceAt": "12.03 08:19",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/564fd6d4-4b27-4076-b6b2-cdeddc04d21c8450160312271557467.png",
+          "url": "https://link.coupang.com/a/japxRPMm4a",
+          "_ts": 1796253570.60054
+        },
+        {
           "name": "덴마크 하이 그릭요거트, 2개, 1개입, 400g",
           "price": "4,650원",
           "discount_rate": 30,
@@ -1374,24 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/97e4740d-f0d9-4e14-97bd-29aa7c45538e511973556622544544.png",
           "url": "https://link.coupang.com/a/i18WNOe9oO",
           "_ts": 1795823187.025116
-        },
-        {
-          "name": "가루비 자가리코 샐러드 L사이즈 12개 쟈가리코, 68g, 12개",
-          "price": "17,510원",
-          "discount_rate": 24,
-          "priceAt": "11.28 08:12",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b9b7/68f99555287cda2fd385f4fb167a10ab789c2e75380fc4d64d0d016741f9.jpg",
-          "url": "https://link.coupang.com/a/i16xTmtUHc",
-          "_ts": 1795821168.7651541
-        },
-        {
-          "name": "네이쳐스웨이 삼부커스 구미, 60정, 3개",
-          "price": "43,930원",
-          "discount_rate": 31,
-          "priceAt": "11.28 08:09",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/e852/4abbac30474bae6ad0b09417691e2d40f3d70e1477cb897e9586296762ba.png",
-          "url": "https://link.coupang.com/a/i16ifBhFlc",
-          "_ts": 1795820956.123643
         }
       ]
     },
@@ -2228,39 +2219,6 @@
           "url": "https://toss.shopping/_m/HHO7iX4b",
           "_ts": 1795826755.845091,
           "_product_id": "123678795"
-        },
-        {
-          "name": "오즈랜드 오트 초코칩쿠키, 480g, 1개",
-          "price": "5,900원",
-          "discount_rate": 65,
-          "priceAt": "11.28 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/OGZkM2Iw/S3huT3hpbkV4NXZTMWxOYVpMUHJqdFR3b1U2dkVHeVJaeFIxS3RNSW5LVT0.png",
-          "url": "https://toss.shopping/_m/DcgV2B21",
-          "_ts": 1795820611.056911,
-          "_flash": true,
-          "_product_id": "128376941"
-        },
-        {
-          "name": "리버티 딥슬립 입는 오버나이트, 중형, 4매입, 5팩",
-          "price": "8,250원",
-          "discount_rate": 66,
-          "priceAt": "11.28 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/MzgyNmJj/QU9VdWozbFMxclZtbk5aa3RnZlVrOWx0cEZzSkQzRzhlZndGNWJiWkNVOWI.png",
-          "url": "https://toss.shopping/_m/ZP8pThma",
-          "_ts": 1795820611.05689,
-          "_flash": true,
-          "_product_id": "861976335"
-        },
-        {
-          "name": "파이토메이드 고칼슘&비타민D 두유 아몬드잣, 190ml, 48개",
-          "price": "15,430원",
-          "discount_rate": 69,
-          "priceAt": "11.28 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-06-15/8ceb6b97-5820-4479-b8d2-82afeed8731b.jpeg",
-          "url": "https://toss.shopping/_m/Fi6kzRq1",
-          "_ts": 1795820611.056863,
-          "_flash": true,
-          "_product_id": "2263944785"
         }
       ]
     },
