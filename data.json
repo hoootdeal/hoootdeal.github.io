@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "이금기 팬더 굴소스, 320g, 2개",
+          "price": "4,980원",
+          "discount_rate": 30,
+          "priceAt": "12.02 16:05",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/dfaa77a1-e3be-4adb-9c62-fca730739a389495682882417082134.png",
+          "url": "https://link.coupang.com/a/i9hXU15tzE",
+          "_ts": 1796195148.4620469
+        },
+        {
           "name": "마니커 닭터의자연 무항생제 인증 1등급 닭 윗날개 봉 (냉장), 500g, 1개",
           "price": "6,400원",
           "discount_rate": 31,
@@ -1365,15 +1374,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1228ed10-5422-426d-80c4-fdd2c124aeec11294842900806933375.png",
           "url": "https://link.coupang.com/a/i01UgzUGeO",
           "_ts": 1795765219.950725
-        },
-        {
-          "name": "호떡당 꿀호떡 (냉동), 70g, 1개, 5개입",
-          "price": "4,120원",
-          "discount_rate": 28,
-          "priceAt": "11.27 16:05",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/gshjsb1o/c676731ac80a43bc839fc6fe9f70583e.jpg",
-          "url": "https://link.coupang.com/a/i0Zq0No62e",
-          "_ts": 1795763143.043298
         }
       ]
     },
