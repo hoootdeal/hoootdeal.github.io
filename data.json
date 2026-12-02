@@ -1392,6 +1392,16 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "스테비아 토망고 망고향, 500g, 4팩, 총 2kg",
+          "price": "9,900원",
+          "discount_rate": 66,
+          "priceAt": "12.02 20:51",
+          "image": "https://shopping.toss.im/live/temp/2026-08-25/1d9ffecd-7f28-4036-9677-818ea8fb4908.jpeg",
+          "url": "https://toss.shopping/_m/3j3LfsPc",
+          "_ts": 1796212270.420015,
+          "_product_id": "2635661055"
+        },
+        {
           "name": "블랙 트러플 하몽 크래커, 20g, 40개입, 1개",
           "price": "8,480원",
           "discount_rate": 43,
@@ -2211,16 +2221,6 @@
           "_ts": 1795791715.8898401,
           "_flash": true,
           "_product_id": "2652913855"
-        },
-        {
-          "name": "한결팜 대봉감, 대과 이상, 10kg, 1박스",
-          "price": "12,890원",
-          "discount_rate": 70,
-          "priceAt": "11.27 20:43",
-          "image": "https://shopping.toss.im/live/temp/2026-10-16/14ccfc4e-597c-46b7-8e98-a52e50c23684.png",
-          "url": "https://toss.shopping/_m/j9x9hg4",
-          "_ts": 1795779804.893059,
-          "_product_id": "2684601477"
         }
       ]
     },
