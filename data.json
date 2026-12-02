@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "덴마크 하이 그릭요거트, 2개, 1개입, 400g",
+          "price": "4,650원",
+          "discount_rate": 30,
+          "priceAt": "12.03 07:52",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/79054209158161-f6eb8bae-1702-4657-a175-d3abd01ff8f6.jpg",
+          "url": "https://link.coupang.com/a/janB4powXk",
+          "_ts": 1796251949.420063
+        },
+        {
           "name": "에치와이 헬리코박터 프로젝트 윌 마시는 요구르트, 2개, 1개입, 500ml",
           "price": "5,400원",
           "discount_rate": 34,
@@ -1383,15 +1392,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/e852/4abbac30474bae6ad0b09417691e2d40f3d70e1477cb897e9586296762ba.png",
           "url": "https://link.coupang.com/a/i16ifBhFlc",
           "_ts": 1795820956.123643
-        },
-        {
-          "name": "닛신키츠네우동96g12개한박스, 96g, 12개",
-          "price": "24,250원",
-          "discount_rate": 25,
-          "priceAt": "11.28 07:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/bdca/a6f587397dfd0f2b2a35a4e627d17e887a30890f95c596ef4afce0b8ac1c.png",
-          "url": "https://link.coupang.com/a/i13M8Xahbw",
-          "_ts": 1795818857.1739001
         }
       ]
     },
