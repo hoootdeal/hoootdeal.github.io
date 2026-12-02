@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "덴프스 덴마크 유산균이야기, 30정, 12개",
+          "price": "123,790원",
+          "discount_rate": 27,
+          "priceAt": "12.02 11:24",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/85598558169100-0d3b3461-7e78-4274-aedf-d562e0bab7a8.jpg",
+          "url": "https://link.coupang.com/a/i8XQicDNng",
+          "_ts": 1796178257.6539142
+        },
+        {
           "name": "두리 BAO 3.0 트리플 유아변기커버, 퓨어화이트",
           "price": "31,320원",
           "discount_rate": 34,
@@ -1392,15 +1401,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/90624466921855-aff277ff-218f-4e5e-b3f0-e9e8ba5483a1.jpg",
           "url": "https://link.coupang.com/a/i0GDN3TOqy",
           "_ts": 1795747361.651853
-        },
-        {
-          "name": "이클립스 페퍼민트향 캔디, 34g, 12개",
-          "price": "15,130원",
-          "discount_rate": 24,
-          "priceAt": "11.27 11:23",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/09/07/15/1/f4367595-333a-4524-af03-b0a057fe9eaa.png",
-          "url": "https://link.coupang.com/a/i0FikXwcIC",
-          "_ts": 1795746232.572813
         }
       ]
     },
