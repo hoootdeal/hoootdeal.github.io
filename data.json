@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "아띠래빗 자동 타이머 뒤집는 수유등 + 한글스티커 2p 세트, 화이트",
+          "price": "9,900원",
+          "discount_rate": 41,
+          "priceAt": "12.02 21:57",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/5gb8qmzc/6468a7d817df4d639b1cafb9ee6253b1.jpg",
+          "url": "https://link.coupang.com/a/i9G359egBo",
+          "_ts": 1796216226.64774
+        },
+        {
           "name": "곰곰 완숙 토마토, 1kg, 1개",
           "price": "3,950원",
           "discount_rate": 33,
@@ -1374,15 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/e73f/c5184ce04584b8acce607fd2a5d5183590c0b2b178e23d6b092824efdd39.png",
           "url": "https://link.coupang.com/a/i1pVdHCehU",
           "_ts": 1795785381.071816
-        },
-        {
-          "name": "할리스 시그니처 아메리카노 마일드 미니 스틱커피, 900mg, 30개입, 5개",
-          "price": "23,900원",
-          "discount_rate": 35,
-          "priceAt": "11.27 21:32",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/7ebe8cce-98a9-4dc4-a07d-558fcc55f90d7288920638726194544.png",
-          "url": "https://link.coupang.com/a/i1mNuQznOe",
-          "_ts": 1795782758.261248
         }
       ]
     },
