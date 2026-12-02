@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "곰곰 완숙 토마토, 1kg, 1개",
+          "price": "3,950원",
+          "discount_rate": 33,
+          "priceAt": "12.02 21:18",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/712722502290473-7cd913a1-5d74-470c-aea5-e74f54190a8d.jpg",
+          "url": "https://link.coupang.com/a/i9EkLccd1U",
+          "_ts": 1796213932.828288
+        },
+        {
           "name": "동원 리얼 관자 크랩스 버터구이, 4개, 72g",
           "price": "6,560원",
           "discount_rate": 40,
@@ -1374,15 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/7ebe8cce-98a9-4dc4-a07d-558fcc55f90d7288920638726194544.png",
           "url": "https://link.coupang.com/a/i1mNuQznOe",
           "_ts": 1795782758.261248
-        },
-        {
-          "name": "널담 마카롱 감동세트 8종 (냉동), 50g, 8개입, 2세트",
-          "price": "18,110원",
-          "discount_rate": 23,
-          "priceAt": "11.27 20:58",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/6982207469104381-4e8df4e2-ca97-4a0f-b543-63b4458fe08e.jpg",
-          "url": "https://link.coupang.com/a/i1kmQAkSzY",
-          "_ts": 1795780720.6486201
         }
       ]
     },
