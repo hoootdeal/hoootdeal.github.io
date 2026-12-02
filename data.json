@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "동원 리얼 관자 크랩스 버터구이, 4개, 72g",
+          "price": "6,560원",
+          "discount_rate": 40,
+          "priceAt": "12.02 20:42",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/11168d38-19c5-4d4c-87b4-c13adfa5edae17587093861797204901.png",
+          "url": "https://link.coupang.com/a/i9BJjenCNM",
+          "_ts": 1796211748.141
+        },
+        {
           "name": "CJ 바삭칩 고소한맛 고단백 쌀과자, 2개, 45g",
           "price": "2,500원",
           "discount_rate": 44,
@@ -1374,15 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/6982207469104381-4e8df4e2-ca97-4a0f-b543-63b4458fe08e.jpg",
           "url": "https://link.coupang.com/a/i1kmQAkSzY",
           "_ts": 1795780720.6486201
-        },
-        {
-          "name": "덴티본조르노 구취케어 치약, 170g, 3개",
-          "price": "9,380원",
-          "discount_rate": 38,
-          "priceAt": "11.27 20:17",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/328551902478867-2ee87809-6398-408f-b19d-decd963be2f1.jpg",
-          "url": "https://link.coupang.com/a/i1hpRdQumi",
-          "_ts": 1795778240.095293
         }
       ]
     },
