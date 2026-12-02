@@ -1401,6 +1401,16 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "20년 장인김치 전라도식 배추김치, 10kg, 1박스",
+          "price": "25,080원",
+          "discount_rate": 61,
+          "priceAt": "12.02 12:46",
+          "image": "https://shopping.toss.im/live/taca/ai/YTg3YzE0/QUxJenp3OERLK00zNGFzT3M2NU5EQU5FZWg0cHNHMTA3ZHZNV1NVWEd2MDI.png",
+          "url": "https://toss.shopping/_m/ZuaN6OGj",
+          "_ts": 1796183198.816535,
+          "_product_id": "748235733"
+        },
+        {
           "name": "건조기용 피죤 시그니처 미스틱레인, 120매, 2개",
           "price": "13,590원",
           "discount_rate": 59,
