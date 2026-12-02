@@ -1410,6 +1410,16 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "건조기용 피죤 시그니처 미스틱레인, 120매, 2개",
+          "price": "13,590원",
+          "discount_rate": 59,
+          "priceAt": "12.02 12:01",
+          "image": "https://shopping.toss.im/live/temp/2026-03-09/4735e88c-455f-4b6e-86ef-312b926bd44f.jpeg",
+          "url": "https://toss.shopping/_m/JhyCUgcy",
+          "_ts": 1796180519.827803,
+          "_product_id": "200575231"
+        },
+        {
           "name": "비오바이 무가당 하이올레익 땅콩버터, 450g, 2개",
           "price": "14,220원",
           "discount_rate": 64,
