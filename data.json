@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "양반 100% 현미밥, 130g, 12개",
+          "price": "7,250원",
+          "discount_rate": 34,
+          "priceAt": "12.03 07:19",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/237443298676774-5e7c3846-2083-4535-b904-9a674e493e47.jpg",
+          "url": "https://link.coupang.com/a/jalgNdCjZs",
+          "_ts": 1796249982.23949
+        },
+        {
           "name": "테이크얼라이브 망고 멸균, 200ml, 24개",
           "price": "7,900원",
           "discount_rate": 26,
@@ -1365,15 +1374,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/bdca/a6f587397dfd0f2b2a35a4e627d17e887a30890f95c596ef4afce0b8ac1c.png",
           "url": "https://link.coupang.com/a/i13M8Xahbw",
           "_ts": 1795818857.1739001
-        },
-        {
-          "name": "비타500 광도르방 비타민음료, 100ml, 10개",
-          "price": "4,690원",
-          "discount_rate": 35,
-          "priceAt": "11.28 07:18",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/01/10/12/5/4b4f8ad4-3ee8-4a64-829e-879abf0e5184.jpg",
-          "url": "https://link.coupang.com/a/i12DXlV1dA",
-          "_ts": 1795817893.86373
         }
       ]
     },
