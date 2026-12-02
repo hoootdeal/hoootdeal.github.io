@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "하이뮨 프로틴 밸런스 액티브 딸기, 250ml, 36개",
+          "price": "38,860원",
+          "discount_rate": 27,
+          "priceAt": "12.02 16:45",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2005724214621727-beb3fd1f-5837-4bc5-ba83-76174f5a9550.jpg",
+          "url": "https://link.coupang.com/a/i9kNhgGk4i",
+          "_ts": 1796197524.4009652
+        },
+        {
           "name": "이금기 팬더 굴소스, 320g, 2개",
           "price": "4,980원",
           "discount_rate": 30,
@@ -1365,15 +1374,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1216397295573561-764c9d2e-e5a2-4203-b1d4-b3bfd7386135.png",
           "url": "https://link.coupang.com/a/i04xP1ooYS",
           "_ts": 1795767432.806002
-        },
-        {
-          "name": "넛츠그린 저당 마일드 초코볼 마카다미아, 150g, 2개",
-          "price": "11,340원",
-          "discount_rate": 50,
-          "priceAt": "11.27 16:40",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1228ed10-5422-426d-80c4-fdd2c124aeec11294842900806933375.png",
-          "url": "https://link.coupang.com/a/i01UgzUGeO",
-          "_ts": 1795765219.950725
         }
       ]
     },
