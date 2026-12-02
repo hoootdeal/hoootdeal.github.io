@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "씨알로 뽀로로 콘플레져 시리얼, 560g, 1개",
+          "price": "3,710원",
+          "discount_rate": 30,
+          "priceAt": "12.02 13:27",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/366c/d9cde7d461b1b822e744f7d7f2414a7b022dc3c54abf0b5aef522022b2fb.jpg",
+          "url": "https://link.coupang.com/a/i86EDBwr9w",
+          "_ts": 1796185654.240913
+        },
+        {
           "name": "마운트하겐 유기농 디카페인 원두커피믹스, 100g, 1개입, 1개",
           "price": "11,390원",
           "discount_rate": 24,
@@ -1383,15 +1392,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/178734457224389-54f0e3cd-c3a6-419f-b41e-9793c6929862.png",
           "url": "https://link.coupang.com/a/i0OFsE0ChE",
           "_ts": 1795754103.988985
-        },
-        {
-          "name": "엘라스틴 살롱 드 컬러 앤 새치 염색 크림, 흑갈색, 3개",
-          "price": "12,290원",
-          "discount_rate": 66,
-          "priceAt": "11.27 12:57",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/94819425937850-303d0b50-0ad3-400f-8689-f53043b775a4.png",
-          "url": "https://link.coupang.com/a/i0LXRbwD9g",
-          "_ts": 1795751833.1249259
         }
       ]
     },
@@ -2226,26 +2226,6 @@
           "url": "https://toss.shopping/_m/nE7jh90k",
           "_ts": 1795768109.098103,
           "_product_id": "1531714183"
-        },
-        {
-          "name": "크리스찬 딘 화이트 시크릿 톤업 크림, 50g, 1개",
-          "price": "5,920원",
-          "discount_rate": 78,
-          "priceAt": "11.27 13:24",
-          "image": "https://shopping.toss.im/live/temp/2025-04-18/0e06670c-9ca0-430f-9650-c1308551402d.jpeg",
-          "url": "https://toss.shopping/_m/TEANb0ka",
-          "_ts": 1795753466.5880132,
-          "_product_id": "92129269"
-        },
-        {
-          "name": "한입과득 청송 부사사과, 가정용, 2kg, 1박스",
-          "price": "6,390원",
-          "discount_rate": 77,
-          "priceAt": "11.27 12:49",
-          "image": "https://shopping.toss.im/live/temp/2026-07-09/e0325247-78d9-4c0e-abce-fec8fb278bb3.jpeg",
-          "url": "https://toss.shopping/_m/xP5s5W7r",
-          "_ts": 1795751371.357994,
-          "_product_id": "2442898037"
         }
       ]
     },
