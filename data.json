@@ -1383,15 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/52739893391709-514db072-4a35-4b2c-8994-709b929282b2.jpg",
           "url": "https://link.coupang.com/a/i2hsmNaupE",
           "_ts": 1795830329.364724
-        },
-        {
-          "name": "메디폼 스카겔 연고, 12g, 1개",
-          "price": "6,990원",
-          "discount_rate": 37,
-          "priceAt": "11.28 10:09",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/prod/7b8b80cb-04dc-48b6-9413-62120a406dd3_fixing_v2.png",
-          "url": "https://link.coupang.com/a/i2eT5hNCns",
-          "_ts": 1795828185.757304
         }
       ]
     },
@@ -1400,6 +1391,16 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "고기중독 매운 돼지갈비찜, 800g, 3개",
+          "price": "21,550원",
+          "discount_rate": 69,
+          "priceAt": "12.03 10:11",
+          "image": "https://shopping.toss.im/live/taca/ai/N2YxODg0/TEJ0aHMyWTNEREpwODJzd3l5L0xBRHd2TE1EemM3UjY0bk5hNThxT3RZUT0.png",
+          "url": "https://toss.shopping/_m/HKDgeTNd",
+          "_ts": 1796260311.684979,
+          "_product_id": "349827691"
+        },
         {
           "name": "오가닉가든 초유 산양유 프로틴 골드, 100포",
           "price": "15,470원",
