@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "풀무원 큰네모 유부초밥, 395g, 1개",
+          "price": "3,990원",
+          "discount_rate": 34,
+          "priceAt": "12.03 11:18",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2022/12/15/15/7/411d9322-095f-42d8-983f-5918f9a585ca.jpg",
+          "url": "https://link.coupang.com/a/jaCjwtPz6O",
+          "_ts": 1796264291.919554
+        },
+        {
           "name": "삼립 소화가 잘되는 우유가 들어간 생크림빵 (냉동), 95g, 2개입, 2개",
           "price": "4,990원",
           "discount_rate": 35,
@@ -1392,15 +1401,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/dca035c1-8d0f-484e-abdd-5e89d30f76564719551770702821205.png",
           "url": "https://link.coupang.com/a/i2jSQpuxmS",
           "_ts": 1795832367.639703
-        },
-        {
-          "name": "면사랑 갓튀긴 오징어튀김 (냉동), 350g, 2개",
-          "price": "10,980원",
-          "discount_rate": 42,
-          "priceAt": "11.28 10:45",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/52739893391709-514db072-4a35-4b2c-8994-709b929282b2.jpg",
-          "url": "https://link.coupang.com/a/i2hsmNaupE",
-          "_ts": 1795830329.364724
         }
       ]
     },
