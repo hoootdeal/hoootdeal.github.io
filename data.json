@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "밀&쿡 두끼 쫄볶이 (냉동), 490g, 2개",
+          "price": "5,280원",
+          "discount_rate": 47,
+          "priceAt": "12.03 09:19",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/0ncgct3t/e740eeea4a384efeb47af45d6bd5edbb.jpg",
+          "url": "https://link.coupang.com/a/jatOCPEdr2",
+          "_ts": 1796257156.201633
+        },
+        {
           "name": "코코라 올레즈 초코 파티 크래커, 120개, 10g",
           "price": "8,450원",
           "discount_rate": 44,
