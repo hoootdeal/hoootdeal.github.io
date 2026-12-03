@@ -1392,15 +1392,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/167356560066871-4220a16c-eb76-48de-9825-20ead813c1dd.jpg",
           "url": "https://link.coupang.com/a/i2rec3zR7I",
           "_ts": 1795838534.528251
-        },
-        {
-          "name": "옛날 찹쌀떡 (냉동), 60g, 30개입, 1박스",
-          "price": "11,470원",
-          "discount_rate": 30,
-          "priceAt": "11.28 12:25",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/316248180894524-26322524-b30c-497d-a374-870b08b02072.jpg",
-          "url": "https://link.coupang.com/a/i2oCcL7tVA",
-          "_ts": 1795836340.8863559
         }
       ]
     },
@@ -1409,6 +1400,16 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "그린너트 하루견과 스마트플러스+, 18g, 30봉",
+          "price": "10,080원",
+          "discount_rate": 66,
+          "priceAt": "12.03 12:52",
+          "image": "https://shopping.toss.im/live/temp/2026-08-04/33f23eb9-b38c-4a5d-acee-cb344af89fc5.jpg",
+          "url": "https://toss.shopping/_m/dbXIAxW3",
+          "_ts": 1796269966.716894,
+          "_product_id": "2572359205"
+        },
         {
           "name": "고기중독 매운 돼지갈비찜, 800g, 3개",
           "price": "21,550원",
