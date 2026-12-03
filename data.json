@@ -1392,15 +1392,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/316248180894524-26322524-b30c-497d-a374-870b08b02072.jpg",
           "url": "https://link.coupang.com/a/i2oCcL7tVA",
           "_ts": 1795836340.8863559
-        },
-        {
-          "name": "롬앤 글래스팅 컬러 글로스, 21 토피 크림, 1개",
-          "price": "6,230원",
-          "discount_rate": 34,
-          "priceAt": "11.28 11:54",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/06/24/10/9/03ea2c05-d011-4d33-84b9-2b9918454622.jpg",
-          "url": "https://link.coupang.com/a/i2mms77GXk",
-          "_ts": 1795834448.677589
         }
       ]
     },
@@ -1450,7 +1441,9 @@
           "url": "https://toss.shopping/_m/t8blbOyv",
           "_ts": 1796252605.332365,
           "_flash": true,
-          "_product_id": "34110239"
+          "_product_id": "34110239",
+          "sold_out": true,
+          "_sold_at": 1796266817.0
         },
         {
           "name": "아침에 좋은빵 통밀식빵, 630g, 2개",
@@ -1622,7 +1615,7 @@
           "_flash": true,
           "_product_id": "1514960829",
           "sold_out": true,
-          "_sold_at": 1796257816.0
+          "_sold_at": 1796266817.0
         },
         {
           "name": "프롬 커피크래커, 345g, 2개",
@@ -1689,7 +1682,7 @@
           "_ts": 1796125450.4800892,
           "_product_id": "12182259",
           "sold_out": true,
-          "_sold_at": 1796257816.0
+          "_sold_at": 1796266817.0
         },
         {
           "name": "푸릇담 젊은농부 양배추즙, 100ml, 30팩",
@@ -1795,7 +1788,7 @@
           "_flash": true,
           "_product_id": "2557944583",
           "sold_out": true,
-          "_sold_at": 1796257816.0
+          "_sold_at": 1796266817.0
         },
         {
           "name": "오즈랜드 리얼 생감자스틱, 20g, 18봉, 1박스",
@@ -1966,7 +1959,7 @@
           "_flash": true,
           "_product_id": "1657765055",
           "sold_out": true,
-          "_sold_at": 1796257816.0
+          "_sold_at": 1796266817.0
         },
         {
           "name": "삼진어묵 7가지 모듬어묵, 냉동, 416g, 3개",
@@ -1979,7 +1972,7 @@
           "_flash": true,
           "_product_id": "2415668793",
           "sold_out": true,
-          "_sold_at": 1796257816.0
+          "_sold_at": 1796266817.0
         },
         {
           "name": "메르헨트 바세린 딥 모이스춰 풋크림, 60ml, 5개",
@@ -2045,7 +2038,7 @@
           "_ts": 1795949049.641566,
           "_product_id": "143626031",
           "sold_out": true,
-          "_sold_at": 1796257816.0
+          "_sold_at": 1796266817.0
         },
         {
           "name": "풀무원 생수, 500ml, 20개",
@@ -2252,7 +2245,7 @@
           "_rank": 1,
           "_product_id": "122659625",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "베라 무해력 4ZERO 뽑아쓰는 키친타월, 3겹, 100매, 18팩",
@@ -2263,7 +2256,18 @@
           "_rank": 2,
           "_product_id": "1457717401",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
+        },
+        {
+          "name": "바른 무선 제로 슬림 핸디 청소기, F_H_268, 화이트, 1개",
+          "price": "17,570원",
+          "discount_rate": 94,
+          "image": "https://shopping.toss.im/live/temp/2026-08-14/58c0b26a-68fb-4b67-916c-4da13567f921.png",
+          "url": "https://toss.shopping/_m/H4QERB58",
+          "_rank": 3,
+          "_product_id": "2610055981",
+          "_ts": 1796136617.0,
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "설수련 우레아 풋세럼, 100g, 3개",
@@ -2271,21 +2275,21 @@
           "discount_rate": 89,
           "image": "https://shopping.toss.im/live/temp/2024-06-26/0951601f-1851-4ce9-9aea-47827ddf2710.jpeg",
           "url": "https://toss.shopping/_m/5IFzmw2o",
-          "_rank": 3,
+          "_rank": 4,
           "_product_id": "138986475",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
-          "name": "바른 무선 제로 슬림 핸디 청소기, F_H_268, 화이트, 1개",
-          "price": "9,570원",
-          "discount_rate": 96,
-          "image": "https://shopping.toss.im/live/temp/2026-08-14/58c0b26a-68fb-4b67-916c-4da13567f921.png",
-          "url": "https://toss.shopping/_m/H4QERB58",
-          "_rank": 4,
-          "_product_id": "2610055981",
-          "_ts": 1796136617.0,
-          "_last_synced_ts": 1796257816.0
+          "name": "행운드림 순수 데코 화장지, 3겹, 18m, 30롤, 1개",
+          "price": "12,900원",
+          "discount_rate": 50,
+          "image": "https://shopping.toss.im/7eb10561-0412-4256-9161-2dd355f04888.jpg",
+          "url": "https://toss.shopping/_m/neQN79hl",
+          "_rank": 5,
+          "_product_id": "150586037",
+          "_ts": 1796266817.0,
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "할리스 바닐라 딜라이트 로우슈거, 450ml, 12개 + 시그니처 아메리카노, 550ml, 12개",
@@ -2293,32 +2297,10 @@
           "discount_rate": 71,
           "image": "https://shopping.toss.im/live/temp/2025-07-21/a07805d8-7cf1-4d0f-b65e-4228f99c906e.jpeg",
           "url": "https://toss.shopping/_m/Di1hq274",
-          "_rank": 5,
+          "_rank": 6,
           "_product_id": "149285763",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
-        },
-        {
-          "name": "행운드림 순수 데코 화장지, 3겹, 18m, 30롤, 1개",
-          "price": "7,540원",
-          "discount_rate": 62,
-          "image": "https://shopping.toss.im/live/product/6515565/8ad9964a-7e69-42b8-b16d-181c9d7f4612.jpg",
-          "url": "https://toss.shopping/_m/XVpnpdNo",
-          "_rank": 6,
-          "_product_id": "26045147",
-          "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
-        },
-        {
-          "name": "스파클 생수 무라벨, 500ml, 40병",
-          "price": "6,890원",
-          "discount_rate": 42,
-          "image": "https://shopping.toss.im/live/temp/2026-03-09/1ca62748-4d8c-4131-a992-6f968acf7829.jpeg",
-          "url": "https://toss.shopping/_m/7VHa4vqn",
-          "_rank": 7,
-          "_product_id": "10142851",
-          "_ts": 1795998617.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "제주 흑돼지 고추장불고기, 2.4kg, 1개",
@@ -2326,21 +2308,21 @@
           "discount_rate": 57,
           "image": "https://shopping.toss.im/live/taca/ai/v2/NDVhYzFj/T01ZeXozbmQwd2F6Q011c25XbXZsRmt0RDlEb29oMVJvciswRVVsUVgzUT0.png",
           "url": "https://toss.shopping/_m/LYu0L6ZA",
-          "_rank": 8,
+          "_rank": 7,
           "_product_id": "2489849499",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
-          "name": "EMS 저주파 마사지기, 블루블랙, 1개",
-          "price": "8,809원",
-          "discount_rate": 54,
-          "image": "https://shopping.toss.im/live/taca/ai/MTM4OWI4/U1FteWthbXE0MmkybFVSbldtcFN0bWpGWWtrald1RW0yU01zT3d4dE5HVT0.png",
-          "url": "https://toss.shopping/_m/1xiJtTz4",
-          "_rank": 9,
-          "_product_id": "2139180681",
-          "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "name": "스파클 생수 무라벨, 500ml, 40병",
+          "price": "6,890원",
+          "discount_rate": 42,
+          "image": "https://shopping.toss.im/live/temp/2026-03-09/1ca62748-4d8c-4131-a992-6f968acf7829.jpeg",
+          "url": "https://toss.shopping/_m/7VHa4vqn",
+          "_rank": 8,
+          "_product_id": "10142851",
+          "_ts": 1795998617.0,
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "어푸 질레트 호환용 5중날 면도기, 1개 + 면도날, 24개, 1세트",
@@ -2348,10 +2330,21 @@
           "discount_rate": 68,
           "image": "https://shopping.toss.im/live/temp/2026-10-08/04376d97-e688-4bba-8c4e-d9cb24ffb81e.png",
           "url": "https://toss.shopping/_m/NlfA0z1u",
-          "_rank": 10,
+          "_rank": 9,
           "_product_id": "2675139695",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
+        },
+        {
+          "name": "EMS 저주파 마사지기, 블루블랙, 1개",
+          "price": "8,809원",
+          "discount_rate": 54,
+          "image": "https://shopping.toss.im/live/taca/ai/MTM4OWI4/U1FteWthbXE0MmkybFVSbldtcFN0bWpGWWtrald1RW0yU01zT3d4dE5HVT0.png",
+          "url": "https://toss.shopping/_m/1xiJtTz4",
+          "_rank": 10,
+          "_product_id": "2139180681",
+          "_ts": 1796257816.0,
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "서귀포 조생 감귤, 최고15Brix, 10kg, 1개",
@@ -2362,18 +2355,7 @@
           "_rank": 11,
           "_product_id": "2725837549",
           "_ts": 1795048215.0,
-          "_last_synced_ts": 1796257816.0
-        },
-        {
-          "name": "웅진식품 더 빅토리아, 청포도, 500ml, 20개 + 레몬, 500ml, 20개",
-          "price": "14,900원",
-          "discount_rate": 44,
-          "image": "https://shopping.toss.im/live/taca/ai/Y2JhZGMz/QU9HY1FZL2lpZWVGeWlReVdNbVQ4YkVtd1RTRXNoSjNFMDF0ZEhidjdLck0.png",
-          "url": "https://toss.shopping/_m/dkIXG8NA",
-          "_rank": 12,
-          "_product_id": "334588203",
-          "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "제이킨 고급스카프 세트, 아이보리H 1개 + 크림플라워 1개 + 홀스베이지 1개 + 블랙기하학 1개, 1세트",
@@ -2381,10 +2363,32 @@
           "discount_rate": 66,
           "image": "https://shopping.toss.im/live/taca/ai/ZDhiZDUz/UTZIdVdHdXQxVkl0amdUd2lId3F6N2toK1pvMkhBdFNiTzkzSWVLaDFTND0.png",
           "url": "https://toss.shopping/_m/R8RnTgtd",
-          "_rank": 13,
+          "_rank": 12,
           "_product_id": "626474177",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
+        },
+        {
+          "name": "웅진식품 더 빅토리아, 청포도, 500ml, 20개 + 레몬, 500ml, 20개",
+          "price": "14,900원",
+          "discount_rate": 44,
+          "image": "https://shopping.toss.im/live/taca/ai/Y2JhZGMz/QU9HY1FZL2lpZWVGeWlReVdNbVQ4YkVtd1RTRXNoSjNFMDF0ZEhidjdLck0.png",
+          "url": "https://toss.shopping/_m/dkIXG8NA",
+          "_rank": 13,
+          "_product_id": "334588203",
+          "_ts": 1796257816.0,
+          "_last_synced_ts": 1796266817.0
+        },
+        {
+          "name": "대한 쭈꾸미볶음, 매운맛, 300g, 2팩",
+          "price": "13,220원",
+          "discount_rate": 55,
+          "image": "https://shopping.toss.im/live/taca/ai/NTMyZmM4/SFFVZFlaUjJqRVpjd1Z6TFJKNWR5cEQ3b1NucTZGQXZBZVFTNTE0bmp3ND0.png",
+          "url": "https://toss.shopping/_m/rsXJzFxh",
+          "_rank": 14,
+          "_product_id": "145374681",
+          "_ts": 1796257816.0,
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "맥스 앤 맥스 전자레인지 라면 용기, 아이보리, 1L, 2개 + 올리브그린, 1L, 2개",
@@ -2392,21 +2396,10 @@
           "discount_rate": 65,
           "image": "https://shopping.toss.im/live/temp/2026-03-06/964a7262-d4d1-4a01-ba9c-79cfa6420559.jpeg",
           "url": "https://toss.shopping/_m/Tfya3af6",
-          "_rank": 14,
+          "_rank": 15,
           "_product_id": "361754041",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
-        },
-        {
-          "name": "영진약품 황금쌍화골드, 100ml, 10개",
-          "price": "5,790원",
-          "discount_rate": 41,
-          "image": "https://shopping.toss.im/live/taca/ai/v2/ZTYxNzk0/QUxQZlJ3ZDhmSUhIUGgwOW5OTm1saDNqZkcwMHphU3llS1NSU1R6WlBLWEQ.png",
-          "url": "https://toss.shopping/_m/xCYpNTj9",
-          "_rank": 15,
-          "_product_id": "2317935265",
-          "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "제주 타이벡 감귤, 중대, 3kg, 1박스",
@@ -2417,29 +2410,29 @@
           "_rank": 16,
           "_product_id": "525096829",
           "_ts": 1795590014.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
-          "name": "아침에 좋은빵 통밀식빵, 630g, 2개",
-          "price": "7,410원",
-          "discount_rate": 73,
-          "image": "https://shopping.toss.im/live/temp/2025-09-11/e6997ced-4107-49b3-947c-6213e668d801.jpeg",
-          "url": "https://toss.shopping/_m/9NokFr6q",
+          "name": "영진약품 황금쌍화골드, 100ml, 10개",
+          "price": "5,790원",
+          "discount_rate": 41,
+          "image": "https://shopping.toss.im/live/taca/ai/v2/ZTYxNzk0/QUxQZlJ3ZDhmSUhIUGgwOW5OTm1saDNqZkcwMHphU3llS1NSU1R6WlBLWEQ.png",
+          "url": "https://toss.shopping/_m/xCYpNTj9",
           "_rank": 17,
-          "_product_id": "1923969451",
+          "_product_id": "2317935265",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
-          "name": "대한 쭈꾸미볶음, 매운맛, 300g, 2팩",
-          "price": "13,220원",
-          "discount_rate": 55,
-          "image": "https://shopping.toss.im/live/taca/ai/NTMyZmM4/SFFVZFlaUjJqRVpjd1Z6TFJKNWR5cEQ3b1NucTZGQXZBZVFTNTE0bmp3ND0.png",
-          "url": "https://toss.shopping/_m/rsXJzFxh",
+          "name": "마음을파는청년 경북 부사사과, 15brix, 5kg, 1박스",
+          "price": "10,900원",
+          "discount_rate": 69,
+          "image": "https://shopping.toss.im/live/temp/2026-11-28/9ad6669a-9e2c-4afa-8bef-0adee05e2b99.jpeg",
+          "url": "https://toss.shopping/_m/JP0iJ9je",
           "_rank": 18,
-          "_product_id": "145374681",
-          "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_product_id": "2765007701",
+          "_ts": 1796220313.000334,
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "블루나 본 물티슈 퓨어 캡형 저자극 대용량, 100매, 10팩, 1박스",
@@ -2450,7 +2443,18 @@
           "_rank": 19,
           "_product_id": "2590594895",
           "_ts": 1796108414.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
+        },
+        {
+          "name": "아침에 좋은빵 통밀식빵, 630g, 2개",
+          "price": "7,410원",
+          "discount_rate": 73,
+          "image": "https://shopping.toss.im/live/temp/2025-09-11/e6997ced-4107-49b3-947c-6213e668d801.jpeg",
+          "url": "https://toss.shopping/_m/9NokFr6q",
+          "_rank": 20,
+          "_product_id": "1923969451",
+          "_ts": 1796257816.0,
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "엔젤가드 머리 뿌리 볼륨 갈비빗 헤어브러쉬, 핑크+핑크, 1+1 구성, 총 2개",
@@ -2458,21 +2462,21 @@
           "discount_rate": 47,
           "image": "https://shopping.toss.im/live/temp/2026-10-13/10da3f7f-5b3c-46e0-bf40-8bc84d3e7635.png",
           "url": "https://toss.shopping/_m/5igjKJhq",
-          "_rank": 20,
+          "_rank": 21,
           "_product_id": "2640967701",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
-          "name": "마음을파는청년 경북 부사사과, 15brix, 5kg, 1박스",
-          "price": "10,900원",
-          "discount_rate": 69,
-          "image": "https://shopping.toss.im/live/temp/2026-11-28/9ad6669a-9e2c-4afa-8bef-0adee05e2b99.jpeg",
-          "url": "https://toss.shopping/_m/JP0iJ9je",
-          "_rank": 21,
-          "_product_id": "2765007701",
-          "_ts": 1796220313.000334,
-          "_last_synced_ts": 1796257816.0
+          "name": "10종 과자세트, 1세트",
+          "price": "17,680원",
+          "discount_rate": 36,
+          "image": "https://shopping.toss.im/live/temp/2025-02-11/b5f88d31-2cef-4d36-9bf5-95cafb76e2ae.jpeg",
+          "url": "https://toss.shopping/_m/3rZREZcC",
+          "_rank": 22,
+          "_product_id": "80351013",
+          "_ts": 1796257816.0,
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "대용량 대패 삼겹살, 1kg, 2팩",
@@ -2480,21 +2484,10 @@
           "discount_rate": 40,
           "image": "https://shopping.toss.im/live/temp/2026-11-05/3cd7c5e0-917e-495e-8b45-c6c2510c1bb6.jpeg",
           "url": "https://toss.shopping/_m/b8c5LWIx",
-          "_rank": 22,
+          "_rank": 23,
           "_product_id": "2716422379",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
-        },
-        {
-          "name": "종표 쫄깃 국수, 1.5kg, 1개",
-          "price": "6,300원",
-          "discount_rate": 36,
-          "image": "https://shopping.toss.im/live/taca/ai/MGQxMWZk/V3RjZU5tMW0rUFRoejJIMkJhemxpSDZjRmgvQ1BQcTVxOUFKWGxWRFMyaz0.png",
-          "url": "https://toss.shopping/_m/j1fM3ilC",
-          "_rank": 23,
-          "_product_id": "438304075",
-          "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "코리아푸드 백옥콘 강냉이, 1.4kg, 1개",
@@ -2505,29 +2498,7 @@
           "_rank": 24,
           "_product_id": "143159197",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
-        },
-        {
-          "name": "스테비아 토망고 망고향, 500g, 4팩, 총 2kg",
-          "price": "9,900원",
-          "discount_rate": 66,
-          "image": "https://shopping.toss.im/live/temp/2026-08-25/1d9ffecd-7f28-4036-9677-818ea8fb4908.jpeg",
-          "url": "https://toss.shopping/_m/3j3LfsPc",
-          "_rank": 25,
-          "_product_id": "2635661055",
-          "_ts": 1795739415.0,
-          "_last_synced_ts": 1796257816.0
-        },
-        {
-          "name": "꿀이구마 호박 찹쌀 약과, 30g, 40개",
-          "price": "10,210원",
-          "discount_rate": 42,
-          "image": "https://shopping.toss.im/live/temp/2025-12-18/0ca30fd4-88c9-4293-9819-051b311e8efe.jpeg",
-          "url": "https://toss.shopping/_m/nYEfRsNi",
-          "_rank": 26,
-          "_product_id": "2703003287",
-          "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "사계농산 국내산 햇 수미감자, 왕특, 요리용, 3kg, 1박스",
@@ -2535,10 +2506,21 @@
           "discount_rate": 72,
           "image": "https://shopping.toss.im/live/taca/ai/NTdkZjZh/QUl4aEx6bmR0RzhZQ0plaGlmMExjYXpIMXU0VnlZdkI2aGloNkF6UlZpRTM.png",
           "url": "https://toss.shopping/_m/7mFuoGBm",
-          "_rank": 27,
+          "_rank": 25,
           "_product_id": "142633257",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
+        },
+        {
+          "name": "스테비아 토망고 망고향, 500g, 4팩, 총 2kg",
+          "price": "9,900원",
+          "discount_rate": 66,
+          "image": "https://shopping.toss.im/live/temp/2026-08-25/1d9ffecd-7f28-4036-9677-818ea8fb4908.jpeg",
+          "url": "https://toss.shopping/_m/3j3LfsPc",
+          "_rank": 26,
+          "_product_id": "2635661055",
+          "_ts": 1795739415.0,
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "맥스 앤 맥스 전자레인지 라면 용기, 아이보리 1L 1개 + 올리브그린 1L 1개 + 뚜껑, 2개",
@@ -2546,10 +2528,10 @@
           "discount_rate": 58,
           "image": "https://shopping.toss.im/live/temp/2026-03-06/4d9c7749-b71a-4815-9622-50747aeb997a.jpeg",
           "url": "https://toss.shopping/_m/XZKGyj0A",
-          "_rank": 28,
+          "_rank": 27,
           "_product_id": "366071583",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "소소락 고기듬뿍 목뼈 우거지 왕감자탕, 대용량, 5kg, 1개",
@@ -2557,10 +2539,43 @@
           "discount_rate": 50,
           "image": "https://shopping.toss.im/live/taca/ai/YzgyNzVj/QUkxSldsYVJSbzIxREZKRmR0UmFuUFJXV3hTc1hPbFltelN1WU8zZ3BjbFA.png",
           "url": "https://toss.shopping/_m/bQ4BrdUx",
-          "_rank": 29,
+          "_rank": 28,
           "_product_id": "1657246791",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
+        },
+        {
+          "name": "종표 쫄깃 국수, 1.5kg, 1개",
+          "price": "6,300원",
+          "discount_rate": 36,
+          "image": "https://shopping.toss.im/live/taca/ai/MGQxMWZk/V3RjZU5tMW0rUFRoejJIMkJhemxpSDZjRmgvQ1BQcTVxOUFKWGxWRFMyaz0.png",
+          "url": "https://toss.shopping/_m/j1fM3ilC",
+          "_rank": 29,
+          "_product_id": "438304075",
+          "_ts": 1796257816.0,
+          "_last_synced_ts": 1796266817.0
+        },
+        {
+          "name": "꿀이구마 호박 찹쌀 약과, 30g, 40개",
+          "price": "10,210원",
+          "discount_rate": 42,
+          "image": "https://shopping.toss.im/live/temp/2025-12-18/0ca30fd4-88c9-4293-9819-051b311e8efe.jpeg",
+          "url": "https://toss.shopping/_m/nYEfRsNi",
+          "_rank": 30,
+          "_product_id": "2703003287",
+          "_ts": 1796257816.0,
+          "_last_synced_ts": 1796266817.0
+        },
+        {
+          "name": "풀무원 샘물 생수, 무라벨, 2L, 6개",
+          "price": "3,803원",
+          "discount_rate": 45,
+          "image": "https://shopping.toss.im/live/taca/ai/YTVkZmRk/QU9TY2h3MWFQSHljNWNOYWNWdlRaa2U5YjdXemhqd2N6RkMwNlRvajBGYkY.png",
+          "url": "https://toss.shopping/_m/LHEDM6bu",
+          "_rank": 31,
+          "_product_id": "159982095",
+          "_ts": 1796257816.0,
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "코피코 카푸치노맛 캔디 블리스터 팩, 32g, 12개입, 2박스",
@@ -2568,43 +2583,21 @@
           "discount_rate": 49,
           "image": "https://shopping.toss.im/live/taca/ai/NTViYjky/QU0yZk16bW1UTXpibVd3OXM1ODUyek5Nek15emt4a05tVms1Tm5sbk9kbU0.png",
           "url": "https://toss.shopping/_m/vqocg2MC",
-          "_rank": 30,
+          "_rank": 32,
           "_product_id": "289081397",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
-          "name": "10종 과자세트, 1세트",
-          "price": "17,680원",
-          "discount_rate": 36,
-          "image": "https://shopping.toss.im/live/temp/2025-02-11/b5f88d31-2cef-4d36-9bf5-95cafb76e2ae.jpeg",
-          "url": "https://toss.shopping/_m/3rZREZcC",
-          "_rank": 31,
-          "_product_id": "80351013",
-          "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
-        },
-        {
-          "name": "앙쥬 블랙스네일 각질싹 필링젤, 180ml, 1+1+1 구성, 총 3개",
-          "price": "9,090원",
-          "discount_rate": 89,
-          "image": "https://shopping.toss.im/live/temp/2025-10-27/d740c6bf-59a4-4f4a-af47-79bb8b10bb24.jpeg",
-          "url": "https://toss.shopping/_m/t8blbOyv",
-          "_rank": 32,
-          "_product_id": "34110239",
-          "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
-        },
-        {
-          "name": "원김치 쪽파김치, 알싸한 풍미, 아삭한 식감, 5kg, 1개",
-          "price": "14,400원",
-          "discount_rate": 51,
-          "image": "https://shopping.toss.im/live/taca/ai/v2/YzdhM2I4/QjBQeURIOFJpNFY4Y1l1WGRISWZCYkRoZng3SDQ3Z2Mvb09BUFNBTHgvdz0.png",
-          "url": "https://toss.shopping/_m/j15oJgKn",
+          "name": "메디핏 잇몸치약, 120g, 4개",
+          "price": "13,650원",
+          "discount_rate": 82,
+          "image": "https://shopping.toss.im/live/taca/ai/MmRmNDQ1/WncxenJaalhRTTUwalppWGVaQjcwdHloQ1ZKaGVQekcxNkVEV294ei9LUT0.png",
+          "url": "https://toss.shopping/_m/3wDp96Vo",
           "_rank": 33,
-          "_product_id": "2404581187",
+          "_product_id": "84057409",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "쵱선생 국내산 돼지 내장 부속, 허파 염통 울대, 1kg, 1팩",
@@ -2615,73 +2608,18 @@
           "_rank": 34,
           "_product_id": "146154015",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
-          "name": "김천 샤인머스켓, 500g, 1박스",
-          "price": "5,800원",
-          "discount_rate": 32,
-          "image": "https://shopping.toss.im/live/taca/ai/v2/ZWM0YmEw/QUtkb05DTE5vR1N0ZGEzR3JYNDlZNE9PdE9pRVFvYUEzRkFlUFFlWWQ5Tzk.png",
-          "url": "https://toss.shopping/_m/NtdW3Vbb",
+          "name": "원김치 쪽파김치, 알싸한 풍미, 아삭한 식감, 5kg, 1개",
+          "price": "14,400원",
+          "discount_rate": 51,
+          "image": "https://shopping.toss.im/live/taca/ai/v2/YzdhM2I4/QjBQeURIOFJpNFY4Y1l1WGRISWZCYkRoZng3SDQ3Z2Mvb09BUFNBTHgvdz0.png",
+          "url": "https://toss.shopping/_m/j15oJgKn",
           "_rank": 35,
-          "_product_id": "2522259767",
-          "_ts": 1796194814.0,
-          "_last_synced_ts": 1796257816.0
-        },
-        {
-          "name": "하람떡방 콩쑥개떡, 30개, 1.8kg",
-          "price": "13,650원",
-          "discount_rate": 67,
-          "image": "https://shopping.toss.im/live/taca/ai/OGEwZGMx/UGZPck01enRoZkhiT1MyZDJ1cWUwekd1RTBiRlllMFp2cEpUS1dnbG5PZz0.png",
-          "url": "https://toss.shopping/_m/zobEr3se",
-          "_rank": 36,
-          "_product_id": "168860335",
+          "_product_id": "2404581187",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
-        },
-        {
-          "name": "대한농부들 일품삼겹, 구이용, 1kg, 1팩",
-          "price": "11,195원",
-          "discount_rate": 68,
-          "image": "https://shopping.toss.im/live/taca/ai/v2/N2FmZWQ1/SkpZaGpqN0NwSER6WFZNT1ljNjRaWVptY3lQVWtlYTNpeG9IRURzL00vQT0.png",
-          "url": "https://toss.shopping/_m/h0fOoTcv",
-          "_rank": 37,
-          "_product_id": "2508658975",
-          "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
-        },
-        {
-          "name": "햇님마을 국내산 들깨가루, 200g, 1개",
-          "price": "8,970원",
-          "discount_rate": 55,
-          "image": "https://shopping.toss.im/live/taca/ai/YWNiNzRh/VFdKMENRUHJmSTREOVFTWDFtd1ZLTUVLTGZuKzJDYTJIcGMwQTlJT3l5RT0.png",
-          "url": "https://toss.shopping/_m/J0ptaJQC",
-          "_rank": 38,
-          "_product_id": "2244624059",
-          "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
-        },
-        {
-          "name": "푸드센터 소갈비살, 200g, 5팩",
-          "price": "29,900원",
-          "discount_rate": 70,
-          "image": "https://shopping.toss.im/live/temp/2025-07-21/93a16065-9d8e-4a9a-83c8-c07c8cca1f2d.png",
-          "url": "https://toss.shopping/_m/7POgWtAx",
-          "_rank": 39,
-          "_product_id": "2460475873",
-          "_ts": 1796125402.0,
-          "_last_synced_ts": 1796257816.0
-        },
-        {
-          "name": "그린너트 하루견과 스마트플러스+, 18g, 30봉",
-          "price": "10,080원",
-          "discount_rate": 66,
-          "image": "https://shopping.toss.im/live/temp/2026-08-04/33f23eb9-b38c-4a5d-acee-cb344af89fc5.jpg",
-          "url": "https://toss.shopping/_m/dbXIAxW3",
-          "_rank": 40,
-          "_product_id": "2572359205",
-          "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "세플로 뿌리볼륨 헤어집게핀 2종, 소프트라벤더, 1세트",
@@ -2689,65 +2627,21 @@
           "discount_rate": 65,
           "image": "https://shopping.toss.im/live/temp/2026-10-23/c0df6e20-fc53-491c-a1ee-bff8bd74e648.png",
           "url": "https://toss.shopping/_m/j9ZjfnD7",
-          "_rank": 41,
+          "_rank": 36,
           "_product_id": "1338685195",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
-          "name": "앙쥬 노니 헤어에센스, 120ml, 1개",
-          "price": "5,200원",
-          "discount_rate": 85,
-          "image": "https://shopping.toss.im/live/temp/2025-07-11/67c4c72a-35a5-43f6-a8aa-71e68aabbf5e.jpeg",
-          "url": "https://toss.shopping/_m/pPRee7Wd",
-          "_rank": 42,
-          "_product_id": "92115081",
+          "name": "햇님마을 국내산 들깨가루, 200g, 1개",
+          "price": "8,970원",
+          "discount_rate": 55,
+          "image": "https://shopping.toss.im/live/taca/ai/YWNiNzRh/VFdKMENRUHJmSTREOVFTWDFtd1ZLTUVLTGZuKzJDYTJIcGMwQTlJT3l5RT0.png",
+          "url": "https://toss.shopping/_m/J0ptaJQC",
+          "_rank": 37,
+          "_product_id": "2244624059",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
-        },
-        {
-          "name": "풀무원 샘물 생수, 무라벨, 2L, 6개",
-          "price": "3,803원",
-          "discount_rate": 45,
-          "image": "https://shopping.toss.im/live/taca/ai/YTVkZmRk/QU9TY2h3MWFQSHljNWNOYWNWdlRaa2U5YjdXemhqd2N6RkMwNlRvajBGYkY.png",
-          "url": "https://toss.shopping/_m/LHEDM6bu",
-          "_rank": 43,
-          "_product_id": "159982095",
-          "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
-        },
-        {
-          "name": "애슐리 볶음밥 3종 세트, 갈릭스테이크 4봉 + 케이준 4봉 + 통새우 4봉, 230g, 1세트",
-          "price": "21,800원",
-          "discount_rate": 33,
-          "image": "https://shopping.toss.im/live/temp/2025-12-24/56f05f67-ab78-4f4e-840f-8b47b74a0761.jpeg",
-          "url": "https://toss.shopping/_m/LSe8JQGc",
-          "_rank": 44,
-          "_product_id": "2656116827",
-          "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
-        },
-        {
-          "name": "원김치 쪽파김치, 가정용, 2kg, 1개",
-          "price": "8,450원",
-          "discount_rate": 57,
-          "image": "https://shopping.toss.im/live/taca/ai/v2/MDkxZDUx/QU52Z21LSFI4ZUg3QkoxLzhPZGVRMTF5ZEJvNkdnTnJSZTNWSjhpRGZ0VWk.png",
-          "url": "https://toss.shopping/_m/bHi6PwVp",
-          "_rank": 45,
-          "_product_id": "2534121637",
-          "_ts": 1796171416.0,
-          "_last_synced_ts": 1796257816.0
-        },
-        {
-          "name": "메디핏 잇몸치약, 120g, 4개",
-          "price": "13,650원",
-          "discount_rate": 82,
-          "image": "https://shopping.toss.im/live/taca/ai/MmRmNDQ1/WncxenJaalhRTTUwalppWGVaQjcwdHloQ1ZKaGVQekcxNkVEV294ei9LUT0.png",
-          "url": "https://toss.shopping/_m/3wDp96Vo",
-          "_rank": 46,
-          "_product_id": "84057409",
-          "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "풀무원 생수, 500ml, 20개",
@@ -2755,21 +2649,54 @@
           "discount_rate": 41,
           "image": "https://shopping.toss.im/live/taca/ai/M2U3YTg4/Wnl4NG00NXpDeTE1ek01bHJ6RnBUMnM1eFp6eHByU05zUEY2Y3BiQnRZMD0.png",
           "url": "https://toss.shopping/_m/5i98b3GD",
-          "_rank": 47,
+          "_rank": 38,
           "_product_id": "8046363",
           "_ts": 1796194814.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
-          "name": "제주 감귤, 대과(2L이상), 10kg, 1박스",
-          "price": "9,500원",
-          "discount_rate": 66,
-          "image": "https://shopping.toss.im/live/temp/2026-10-18/62a26f73-c269-48ba-90c2-dc2952c201ed.jpeg",
-          "url": "https://toss.shopping/_m/PNZl6qRk",
-          "_rank": 48,
-          "_product_id": "2714205019",
-          "_ts": 1796199882.0,
-          "_last_synced_ts": 1796257816.0
+          "name": "대한농부들 일품삼겹, 구이용, 1kg, 1팩",
+          "price": "11,195원",
+          "discount_rate": 68,
+          "image": "https://shopping.toss.im/live/taca/ai/v2/N2FmZWQ1/SkpZaGpqN0NwSER6WFZNT1ljNjRaWVptY3lQVWtlYTNpeG9IRURzL00vQT0.png",
+          "url": "https://toss.shopping/_m/h0fOoTcv",
+          "_rank": 39,
+          "_product_id": "2508658975",
+          "_ts": 1796257816.0,
+          "_last_synced_ts": 1796266817.0
+        },
+        {
+          "name": "김천 샤인머스켓, 500g, 1박스",
+          "price": "5,800원",
+          "discount_rate": 32,
+          "image": "https://shopping.toss.im/live/taca/ai/v2/ZWM0YmEw/QUtkb05DTE5vR1N0ZGEzR3JYNDlZNE9PdE9pRVFvYUEzRkFlUFFlWWQ5Tzk.png",
+          "url": "https://toss.shopping/_m/NtdW3Vbb",
+          "_rank": 40,
+          "_product_id": "2522259767",
+          "_ts": 1796194814.0,
+          "_last_synced_ts": 1796266817.0
+        },
+        {
+          "name": "애슐리 볶음밥 3종 세트, 갈릭스테이크 4봉 + 케이준 4봉 + 통새우 4봉, 230g, 1세트",
+          "price": "21,800원",
+          "discount_rate": 33,
+          "image": "https://shopping.toss.im/live/temp/2025-12-24/56f05f67-ab78-4f4e-840f-8b47b74a0761.jpeg",
+          "url": "https://toss.shopping/_m/LSe8JQGc",
+          "_rank": 41,
+          "_product_id": "2656116827",
+          "_ts": 1796257816.0,
+          "_last_synced_ts": 1796266817.0
+        },
+        {
+          "name": "키친아트 유리 티포트, KK-T3705, 1.8L, 1개",
+          "price": "22,900원",
+          "discount_rate": 50,
+          "image": "https://shopping.toss.im/live/temp/2026-09-23/00a2c7a8-312a-431b-8440-26971b2e2d24.jpeg",
+          "url": "https://toss.shopping/_m/97g3Lchl",
+          "_rank": 42,
+          "_product_id": "2662470539",
+          "_ts": 1796266817.0,
+          "_last_synced_ts": 1796266817.0
         },
         {
           "name": "이브네 퓨어스킨 생리대, 대형, 14매입, 4팩",
@@ -2777,21 +2704,87 @@
           "discount_rate": 71,
           "image": "https://shopping.toss.im/live/temp/2026-08-26/57e7996a-01d2-40eb-b0fa-0b5c048b4a82.jpeg",
           "url": "https://toss.shopping/_m/hltBFjbp",
-          "_rank": 49,
+          "_rank": 43,
           "_product_id": "2636308755",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
         },
         {
-          "name": "선비찬 얼큰이 사골순대국, 600g, 3개",
-          "price": "11,900원",
-          "discount_rate": 33,
-          "image": "https://shopping.toss.im/live/taca/ai/Nzc3NmM5/QUxNbVNacXpXVXhtS2xuWmNIVENremZkbUJJb0RGZFFxR3B4eHgxYmxyWmk.png",
-          "url": "https://toss.shopping/_m/PAfRIfs6",
-          "_rank": 50,
-          "_product_id": "1901995039",
+          "name": "하람떡방 콩쑥개떡, 30개, 1.8kg",
+          "price": "13,650원",
+          "discount_rate": 67,
+          "image": "https://shopping.toss.im/live/taca/ai/OGEwZGMx/UGZPck01enRoZkhiT1MyZDJ1cWUwekd1RTBiRlllMFp2cEpUS1dnbG5PZz0.png",
+          "url": "https://toss.shopping/_m/zobEr3se",
+          "_rank": 44,
+          "_product_id": "168860335",
           "_ts": 1796257816.0,
-          "_last_synced_ts": 1796257816.0
+          "_last_synced_ts": 1796266817.0
+        },
+        {
+          "name": "푸드센터 소갈비살, 200g, 5팩",
+          "price": "29,900원",
+          "discount_rate": 70,
+          "image": "https://shopping.toss.im/live/temp/2025-07-21/93a16065-9d8e-4a9a-83c8-c07c8cca1f2d.png",
+          "url": "https://toss.shopping/_m/7POgWtAx",
+          "_rank": 45,
+          "_product_id": "2460475873",
+          "_ts": 1796125402.0,
+          "_last_synced_ts": 1796266817.0
+        },
+        {
+          "name": "앙쥬 노니 헤어에센스, 120ml, 1개",
+          "price": "5,200원",
+          "discount_rate": 85,
+          "image": "https://shopping.toss.im/live/temp/2025-07-11/67c4c72a-35a5-43f6-a8aa-71e68aabbf5e.jpeg",
+          "url": "https://toss.shopping/_m/pPRee7Wd",
+          "_rank": 46,
+          "_product_id": "92115081",
+          "_ts": 1796257816.0,
+          "_last_synced_ts": 1796266817.0
+        },
+        {
+          "name": "그린너트 하루견과 스마트플러스+, 18g, 30봉",
+          "price": "10,080원",
+          "discount_rate": 66,
+          "image": "https://shopping.toss.im/live/temp/2026-08-04/33f23eb9-b38c-4a5d-acee-cb344af89fc5.jpg",
+          "url": "https://toss.shopping/_m/dbXIAxW3",
+          "_rank": 47,
+          "_product_id": "2572359205",
+          "_ts": 1796257816.0,
+          "_last_synced_ts": 1796266817.0
+        },
+        {
+          "name": "원김치 쪽파김치, 가정용, 2kg, 1개",
+          "price": "8,450원",
+          "discount_rate": 57,
+          "image": "https://shopping.toss.im/live/taca/ai/v2/MDkxZDUx/QU52Z21LSFI4ZUg3QkoxLzhPZGVRMTF5ZEJvNkdnTnJSZTNWSjhpRGZ0VWk.png",
+          "url": "https://toss.shopping/_m/bHi6PwVp",
+          "_rank": 48,
+          "_product_id": "2534121637",
+          "_ts": 1796171416.0,
+          "_last_synced_ts": 1796266817.0
+        },
+        {
+          "name": "제이킨 타일 줄눈 마카펜, 화이트, 3개",
+          "price": "4,930원",
+          "discount_rate": 44,
+          "image": "https://shopping.toss.im/live/temp/2026-09-01/cdde6418-86a1-4c07-afb7-a503f3f47d05.png",
+          "url": "https://toss.shopping/_m/5ztdzqxt",
+          "_rank": 49,
+          "_product_id": "2652632243",
+          "_ts": 1796266817.0,
+          "_last_synced_ts": 1796266817.0
+        },
+        {
+          "name": "코리아푸드 마카로니 대롱과자, 1kg, 1개",
+          "price": "7,954원",
+          "discount_rate": 38,
+          "image": "https://shopping.toss.im/live/taca/ai/NzBjMTg4/QUxtSFhLUU5mQ2hYUWRwNUV2c1NGN09YQXQ4Syt5azNXN0xTeVhiSWRxb3E.png",
+          "url": "https://toss.shopping/_m/TRYqq0fb",
+          "_rank": 50,
+          "_product_id": "137389615",
+          "_ts": 1796266817.0,
+          "_last_synced_ts": 1796266817.0
         }
       ]
     }
