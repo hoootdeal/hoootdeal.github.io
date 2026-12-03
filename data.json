@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "바릴라 푸실리, 500g, 2개",
+          "price": "5,280원",
+          "discount_rate": 49,
+          "priceAt": "12.03 12:55",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/458787157615672-72e4a9a5-3f09-4d08-bb48-9e26a6bc6949.jpg",
+          "url": "https://link.coupang.com/a/jaJewBwS4a",
+          "_ts": 1796270100.7558641
+        },
+        {
           "name": "오뚜기 경양식 돈까스 소스, 455g, 2개",
           "price": "5,080원",
           "discount_rate": 31,
