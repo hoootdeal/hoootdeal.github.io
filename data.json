@@ -1446,6 +1446,39 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "어촌명가 간장 깐새우장, 1kg, 1개",
+          "price": "13,840원",
+          "discount_rate": 53,
+          "priceAt": "12.04 08:03",
+          "image": "https://shopping.toss.im/live/taca/ai/YzEwNmVk/QU9mRzVlQ2xyVHBNTm5ha2tjOE1zek5rYklXc1Y5T3UyRkx3bjlQNzhsd0k.png",
+          "url": "https://toss.shopping/_m/tpHTTrDy",
+          "_ts": 1796339017.360223,
+          "_flash": true,
+          "_product_id": "1189999305"
+        },
+        {
+          "name": "클리어 미용티슈, 2겹, 300매, 6개",
+          "price": "7,010원",
+          "discount_rate": 52,
+          "priceAt": "12.04 08:03",
+          "image": "https://shopping.toss.im/live/temp/2026-04-30/346efa4b-0a91-4c9b-836e-49337dfc4eee.jpeg",
+          "url": "https://toss.shopping/_m/91i5OrU1",
+          "_ts": 1796339017.360189,
+          "_flash": true,
+          "_product_id": "1776020737"
+        },
+        {
+          "name": "한돈 뒷고기, 1+등급, 500g, 2개",
+          "price": "10,380원",
+          "discount_rate": 74,
+          "priceAt": "12.04 08:03",
+          "image": "https://shopping.toss.im/live/taca/ai/MGY1MTI4/Y2tCRXBpa3lqeURKTEUzMlMxQjR5V0I4ZHRNdU55OFBYN1loTlpEbWkzYz0.png",
+          "url": "https://toss.shopping/_m/n3ILOqK9",
+          "_ts": 1796339017.3601449,
+          "_flash": true,
+          "_product_id": "684178563"
+        },
+        {
           "name": "G7 퓨어블랙 커피, 2g, 200개입, 1개",
           "price": "26,900원",
           "discount_rate": 40,
@@ -2281,39 +2314,6 @@
           "_ts": 1795907025.291724,
           "_flash": true,
           "_product_id": "12869677"
-        },
-        {
-          "name": "청우 계란과자, 40g, 24개",
-          "price": "12,710원",
-          "discount_rate": 66,
-          "priceAt": "11.29 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-08-11/30cdc86a-1b83-4453-b6d8-10e6202b16ce.jpeg",
-          "url": "https://toss.shopping/_m/zJFT25zt",
-          "_ts": 1795906996.922451,
-          "_flash": true,
-          "_product_id": "2601874047"
-        },
-        {
-          "name": "슈가로로 애사비 스파클링 배, 달콤상콤 시원한맛, 350ml, 24개",
-          "price": "14,500원",
-          "discount_rate": 75,
-          "priceAt": "11.29 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-06-23/bea6149a-499b-48f2-8265-ecf59fb47569.jpeg",
-          "url": "https://toss.shopping/_m/nuWwUOtb",
-          "_ts": 1795906996.922425,
-          "_flash": true,
-          "_product_id": "1408656745"
-        },
-        {
-          "name": "마이산 정기담은 메추리알 장조림, 1kg, 2개",
-          "price": "9,900원",
-          "discount_rate": 50,
-          "priceAt": "11.29 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-03-24/2eca8ca1-f347-4ec1-bbfa-56e8042f5e2d.jpeg",
-          "url": "https://toss.shopping/_m/p6unodAt",
-          "_ts": 1795906996.922393,
-          "_flash": true,
-          "_product_id": "1239471885"
         }
       ]
     },
