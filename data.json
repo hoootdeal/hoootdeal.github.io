@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "귤림원 GAP 인증 당도선별 감귤, 1.5kg(로얄과), 1개",
+          "price": "8,990원",
+          "discount_rate": 43,
+          "priceAt": "12.03 19:09",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/261230187350937-947439d2-1cbe-42d0-b95f-593c32a29b93.jpg",
+          "url": "https://link.coupang.com/a/ja9ZAVyFUW",
+          "_ts": 1796292569.6768022
+        },
+        {
           "name": "비비고 찰보리 감자만두 (냉동), 400g, 4개입",
           "price": "10,480원",
           "discount_rate": 36,
@@ -1437,15 +1446,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/f2e14c5b-a829-412b-9005-9e781e562f871379455737712823221.png",
           "url": "https://link.coupang.com/a/i2Sr29NNfw",
           "_ts": 1795861391.585022
-        },
-        {
-          "name": "아띠홈 딥모드 전자레인지 라면용기, 애쉬블랙, 2개",
-          "price": "8,580원",
-          "discount_rate": 21,
-          "priceAt": "11.28 18:44",
-          "image": "https://image6.coupangcdn.com/image/retail/images/2035579995393-7cae20f9-6fc8-4c1e-b311-66660475fe1d.png",
-          "url": "https://link.coupang.com/a/i2PEJQ5HqK",
-          "_ts": 1795859045.2468941
         }
       ]
     },
