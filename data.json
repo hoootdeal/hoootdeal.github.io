@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "바바김밥 돈즙팡 돼지불고기김밥 (냉동), 4개, 240g",
+          "price": "7,980원",
+          "discount_rate": 34,
+          "priceAt": "12.03 20:53",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/633305547007984-a58979ca-524b-4c90-8203-7b84b3bdd927.png",
+          "url": "https://link.coupang.com/a/jbhpj6B6nk",
+          "_ts": 1796298796.744688
+        },
+        {
           "name": "면사랑 중화면 5개입 (냉동), 1.15kg, 3개",
           "price": "8,060원",
           "discount_rate": 37,
@@ -1437,15 +1446,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/61507090386299-5a2fb201-6e4c-46e2-987d-dd0dad3194a9.jpg",
           "url": "https://link.coupang.com/a/i3GmcEMnIG",
           "_ts": 1795903292.8888278
-        },
-        {
-          "name": "Modern Fashion 여성 발편한 털 샌들 따뜻한 뮬 슬리퍼 F89, 베이지, 250",
-          "price": "15,180원",
-          "discount_rate": 36,
-          "priceAt": "11.28 20:38",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b1ec/db586b64d09217de4ecb68a345d0600ccab9aa63b571517dc928ac51fcad.jpg",
-          "url": "https://link.coupang.com/a/i2XPuIMUvc",
-          "_ts": 1795865907.179492
         }
       ]
     },
