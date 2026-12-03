@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "순작 아몬드 검은콩 율무차, 18g, 10개입, 2개",
+          "price": "4,480원",
+          "discount_rate": 42,
+          "priceAt": "12.03 15:19",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/253855220382299-028e8df2-a7f1-4c9a-b61d-e7d43b52b6fb.jpg",
+          "url": "https://link.coupang.com/a/jaTztDuna8",
+          "_ts": 1796278783.900265
+        },
+        {
           "name": "복음자리 바로 짜먹는 사과버터잼, 100g, 3개",
           "price": "3,870원",
           "discount_rate": 40,
@@ -1410,24 +1419,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/4a71/46770e56064c4238c1d86fee92c502dde5a2f3dc2551dad37ab55c11df96.png",
           "url": "https://link.coupang.com/a/i2DA55GEHA",
           "_ts": 1795848920.549002
-        },
-        {
-          "name": "퀘이커 오트 그래놀라 시리얼 골든넛츠, 350g, 1개",
-          "price": "3,770원",
-          "discount_rate": 52,
-          "priceAt": "11.28 15:17",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/03/06/14/3/a81269d3-d124-4176-b37e-49f5fcfad540.jpg",
-          "url": "https://link.coupang.com/a/i2ASwVuNCm",
-          "_ts": 1795846637.13342
-        },
-        {
-          "name": "EZn이지엔 위생장갑 플러스, 500개입, 1개",
-          "price": "7,990원",
-          "discount_rate": 30,
-          "priceAt": "11.28 14:48",
-          "image": "https://image9.coupangcdn.com/image/retail/images/5959831660056-6ec74f32-a549-491e-a62b-6e34a8b1635c.jpg",
-          "url": "https://link.coupang.com/a/i2yOIslrDU",
-          "_ts": 1795844905.763034
         }
       ]
     },
