@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "성경순만두 대구 전통 납작만두 (냉동), 450g, 2개",
+          "price": "5,980원",
+          "discount_rate": 45,
+          "priceAt": "12.03 14:27",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/6a7a0003-f81d-4ca7-a0fb-44b35fdb79356841513172472351459.png",
+          "url": "https://link.coupang.com/a/jaPOh6RvlA",
+          "_ts": 1796275623.53965
+        },
+        {
           "name": "더미식 우렁 된장찌개, 350g, 2개",
           "price": "6,980원",
           "discount_rate": 35,
