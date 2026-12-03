@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "더미식 우렁 된장찌개, 350g, 2개",
+          "price": "6,980원",
+          "discount_rate": 35,
+          "priceAt": "12.03 13:47",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/65178023182608-a3726f3b-037e-4bda-9700-bc9835a16b9c.jpg",
+          "url": "https://link.coupang.com/a/jaM0FlN73Q",
+          "_ts": 1796273270.4643662
+        },
+        {
           "name": "데체코 리가토니, 500g, 2개",
           "price": "5,980원",
           "discount_rate": 33,
@@ -1401,15 +1410,6 @@
           "image": "https://image9.coupangcdn.com/image/retail/images/5959831660056-6ec74f32-a549-491e-a62b-6e34a8b1635c.jpg",
           "url": "https://link.coupang.com/a/i2yOIslrDU",
           "_ts": 1795844905.763034
-        },
-        {
-          "name": "컴포트랩 빅사이즈 마카롱 웰핏 브라렛, 글램90, 그린",
-          "price": "9,400원",
-          "discount_rate": 32,
-          "priceAt": "11.28 13:36",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8617011154101-014113ce-86ef-4249-a316-dbeda4e5e112.jpg",
-          "url": "https://link.coupang.com/a/i2tG3MnhrU",
-          "_ts": 1795840601.8279092
         }
       ]
     },
@@ -2256,16 +2256,6 @@
           "url": "https://toss.shopping/_m/fOEc53ox",
           "_ts": 1795848650.243105,
           "_product_id": "174867349"
-        },
-        {
-          "name": "꼬기다 스틱 닭가슴살, 5종혼합, 100g, 30개",
-          "price": "32,000원",
-          "discount_rate": 67,
-          "priceAt": "11.28 13:28",
-          "image": "https://shopping.toss.im/live/taca/ai/NDIyODk1/QU94QnhTczZuREpoak53T1IxS0d5Rnd4T1NHODNpTXBpY1MrWGdNQnk4QjI.png",
-          "url": "https://toss.shopping/_m/3PRa3czt",
-          "_ts": 1795840129.705747,
-          "_product_id": "1113227935"
         }
       ]
     },
