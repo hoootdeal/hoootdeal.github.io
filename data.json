@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "데체코 리가토니, 500g, 2개",
+          "price": "5,980원",
+          "discount_rate": 33,
+          "priceAt": "12.03 13:12",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/18491864533514-043dd106-417c-4c0f-8383-ac0da01d1a18.jpg",
+          "url": "https://link.coupang.com/a/jaKuQwYx2a",
+          "_ts": 1796271164.788343
+        },
+        {
           "name": "라이트앤조이 당을줄인 청송사과쨈, 290g, 2개",
           "price": "4,980원",
           "discount_rate": 38,
@@ -1401,15 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8617011154101-014113ce-86ef-4249-a316-dbeda4e5e112.jpg",
           "url": "https://link.coupang.com/a/i2tG3MnhrU",
           "_ts": 1795840601.8279092
-        },
-        {
-          "name": "밀카 초코무, 200g, 4개",
-          "price": "9,570원",
-          "discount_rate": 34,
-          "priceAt": "11.28 13:02",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/167356560066871-4220a16c-eb76-48de-9825-20ead813c1dd.jpg",
-          "url": "https://link.coupang.com/a/i2rec3zR7I",
-          "_ts": 1795838534.528251
         }
       ]
     },
