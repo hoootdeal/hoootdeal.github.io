@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "팔도 비빔장 시그니처, 310g, 2개",
+          "price": "4,880원",
+          "discount_rate": 43,
+          "priceAt": "12.03 18:02",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/f1fb1c7d-0416-4224-a0af-2c3448c8fb3d2402218402527249640.png",
+          "url": "https://link.coupang.com/a/ja5dSkGZye",
+          "_ts": 1796288566.113225
+        },
+        {
           "name": "라카나스타 통밀 또띠아 20cm, 320g, 2개",
           "price": "4,480원",
           "discount_rate": 39,
@@ -1428,24 +1437,6 @@
           "image": "https://image6.coupangcdn.com/image/retail/images/2035579995393-7cae20f9-6fc8-4c1e-b311-66660475fe1d.png",
           "url": "https://link.coupang.com/a/i2PEJQ5HqK",
           "_ts": 1795859045.2468941
-        },
-        {
-          "name": "래핑카우 벨큐브 스패니시 스타일 치즈, 5.2g, 24개입, 1개",
-          "price": "6,030원",
-          "discount_rate": 37,
-          "priceAt": "11.28 17:32",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/asn1hvaw/5ead857969c144adadc2aa824d6ef704.jpg",
-          "url": "https://link.coupang.com/a/i2KxhqGwdo",
-          "_ts": 1795854745.913959
-        },
-        {
-          "name": "아띠래빗 까꿍놀이 아기 병풍 + 토끼 거울 세트, 프리미엄 (8장)",
-          "price": "29,900원",
-          "discount_rate": 24,
-          "priceAt": "11.28 17:08",
-          "image": "https://img1c.coupangcdn.com/image/retail/images/519058518039343-2a0aa4e9-9b93-425e-9a5b-259d658e140d.jpg",
-          "url": "https://link.coupang.com/a/i2IQ9eOzxQ",
-          "_ts": 1795853335.02684
         }
       ]
     },
@@ -2276,16 +2267,6 @@
           "url": "https://toss.shopping/_m/tn30kmGc",
           "_ts": 1795861762.625785,
           "_product_id": "1465669279"
-        },
-        {
-          "name": "고기중독 양념 LA갈비, 1kg, 1팩",
-          "price": "16,240원",
-          "discount_rate": 68,
-          "priceAt": "11.28 17:34",
-          "image": "https://shopping.toss.im/live/temp/2026-03-08/c34140cc-2e6f-4e1f-b48e-af9eac2ced63.jpeg",
-          "url": "https://toss.shopping/_m/fSYjpeK4",
-          "_ts": 1795854842.0791209,
-          "_product_id": "148065759"
         }
       ]
     },
