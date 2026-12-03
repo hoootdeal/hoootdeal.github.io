@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "백설 햇당면, 500g, 6개",
+          "price": "17,620원",
+          "discount_rate": 40,
+          "priceAt": "12.03 11:34",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/81644217943625-eb38d512-0066-4fbd-b245-fcbfcc01c862.jpg",
+          "url": "https://link.coupang.com/a/jaDuEeBYHs",
+          "_ts": 1796265284.380555
+        },
+        {
           "name": "풀무원 큰네모 유부초밥, 395g, 1개",
           "price": "3,990원",
           "discount_rate": 34,
@@ -1383,24 +1392,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/06/24/10/9/03ea2c05-d011-4d33-84b9-2b9918454622.jpg",
           "url": "https://link.coupang.com/a/i2mms77GXk",
           "_ts": 1795834448.677589
-        },
-        {
-          "name": "돌 후룻팝 딸기, 496ml, 20개",
-          "price": "32,830원",
-          "discount_rate": 79,
-          "priceAt": "11.28 11:22",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/27f628cb-65e3-45f0-90e0-4ec19161b5891307118000829909891.png",
-          "url": "https://link.coupang.com/a/i2j6A4et8m",
-          "_ts": 1795832554.1211689
-        },
-        {
-          "name": "락토핏 슈퍼슬림 30p, 60g, 2개",
-          "price": "27,930원",
-          "discount_rate": 35,
-          "priceAt": "11.28 11:19",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/dca035c1-8d0f-484e-abdd-5e89d30f76564719551770702821205.png",
-          "url": "https://link.coupang.com/a/i2jSQpuxmS",
-          "_ts": 1795832367.639703
         }
       ]
     },
