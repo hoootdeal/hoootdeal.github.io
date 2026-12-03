@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "스팸 25% 라이트 노캡, 120g, 5개",
+          "price": "11,750원",
+          "discount_rate": 31,
+          "priceAt": "12.03 11:42",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/02/07/15/0/7e9e48ec-232f-4aa2-b43a-c5139795ca8d.jpg",
+          "url": "https://link.coupang.com/a/jaD2eMN3oy",
+          "_ts": 1796265738.0761988
+        },
+        {
           "name": "백설 햇당면, 500g, 6개",
           "price": "17,620원",
           "discount_rate": 40,
