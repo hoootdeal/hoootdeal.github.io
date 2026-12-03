@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오뚜기 스위트콘, 340g, 3개",
+          "price": "3,870원",
+          "discount_rate": 33,
+          "priceAt": "12.04 08:52",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/320342467364406-88d00970-fba4-4789-a36e-49583e51d21d.png",
+          "url": "https://link.coupang.com/a/jb6PeZTXps",
+          "_ts": 1796341965.707575
+        },
+        {
           "name": "연세두유 고소한 아몬드 앤 잣, 190ml, 16개",
           "price": "7,540원",
           "discount_rate": 33,
@@ -1437,15 +1446,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/5b85/34d5d71c8b590a32dd5e5457720fe5b133f7e6c34685b04183ac71180798.jpg",
           "url": "https://link.coupang.com/a/i3PlgYAvGC",
           "_ts": 1795910835.2288299
-        },
-        {
-          "name": "트윅스 미니 초콜릿, 160g, 2개",
-          "price": "5,600원",
-          "discount_rate": 30,
-          "priceAt": "11.29 08:32",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/65320601826787-e300e044-fbf8-4f14-a7f6-716d0f98669d.png",
-          "url": "https://link.coupang.com/a/i3MP6CVPX2",
-          "_ts": 1795908735.869872
         }
       ]
     },
