@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "풀무원 진한사골곰탕, 500g, 5개",
+          "price": "4,950원",
+          "discount_rate": 50,
+          "priceAt": "12.04 07:20",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/255529030502748-54c44cc2-5758-4169-b618-705faa636be8.png",
+          "url": "https://link.coupang.com/a/jb0dskRQ4a",
+          "_ts": 1796336415.009829
+        },
+        {
           "name": "요미요미 유아용 미니팝 과자, 트리플치즈, 25g, 2개",
           "price": "4,300원",
           "discount_rate": 39,
@@ -1455,15 +1464,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3378442993477919-fb776395-1b79-4df9-a7f0-268cd6cfd092.jpg",
           "url": "https://link.coupang.com/a/i3HYGqDhds",
           "_ts": 1795904656.565762
-        },
-        {
-          "name": "밀카 요거트, 100g, 12개",
-          "price": "24,340원",
-          "discount_rate": 50,
-          "priceAt": "11.29 07:01",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/61507090386299-5a2fb201-6e4c-46e2-987d-dd0dad3194a9.jpg",
-          "url": "https://link.coupang.com/a/i3GmcEMnIG",
-          "_ts": 1795903292.8888278
         }
       ]
     },
