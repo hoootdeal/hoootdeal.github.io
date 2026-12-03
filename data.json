@@ -1437,33 +1437,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/65320601826787-e300e044-fbf8-4f14-a7f6-716d0f98669d.png",
           "url": "https://link.coupang.com/a/i3MP6CVPX2",
           "_ts": 1795908735.869872
-        },
-        {
-          "name": "프렌치카페 카페오레 컵커피, 200ml, 10개",
-          "price": "7,020원",
-          "discount_rate": 27,
-          "priceAt": "11.29 07:59",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/45639820628823-ea5edc19-1d78-4764-9b21-ab31b2828d87.png",
-          "url": "https://link.coupang.com/a/i3Ks5Hbecm",
-          "_ts": 1795906746.176246
-        },
-        {
-          "name": "타닥 에센셜 소프트 쿨러백 보온 보냉가방 아이스박스 보냉백, 베이지, 17L",
-          "price": "9,900원",
-          "discount_rate": 38,
-          "priceAt": "11.29 07:51",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/c7eb/f7737a577a6cfbbb780640feaed4860d1ef248bea41ba9c93a23d32efd18.jpg",
-          "url": "https://link.coupang.com/a/i3JU5gjvWu",
-          "_ts": 1795906284.818385
-        },
-        {
-          "name": "곰곰 국내산 딸기, 500g(중과), 1팩",
-          "price": "12,800원",
-          "discount_rate": 23,
-          "priceAt": "11.29 07:24",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3378442993477919-fb776395-1b79-4df9-a7f0-268cd6cfd092.jpg",
-          "url": "https://link.coupang.com/a/i3HYGqDhds",
-          "_ts": 1795904656.565762
         }
       ]
     },
@@ -1472,6 +1445,39 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "G7 퓨어블랙 커피, 2g, 200개입, 1개",
+          "price": "26,900원",
+          "discount_rate": 40,
+          "priceAt": "12.04 08:03",
+          "image": "https://shopping.toss.im/live/taca/ai/NTc1ZThl/QUpsaHJSdGs4OWpHZTA0MlBKNDB3YkhnOFI1TFB4dHB0TFZPbHNuQ3NHbFc.png",
+          "url": "https://toss.shopping/_m/lt44Cx81",
+          "_ts": 1796338988.833868,
+          "_flash": true,
+          "_product_id": "443549445"
+        },
+        {
+          "name": "배스킨라빈스 이상한나라의 솜사탕 우유 190ml, 24개",
+          "price": "9,500원",
+          "discount_rate": 67,
+          "priceAt": "12.04 08:03",
+          "image": "https://shopping.toss.im/live/temp/2026-04-22/0855b55b-fdcf-4e3f-8616-f08103934dbe.png",
+          "url": "https://toss.shopping/_m/zxHsr6H4",
+          "_ts": 1796338988.833857,
+          "_flash": true,
+          "_product_id": "86945615"
+        },
+        {
+          "name": "48W PD3.0 초고속 LED 2포트 차량용충전기, 블랙, 1개 + CtoC 케이블, 1m, 1개",
+          "price": "5,960원",
+          "discount_rate": 64,
+          "priceAt": "12.04 08:03",
+          "image": "https://shopping.toss.im/live/taca/ai/ZDBiNjAw/YVlqNU00NU5NVERzenFhOEEyUHN4RGNUS01YekU2Z2N6V01qT0NYZW1nTT0.png",
+          "url": "https://toss.shopping/_m/1uMjBZyo",
+          "_ts": 1796338988.8338392,
+          "_flash": true,
+          "_product_id": "176356113"
+        },
         {
           "name": "노르디쿡 IH 무쇠팬 28cm, 1개 + 뒤집개, 1개, 1세트",
           "price": "13,890원",
