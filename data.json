@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "CJ씨푸드 주부 초밥왕 새콤달콤 유부초밥, 320g, 2개",
+          "price": "5,380원",
+          "discount_rate": 39,
+          "priceAt": "12.03 09:52",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/462740450765477-20deb0a3-585a-451f-8711-f42acba9cf9d.jpg",
+          "url": "https://link.coupang.com/a/jawcAxq0iq",
+          "_ts": 1796259159.370035
+        },
+        {
           "name": "밀&쿡 두끼 쫄볶이 (냉동), 490g, 2개",
           "price": "5,280원",
           "discount_rate": 47,
@@ -2198,16 +2207,6 @@
           "url": "https://toss.shopping/_m/3PRa3czt",
           "_ts": 1795840129.705747,
           "_product_id": "1113227935"
-        },
-        {
-          "name": "미미네 오리지널 국물떡볶이, 570g, 4봉",
-          "price": "14,880원",
-          "discount_rate": 35,
-          "priceAt": "11.28 09:45",
-          "image": "https://shopping.toss.im/live/temp/2025-06-16/175dd140-c026-4092-b0fe-83912e77fb2b.png",
-          "url": "https://toss.shopping/_m/HHO7iX4b",
-          "_ts": 1795826755.845091,
-          "_product_id": "123678795"
         }
       ]
     },
