@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "미스티 크리스피 오트 초코쿠키, 700g, 1개",
+          "price": "8,900원",
+          "discount_rate": 31,
+          "priceAt": "12.04 12:24",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2055146795116-6e287bd1-589d-41ea-8c4f-be73c58c1005.jpg",
+          "url": "https://link.coupang.com/a/jclZl9Np24",
+          "_ts": 1796354697.4319391
+        },
+        {
           "name": "곰곰 국내산 딸기, 500g(중과), 1팩",
           "price": "9,900원",
           "discount_rate": 38,
