@@ -1428,6 +1428,39 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "마흐트 프리미엄 실리콘 조리도구, MCT-00300, 크림화이트, 6종, 1세트",
+          "price": "9,600원",
+          "discount_rate": 67,
+          "priceAt": "12.05 08:03",
+          "image": "https://shopping.toss.im/live/temp/2026-02-14/4c25d618-7690-4bc4-9344-f48b47a7123b.png",
+          "url": "https://toss.shopping/_m/hMYLJbxc",
+          "_ts": 1796425403.961008,
+          "_flash": true,
+          "_product_id": "874258993"
+        },
+        {
+          "name": "서문시장 손맛 칼제비, 418g, 4개",
+          "price": "8,720원",
+          "discount_rate": 51,
+          "priceAt": "12.05 08:03",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/YzMwMzgy/QUp4M04rNVdmMHR1ZktTcDk5bS9KU2JXaEpXWlduMm5RT2lRVlVJTDYxcUk.png",
+          "url": "https://toss.shopping/_m/JG6WBnBe",
+          "_ts": 1796425403.960983,
+          "_flash": true,
+          "_product_id": "2559231423"
+        },
+        {
+          "name": "천연사이다 제로, 250ml, 30개",
+          "price": "9,600원",
+          "discount_rate": 41,
+          "priceAt": "12.05 08:03",
+          "image": "https://shopping.toss.im/live/taca/ai/MDBmM2Vm/QUs0VUxjNzI2MDVuUE1abHZzRzdrbUhqdDU1eE5IbHB5NnRVRmk2N1ZKWng.png",
+          "url": "https://toss.shopping/_m/jJjEItkv",
+          "_ts": 1796425403.960951,
+          "_flash": true,
+          "_product_id": "12180961"
+        },
+        {
           "name": "꿀이구마 한입 미니 약과, 1kg, 1개",
           "price": "7,900원",
           "discount_rate": 46,
@@ -2267,41 +2300,6 @@
           "_ts": 1795993424.633439,
           "_flash": true,
           "_product_id": "2651846661"
-        },
-        {
-          "name": "칼로쿡 IH 스텐 올인원 튀김냄비 6p, 1세트",
-          "price": "14,910원",
-          "discount_rate": 70,
-          "priceAt": "11.30 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-04-28/3d7bc3f0-d433-4873-8d28-55383839e567.jpeg",
-          "url": "https://toss.shopping/_m/NIzP6W59",
-          "_ts": 1795993398.263662,
-          "_flash": true,
-          "_product_id": "1657765055",
-          "sold_out": true,
-          "_sold_at": 1796395815.0
-        },
-        {
-          "name": "삼진어묵 7가지 모듬어묵, 냉동, 416g, 3개",
-          "price": "11,900원",
-          "discount_rate": 53,
-          "priceAt": "11.30 08:03",
-          "image": "https://shopping.toss.im/live/temp/2024-10-23/af0ccd09-8226-4b11-8c26-ff28e61f4ebd.jpeg",
-          "url": "https://toss.shopping/_m/lkNe30Wm",
-          "_ts": 1795993398.2636359,
-          "_flash": true,
-          "_product_id": "2415668793"
-        },
-        {
-          "name": "메르헨트 바세린 딥 모이스춰 풋크림, 60ml, 5개",
-          "price": "9,200원",
-          "discount_rate": 69,
-          "priceAt": "11.30 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-01-05/0d2e821d-e332-4a84-8acc-03b04d5648d0.jpeg",
-          "url": "https://toss.shopping/_m/Zzg9uBkp",
-          "_ts": 1795993398.263602,
-          "_flash": true,
-          "_product_id": "551079339"
         }
       ]
     },
