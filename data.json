@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "이롬 과채습관 그린, 190ml, 16개",
+          "price": "7,400원",
+          "discount_rate": 29,
+          "priceAt": "12.04 15:02",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/2ff3/718a691cf7bccb2790c514424db245c63e80026003dfe8da5b5983ca5f7b.jpg",
+          "url": "https://link.coupang.com/a/jcxhfCs5Ei",
+          "_ts": 1796364177.252697
+        },
+        {
           "name": "한우 잡뼈 탕용 (냉동), 1개, 2kg",
           "price": "6,480원",
           "discount_rate": 41,
@@ -1464,15 +1473,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/99fc6fd0-cf14-4f7a-8f03-c532249258467045008249861720108.png",
           "url": "https://link.coupang.com/a/i4fuxrPL52",
           "_ts": 1795932791.116127
-        },
-        {
-          "name": "맥심 모카골드 마일드 커피믹스, 12g, 250개입, 2박스",
-          "price": "45,900원",
-          "discount_rate": 50,
-          "priceAt": "11.29 14:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/573d/5c69b68cc34283063c4a9125926c4f3a6772f435b906cdb3b56d8d2daef3.jpeg",
-          "url": "https://link.coupang.com/a/i4cHVReFkO",
-          "_ts": 1795930455.4757419
         }
       ]
     },
@@ -2315,16 +2315,6 @@
           "url": "https://toss.shopping/_m/5i98b3GD",
           "_ts": 1795941062.632313,
           "_product_id": "8046363"
-        },
-        {
-          "name": "클린아일랜드 섬백리향 플로럴 향수, 50ml, 1개",
-          "price": "8,907원",
-          "discount_rate": 74,
-          "priceAt": "11.29 14:54",
-          "image": "https://shopping.toss.im/live/temp/2025-08-07/6d7789b7-b1ab-4267-b759-df9611394291.jpeg",
-          "url": "https://toss.shopping/_m/HybwXdnv",
-          "_ts": 1795931699.052802,
-          "_product_id": "156698597"
         }
       ]
     },
