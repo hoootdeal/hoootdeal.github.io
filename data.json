@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "다원 원형 분모자, 250g, 8개",
+          "price": "7,500원",
+          "discount_rate": 34,
+          "priceAt": "12.04 20:00",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/534693868546485-202d2562-d4b7-4d70-84c0-ace73bff00db.jpg",
+          "url": "https://link.coupang.com/a/jcSvmPlsKi",
+          "_ts": 1796382001.170774
+        },
+        {
           "name": "더보누르 프리미엄 두꺼운 기모 겨울 양말 5켤레 세트",
           "price": "8,450원",
           "discount_rate": 33,
@@ -1464,15 +1473,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/171681510116571-3e3a29fc-312c-42c3-8b07-9c771c7bc517.jpg",
           "url": "https://link.coupang.com/a/i4AUip9FTw",
           "_ts": 1795950775.910178
-        },
-        {
-          "name": "동원 노르웨이 두툼한 생연어회, 200g, 1개",
-          "price": "11,810원",
-          "discount_rate": 23,
-          "priceAt": "11.29 18:59",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/49143098862047-d3dddaef-807e-4895-b779-22db7864bd28.jpg",
-          "url": "https://link.coupang.com/a/i4vDR94uzY",
-          "_ts": 1795946353.289887
         }
       ]
     },
@@ -2323,16 +2323,6 @@
           "url": "https://toss.shopping/_m/xIhvYXSo",
           "_ts": 1795956651.6482408,
           "_product_id": "2694960991"
-        },
-        {
-          "name": "지그비 더블 라인 마이크로 치실 더블민트, 369개입, 8cm, 1세트",
-          "price": "9,120원",
-          "discount_rate": 69,
-          "priceAt": "11.29 19:44",
-          "image": "https://shopping.toss.im/live/temp/2025-07-17/b40cdf0a-c7b9-4095-8c00-43f5d41577a2.jpeg",
-          "url": "https://toss.shopping/_m/jWIfB1Od",
-          "_ts": 1795949049.641566,
-          "_product_id": "143626031"
         }
       ]
     },
