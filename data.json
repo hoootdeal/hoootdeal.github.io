@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "요미요미 100% 유기농 주스 사과 배 포도, 125ml, 8개",
+          "price": "4,300원",
+          "discount_rate": 47,
+          "priceAt": "12.04 15:05",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/67efd986-ec51-46a8-8bac-4804c6e5a12d12490024733337127610.png",
+          "url": "https://link.coupang.com/a/jcxqKmMoH6",
+          "_ts": 1796364305.275645
+        },
+        {
           "name": "이롬 과채습관 그린, 190ml, 16개",
           "price": "7,400원",
           "discount_rate": 29,
