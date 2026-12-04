@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "곰곰 국내산 딸기, 500g(중과), 1팩",
+          "price": "9,900원",
+          "discount_rate": 38,
+          "priceAt": "12.04 11:51",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/3378442993477919-fb776395-1b79-4df9-a7f0-268cd6cfd092.jpg",
+          "url": "https://link.coupang.com/a/jcjAtIQgVw",
+          "_ts": 1796352682.092232
+        },
+        {
           "name": "아우라 스타일러 시트 페어 앤 프리지아 본품, 20개입, 2개",
           "price": "11,040원",
           "discount_rate": 33,
@@ -1437,15 +1446,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/22575869423725-b8a60c66-1562-4e7d-b5b8-31567b8d7f81.jpg",
           "url": "https://link.coupang.com/a/i32xvKm8iG",
           "_ts": 1795921916.165269
-        },
-        {
-          "name": "남성 베이직 이중보열 플리스 자켓 점퍼 양털 후리스 집업 빅사이즈 Sevenmoon, 네이비, L",
-          "price": "9,990원",
-          "discount_rate": 33,
-          "priceAt": "11.29 11:33",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/48e8/53ad49b384d96481e5837db9b67ca656d12da4e0ae59c5c6c872047d9108.png",
-          "url": "https://link.coupang.com/a/i3ZL9RRQXc",
-          "_ts": 1795919598.230077
         }
       ]
     },
