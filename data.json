@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "쁘띠구르망 4프로마쥬 슈레드 치즈, 500g, 1개입, 2개",
+          "price": "11,880원",
+          "discount_rate": 40,
+          "priceAt": "12.05 08:17",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/a9aa75fa-01e8-4e4a-a151-d064b34faaaf571357622812133946.png",
+          "url": "https://link.coupang.com/a/jdJeMyR4jk",
+          "_ts": 1796426273.867315
+        },
+        {
           "name": "오뚜기제주담음 제주청귤 고등어구이 3미 (냉동), 1개, 222g",
           "price": "9,980원",
           "discount_rate": 37,
@@ -1410,15 +1419,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/556540649407481-6eeb7d13-c303-4a60-af4e-386449ca76e7.jpg",
           "url": "https://link.coupang.com/a/i5tHe7HHVY",
           "_ts": 1795996777.203758
-        },
-        {
-          "name": "패밀리아 무슬리 베리 크런치, 500g, 1개",
-          "price": "5,830원",
-          "discount_rate": 40,
-          "priceAt": "11.30 08:15",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1732619613239502-50b083b6-610c-4b34-8a02-7c47fcc6999b.jpg",
-          "url": "https://link.coupang.com/a/i5qvXcZk6K",
-          "_ts": 1795994103.922983
         }
       ]
     },
@@ -2267,39 +2267,6 @@
           "url": "https://toss.shopping/_m/bwO3BkSn",
           "_ts": 1796007750.500032,
           "_product_id": "7679943"
-        },
-        {
-          "name": "불도깨비 칠리 치즈스틱, 500g, 1개",
-          "price": "8,900원",
-          "discount_rate": 59,
-          "priceAt": "11.30 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-08-24/eb34e696-dad0-4ba7-af96-0fc35170de17.png",
-          "url": "https://toss.shopping/_m/hwhHkl8n",
-          "_ts": 1795993424.633489,
-          "_flash": true,
-          "_product_id": "2558819489"
-        },
-        {
-          "name": "휴비딕 무릎보호대, HS-2, 모던 그레이, 2개",
-          "price": "12,060원",
-          "discount_rate": 81,
-          "priceAt": "11.30 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-07-20/d50ce242-fde6-45fd-8b96-1ab445ae941b.jpeg",
-          "url": "https://toss.shopping/_m/T6iWzOmz",
-          "_ts": 1795993424.633466,
-          "_flash": true,
-          "_product_id": "210243315"
-        },
-        {
-          "name": "6년근 장홍삼 에브리데이 스틱, 선물형, 10g, 100포, 1박스",
-          "price": "18,640원",
-          "discount_rate": 81,
-          "priceAt": "11.30 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/v2/ZDFmNjMz/QUxTaHkxeW12TlY4S1Y2VzVid0JWSlA2UVNLdGEwc2l0Z24rcVZTRmZwVlI.png",
-          "url": "https://toss.shopping/_m/FKhmOBUc",
-          "_ts": 1795993424.633439,
-          "_flash": true,
-          "_product_id": "2651846661"
         }
       ]
     },
