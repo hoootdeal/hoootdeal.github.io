@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "아우라 스타일러 시트 페어 앤 프리지아 본품, 20개입, 2개",
+          "price": "11,040원",
+          "discount_rate": 33,
+          "priceAt": "12.04 11:11",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/295338653584227-7df944a4-7e2e-45d5-a15c-777903d05ffa.jpg",
+          "url": "https://link.coupang.com/a/jcgHE53sMS",
+          "_ts": 1796350261.656249
+        },
+        {
           "name": "네스프레소 버츄오 팝 캡슐커피머신, GCV2, 혼합색상",
           "price": "77,780원",
           "discount_rate": 40,
@@ -1437,15 +1446,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/48e8/53ad49b384d96481e5837db9b67ca656d12da4e0ae59c5c6c872047d9108.png",
           "url": "https://link.coupang.com/a/i3ZL9RRQXc",
           "_ts": 1795919598.230077
-        },
-        {
-          "name": "라브아 퍼퓸 섬유유연제 화이트머스크앤앰버, 4L, 1개",
-          "price": "15,000원",
-          "discount_rate": 31,
-          "priceAt": "11.29 10:57",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/07/10/15/5/452f7a8e-1c08-4ece-bc8a-9a1ac0396669.png",
-          "url": "https://link.coupang.com/a/i3XbuC2T5U",
-          "_ts": 1795917422.6403232
         }
       ]
     },
