@@ -1419,42 +1419,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1732619613239502-50b083b6-610c-4b34-8a02-7c47fcc6999b.jpg",
           "url": "https://link.coupang.com/a/i5qvXcZk6K",
           "_ts": 1795994103.922983
-        },
-        {
-          "name": "닥터스베스트 마그네슘, 240정, 1개",
-          "price": "15,850원",
-          "discount_rate": 35,
-          "priceAt": "11.30 07:41",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/f840/fbd69e4f74d016d89d7d9c878b67c2ceadeb0698054fc60ae05d41a47dcf.png",
-          "url": "https://link.coupang.com/a/i5n7ZeWzmu",
-          "_ts": 1795992100.0213802
-        },
-        {
-          "name": "양반 올리브김, 4g, 54개",
-          "price": "11,710원",
-          "discount_rate": 26,
-          "priceAt": "11.30 07:33",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/278799750220658-5eacc3e2-cd7d-451e-89ff-cd39f985580a.jpg",
-          "url": "https://link.coupang.com/a/i5ny85fVlY",
-          "_ts": 1795991629.09428
-        },
-        {
-          "name": "뽀시래기 든든한 고양이 짜먹는 간식 스틱 대용량, 참치, 1.2kg, 1개",
-          "price": "15,980원",
-          "discount_rate": 51,
-          "priceAt": "11.30 07:03",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/01/22/11/7/da3fc38b-52c6-44da-a338-e27c4af807c0.jpg",
-          "url": "https://link.coupang.com/a/i5lpRRulCC",
-          "_ts": 1795989823.8458061
-        },
-        {
-          "name": "비락 올바른 소화가 잘되는 락토프리 우유, 180ml, 12개",
-          "price": "7,220원",
-          "discount_rate": 44,
-          "priceAt": "11.30 07:00",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/9515/b88b447fd7efd58e80875dc651e527acfbbb7349b8df2e1a31553167a7d8.jpg",
-          "url": "https://link.coupang.com/a/i5lcUyoDUy",
-          "_ts": 1795989648.568297
         }
       ]
     },
@@ -1463,6 +1427,39 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "꿀이구마 한입 미니 약과, 1kg, 1개",
+          "price": "7,900원",
+          "discount_rate": 46,
+          "priceAt": "12.05 08:02",
+          "image": "https://shopping.toss.im/live/taca/ai/ZmVlZTVm/QUxTV0dhVGJ0TWEwV3pTVWxKN2xtN1FtNDA5aFJ0RmpaMm1aVXVUQzVMd2E.png",
+          "url": "https://toss.shopping/_m/VBW9qm5k",
+          "_ts": 1796425375.661151,
+          "_flash": true,
+          "_product_id": "794923099"
+        },
+        {
+          "name": "맥스앤맥스 이지밀 데일리 혼합 식기세트, 다이닝볼 4개 + 원형 핸들 플레이트 2개 + 사각 핸들 플레이트 2개, 1세트",
+          "price": "8,390원",
+          "discount_rate": 63,
+          "priceAt": "12.05 08:02",
+          "image": "https://shopping.toss.im/live/temp/2026-09-21/c82bc6e3-f7b1-4a4d-9c0b-097d7c1d697d.jpeg",
+          "url": "https://toss.shopping/_m/PH03XGpc",
+          "_ts": 1796425375.661126,
+          "_flash": true,
+          "_product_id": "2658578693"
+        },
+        {
+          "name": "프로프룻 껍질째 먹는 세척사과, 5kg, 1박스",
+          "price": "12,730원",
+          "discount_rate": 78,
+          "priceAt": "12.05 08:02",
+          "image": "https://shopping.toss.im/live/temp/2026-08-21/d289f62f-61d3-4143-b707-8a62b8fc5858.png",
+          "url": "https://toss.shopping/_m/zOvy6OYo",
+          "_ts": 1796425375.661092,
+          "_flash": true,
+          "_product_id": "2226153331"
+        },
         {
           "name": "피죤 무균무때 뿌리는 락스세제 욕실청소용, 500ml, 4개",
           "price": "9,800원",
