@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "더보누르 프리미엄 두꺼운 기모 겨울 양말 5켤레 세트",
+          "price": "8,450원",
+          "discount_rate": 33,
+          "priceAt": "12.04 18:38",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/image_audit/prod/f5035f7e-8ba6-530c-9ce1-cf7cbc47f357.png",
+          "url": "https://link.coupang.com/a/jcMFjpNwfA",
+          "_ts": 1796377095.987255
+        },
+        {
           "name": "틈새라면 스프 20p, 100g, 5개",
           "price": "14,510원",
           "discount_rate": 52,
@@ -1464,33 +1473,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/49143098862047-d3dddaef-807e-4895-b779-22db7864bd28.jpg",
           "url": "https://link.coupang.com/a/i4vDR94uzY",
           "_ts": 1795946353.289887
-        },
-        {
-          "name": "TBK 백종원 고기짬뽕 컵라면 105g, 16개",
-          "price": "20,180원",
-          "discount_rate": 32,
-          "priceAt": "11.29 18:26",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/06/19/10/9/87cc0ea6-9dd5-4719-bf1a-a9eeb06b8b0d.jpg",
-          "url": "https://link.coupang.com/a/i4tjNBSBAy",
-          "_ts": 1795944404.145781
-        },
-        {
-          "name": "질레트 프로글라이드 매뉴얼 면도날, 16개입, 1개",
-          "price": "45,890원",
-          "discount_rate": 49,
-          "priceAt": "11.29 18:19",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/07/13/9/8/78feec95-15c3-404a-bbb4-34161c610b41.jpg",
-          "url": "https://link.coupang.com/a/i4sPLsK7wG",
-          "_ts": 1795943996.270995
-        },
-        {
-          "name": "JILLSTUART ACC 보우 소가죽 카드지갑 + 참 장식 키링 세트, 카드지갑(10 x 7 x 1 cm), 블랙",
-          "price": "29,600원",
-          "discount_rate": 22,
-          "priceAt": "11.29 18:17",
-          "image": "https://image14.coupangcdn.com/image/rs_quotation_api/bnol730k/91cbd70aa9354d1baf6e931330c222d6.jpg",
-          "url": "https://link.coupang.com/a/i4sCRc6Ur6",
-          "_ts": 1795943820.352067
         }
       ]
     },
