@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "크라운 마이쮸 포도, 44g, 25개",
+          "price": "9,500원",
+          "discount_rate": 27,
+          "priceAt": "12.04 13:46",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/34be2350-4fe1-4d7d-a534-5807f55c7541742407759707379756.png",
+          "url": "https://link.coupang.com/a/jcrOcMtOnY",
+          "_ts": 1796359585.216817
+        },
+        {
           "name": "파로마 헤리스 서랍형 스툴 화장대 방문설치, 화이트",
           "price": "91,000원",
           "discount_rate": 31,
