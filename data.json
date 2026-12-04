@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "팜내츄럴 강아지 발포껌, 사사미크런치S, 280g, 1개",
+          "price": "8,000원",
+          "discount_rate": 30,
+          "priceAt": "12.04 09:20",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/01/26/10/2/01815c61-505e-46ff-a285-60654f448721.jpg",
+          "url": "https://link.coupang.com/a/jb8NvVkDGm",
+          "_ts": 1796343621.3501499
+        },
+        {
           "name": "롯데웰푸드 쌀로별 고소한맛, 78g, 4개",
           "price": "3,780원",
           "discount_rate": 25,
@@ -1437,24 +1446,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/f019lw8m/64efa118dfcd405eb33314cca34c4162.jpg",
           "url": "https://link.coupang.com/a/i3QH8LA2Tc",
           "_ts": 1795911986.71104
-        },
-        {
-          "name": "빈다 4D Deluxe 엠보싱 화장실 티슈 퍼스트로즈, 23m, 30롤, 1개",
-          "price": "13,190원",
-          "discount_rate": 44,
-          "priceAt": "11.29 09:11",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/157218066138000-125dcb55-f62f-4f68-a53c-ae85b584600b.jpg",
-          "url": "https://link.coupang.com/a/i3PDOfTRFQ",
-          "_ts": 1795911086.717668
-        },
-        {
-          "name": "일리 디카프 디카페인 캡슐커피, 6.7g, 21개입, 1개",
-          "price": "10,300원",
-          "discount_rate": 25,
-          "priceAt": "11.29 09:07",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/5b85/34d5d71c8b590a32dd5e5457720fe5b133f7e6c34685b04183ac71180798.jpg",
-          "url": "https://link.coupang.com/a/i3PlgYAvGC",
-          "_ts": 1795910835.2288299
         }
       ]
     },
