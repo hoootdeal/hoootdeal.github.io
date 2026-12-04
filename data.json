@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "국내산 꽈리고추, 300g, 1개",
+          "price": "2,990원",
+          "discount_rate": 41,
+          "priceAt": "12.04 13:02",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1767035181951557-3acc97b5-b185-42c7-9d96-6be7bf21b6fd.jpg",
+          "url": "https://link.coupang.com/a/jcoGYVg9ZY",
+          "_ts": 1796356965.2089422
+        },
+        {
           "name": "미스티 크리스피 오트 초코쿠키, 700g, 1개",
           "price": "8,900원",
           "discount_rate": 31,
@@ -1437,15 +1446,6 @@
           "image": "https://image9.coupangcdn.com/image/retail/images/1946292211119187-fe855772-70d1-4eaa-a111-0e873106b15f.jpg",
           "url": "https://link.coupang.com/a/i4aAiF5NxQ",
           "_ts": 1795928672.986418
-        },
-        {
-          "name": "하로로 알루 사와컵, 450ml, 2개",
-          "price": "10,070원",
-          "discount_rate": 37,
-          "priceAt": "11.29 12:52",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/09/23/14/7/ecff0222-8001-4354-b6e4-9d66926272aa.jpg",
-          "url": "https://link.coupang.com/a/i35st8lIsu",
-          "_ts": 1795924369.708093
         }
       ]
     },
