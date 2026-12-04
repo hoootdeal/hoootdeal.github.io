@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "동원 마시는유산균 쿨피스 복숭아맛, 230ml, 30개",
+          "price": "9,600원",
+          "discount_rate": 27,
+          "priceAt": "12.04 13:14",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/0d88/b3d8926cdf72a360ff216a70d89b8599bdb84436580a441fd688934d50f1.jpg",
+          "url": "https://link.coupang.com/a/jcpxNjDjt8",
+          "_ts": 1796357681.63445
+        },
+        {
           "name": "국내산 꽈리고추, 300g, 1개",
           "price": "2,990원",
           "discount_rate": 41,
