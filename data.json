@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오뚜기제주담음 제주청귤 고등어구이 3미 (냉동), 1개, 222g",
+          "price": "9,980원",
+          "discount_rate": 37,
+          "priceAt": "12.04 22:22",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/epd96p5g/6f58d5d93cc94075b59811d481d3e561.jpg",
+          "url": "https://link.coupang.com/a/jc2HgQxhVA",
+          "_ts": 1796390558.3563352
+        },
+        {
           "name": "삼진어묵 깐깐한 떡말이 3개입, 156g, 2봉",
           "price": "5,600원",
           "discount_rate": 31,
@@ -1446,15 +1455,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/9515/b88b447fd7efd58e80875dc651e527acfbbb7349b8df2e1a31553167a7d8.jpg",
           "url": "https://link.coupang.com/a/i5lcUyoDUy",
           "_ts": 1795989648.568297
-        },
-        {
-          "name": "코멧 베이직 상부장 거치식 키친타올 걸이, 화이트, 1개",
-          "price": "4,400원",
-          "discount_rate": 40,
-          "priceAt": "11.29 21:54",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/85222265943795-44f26d2a-1556-4fea-9648-cfde811486af.jpg",
-          "url": "https://link.coupang.com/a/i4IaKylTFI",
-          "_ts": 1795956874.1486468
         }
       ]
     },
@@ -2305,16 +2305,6 @@
           "_ts": 1795964528.832315,
           "_flash": true,
           "_product_id": "2656271025"
-        },
-        {
-          "name": "꿀Brix 초고당도 호풍미 호박고구마, 3kg, 1박스",
-          "price": "8,900원",
-          "discount_rate": 69,
-          "priceAt": "11.29 21:50",
-          "image": "https://shopping.toss.im/live/temp/2026-10-22/7d387633-d8f7-43a9-8dfd-2ae63f23b189.png",
-          "url": "https://toss.shopping/_m/xIhvYXSo",
-          "_ts": 1795956651.6482408,
-          "_product_id": "2694960991"
         }
       ]
     },
