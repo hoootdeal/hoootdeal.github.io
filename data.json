@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "데체코 딸리아뗄레 파스타, 500g, 2개",
+          "price": "7,480원",
+          "discount_rate": 28,
+          "priceAt": "12.04 15:40",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/109657994225647-f9ccc581-aeb0-4038-9ae3-aa90d20e177c.jpg",
+          "url": "https://link.coupang.com/a/jczYvWKrgi",
+          "_ts": 1796366441.560498
+        },
+        {
           "name": "요미요미 100% 유기농 주스 사과 배 포도, 125ml, 8개",
           "price": "4,300원",
           "discount_rate": 47,
@@ -1473,15 +1482,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2023/09/04/15/7/3bcae148-0efe-40bc-9707-074afe4715a3.png",
           "url": "https://link.coupang.com/a/i4icRKdFIa",
           "_ts": 1795935073.257571
-        },
-        {
-          "name": "tangle 큰컵 탱글 머쉬룸 크림 파스타, 105g, 10개",
-          "price": "9,830원",
-          "discount_rate": 55,
-          "priceAt": "11.29 15:13",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/99fc6fd0-cf14-4f7a-8f03-c532249258467045008249861720108.png",
-          "url": "https://link.coupang.com/a/i4fuxrPL52",
-          "_ts": 1795932791.116127
         }
       ]
     },
