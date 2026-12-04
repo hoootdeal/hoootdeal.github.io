@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "한우 잡뼈 탕용 (냉동), 1개, 2kg",
+          "price": "6,480원",
+          "discount_rate": 41,
+          "priceAt": "12.04 14:29",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/wucjofiz/9369ed7ef1a04fad9294cda0181d31c7.jpg",
+          "url": "https://link.coupang.com/a/jcuRNcag5A",
+          "_ts": 1796362152.333409
+        },
+        {
           "name": "크라운 마이쮸 포도, 44g, 25개",
           "price": "9,500원",
           "discount_rate": 27,
