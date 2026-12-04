@@ -1464,15 +1464,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/573d/5c69b68cc34283063c4a9125926c4f3a6772f435b906cdb3b56d8d2daef3.jpeg",
           "url": "https://link.coupang.com/a/i4cHVReFkO",
           "_ts": 1795930455.4757419
-        },
-        {
-          "name": "듀이트리 울트라 S4 인텐시브 스네일 크림, 80ml, 1개",
-          "price": "9,530원",
-          "discount_rate": 35,
-          "priceAt": "11.29 14:04",
-          "image": "https://image9.coupangcdn.com/image/retail/images/1946292211119187-fe855772-70d1-4eaa-a111-0e873106b15f.jpg",
-          "url": "https://link.coupang.com/a/i4aAiF5NxQ",
-          "_ts": 1795928672.986418
         }
       ]
     },
@@ -1481,6 +1472,16 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "과일꾼 스테비아 레드 방울토마토, 500g, 4팩",
+          "price": "12,850원",
+          "discount_rate": 60,
+          "priceAt": "12.04 14:06",
+          "image": "https://shopping.toss.im/live/taca/ai/ZWM2YTc4/YWVXV0laWWFhYzc4Zno5QjFQckovaXRsYmUvSjV6d2JOakRUNVRaeDAyVT0.png",
+          "url": "https://toss.shopping/_m/D38hz5z9",
+          "_ts": 1796360815.1122072,
+          "_product_id": "1455416743"
+        },
         {
           "name": "피죤 건조기용 시트 섬유유연제 옐로미모사, 80매, 3개",
           "price": "12,940원",
