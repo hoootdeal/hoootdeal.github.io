@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "삼진어묵 깐깐한 떡말이 3개입, 156g, 2봉",
+          "price": "5,600원",
+          "discount_rate": 31,
+          "priceAt": "12.04 21:10",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/66142746711216-064e3bee-b735-4628-aedd-319a5cc7b732.jpg",
+          "url": "https://link.coupang.com/a/jcXvGfeC8y",
+          "_ts": 1796386201.9828732
+        },
+        {
           "name": "다원 원형 분모자, 250g, 8개",
           "price": "7,500원",
           "discount_rate": 34,
@@ -1464,15 +1473,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2e30/4227a7c627b1ec94354a98995dd2011cc53eb23f671fe5ec3e61b26a21f1.jpg",
           "url": "https://link.coupang.com/a/i4FEAV9J4C",
           "_ts": 1795954759.472708
-        },
-        {
-          "name": "화이트 스테이쿨 생리대 날개형, 대형, 22개입, 1세트",
-          "price": "4,200원",
-          "discount_rate": 65,
-          "priceAt": "11.29 20:12",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/171681510116571-3e3a29fc-312c-42c3-8b07-9c771c7bc517.jpg",
-          "url": "https://link.coupang.com/a/i4AUip9FTw",
-          "_ts": 1795950775.910178
         }
       ]
     },
