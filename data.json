@@ -1482,6 +1482,16 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "프로프룻 햇 제주 콜라비, 특품, 5kg, 1박스",
+          "price": "9,500원",
+          "discount_rate": 80,
+          "priceAt": "12.04 18:40",
+          "image": "https://shopping.toss.im/live/temp/2026-11-23/15e55d10-6cc7-4c6e-9c4e-b84003a59308.jpeg",
+          "url": "https://toss.shopping/_m/VR1VlvBb",
+          "_ts": 1796377252.5141382,
+          "_product_id": "2750250297"
+        },
+        {
           "name": "에브리워터 무라벨, 500ml, 40개",
           "price": "6,870원",
           "discount_rate": 65,
