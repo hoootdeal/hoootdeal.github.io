@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "닌텐도 스위치 OLED 본체 네온 + 스포츠타이틀 + 필름 + 레그스트랩",
+          "price": "490,000원",
+          "discount_rate": 47,
+          "priceAt": "12.05 14:33",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1227030600683283-4a65910f-dc85-45a1-a3d3-2458d6ae2467.jpg",
+          "url": "https://link.coupang.com/a/jd94hPFfll",
+          "_ts": 1796448801.874341
+        },
+        {
           "name": "요미요미 100% 유기농 주스 사과 배, 125ml, 8개",
           "price": "4,300원",
           "discount_rate": 47,
@@ -1374,15 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/v0sb8cle/697b377bcddb4618b94d8773ee3313c4.jpg",
           "url": "https://link.coupang.com/a/i5TaF9G7tk",
           "_ts": 1796018168.523154
-        },
-        {
-          "name": "오늘부터 즉석 현미 발효 간편 조리 실온 1분 비빔 곤약밥 김간장맛, 110g, 6개",
-          "price": "14,790원",
-          "discount_rate": 45,
-          "priceAt": "11.30 14:21",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/264454618737038-2d7e6b5e-d87f-42fd-88f1-064683a50b0a.jpg",
-          "url": "https://link.coupang.com/a/i5QHA513YG",
-          "_ts": 1796016088.6448
         }
       ]
     },
