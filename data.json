@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "풀무원 얄피꽉찬 쌀 물만두 (냉동), 1kg, 5개",
+          "price": "27,610원",
+          "discount_rate": 54,
+          "priceAt": "12.05 10:29",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/878215478401323-3bd6ff47-5561-4c2b-873b-8b4521d4653a.jpg",
+          "url": "https://link.coupang.com/a/jdSCjTiloa",
+          "_ts": 1796434150.9665651
+        },
+        {
           "name": "쌍곰 자동 수평 몰탈 25kg SL-15, 2개",
           "price": "13,020원",
           "discount_rate": 56,
@@ -1392,42 +1401,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/4982295038344315-d50b78d0-047d-4a12-97f2-1ccb28c0e37b.jpg",
           "url": "https://link.coupang.com/a/i5CPKeCoN2",
           "_ts": 1796004447.982312
-        },
-        {
-          "name": "마더케이 아기 지퍼백 4종 세트 S 15매입 + M 15매입 + L 15매입 + XL 15매입, S, M, L, XL, 1세트",
-          "price": "11,110원",
-          "discount_rate": 36,
-          "priceAt": "11.30 10:27",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/217366144424295-0448a8a6-0a17-43f8-8044-1f23ceac4571.jpg",
-          "url": "https://link.coupang.com/a/i5z0Kfb1qe",
-          "_ts": 1796002077.443072
-        },
-        {
-          "name": "피지오겔 콜라겐 에센스 수딩 마스크 팩, 10개입, 2개",
-          "price": "18,250원",
-          "discount_rate": 30,
-          "priceAt": "11.30 10:02",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/93fd2677-0ed3-4cd7-8899-6792d9ff2af73954510501860147640.png",
-          "url": "https://link.coupang.com/a/i5yawazofA",
-          "_ts": 1796000529.549762
-        },
-        {
-          "name": "연두 요리에센스 청양초, 275ml, 5개",
-          "price": "14,280원",
-          "discount_rate": 52,
-          "priceAt": "11.30 10:01",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/315397415320444-0960e41d-a150-4234-a710-12ebf42eaee9.jpg",
-          "url": "https://link.coupang.com/a/i5x6GVsfZY",
-          "_ts": 1796000477.532592
-        },
-        {
-          "name": "충남오감 세도농협 GAP 인증 대추방울토마토, 1kg, 3박스",
-          "price": "13,020원",
-          "discount_rate": 40,
-          "priceAt": "11.30 09:55",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/201175068160268-574761d0-ff88-49e2-91d4-1ac1c8f7d41d.jpg",
-          "url": "https://link.coupang.com/a/i5xFyH2KCi",
-          "_ts": 1796000109.5473988
         }
       ]
     },
