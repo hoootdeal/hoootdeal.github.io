@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "립톤 콤부차 레몬, 5g, 1개, 30개입",
+          "price": "5,370원",
+          "discount_rate": 70,
+          "priceAt": "12.05 19:33",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/08/26/17/9/cdbc14ce-8f18-4a72-afda-016b6f06535f.jpg",
+          "url": "https://link.coupang.com/a/jevxRnu36i",
+          "_ts": 1796466834.516462
+        },
+        {
           "name": "제이멜라 인 프랑스 스파클링 로제 토너 패드 150ml, 70매입, 2개",
           "price": "8,000원",
           "discount_rate": 42,
@@ -1356,15 +1365,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/326797732771232-a87641c9-e204-458f-88bb-49922e225e6a.jpg",
           "url": "https://link.coupang.com/a/i6dwuE7nbg",
           "_ts": 1796035253.2936509
-        },
-        {
-          "name": "메가 빌리언즈 츄이캔디, 480g, 1박스",
-          "price": "6,900원",
-          "discount_rate": 35,
-          "priceAt": "11.30 19:07",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/stage/manual/2b29ffaf56e8551b72f58dbcffcd5da99c882b96410a86b1ab9c6e8d1de3_1762243009551.jpg",
-          "url": "https://link.coupang.com/a/i6bayFDOdE",
-          "_ts": 1796033276.3711832
         }
       ]
     },
