@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "요미요미 100% 유기농 주스 사과 배, 125ml, 8개",
+          "price": "4,300원",
+          "discount_rate": 47,
+          "priceAt": "12.05 14:04",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1554804058981573-93ccb547-7025-4e3f-85f8-e9d057eca14e.jpg",
+          "url": "https://link.coupang.com/a/jd72xnHnGK",
+          "_ts": 1796447098.56715
+        },
+        {
           "name": "프레샤인 사과, 1kg(소과, 6입내), 1봉",
           "price": "3,980원",
           "discount_rate": 38,
@@ -1374,15 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/264454618737038-2d7e6b5e-d87f-42fd-88f1-064683a50b0a.jpg",
           "url": "https://link.coupang.com/a/i5QHA513YG",
           "_ts": 1796016088.6448
-        },
-        {
-          "name": "주부구단 목우촌 살코기햄, 840g, 4개",
-          "price": "25,880원",
-          "discount_rate": 33,
-          "priceAt": "11.30 13:06",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9382a009-d747-4715-9656-5142d4708bf03973128513579178072.png",
-          "url": "https://link.coupang.com/a/i5LjbvuPDg",
-          "_ts": 1796011564.072132
         }
       ]
     },
