@@ -1365,15 +1365,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/51262720634229-8c9ec382-7452-48fe-b9f5-7bdd80597396.jpg",
           "url": "https://link.coupang.com/a/i6f0DGuzAq",
           "_ts": 1796037339.928638
-        },
-        {
-          "name": "호주산 부채살 플랫아이언 힘줄손질(냉장), 300g, 1팩",
-          "price": "12,370원",
-          "discount_rate": 49,
-          "priceAt": "11.30 19:40",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/326797732771232-a87641c9-e204-458f-88bb-49922e225e6a.jpg",
-          "url": "https://link.coupang.com/a/i6dwuE7nbg",
-          "_ts": 1796035253.2936509
         }
       ]
     },
@@ -1382,6 +1373,16 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "코리아푸드 백옥콘 강냉이, 1.4kg, 1개",
+          "price": "7,784원",
+          "discount_rate": 44,
+          "priceAt": "12.05 19:56",
+          "image": "https://shopping.toss.im/live/taca/ai/YTAxMDhk/QUoyRVBNVWFwMHFqd3FMUm1OV2N3SzJDTElNdGswTWt4MVJpNC8valBYSU4.png",
+          "url": "https://toss.shopping/_m/DFf3pSN4",
+          "_ts": 1796468187.21069,
+          "_product_id": "143159197"
+        },
         {
           "name": "사운독스 노이즈 캔슬링 무선 이어폰, Y-07, 화이트, 1개",
           "price": "16,900원",
