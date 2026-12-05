@@ -1347,15 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/81326769067842-1f67a051-3d7e-40b7-b534-194f28031717.jpg",
           "url": "https://link.coupang.com/a/i6mtn5RWKW",
           "_ts": 1796042765.81677
-        },
-        {
-          "name": "아로마티카 멜로우니스 바디오일 매그놀리아 & 샌달우드향, 100ml, 1개",
-          "price": "10,000원",
-          "discount_rate": 38,
-          "priceAt": "11.30 20:58",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/bd80/99c0c71a4f42cb090e420897a1f0ffc3a57884396bf92e8eeaabe8f23ecd.jpg",
-          "url": "https://link.coupang.com/a/i6i4gnxAfk",
-          "_ts": 1796039908.0127091
         }
       ]
     },
@@ -1364,6 +1355,16 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "레이데이 비타민C 에너지 앰플, 13ml, 5개",
+          "price": "8,450원",
+          "discount_rate": 81,
+          "priceAt": "12.05 21:18",
+          "image": "https://shopping.toss.im/live/temp/2026-01-16/6e6ab859-a330-49c9-be99-c53db98116a3.jpeg",
+          "url": "https://toss.shopping/_m/1Hoxhacm",
+          "_ts": 1796473112.8271968,
+          "_product_id": "11487427"
+        },
         {
           "name": "달콤쫀득 영동 상주 햇곶감, 500g, 3봉",
           "price": "20,825원",
