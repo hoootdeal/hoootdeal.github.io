@@ -1356,24 +1356,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/bd80/99c0c71a4f42cb090e420897a1f0ffc3a57884396bf92e8eeaabe8f23ecd.jpg",
           "url": "https://link.coupang.com/a/i6i4gnxAfk",
           "_ts": 1796039908.0127091
-        },
-        {
-          "name": "마이셰프 알찬 고기마파두부 2인분, 719g, 2개",
-          "price": "10,470원",
-          "discount_rate": 27,
-          "priceAt": "11.30 20:15",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/254676193617892-4ce7493c-99ce-4504-896f-ec8a77fea3cf.jpg",
-          "url": "https://link.coupang.com/a/i6f1C9dqOy",
-          "_ts": 1796037358.280104
-        },
-        {
-          "name": "멕시카나 매콤달콤 닭강정 (냉동), 500g, 4개",
-          "price": "20,740원",
-          "discount_rate": 29,
-          "priceAt": "11.30 20:15",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/51262720634229-8c9ec382-7452-48fe-b9f5-7bdd80597396.jpg",
-          "url": "https://link.coupang.com/a/i6f0DGuzAq",
-          "_ts": 1796037339.928638
         }
       ]
     },
@@ -1382,6 +1364,16 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "달콤쫀득 영동 상주 햇곶감, 500g, 3봉",
+          "price": "20,825원",
+          "discount_rate": 70,
+          "priceAt": "12.05 20:51",
+          "image": "https://shopping.toss.im/live/taca/ai/NzA2ZTQ1/QUptYllsaW5uNnRXdDJnMFppVG1KSXdsakprN2Radk1sbGl6R0NicXA3SmE.png",
+          "url": "https://toss.shopping/_m/JHoxZyYq",
+          "_ts": 1796471498.060692,
+          "_product_id": "68785613"
+        },
         {
           "name": "코리아푸드 백옥콘 강냉이, 1.4kg, 1개",
           "price": "7,784원",
@@ -2216,16 +2208,6 @@
           "_ts": 1796050932.526366,
           "_flash": true,
           "_product_id": "109834949"
-        },
-        {
-          "name": "잘말려 단단한 최상급 무안 일반양파, 소, 5kg, 1박스",
-          "price": "6,910원",
-          "discount_rate": 68,
-          "priceAt": "11.30 20:16",
-          "image": "https://shopping.toss.im/live/taca/ai/N2E0YzY0/VXB3SG1YQ3c1eVlQRFRTSnBZV05tWGpKK0hRUFMxZ1lteEtuTkdERDZtRT0.png",
-          "url": "https://toss.shopping/_m/rFDO03li",
-          "_ts": 1796037384.00111,
-          "_product_id": "167023795"
         }
       ]
     },
