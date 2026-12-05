@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "라이트앤조이 당을줄인논산딸기쨈, 480g, 5개",
+          "price": "20,600원",
+          "discount_rate": 54,
+          "priceAt": "12.05 09:19",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/c7e882a7-d05d-467f-9ac0-4330d12773a83301458962546826520.png",
+          "url": "https://link.coupang.com/a/jdNBnaK0g8",
+          "_ts": 1796429940.4271731
+        },
+        {
           "name": "해찬들 새콤달콤 초고추장, 5개, 170g",
           "price": "3,750원",
           "discount_rate": 35,
@@ -1419,15 +1428,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/172812595128413-f1dc48cb-af14-4c59-a372-38f31a3dee9e.jpg",
           "url": "https://link.coupang.com/a/i5vgmeNvi0",
           "_ts": 1795998088.7659929
-        },
-        {
-          "name": "롬앤 제로 벨벳틴트, 21 빌런베스트, 1개",
-          "price": "5,450원",
-          "discount_rate": 51,
-          "priceAt": "11.30 08:59",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/556540649407481-6eeb7d13-c303-4a60-af4e-386449ca76e7.jpg",
-          "url": "https://link.coupang.com/a/i5tHe7HHVY",
-          "_ts": 1795996777.203758
         }
       ]
     },
