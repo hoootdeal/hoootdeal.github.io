@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "웰치스 소다 포도 탄산음료, 1.5L, 4개",
+          "price": "5,360원",
+          "discount_rate": 29,
+          "priceAt": "12.05 17:02",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/a905/3262515ee27463903e2ade8a90463be63e5b2908ad7f8982f722c3283748.jpg",
+          "url": "https://link.coupang.com/a/jekIbJViKq",
+          "_ts": 1796457738.9124548
+        },
+        {
           "name": "오뚜기 딸기버터쨈, 280g, 2개",
           "price": "5,480원",
           "discount_rate": 41,
@@ -1374,15 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/41151692902082-9551fe58-9205-4cf4-bb48-d44e8dc5841c.jpg",
           "url": "https://link.coupang.com/a/i53EvrQhSC",
           "_ts": 1796026965.094114
-        },
-        {
-          "name": "마니커에프앤지 버팔로봉골드 (냉동), 400g, 1개",
-          "price": "4,480원",
-          "discount_rate": 45,
-          "priceAt": "11.30 16:46",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/65205942022341-5dc6404f-8868-4f10-ac3a-54c37f9a156c.jpg",
-          "url": "https://link.coupang.com/a/i505k1WJtk",
-          "_ts": 1796024810.3142972
         }
       ]
     },
@@ -2215,16 +2215,6 @@
           "_product_id": "2487393443",
           "sold_out": true,
           "_sold_at": 1796454014.0
-        },
-        {
-          "name": "리벤스 로얄플러스 물티슈, 캡형, 70매, 10팩",
-          "price": "10,800원",
-          "discount_rate": 65,
-          "priceAt": "11.30 16:57",
-          "image": "https://shopping.toss.im/live/temp/2026-09-29/e8f34ed3-7acd-4ed0-89c7-10071eff0f2c.jpeg",
-          "url": "https://toss.shopping/_m/F3DtSOw6",
-          "_ts": 1796025453.333762,
-          "_product_id": "122659625"
         }
       ]
     },
