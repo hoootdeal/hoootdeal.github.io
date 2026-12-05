@@ -1356,15 +1356,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/stage/manual/2b29ffaf56e8551b72f58dbcffcd5da99c882b96410a86b1ab9c6e8d1de3_1762243009551.jpg",
           "url": "https://link.coupang.com/a/i6bayFDOdE",
           "_ts": 1796033276.3711832
-        },
-        {
-          "name": "곰곰 호주산 소고기 안창살 구이용 (냉장), 300g, 2개",
-          "price": "20,160원",
-          "discount_rate": 27,
-          "priceAt": "11.30 18:36",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/5318075472138663-5adf4417-f8a6-48bc-8d3d-a4b7b4ffef95.jpg",
-          "url": "https://link.coupang.com/a/i58XaHsjiS",
-          "_ts": 1796031415.261069
         }
       ]
     },
@@ -1373,6 +1364,16 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "사운독스 노이즈 캔슬링 무선 이어폰, Y-07, 화이트, 1개",
+          "price": "16,900원",
+          "discount_rate": 81,
+          "priceAt": "12.05 18:48",
+          "image": "https://shopping.toss.im/live/taca/ai/YjkxZWEw/QVBjR1kvL1J5ZndZR0luMlltSjJIWWZybEJpOTduUm1ZVFZVK1B4VndCY0Q.png",
+          "url": "https://toss.shopping/_m/rybSyyal",
+          "_ts": 1796464113.731807,
+          "_product_id": "157010575"
+        },
         {
           "name": "후디스 소화편한 우유 바나나, 190ml, 24개",
           "price": "10,829원",
@@ -2195,18 +2196,6 @@
           "url": "https://toss.shopping/_m/rFDO03li",
           "_ts": 1796037384.00111,
           "_product_id": "167023795"
-        },
-        {
-          "name": "그린너트 두쫀쿠 스프레드, 180g, 1개",
-          "price": "6,900원",
-          "discount_rate": 78,
-          "priceAt": "11.30 18:34",
-          "image": "https://shopping.toss.im/live/taca/ai/v2/YzkyMjg2/QUpiUDVadXNwSnJIZm1UYTlITlRhNXZyV3kxUGxZL1c3RVNrYVZGeWRLYW0.png",
-          "url": "https://toss.shopping/_m/P8FSMebC",
-          "_ts": 1796031294.395005,
-          "_product_id": "2487393443",
-          "sold_out": true,
-          "_sold_at": 1796461476.0
         }
       ]
     },
