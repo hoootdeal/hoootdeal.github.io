@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오뚜기 딸기버터쨈, 280g, 2개",
+          "price": "5,480원",
+          "discount_rate": 41,
+          "priceAt": "12.05 16:31",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/a3b8be49-db13-4738-9f02-243d140539bb11949650944319092774.png",
+          "url": "https://link.coupang.com/a/jeiu49qSqG",
+          "_ts": 1796455882.8479218
+        },
+        {
           "name": "곰곰 고당도 12.5brix 감귤, 800g, 1개",
           "price": "6,330원",
           "discount_rate": 43,
@@ -1374,15 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/65205942022341-5dc6404f-8868-4f10-ac3a-54c37f9a156c.jpg",
           "url": "https://link.coupang.com/a/i505k1WJtk",
           "_ts": 1796024810.3142972
-        },
-        {
-          "name": "벨킨 쉐어포스 마그네틱 케이스, 아이폰 17 프로, 투명",
-          "price": "10,540원",
-          "discount_rate": 38,
-          "priceAt": "11.30 16:05",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/09/16/15/9/c1906828-7f33-4a15-b531-0f4ed617cd0d.jpg",
-          "url": "https://link.coupang.com/a/i5X7qnfbX2",
-          "_ts": 1796022317.8122308
         }
       ]
     },
@@ -2225,16 +2225,6 @@
           "url": "https://toss.shopping/_m/F3DtSOw6",
           "_ts": 1796025453.333762,
           "_product_id": "122659625"
-        },
-        {
-          "name": "웰메이드 올스텐 진공 주걱, 21cm, 1개",
-          "price": "5,910원",
-          "discount_rate": 50,
-          "priceAt": "11.30 16:26",
-          "image": "https://shopping.toss.im/live/temp/2025-09-29/31a9affa-92f6-45f0-9570-dab9b25df508.jpeg",
-          "url": "https://toss.shopping/_m/dJtUP9Mg",
-          "_ts": 1796023618.899961,
-          "_product_id": "221158975"
         }
       ]
     },
