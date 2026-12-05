@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "올곧 바바김밥 매콤제육김밥 (냉동), 230g, 2개",
+          "price": "3,990원",
+          "discount_rate": 33,
+          "priceAt": "12.05 17:59",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/3200478003612590-70039def-a8e1-4a5b-9da9-bda45ac02067.jpg",
+          "url": "https://link.coupang.com/a/jeoM2x7Yl2",
+          "_ts": 1796461163.548969
+        },
+        {
           "name": "웰치스 소다 포도 탄산음료, 1.5L, 4개",
           "price": "5,360원",
           "discount_rate": 29,
@@ -1365,24 +1374,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/8bee/0bfe3e40cd2b3e3f207b722fa2a01ec7a658e4a621664d0e6e34688c0dd1.jpg",
           "url": "https://link.coupang.com/a/i56P7LWaY2",
           "_ts": 1796029643.525294
-        },
-        {
-          "name": "글래드 프레스앤씰 매직랩, 미니(20cm x 40m), 12개",
-          "price": "89,790원",
-          "discount_rate": 38,
-          "priceAt": "11.30 17:55",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/b7890f42-0e97-4329-a680-f4659803095f11727097434269684623.png",
-          "url": "https://link.coupang.com/a/i55YjAhNq8",
-          "_ts": 1796028912.6762938
-        },
-        {
-          "name": "하이뮨 아미노포텐 에너지젤, 400g, 1개",
-          "price": "7,730원",
-          "discount_rate": 55,
-          "priceAt": "11.30 17:22",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/41151692902082-9551fe58-9205-4cf4-bb48-d44e8dc5841c.jpg",
-          "url": "https://link.coupang.com/a/i53EvrQhSC",
-          "_ts": 1796026965.094114
         }
       ]
     },
