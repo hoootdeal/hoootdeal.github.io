@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "곰곰 고당도 12.5brix 감귤, 800g, 1개",
+          "price": "6,330원",
+          "discount_rate": 43,
+          "priceAt": "12.05 15:55",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/556641318235612-d7b60a9f-08ab-41ad-b9c2-b787e4769679.jpg",
+          "url": "https://link.coupang.com/a/jefTXAKTDM",
+          "_ts": 1796453702.199689
+        },
+        {
           "name": "코멧 위생롤백, 중(M)(25 x 35cm), 600개입, 1개",
           "price": "4,780원",
           "discount_rate": 36,
@@ -1374,15 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/09/16/15/9/c1906828-7f33-4a15-b531-0f4ed617cd0d.jpg",
           "url": "https://link.coupang.com/a/i5X7qnfbX2",
           "_ts": 1796022317.8122308
-        },
-        {
-          "name": "닥터지 레드 블레미쉬 시카 클렌징 폼 더블, 120ml, 2개",
-          "price": "11,400원",
-          "discount_rate": 47,
-          "priceAt": "11.30 15:27",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/26291280966451-d8b666f9-e889-471b-8726-c075720b796a.jpg",
-          "url": "https://link.coupang.com/a/i5VqbRKeuO",
-          "_ts": 1796020053.278472
         }
       ]
     },
