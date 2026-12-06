@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "무지개맨션 타이 업 커버 립틴트, 03 핑크스텝, 1개",
+          "price": "6,900원",
+          "discount_rate": 39,
+          "priceAt": "12.06 20:09",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1211264141791062-f76dd0e3-fea5-4759-b753-07de81ad1bf9.jpg",
+          "url": "https://link.coupang.com/a/jgcYDg530u",
+          "_ts": 1796555359.206976
+        },
+        {
           "name": "원더바스 멜라 3엑스 샷 토닝 앰플, 130ml, 1개",
           "price": "6,500원",
           "discount_rate": 41,
@@ -1311,15 +1320,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/26674457403634-682a2b13-d058-40b7-ba87-9dde83a40e37.jpg",
           "url": "https://link.coupang.com/a/i7UQYU79Ou",
           "_ts": 1796123732.5456378
-        },
-        {
-          "name": "미니 꿀 꽈배기 자색고구마, 1kg, 1개",
-          "price": "6,730원",
-          "discount_rate": 38,
-          "priceAt": "12.01 19:40",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/06/23/15/6/62e7fc91-06eb-428e-ad2d-06132e9347ce.jpg",
-          "url": "https://link.coupang.com/a/i7SqRUtk9R",
-          "_ts": 1796121655.961684
         }
       ]
     },
