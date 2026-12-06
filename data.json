@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "포켓몬 카드게임 TCG 30주년 기념 메가 확장팩 미개봉 모두 홀로카드 (6장*20팩/한글판) or (6장*1팩/한글판), 단일팩, 2개",
+          "price": "9,790원",
+          "discount_rate": 53,
+          "priceAt": "12.06 12:49",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/5050/5ef7dbe9b629fed96f88e4ddd0041f73783ff4f1165360fadf6ca6b2e86c.png",
+          "url": "https://link.coupang.com/a/jfHxs7pEEm",
+          "_ts": 1796528961.668455
+        },
+        {
           "name": "펫리서치 짜먹는 고양이 간식 츄, 참치+연어+닭고기, 15g, 90개",
           "price": "12,690원",
           "discount_rate": 36,
@@ -1320,15 +1329,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/57c0a8a8-e059-4d42-8a5f-68a069d229516826285746639936278.png",
           "url": "https://link.coupang.com/a/i7pzCfe3Wu",
           "_ts": 1796097425.873705
-        },
-        {
-          "name": "부착형 강화섬쑥 온열팩 60g, 30개",
-          "price": "10,940원",
-          "discount_rate": 35,
-          "priceAt": "12.01 12:33",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/101544558078418-2c1d9d06-bafb-4bb7-873d-140afecce27e.jpg",
-          "url": "https://link.coupang.com/a/i7nRdmT7KK",
-          "_ts": 1796095988.066139
         }
       ]
     },
@@ -2187,16 +2187,6 @@
           "url": "https://toss.shopping/_m/hswiF9Yd",
           "_ts": 1796098274.952738,
           "_product_id": "168785371"
-        },
-        {
-          "name": "코아마켓 돼지갈비 10대, 3.8kg, 1팩",
-          "price": "33,750원",
-          "discount_rate": 83,
-          "priceAt": "12.01 12:14",
-          "image": "https://shopping.toss.im/live/taca/ai/ZDlkMzdi/QUpsY1dLV2hGTWc4RjQ2ZytUZzdlN1A0SGpRTHcxWlk4QjlpNHRHdVR6YTg.png",
-          "url": "https://toss.shopping/_m/BbhzCUpA",
-          "_ts": 1796094878.3856268,
-          "_product_id": "919837291"
         }
       ]
     },
