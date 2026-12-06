@@ -1320,6 +1320,16 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "제주도산 극조생 햇귤, 10kg, 1박스",
+          "price": "9,990원",
+          "discount_rate": 77,
+          "priceAt": "12.06 21:50",
+          "image": "https://shopping.toss.im/live/temp/2026-11-10/13adb5de-39f5-45f1-87c3-97a1e0b0d3be.png",
+          "url": "https://toss.shopping/_m/tIVVPDmB",
+          "_ts": 1796561429.7490938,
+          "_product_id": "2721978367"
+        },
+        {
           "name": "팬택 파스텔 초고속 45W C to C 케이블 세트, 3개입, 색상 랜덤, 2m, 1개",
           "price": "7,800원",
           "discount_rate": 53,
