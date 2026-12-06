@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "주원산오리 싸먹는 오리슬라이스, 80g, 12개",
+          "price": "16,830원",
+          "discount_rate": 34,
+          "priceAt": "12.06 09:23",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/6008216891582090-faa2c8a6-fa11-400a-a858-8651e013875b.jpg",
+          "url": "https://link.coupang.com/a/jfsOEL5arA",
+          "_ts": 1796516599.557599
+        },
+        {
           "name": "바릴라 엔젤헤어 파스타면, 2개, 500g",
           "price": "4,480원",
           "discount_rate": 37,
@@ -1338,15 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/147097431962705-2dfdd947-af43-406a-a0d2-f1ed39fef080.jpg",
           "url": "https://link.coupang.com/a/i7aqfHIvnM",
           "_ts": 1796084705.0494661
-        },
-        {
-          "name": "보르니에르 홀그레인 머스타드, 210g, 2개",
-          "price": "8,490원",
-          "discount_rate": 26,
-          "priceAt": "12.01 08:47",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/37142157700402-c3e21f6f-9dea-4191-9132-8e52d246158c.jpg",
-          "url": "https://link.coupang.com/a/i67LPUXaDc",
-          "_ts": 1796082478.31377
         }
       ]
     },
