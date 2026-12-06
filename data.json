@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "청정원 클래식 돈카츠 소스, 400g, 2개",
+          "price": "3,180원",
+          "discount_rate": 47,
+          "priceAt": "12.06 21:33",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/7203239594392-efa14a46-db1f-45f7-9a74-940c2d94cfa9.jpg",
+          "url": "https://link.coupang.com/a/jgi0GwhGbA",
+          "_ts": 1796560424.160971
+        },
+        {
           "name": "딜라잇가든 망고 (냉동), 1kg, 1봉",
           "price": "5,370원",
           "discount_rate": 34,
@@ -1302,15 +1311,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/146128794864766-f8cd0f95-9aa7-4b49-97d9-84fc02cf4631.jpg",
           "url": "https://link.coupang.com/a/i718oWx0zA",
           "_ts": 1796129802.419338
-        },
-        {
-          "name": "셀렉트팜 못난이 사과 얌, 1.5kg(중과, 5~7입), 1개",
-          "price": "5,980원",
-          "discount_rate": 25,
-          "priceAt": "12.01 21:16",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/4533844921984672-9f1a5a33-01d6-416d-86aa-cce6cf33453e.jpg",
-          "url": "https://link.coupang.com/a/i7ZfY7CH2y",
-          "_ts": 1796127388.7596328
         }
       ]
     },
