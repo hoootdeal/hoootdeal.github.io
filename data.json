@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "딜라잇가든 망고 (냉동), 1kg, 1봉",
+          "price": "5,370원",
+          "discount_rate": 34,
+          "priceAt": "12.06 20:49",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/428358765474109-423b3d3c-46e0-4cfb-ba82-3978ef71f16e.jpg",
+          "url": "https://link.coupang.com/a/jgfPk737JI",
+          "_ts": 1796557752.326699
+        },
+        {
           "name": "무지개맨션 타이 업 커버 립틴트, 03 핑크스텝, 1개",
           "price": "6,900원",
           "discount_rate": 39,
@@ -1302,24 +1311,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/4533844921984672-9f1a5a33-01d6-416d-86aa-cce6cf33453e.jpg",
           "url": "https://link.coupang.com/a/i7ZfY7CH2y",
           "_ts": 1796127388.7596328
-        },
-        {
-          "name": "비로르 304 스텐 핀셋 주방 집게 + 삼각 가위 고기 요리 집게, 단일 색상 + 단일 색상, 1세트",
-          "price": "4,690원",
-          "discount_rate": 47,
-          "priceAt": "12.01 20:37",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1707147241109161-45251db8-d093-4951-86bc-6489121cf3fc.jpg",
-          "url": "https://link.coupang.com/a/i7WsUI87X2",
-          "_ts": 1796125045.325814
-        },
-        {
-          "name": "청정원 고소한 마요네즈, 300g, 2개",
-          "price": "3,660원",
-          "discount_rate": 40,
-          "priceAt": "12.01 20:15",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/26674457403634-682a2b13-d058-40b7-ba87-9dde83a40e37.jpg",
-          "url": "https://link.coupang.com/a/i7UQYU79Ou",
-          "_ts": 1796123732.5456378
         }
       ]
     },
@@ -2166,16 +2157,6 @@
           "_ts": 1796137313.410354,
           "_flash": true,
           "_product_id": "2636629037"
-        },
-        {
-          "name": "반할만떡 당면만두, 420g, 4개",
-          "price": "11,900원",
-          "discount_rate": 30,
-          "priceAt": "12.01 20:44",
-          "image": "https://shopping.toss.im/live/temp/2026-03-10/ea282bd6-b38e-44fe-9916-b3f864460b0b.jpeg",
-          "url": "https://toss.shopping/_m/JxTO3G1g",
-          "_ts": 1796125450.4800892,
-          "_product_id": "12182259"
         }
       ]
     },
