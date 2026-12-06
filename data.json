@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "한성기업 찰떡궁합 가마보꼬 (냉동), 1kg, 2개",
+          "price": "11,610원",
+          "discount_rate": 24,
+          "priceAt": "12.06 16:30",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/699738310956041-082c5bd5-43a8-4d30-a83a-4a38b371c804.jpg",
+          "url": "https://link.coupang.com/a/jfXlJbu35g",
+          "_ts": 1796542236.547405
+        },
+        {
           "name": "더미식 육즙새우교자 (냉동), 315g, 8개",
           "price": "19,800원",
           "discount_rate": 27,
@@ -1293,15 +1302,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/254980313249988-0591f768-c548-4cc7-957c-b01aad84830a.jpg",
           "url": "https://link.coupang.com/a/i7GAtGVQc0",
           "_ts": 1796111712.324866
-        },
-        {
-          "name": "바겐슈타이거 슈미트 올스텐 나이프 3종 세트, 1세트, 과도 + 산도쿠 + 쉐프",
-          "price": "20,900원",
-          "discount_rate": 32,
-          "priceAt": "12.01 16:16",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/e27e/8af5906854d0c245880a48a5892c259fa4cd3e6ecfcd313ddc35a7bb8d1d.jpg",
-          "url": "https://link.coupang.com/a/i7DQRdF8Me",
-          "_ts": 1796109414.036085
         }
       ]
     },
@@ -2158,16 +2158,6 @@
           "url": "https://toss.shopping/_m/fzXM1ZAb",
           "_ts": 1796111015.157202,
           "_product_id": "92131369"
-        },
-        {
-          "name": "대한농부들 일품삼겹, 구이용, 3kg, 1팩",
-          "price": "26,035원",
-          "discount_rate": 68,
-          "priceAt": "12.01 16:15",
-          "image": "https://shopping.toss.im/live/temp/2026-07-20/7b04afd4-2cee-48aa-b2ff-242c7f95039b.png",
-          "url": "https://toss.shopping/_m/NetAWUjw",
-          "_ts": 1796109314.547331,
-          "_product_id": "2669125469"
         }
       ]
     },
