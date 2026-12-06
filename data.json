@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "프레시몬 레드용과, 3kg, 1개",
+          "price": "13,150원",
+          "discount_rate": 40,
+          "priceAt": "12.06 15:25",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2644608501914491-8e423ec9-aaec-4d3f-a424-cccd9c382f80.jpg",
+          "url": "https://link.coupang.com/a/jfSG7WXC3M",
+          "_ts": 1796538329.956855
+        },
+        {
           "name": "바세린 립 테라피 컬러 플러스 케어 밤, 4.2g, 3개, 애플 마티니",
           "price": "11,970원",
           "discount_rate": 60,
@@ -1293,15 +1302,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/07/18/17/9/2fe52e1c-bb80-40c6-b4c4-024435a83691.jpg",
           "url": "https://link.coupang.com/a/i7BfRH7S0G",
           "_ts": 1796107234.13115
-        },
-        {
-          "name": "요미요미 유아용 매일유업 튼튼 주스, 125ml, 12개",
-          "price": "7,350원",
-          "discount_rate": 38,
-          "priceAt": "12.01 15:13",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/02e1ab1a-7347-40e5-92a0-e80fe06f59428708634335252403956.png",
-          "url": "https://link.coupang.com/a/i7ziuLJ3yC",
-          "_ts": 1796105591.509099
         }
       ]
     },
