@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "원더바스 멜라 3엑스 샷 토닝 앰플, 130ml, 1개",
+          "price": "6,500원",
+          "discount_rate": 41,
+          "priceAt": "12.06 19:29",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/08/29/17/6/f9059840-e526-43ce-b2e1-7d4fe99de91f.jpg",
+          "url": "https://link.coupang.com/a/jf96BourKK",
+          "_ts": 1796552947.316895
+        },
+        {
           "name": "닥터지 스킨부스트 PDRN 선 세럼 SPF50+ PA++++, 50ml, 2개",
           "price": "16,380원",
           "discount_rate": 30,
@@ -1311,15 +1320,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/06/23/15/6/62e7fc91-06eb-428e-ad2d-06132e9347ce.jpg",
           "url": "https://link.coupang.com/a/i7SqRUtk9R",
           "_ts": 1796121655.961684
-        },
-        {
-          "name": "실리만 국내생산 이지웨이 실리콘 찜기 멀티 1100ml 허니옐로우 1개, 허니옐로우, 2개",
-          "price": "49,400원",
-          "discount_rate": 41,
-          "priceAt": "12.01 18:59",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9e0e706b-50d2-4c51-8a32-8d4a1dda574c7787855444087112907.jpg",
-          "url": "https://link.coupang.com/a/i7Prs7VtTw",
-          "_ts": 1796119144.762133
         }
       ]
     },
@@ -2166,16 +2166,6 @@
           "url": "https://toss.shopping/_m/JxTO3G1g",
           "_ts": 1796125450.4800892,
           "_product_id": "12182259"
-        },
-        {
-          "name": "푸릇담 젊은농부 양배추즙, 100ml, 30팩",
-          "price": "8,970원",
-          "discount_rate": 73,
-          "priceAt": "12.01 19:23",
-          "image": "https://shopping.toss.im/live/taca/ai/v2/Y2VjZDA0/QU0zUE1sbU83WnJNYzlITWJKdE1PMndsdzBsdFdFeHprN1cwNWowT0xJM1Q.png",
-          "url": "https://toss.shopping/_m/HcEDASsr",
-          "_ts": 1796120602.489287,
-          "_product_id": "2523489535"
         }
       ]
     },
