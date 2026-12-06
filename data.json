@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "더미식 육즙새우교자 (냉동), 315g, 8개",
+          "price": "19,800원",
+          "discount_rate": 27,
+          "priceAt": "12.06 16:06",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/a1c1b301-aabe-46a2-9eb2-5f8e99f689313528027260052355079.png",
+          "url": "https://link.coupang.com/a/jfVDwMl4X6",
+          "_ts": 1796540799.14658
+        },
+        {
           "name": "프레시몬 레드용과, 3kg, 1개",
           "price": "13,150원",
           "discount_rate": 40,
@@ -1293,15 +1302,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/e27e/8af5906854d0c245880a48a5892c259fa4cd3e6ecfcd313ddc35a7bb8d1d.jpg",
           "url": "https://link.coupang.com/a/i7DQRdF8Me",
           "_ts": 1796109414.036085
-        },
-        {
-          "name": "글로웍스 4D 모션 진동 뷰티 디바이스 글로우 부스터, GLW-001, 혼합색상",
-          "price": "23,800원",
-          "discount_rate": 32,
-          "priceAt": "12.01 15:40",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/07/18/17/9/2fe52e1c-bb80-40c6-b4c4-024435a83691.jpg",
-          "url": "https://link.coupang.com/a/i7BfRH7S0G",
-          "_ts": 1796107234.13115
         }
       ]
     },
