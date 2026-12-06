@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "샤바스 국내산 프리미엄 미오르 욕실화, 딥그린, 270mm, 1개",
+          "price": "5,330원",
+          "discount_rate": 53,
+          "priceAt": "12.06 18:15",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/07/09/9/8/91f4f197-c145-4ccd-ba07-88f4f7af5f96.jpg",
+          "url": "https://link.coupang.com/a/jf4QETwxtQ",
+          "_ts": 1796548532.305526
+        },
+        {
           "name": "수려한 본 탄력 아이크림, 25ml, 2개",
           "price": "37,530원",
           "discount_rate": 34,
@@ -1311,15 +1320,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/h2coexp3/c1812a2c03144435b8b0ef6e3f959545.jpg",
           "url": "https://link.coupang.com/a/i7OqwPvIIu",
           "_ts": 1796118293.947233
-        },
-        {
-          "name": "좋은느낌 입는 오버나이트, 대형, 8개입, 6개",
-          "price": "27,610원",
-          "discount_rate": 25,
-          "priceAt": "12.01 18:07",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/460175238752488-e5b23ef4-b231-4d09-91b8-d546f909b8b9.jpg",
-          "url": "https://link.coupang.com/a/i7LKnVxFVk",
-          "_ts": 1796116040.840907
         }
       ]
     },
