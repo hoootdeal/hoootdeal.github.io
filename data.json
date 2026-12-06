@@ -1293,24 +1293,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/02e1ab1a-7347-40e5-92a0-e80fe06f59428708634335252403956.png",
           "url": "https://link.coupang.com/a/i7ziuLJ3yC",
           "_ts": 1796105591.509099
-        },
-        {
-          "name": "프링글스 감자스낵 스모키 바비큐 피자맛, 102g, 3개",
-          "price": "4,610원",
-          "discount_rate": 23,
-          "priceAt": "12.01 14:29",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/685319513897652-36eba152-a563-4ad8-846f-486c8d1a1eb6.png",
-          "url": "https://link.coupang.com/a/i7v8PmoJOu",
-          "_ts": 1796102951.8301928
-        },
-        {
-          "name": "풀무원자연건면 고추기름 로스팅 짜장면 102.5g, 4개",
-          "price": "2,980원",
-          "discount_rate": 29,
-          "priceAt": "12.01 14:28",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/7bb7/4a1391de2c27a36c8985a217a12a371ea44e1d00dfd4b51663cda4ec41a2.jpg",
-          "url": "https://link.coupang.com/a/i7v77czvAO",
-          "_ts": 1796102933.464164
         }
       ]
     },
@@ -1319,6 +1301,16 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "국내산 세척사과, 2kg, 1박스",
+          "price": "7,390원",
+          "discount_rate": 70,
+          "priceAt": "12.06 14:29",
+          "image": "https://shopping.toss.im/live/temp/2026-08-07/a632e06d-22bc-4d02-a12a-6a532bc5197a.png",
+          "url": "https://toss.shopping/_m/jgHyJeDs",
+          "_ts": 1796534984.243829,
+          "_product_id": "2431229129"
+        },
         {
           "name": "이지앤프리 에어클립 김보관용기, 1L, 2개",
           "price": "6,590원",
