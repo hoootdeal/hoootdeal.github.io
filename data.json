@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "서울우유 1급A우유, 2.3L, 1개",
+          "price": "5,300원",
+          "discount_rate": 28,
+          "priceAt": "12.07 07:06",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/31538432386165-74a6c0f0-448c-480f-9c9e-bf3db0c4dc3f.jpg",
+          "url": "https://link.coupang.com/a/jgXWeLltdc",
+          "_ts": 1796594786.517348
+        },
+        {
           "name": "청정원 클래식 돈카츠 소스, 400g, 2개",
           "price": "3,180원",
           "discount_rate": 47,
@@ -1284,24 +1293,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/994793439780933-14d7218f-5081-47aa-a176-11df99bc4d5d.jpg",
           "url": "https://link.coupang.com/a/i8HfrEx4jQ",
           "_ts": 1796164320.7645261
-        },
-        {
-          "name": "엠디프라임 황토 냉온 찜질팩, 2개",
-          "price": "5,000원",
-          "discount_rate": 40,
-          "priceAt": "12.02 07:01",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/357230619005468-d07ee99f-a9de-4c9d-a3fa-cbde992f7b27.jpg",
-          "url": "https://link.coupang.com/a/i8E5H4NxrE",
-          "_ts": 1796162509.572924
-        },
-        {
-          "name": "몰티져스 펀사이즈 믹스팩, 600g, 1개",
-          "price": "10,910원",
-          "discount_rate": 33,
-          "priceAt": "12.02 07:01",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/1c34/d178d5bedde2f92f42ffc83d0f30120bf085a91f09a9a8d56010b5064477.jpg",
-          "url": "https://link.coupang.com/a/i8E2uzzTci",
-          "_ts": 1796162465.7884102
         }
       ]
     },
