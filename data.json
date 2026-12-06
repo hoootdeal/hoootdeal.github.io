@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "수려한 본 탄력 아이크림, 25ml, 2개",
+          "price": "37,530원",
+          "discount_rate": 34,
+          "priceAt": "12.06 17:35",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/543931504427262-3f54d064-2577-4039-9829-3c6e85cfc23b.jpg",
+          "url": "https://link.coupang.com/a/jf1Z9d5X2H",
+          "_ts": 1796546141.7131362
+        },
+        {
           "name": "다식담 바삭한 오븐에 구운 수제 두부과자 건강한 간식, 80g, 10개",
           "price": "9,890원",
           "discount_rate": 39,
@@ -1311,15 +1320,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/460175238752488-e5b23ef4-b231-4d09-91b8-d546f909b8b9.jpg",
           "url": "https://link.coupang.com/a/i7LKnVxFVk",
           "_ts": 1796116040.840907
-        },
-        {
-          "name": "풀무원 한끼 계란 연두부, 118g, 2개",
-          "price": "1,980원",
-          "discount_rate": 47,
-          "priceAt": "12.01 17:26",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/bwa9bwsk/4c61562fe8ad4ed48b4eac5bb0957739.jpg",
-          "url": "https://link.coupang.com/a/i7IN0w4J4e",
-          "_ts": 1796113573.381962
         }
       ]
     },
