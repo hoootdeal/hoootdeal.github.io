@@ -1311,6 +1311,39 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "샤오커오라 비타팝스, 1kg, 1개",
+          "price": "18,950원",
+          "discount_rate": 53,
+          "priceAt": "12.07 00:01",
+          "image": "https://shopping.toss.im/live/temp/2025-12-24/6ecb1b73-4022-4807-8b02-1f49c892053d.jpeg",
+          "url": "https://toss.shopping/_m/BrPzPuRw",
+          "_ts": 1796569315.701654,
+          "_flash": true,
+          "_product_id": "479224615"
+        },
+        {
+          "name": "연세두유 고단백 플레인 무가당 12g, 190ml, 32개",
+          "price": "18,900원",
+          "discount_rate": 52,
+          "priceAt": "12.07 00:01",
+          "image": "https://shopping.toss.im/live/temp/2026-10-19/953487e9-6267-4a74-9294-dac8ea561652.jpeg",
+          "url": "https://toss.shopping/_m/no4Vwm4j",
+          "_ts": 1796569315.7016242,
+          "_flash": true,
+          "_product_id": "2687370985"
+        },
+        {
+          "name": "슈틸루스터 클린 풋 전동 무선 발각질제거기, 화이트, 1개",
+          "price": "19,900원",
+          "discount_rate": 75,
+          "priceAt": "12.07 00:01",
+          "image": "https://shopping.toss.im/live/taca/ai/ZTk3MmIz/QUlld0xROXFXOExZc1lhL01lRHNXcmxhUjdEZXBiZzlKMXR0d2w1KzFLMlo.png",
+          "url": "https://toss.shopping/_m/DJgXsKRr",
+          "_ts": 1796569315.701588,
+          "_flash": true,
+          "_product_id": "138353751"
+        },
+        {
           "name": "제주도산 극조생 햇귤, 10kg, 1박스",
           "price": "9,990원",
           "discount_rate": 77,
@@ -2127,39 +2160,6 @@
           "_ts": 1796166218.638989,
           "_flash": true,
           "_product_id": "641477713"
-        },
-        {
-          "name": "대상 루테인 플러스, 30캡슐, 6박스",
-          "price": "15,200원",
-          "discount_rate": 87,
-          "priceAt": "12.02 00:01",
-          "image": "https://shopping.toss.im/live/taca/ai/NDNmNWNk/UG5HOGN1elorUG1aTStzeEUzT2E4ZEM1TUhraHNXTytKOUNuOXRwSm5BND0.png",
-          "url": "https://toss.shopping/_m/PPoo7wlq",
-          "_ts": 1796137313.410422,
-          "_flash": true,
-          "_product_id": "133534991"
-        },
-        {
-          "name": "이장네푸드 진한 들기름, 350ml, 2개",
-          "price": "13,200원",
-          "discount_rate": 75,
-          "priceAt": "12.02 00:01",
-          "image": "https://shopping.toss.im/live/temp/2026-06-24/ef54efc4-27bf-4f38-875c-89f80631ed26.png",
-          "url": "https://toss.shopping/_m/ft6t0Yv9",
-          "_ts": 1796137313.410387,
-          "_flash": true,
-          "_product_id": "156037321"
-        },
-        {
-          "name": "클라메딕 스킨온 뷰티디바이스, KOR-SKO2701W, 화이트, 1개",
-          "price": "14,900원",
-          "discount_rate": 89,
-          "priceAt": "12.02 00:01",
-          "image": "https://shopping.toss.im/live/temp/2026-08-27/f3783f4a-8193-43a4-b62d-f9dbe5233de2.jpeg",
-          "url": "https://toss.shopping/_m/lQ15Ldk7",
-          "_ts": 1796137313.410354,
-          "_flash": true,
-          "_product_id": "2636629037"
         }
       ]
     },
