@@ -1320,15 +1320,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3287844460178-e07045ff-76e9-4754-8603-0a86fb9ebc9d.jpg",
           "url": "https://link.coupang.com/a/i7snojmM4O",
           "_ts": 1796099779.8586738
-        },
-        {
-          "name": "스토리빙 프리미엄 지우개 청소기, 블랙, 2개",
-          "price": "6,900원",
-          "discount_rate": 42,
-          "priceAt": "12.01 12:57",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/57c0a8a8-e059-4d42-8a5f-68a069d229516826285746639936278.png",
-          "url": "https://link.coupang.com/a/i7pzCfe3Wu",
-          "_ts": 1796097425.873705
         }
       ]
     },
@@ -1337,6 +1328,16 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "이지앤프리 에어클립 김보관용기, 1L, 2개",
+          "price": "6,590원",
+          "discount_rate": 59,
+          "priceAt": "12.06 13:22",
+          "image": "https://shopping.toss.im/live/temp/2026-09-08/e3d23a22-2b87-4fac-a59d-cb8876295539.jpg",
+          "url": "https://toss.shopping/_m/tzNaifhq",
+          "_ts": 1796530976.694788,
+          "_product_id": "2651840429"
+        },
         {
           "name": "고궁 통참깨 참기름, 350ml, 4개",
           "price": "19,130원",
@@ -2177,16 +2178,6 @@
           "url": "https://toss.shopping/_m/NetAWUjw",
           "_ts": 1796109314.547331,
           "_product_id": "2669125469"
-        },
-        {
-          "name": "독일 콕스타 아델라 인덕션 프라이팬, 26cm, 1개",
-          "price": "14,900원",
-          "discount_rate": 78,
-          "priceAt": "12.01 13:11",
-          "image": "https://shopping.toss.im/live/taca/ai/YjZiZTcy/QU1sT1kvR3hKZHllVHQ3emNhazVIS1kySk92WlNOazFwclVyNnRsS3hQKy8.png",
-          "url": "https://toss.shopping/_m/hswiF9Yd",
-          "_ts": 1796098274.952738,
-          "_product_id": "168785371"
         }
       ]
     },
