@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "모던하우스 타원볼 + 미니볼 세트, 1세트, 타원볼 4p + 미니볼 2p, 화이트",
+          "price": "8,120원",
+          "discount_rate": 37,
+          "priceAt": "12.06 12:05",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1751345245339-67eaee0a-bd41-49d3-b8cd-fa023e769237.jpg",
+          "url": "https://link.coupang.com/a/jfEqmhKUou",
+          "_ts": 1796526345.651642
+        },
+        {
           "name": "오슬로 브리오슈 푸드자, 아이보리, 400ml, 1개",
           "price": "14,860원",
           "discount_rate": 43,
@@ -1311,15 +1320,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/101544558078418-2c1d9d06-bafb-4bb7-873d-140afecce27e.jpg",
           "url": "https://link.coupang.com/a/i7nRdmT7KK",
           "_ts": 1796095988.066139
-        },
-        {
-          "name": "하림 맛있어서 훌라면 112g, 16개",
-          "price": "10,880원",
-          "discount_rate": 51,
-          "priceAt": "12.01 11:52",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/19023929871999-13024b0f-e9ad-4583-9409-b24831dd3305.jpg",
-          "url": "https://link.coupang.com/a/i7kVzth2s0",
-          "_ts": 1796093525.235732
         }
       ]
     },
@@ -2188,16 +2188,6 @@
           "url": "https://toss.shopping/_m/BbhzCUpA",
           "_ts": 1796094878.3856268,
           "_product_id": "919837291"
-        },
-        {
-          "name": "바람골 황태미역국, 650g, 6개",
-          "price": "13,400원",
-          "discount_rate": 61,
-          "priceAt": "12.01 11:35",
-          "image": "https://shopping.toss.im/live/temp/2026-05-20/ef855d44-ffa1-4398-8074-3761182cf43a.jpeg",
-          "url": "https://toss.shopping/_m/r1twOkR4",
-          "_ts": 1796092555.835967,
-          "_product_id": "2033403855"
         }
       ]
     },
