@@ -1311,6 +1311,16 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "월남관 감자채전, 1kg, 1봉",
+          "price": "9,070원",
+          "discount_rate": 42,
+          "priceAt": "12.06 16:41",
+          "image": "https://shopping.toss.im/live/taca/ai/NzBkMTZj/TlJnNnhzWmg1aEk4Snc1bU1POWFucUhXYXZ3bmRHaGkxeGcvY0U2b3RiZz0.png",
+          "url": "https://toss.shopping/_m/d9IFMl2p",
+          "_ts": 1796542891.861202,
+          "_product_id": "90984953"
+        },
+        {
           "name": "국내산 세척사과, 2kg, 1박스",
           "price": "7,390원",
           "discount_rate": 70,
