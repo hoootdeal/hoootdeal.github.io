@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오슬로 브리오슈 푸드자, 아이보리, 400ml, 1개",
+          "price": "14,860원",
+          "discount_rate": 43,
+          "priceAt": "12.06 11:26",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/7fdf/d6ec8e87ed6a2eed056e7411b558da46f070ca1bac7e316af3cd54c02ded.jpg",
+          "url": "https://link.coupang.com/a/jfBCaqWfK0",
+          "_ts": 1796523987.28253
+        },
+        {
           "name": "풀무원 아임 리얼 스트로베리, 700ml, 2개",
           "price": "10,980원",
           "discount_rate": 29,
@@ -1311,24 +1320,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/19023929871999-13024b0f-e9ad-4583-9409-b24831dd3305.jpg",
           "url": "https://link.coupang.com/a/i7kVzth2s0",
           "_ts": 1796093525.235732
-        },
-        {
-          "name": "아로셀 시카 리페어 판테놀 마스크, 7개입, 1개",
-          "price": "12,910원",
-          "discount_rate": 33,
-          "priceAt": "12.01 11:18",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/7373/da83e96666ddb6b880bb43e3f525fe7500639591622933d1a6d0d9530cab.jpg",
-          "url": "https://link.coupang.com/a/i7iuYYT5gW",
-          "_ts": 1796091485.884779
-        },
-        {
-          "name": "이가자연면 고소한 서리태 콩국수 상온보관_6인분, 960g, 1개",
-          "price": "7,040원",
-          "discount_rate": 41,
-          "priceAt": "12.01 10:50",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/02d2/58ac90d28f37112edac769377ca6729c14a1e1c0a70e6c4e3698d17cbbc9.jpg",
-          "url": "https://link.coupang.com/a/i7gw76vs4q",
-          "_ts": 1796089836.7804549
         }
       ]
     },
