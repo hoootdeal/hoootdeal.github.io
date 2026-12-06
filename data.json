@@ -1275,6 +1275,39 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "올챌린지 뽑아쓰는 3겹 키친타월 그레이, 100매, 9개",
+          "price": "6,900원",
+          "discount_rate": 65,
+          "priceAt": "12.07 08:04",
+          "image": "https://shopping.toss.im/live/taca/ai/NDdmYzU2/QUpaVFN6bExPMHBMWEppV09iV2tVc1JLbENwTUtXWjRTNjFyZVdOalM0MFo.png",
+          "url": "https://toss.shopping/_m/9Cpi9ekh",
+          "_ts": 1796598249.240912,
+          "_flash": true,
+          "_product_id": "794488291"
+        },
+        {
+          "name": "풍연 굳지않는 쑥+백미 절편세트, 50g, 20개",
+          "price": "7,780원",
+          "discount_rate": 61,
+          "priceAt": "12.07 08:04",
+          "image": "https://shopping.toss.im/live/taca/ai/ZjMxZmVl/ZTVoNWpkWTVacm41azhmTVRreDdNN0o1dExIazVOd3VtTVl5azNPeGEyMD0.png",
+          "url": "https://toss.shopping/_m/nzSgUbOf",
+          "_ts": 1796598249.240888,
+          "_flash": true,
+          "_product_id": "1121784277"
+        },
+        {
+          "name": "테팔 셰프드 프랑스 궁중팬, 28cm, 1개",
+          "price": "19,990원",
+          "discount_rate": 89,
+          "priceAt": "12.07 08:04",
+          "image": "https://shopping.toss.im/live/taca/ai/ZTZjNTE5/VExiU2FTeVV0U2tTa3BWa1ZHbHNscGxwSnBhaksxclNqV3l0UzFLVVMwcz0.png",
+          "url": "https://toss.shopping/_m/Z4G4rBxC",
+          "_ts": 1796598249.2408519,
+          "_flash": true,
+          "_product_id": "165739913"
+        },
+        {
           "name": "연세우유 저지방 우유, 190ml, 48개",
           "price": "22,900원",
           "discount_rate": 47,
@@ -2089,39 +2122,6 @@
           "url": "https://toss.shopping/_m/PBMv3Sr2",
           "_ts": 1796178221.695912,
           "_product_id": "1973988599"
-        },
-        {
-          "name": "맥콜 제로슈거, 190ml, 30개",
-          "price": "7,900원",
-          "discount_rate": 55,
-          "priceAt": "12.02 08:04",
-          "image": "https://shopping.toss.im/live/temp/2026-08-10/e86bf3ee-b559-4aff-bb2b-4ae73b937ba2.jpeg",
-          "url": "https://toss.shopping/_m/zBTA95rD",
-          "_ts": 1796166245.6098828,
-          "_flash": true,
-          "_product_id": "2599642785"
-        },
-        {
-          "name": "행운샴푸 블랙, 500ml, 1개",
-          "price": "12,300원",
-          "discount_rate": 84,
-          "priceAt": "12.02 08:04",
-          "image": "https://shopping.toss.im/live/temp/2026-07-01/e9a6d2db-af54-4328-ba90-1140d2365d83.jpeg",
-          "url": "https://toss.shopping/_m/LrMCWvue",
-          "_ts": 1796166245.6098619,
-          "_flash": true,
-          "_product_id": "1255547345"
-        },
-        {
-          "name": "썬키스트 피스타치오 오리지널, 190ml, 24개",
-          "price": "7,600원",
-          "discount_rate": 72,
-          "priceAt": "12.02 08:04",
-          "image": "https://shopping.toss.im/live/temp/2026-04-24/882abf9c-10f1-4e01-a38a-19af063b1257.jpeg",
-          "url": "https://toss.shopping/_m/f21TUMZi",
-          "_ts": 1796166245.60983,
-          "_flash": true,
-          "_product_id": "1732090571"
         }
       ]
     },
