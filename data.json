@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "풀무원 아임 리얼 스트로베리, 700ml, 2개",
+          "price": "10,980원",
+          "discount_rate": 29,
+          "priceAt": "12.06 10:43",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/15523532816992-0cec9c35-6aba-4a04-830a-28b41062120b.jpg",
+          "url": "https://link.coupang.com/a/jfyx5WfdE4",
+          "_ts": 1796521413.228472
+        },
+        {
           "name": "조르단 뉴스텝1 어린이 불소 치약 열대과일향, 90g, 1개",
           "price": "1,500원",
           "discount_rate": 40,
@@ -1320,24 +1329,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/02d2/58ac90d28f37112edac769377ca6729c14a1e1c0a70e6c4e3698d17cbbc9.jpg",
           "url": "https://link.coupang.com/a/i7gw76vs4q",
           "_ts": 1796089836.7804549
-        },
-        {
-          "name": "아리얼 엑스퍼트 비타 엑소좀 콜라겐 하이드로겔 마스크, 1개입, 4개",
-          "price": "10,540원",
-          "discount_rate": 40,
-          "priceAt": "12.01 10:41",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/01/19/16/4/50f0946c-f479-4af5-bbbe-e16425a16852.jpg",
-          "url": "https://link.coupang.com/a/i7fUnbHZhA",
-          "_ts": 1796089311.310806
-        },
-        {
-          "name": "NUNUHANA여성 볼륨감 데일리 패딩 점퍼 빅사이즈 숏 퀼팅점퍼, 블랙, M(52~60kg)",
-          "price": "12,900원",
-          "discount_rate": 52,
-          "priceAt": "12.01 10:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/84e9/91c1293056e90114bc840833925b63d95f9a99da94abacde4161822d7a3d.png",
-          "url": "https://link.coupang.com/a/i7fm46iupU",
-          "_ts": 1796088861.853191
         }
       ]
     },
