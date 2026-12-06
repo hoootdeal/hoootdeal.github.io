@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오리온 고소미, 216g, 3개",
+          "price": "6,040원",
+          "discount_rate": 24,
+          "priceAt": "12.07 07:56",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/a5689a7d-3483-461c-941c-a29cc941e4153645933168688094265.png",
+          "url": "https://link.coupang.com/a/jg1tWwfSlU",
+          "_ts": 1796597762.8877451
+        },
+        {
           "name": "곰곰 설향딸기, 500g(M), 1팩",
           "price": "8,990원",
           "discount_rate": 39,
@@ -1266,42 +1275,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/80882639399554-f9556bb5-ecaf-4261-9646-1df24046045b.jpg",
           "url": "https://link.coupang.com/a/i8JqTz2Ss0",
           "_ts": 1796166155.3126872
-        },
-        {
-          "name": "흡입괄사 바디컷튠핏 웰247 부항 원리 저주파 마사지기 셀룰라이트, 본품",
-          "price": "37,830원",
-          "discount_rate": 69,
-          "priceAt": "12.02 07:45",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/stage/manual/83fd1c00-6c78-4f00-b821-e6572a223586_1782354602138.jpeg",
-          "url": "https://link.coupang.com/a/i8IeMtL5hI",
-          "_ts": 1796165150.437904
-        },
-        {
-          "name": "나우푸드 마그네슘 글리시네이트 타블렛, 180정, 2개",
-          "price": "31,160원",
-          "discount_rate": 23,
-          "priceAt": "12.02 07:41",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/3ae1/a88813af9c82ce0dc60b44d1d6b5da8f485d1bd3a58963c79ff5fcda3864.jpg",
-          "url": "https://link.coupang.com/a/i8HUB3XjY4",
-          "_ts": 1796164878.2282891
-        },
-        {
-          "name": "토레타 제로 이온음료, 500ml, 24개",
-          "price": "11,990원",
-          "discount_rate": 29,
-          "priceAt": "12.02 07:38",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/531156914724635-1634eb00-f21e-4a0f-b1f7-159ee8f76e76.jpg",
-          "url": "https://link.coupang.com/a/i8HG20HTjM",
-          "_ts": 1796164693.634319
-        },
-        {
-          "name": "스카치브라이트 실속형 멀티팩 테이프 클리너 리필 7p, 160mm x 6m, 1개",
-          "price": "6,920원",
-          "discount_rate": 43,
-          "priceAt": "12.02 07:32",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/994793439780933-14d7218f-5081-47aa-a176-11df99bc4d5d.jpg",
-          "url": "https://link.coupang.com/a/i8HfrEx4jQ",
-          "_ts": 1796164320.7645261
         }
       ]
     },
