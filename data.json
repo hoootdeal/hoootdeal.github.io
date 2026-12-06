@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "널담 마카롱 감동세트 8종 (냉동), 50g, 8개입, 2세트",
+          "price": "16,540원",
+          "discount_rate": 27,
+          "priceAt": "12.06 14:05",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/6982207469104381-4e8df4e2-ca97-4a0f-b543-63b4458fe08e.jpg",
+          "url": "https://link.coupang.com/a/jfMZDjCouG",
+          "_ts": 1796533540.4186711
+        },
+        {
           "name": "오뚜기 참깨 돈까스 소스, 470g, 2개",
           "price": "4,350원",
           "discount_rate": 29,
@@ -1302,33 +1311,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/7bb7/4a1391de2c27a36c8985a217a12a371ea44e1d00dfd4b51663cda4ec41a2.jpg",
           "url": "https://link.coupang.com/a/i7v77czvAO",
           "_ts": 1796102933.464164
-        },
-        {
-          "name": "AHC 프로 샷 콜라 쥬비네이션 리프트 4 인트라 세럼, 40ml, 1개",
-          "price": "10,000원",
-          "discount_rate": 45,
-          "priceAt": "12.01 13:46",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/06/06/12/8/c96da2d2-017f-4667-8295-a88fa2b51b9a.jpg",
-          "url": "https://link.coupang.com/a/i7s7OcA6ai",
-          "_ts": 1796100406.604311
-        },
-        {
-          "name": "바세린 립 테라피 어드밴스드 하이드레이션 립밤, 무색, 3g, 3개",
-          "price": "10,080원",
-          "discount_rate": 48,
-          "priceAt": "12.01 13:46",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/7fb2f5d7-6357-4d70-a20c-d18ff022c5cd4683498695393452094.png",
-          "url": "https://link.coupang.com/a/i7s4IELua4",
-          "_ts": 1796100364.724562
-        },
-        {
-          "name": "훈와리메이진 인절미 스낵, 75g, 1개",
-          "price": "2,950원",
-          "discount_rate": 50,
-          "priceAt": "12.01 13:36",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3287844460178-e07045ff-76e9-4754-8603-0a86fb9ebc9d.jpg",
-          "url": "https://link.coupang.com/a/i7snojmM4O",
-          "_ts": 1796099779.8586738
         }
       ]
     },
