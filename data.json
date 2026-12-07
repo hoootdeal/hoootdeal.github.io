@@ -1356,6 +1356,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "던킨 블루베리 미니 베이글, 50g, 5개입, 3개",
+          "price": "12,760원",
+          "discount_rate": 35,
+          "priceAt": "12.08 08:03",
+          "image": "https://shopping.toss.im/live/temp/2025-03-28/dfce886e-5e70-43bc-ab45-c0b10951395d.jpeg",
+          "url": "https://toss.shopping/_m/7HK0jCS4",
+          "_ts": 1796684590.633902,
+          "_flash": true
+        },
+        {
+          "name": "슬림떡볶이 로제맛, 230g, 4개",
+          "price": "6,350원",
+          "discount_rate": 59,
+          "priceAt": "12.08 08:03",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/MzgzYjc2/QUlYSDJaK1huZzlNUHh0dVhleFo4YXp3ZkpoeEJmbE10djZodDA2QUZIbno.png",
+          "url": "https://toss.shopping/_m/3lrWbCFy",
+          "_ts": 1796684590.633891,
+          "_flash": true
+        },
+        {
+          "name": "쥬비스푸드 더 건강한 현미한끼 4종, 180g, 4개입, 1세트",
+          "price": "7,600원",
+          "discount_rate": 61,
+          "priceAt": "12.08 08:03",
+          "image": "https://shopping.toss.im/live/product/2340529/4e0ff5e2-4876-436f-a1ab-d61e51e70d6d.jpeg",
+          "url": "https://toss.shopping/_m/xqzBqWAf",
+          "_ts": 1796684590.633878,
+          "_flash": true
+        },
+        {
           "name": "이롬 황성주 박사의 국산콩 두유 무가당, 190ml, 48팩",
           "price": "21,350원",
           "discount_rate": 57,
@@ -2079,36 +2109,6 @@
           "image": "https://shopping.toss.im/live/temp/2025-10-27/d740c6bf-59a4-4f4a-af47-79bb8b10bb24.jpeg",
           "url": "https://toss.shopping/_m/t8blbOyv",
           "_ts": 1796252605.332365,
-          "_flash": true
-        },
-        {
-          "name": "아침에 좋은빵 통밀식빵, 630g, 2개",
-          "price": "7,410원",
-          "discount_rate": 73,
-          "priceAt": "12.03 08:02",
-          "image": "https://shopping.toss.im/live/temp/2025-09-11/e6997ced-4107-49b3-947c-6213e668d801.jpeg",
-          "url": "https://toss.shopping/_m/9NokFr6q",
-          "_ts": 1796252577.9633548,
-          "_flash": true
-        },
-        {
-          "name": "아이리버 ANC 노이즈캔슬링 무선 블루투스 6.0 이어폰, IB-PX3, 화이트, 1개",
-          "price": "17,600원",
-          "discount_rate": 64,
-          "priceAt": "12.03 08:02",
-          "image": "https://shopping.toss.im/live/taca/ai/NTgxYjZi/UnlGT1dyY2M4QTNjc1lIaFdOdlBITE1IUG9mVXRqaDdibW5IalRTME9uWT0.png",
-          "url": "https://toss.shopping/_m/5vu7YIPe",
-          "_ts": 1796252577.96333,
-          "_flash": true
-        },
-        {
-          "name": "설수련 우레아 풋세럼, 100g, 3개",
-          "price": "6,240원",
-          "discount_rate": 89,
-          "priceAt": "12.03 08:02",
-          "image": "https://shopping.toss.im/live/temp/2024-06-26/0951601f-1851-4ce9-9aea-47827ddf2710.jpeg",
-          "url": "https://toss.shopping/_m/5IFzmw2o",
-          "_ts": 1796252577.963289,
           "_flash": true
         }
       ]
