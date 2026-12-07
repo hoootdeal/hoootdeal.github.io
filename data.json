@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "프렌치카페 커피믹스 스틱 마일드, 11.1g, 50개입, 1개",
+          "price": "5,950원",
+          "discount_rate": 26,
+          "priceAt": "12.07 09:39",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/267359549606058-816eee99-3c69-45df-8b09-5f4cc85e8143.jpg",
+          "url": "https://link.coupang.com/a/jg8Tk0I5GS",
+          "_ts": 1796603986.09159
+        },
+        {
           "name": "풀무원 새콤달콤 유부초밥 4인분, 330g, 2개",
           "price": "6,490원",
           "discount_rate": 26,
@@ -1257,24 +1266,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/86459297069459-dafdaeed-7ad4-4a75-8c4a-4807b2478877.jpg",
           "url": "https://link.coupang.com/a/i8Q68i5kiW",
           "_ts": 1796172607.57164
-        },
-        {
-          "name": "첫맛 만능 불 볶음양념, 2kg, 1개",
-          "price": "8,870원",
-          "discount_rate": 36,
-          "priceAt": "12.02 09:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/07/09/11/6/235edc9e-6a98-42e3-baeb-0ead29fe3f02.jpg",
-          "url": "https://link.coupang.com/a/i8Qkxp69rU",
-          "_ts": 1796171948.732432
-        },
-        {
-          "name": "비비고 왕교자 (냉동), 1.05kg, 8개",
-          "price": "49,280원",
-          "discount_rate": 46,
-          "priceAt": "12.02 08:58",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/134470995635877-96f9df2d-e6a8-46d9-b058-a5a81ee7ff43.jpg",
-          "url": "https://link.coupang.com/a/i8NqA2kmNo",
-          "_ts": 1796169510.824867
         }
       ]
     },
