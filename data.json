@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "롯데웰푸드 드림카카오 72% 초콜릿, 86g, 2개",
+          "price": "4,830원",
+          "discount_rate": 30,
+          "priceAt": "12.07 12:15",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/167960305513169-fb718cac-a25d-4664-8799-7928775b0e3e.jpg",
+          "url": "https://link.coupang.com/a/jhj19w6v1M",
+          "_ts": 1796613340.2948868
+        },
+        {
           "name": "불가리스 락토프리 그릭요거트 설탕무첨가, 150g, 4개",
           "price": "3,910원",
           "discount_rate": 29,
