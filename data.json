@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "다향 불맛가득 열탄 오리 불고기, 540g, 1개",
+          "price": "8,750원",
+          "discount_rate": 35,
+          "priceAt": "12.07 21:26",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1303830780348865-1833195b-f7ba-47eb-8d26-680a06aa514d.jpg",
+          "url": "https://link.coupang.com/a/jhXqwNgZa0",
+          "_ts": 1796646413.608205
+        },
+        {
           "name": "불스원 3IN1 장벽 유리 크리너, 600ml, 1개",
           "price": "4,550원",
           "discount_rate": 30,
@@ -1338,15 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/5gb8qmzc/6468a7d817df4d639b1cafb9ee6253b1.jpg",
           "url": "https://link.coupang.com/a/i9G359egBo",
           "_ts": 1796216226.64774
-        },
-        {
-          "name": "곰곰 완숙 토마토, 1kg, 1개",
-          "price": "3,950원",
-          "discount_rate": 33,
-          "priceAt": "12.02 21:18",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/712722502290473-7cd913a1-5d74-470c-aea5-e74f54190a8d.jpg",
-          "url": "https://link.coupang.com/a/i9EkLccd1U",
-          "_ts": 1796213932.828288
         }
       ]
     },
