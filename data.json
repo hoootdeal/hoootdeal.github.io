@@ -1320,6 +1320,16 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "올리 프리미엄 워싱소다, 3kg, 2개",
+          "price": "6,990원",
+          "discount_rate": 53,
+          "priceAt": "12.07 13:52",
+          "image": "https://shopping.toss.im/live/temp/2026-01-14/fe57a0c4-4032-4ef0-98eb-219baf585ad1.jpeg",
+          "url": "https://toss.shopping/_m/fJoedoLj",
+          "_ts": 1796619179.634426,
+          "_product_id": "627705785"
+        },
+        {
           "name": "구이삼 소곱창 모둠 한판, 610g, 1팩",
           "price": "11,100원",
           "discount_rate": 63,
