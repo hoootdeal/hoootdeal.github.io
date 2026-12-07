@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "팔도 라볶이 봉지라면 145g, 4개",
+          "price": "3,780원",
+          "discount_rate": 26,
+          "priceAt": "12.07 13:06",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/997125662831665-4e16ec17-f793-4d01-81b2-809c488fcc9c.jpg",
+          "url": "https://link.coupang.com/a/jhnC920lUq",
+          "_ts": 1796616374.194818
+        },
+        {
           "name": "오리온초코파이 정, 468g, 2개",
           "price": "5,740원",
           "discount_rate": 27,
