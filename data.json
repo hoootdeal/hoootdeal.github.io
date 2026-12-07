@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "꼬깔콘 군옥수수맛 지퍼백, 235g, 1개",
+          "price": "2,700원",
+          "discount_rate": 30,
+          "priceAt": "12.07 12:55",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/4dd4/273c1609f20e400e19ade03e4977e5a7545910a44721d629979edb4a70c3.jpg",
+          "url": "https://link.coupang.com/a/jhmS5QBYFo",
+          "_ts": 1796615736.748659
+        },
+        {
           "name": "하인즈 토마토 바질 파스타 소스, 350g, 3개",
           "price": "5,520원",
           "discount_rate": 69,
@@ -2097,16 +2106,6 @@
           "url": "https://toss.shopping/_m/HB6xA0zn",
           "_ts": 1796199931.372662,
           "_product_id": "2725837549"
-        },
-        {
-          "name": "20년 장인김치 전라도식 배추김치, 10kg, 1박스",
-          "price": "25,080원",
-          "discount_rate": 61,
-          "priceAt": "12.02 12:46",
-          "image": "https://shopping.toss.im/live/taca/ai/YTg3YzE0/QUxJenp3OERLK00zNGFzT3M2NU5EQU5FZWg0cHNHMTA3ZHZNV1NVWEd2MDI.png",
-          "url": "https://toss.shopping/_m/ZuaN6OGj",
-          "_ts": 1796183198.816535,
-          "_product_id": "748235733"
         }
       ]
     },
