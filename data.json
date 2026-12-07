@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "존쿡델리미트 사각 잠봉, 400g, 1개",
+          "price": "6,350원",
+          "discount_rate": 37,
+          "priceAt": "12.07 14:13",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/10323314882887-10cf865c-7efb-46c7-a10c-938738ea26ef.jpg",
+          "url": "https://link.coupang.com/a/jhsqkjC6BE",
+          "_ts": 1796620386.8168588
+        },
+        {
           "name": "해태제과 맛동산, 38g, 20개",
           "price": "7,970원",
           "discount_rate": 27,
@@ -1302,15 +1311,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/620682505586973-c5bef8fc-1565-4581-8330-2a211202818d.jpg",
           "url": "https://link.coupang.com/a/i9aHmAYWwC",
           "_ts": 1796189051.201004
-        },
-        {
-          "name": "몽베스트 위드어스 무라벨 생수, 2L, 12개",
-          "price": "6,000원",
-          "discount_rate": 33,
-          "priceAt": "12.02 14:04",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/869652116750459-a439c95e-a3c2-45fa-9f61-b78d7da5617a.jpg",
-          "url": "https://link.coupang.com/a/i89kpIcCMS",
-          "_ts": 1796187899.844266
         }
       ]
     },
