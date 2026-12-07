@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "셀렉스 식물성 프로틴 당솔브 미숫가루맛, 266g, 4개",
+          "price": "26,910원",
+          "discount_rate": 32,
+          "priceAt": "12.07 21:57",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/881a5fb8-c517-4d02-98ec-7490efc1d64d10835185121504418986.png",
+          "url": "https://link.coupang.com/a/jhZDiczwNE",
+          "_ts": 1796648265.6830888
+        },
+        {
           "name": "다향 불맛가득 열탄 오리 불고기, 540g, 1개",
           "price": "8,750원",
           "discount_rate": 35,
@@ -1338,15 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/07/20/17/0/c05541a1-35a6-47fa-b3ae-4db233c50277.png",
           "url": "https://link.coupang.com/a/jaj08DlvUq",
           "_ts": 1796248929.640147
-        },
-        {
-          "name": "아띠래빗 자동 타이머 뒤집는 수유등 + 한글스티커 2p 세트, 화이트",
-          "price": "9,900원",
-          "discount_rate": 41,
-          "priceAt": "12.02 21:57",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/5gb8qmzc/6468a7d817df4d639b1cafb9ee6253b1.jpg",
-          "url": "https://link.coupang.com/a/i9G359egBo",
-          "_ts": 1796216226.64774
         }
       ]
     },
