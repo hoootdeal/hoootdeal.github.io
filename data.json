@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "부르본 페투치니 젤리 포도, 2개, 50g",
+          "price": "1,960원",
+          "discount_rate": 41,
+          "priceAt": "12.08 07:31",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/c4da1792-065f-47fa-b2bf-d84821713638376988147895344424.png",
+          "url": "https://link.coupang.com/a/jiEBdUJSDI",
+          "_ts": 1796682663.214304
+        },
+        {
           "name": "매직캔 프리베 리필봉투 PLUS 280R10B, 280ml, 1박스",
           "price": "16,400원",
           "discount_rate": 34,
@@ -1356,24 +1365,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/f0ec0b55-3007-4c50-b9e1-ff7922ce7bf44549593956462806321.png",
           "url": "https://link.coupang.com/a/jamc6jv4CW",
           "_ts": 1796250772.47391
-        },
-        {
-          "name": "미미네 어묵많이 국물떡볶이 (밀떡) (냉동), 570g, 2봉",
-          "price": "5,900원",
-          "discount_rate": 49,
-          "priceAt": "12.03 07:21",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/269123568844795-f2f7fe4b-0a89-49fd-867a-ac36957f1574.jpg",
-          "url": "https://link.coupang.com/a/jalog1snKu",
-          "_ts": 1796250084.024252
-        },
-        {
-          "name": "양반 100% 현미밥, 130g, 12개",
-          "price": "7,250원",
-          "discount_rate": 34,
-          "priceAt": "12.03 07:19",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/237443298676774-5e7c3846-2083-4535-b904-9a674e493e47.jpg",
-          "url": "https://link.coupang.com/a/jalgNdCjZs",
-          "_ts": 1796249982.23949
         }
       ]
     },
