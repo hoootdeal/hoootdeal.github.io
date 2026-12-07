@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "마루찬 고츠모리 시오 야끼소바 156g 12개",
+          "price": "21,760원",
+          "discount_rate": 34,
+          "priceAt": "12.07 11:06",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/32e5/451854112fdd7e62c1b97ce4d90c091bf42a70c8dbfe312291406bc0cadd.jpg",
+          "url": "https://link.coupang.com/a/jhe39wr3vw",
+          "_ts": 1796609167.984865
+        },
+        {
           "name": "모리나가 소금카라멜 시오카라멜 83g X 3개",
           "price": "7,120원",
           "discount_rate": 27,
@@ -1248,15 +1257,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/85598558169100-0d3b3461-7e78-4274-aedf-d562e0bab7a8.jpg",
           "url": "https://link.coupang.com/a/i8XQicDNng",
           "_ts": 1796178257.6539142
-        },
-        {
-          "name": "두리 BAO 3.0 트리플 유아변기커버, 퓨어화이트",
-          "price": "31,320원",
-          "discount_rate": 34,
-          "priceAt": "12.02 10:46",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/owljffzk/5e21f58b8b8c4ab9bed5c0cef348606b.jpg",
-          "url": "https://link.coupang.com/a/i8U73CwwOi",
-          "_ts": 1796175976.785114
         }
       ]
     },
