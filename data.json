@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "솔리몬 스퀴즈드 레몬즙, 1L, 2개",
+          "price": "8,900원",
+          "discount_rate": 32,
+          "priceAt": "12.08 08:15",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/317062532591559-ee4bee8c-94ec-40fc-9768-64d0b638c294.jpg",
+          "url": "https://link.coupang.com/a/jiHNLvrQ9Q",
+          "_ts": 1796685350.026933
+        },
+        {
           "name": "부르본 페투치니 젤리 포도, 2개, 50g",
           "price": "1,960원",
           "discount_rate": 41,
@@ -2080,36 +2089,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/N2YxODg0/TEJ0aHMyWTNEREpwODJzd3l5L0xBRHd2TE1EemM3UjY0bk5hNThxT3RZUT0.png",
           "url": "https://toss.shopping/_m/HKDgeTNd",
           "_ts": 1796260311.684979
-        },
-        {
-          "name": "오가닉가든 초유 산양유 프로틴 골드, 100포",
-          "price": "15,470원",
-          "discount_rate": 84,
-          "priceAt": "12.03 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/v2/MDkyNGRj/QUtuTGw3VGVQMmp2OFc1bkc4TW1ETytjcG85VDhQd1NpeXRHc1BEazhjOG0.png",
-          "url": "https://toss.shopping/_m/HOZx5z6e",
-          "_ts": 1796252605.332421,
-          "_flash": true
-        },
-        {
-          "name": "할리스 바닐라 딜라이트 로우슈거, 450ml, 12개 + 시그니처 아메리카노, 550ml, 12개",
-          "price": "22,010원",
-          "discount_rate": 71,
-          "priceAt": "12.03 08:03",
-          "image": "https://shopping.toss.im/live/temp/2025-07-21/a07805d8-7cf1-4d0f-b65e-4228f99c906e.jpeg",
-          "url": "https://toss.shopping/_m/Di1hq274",
-          "_ts": 1796252605.332392,
-          "_flash": true
-        },
-        {
-          "name": "앙쥬 블랙스네일 각질싹 필링젤, 180ml, 1+1+1 구성, 총 3개",
-          "price": "9,090원",
-          "discount_rate": 89,
-          "priceAt": "12.03 08:03",
-          "image": "https://shopping.toss.im/live/temp/2025-10-27/d740c6bf-59a4-4f4a-af47-79bb8b10bb24.jpeg",
-          "url": "https://toss.shopping/_m/t8blbOyv",
-          "_ts": 1796252605.332365,
-          "_flash": true
         }
       ]
     }
