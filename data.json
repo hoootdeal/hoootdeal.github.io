@@ -1257,15 +1257,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/366c/d9cde7d461b1b822e744f7d7f2414a7b022dc3c54abf0b5aef522022b2fb.jpg",
           "url": "https://link.coupang.com/a/i86EDBwr9w",
           "_ts": 1796185654.240913
-        },
-        {
-          "name": "마운트하겐 유기농 디카페인 원두커피믹스, 100g, 1개입, 1개",
-          "price": "11,390원",
-          "discount_rate": 24,
-          "priceAt": "12.02 12:30",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/5365613165498-028e2802-4939-4396-87da-649d680c9201.png",
-          "url": "https://link.coupang.com/a/i82yS6iXn2",
-          "_ts": 1796182219.3238559
         }
       ]
     },
@@ -1274,6 +1265,16 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "구이삼 소곱창 모둠 한판, 610g, 1팩",
+          "price": "11,100원",
+          "discount_rate": 63,
+          "priceAt": "12.07 12:31",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/ODM4ZGY1/QU1RZjZQZHpoaTRNTE85enpIYjBabUgyaUYrZXdadjVPVTdZKzZRc0lnVGI.png",
+          "url": "https://toss.shopping/_m/NTQfNbXt",
+          "_ts": 1796614298.67552,
+          "_product_id": "2179426111"
+        },
         {
           "name": "이장네 전통압착 참기름 + 들기름 세트, 350ml 1병 + 350ml 1병, 1세트",
           "price": "11,060원",
