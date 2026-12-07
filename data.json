@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "네스프레소 버츄오 멜로지오 캡슐커피, 12.5g, 10개입, 1개",
+          "price": "8,000원",
+          "discount_rate": 27,
+          "priceAt": "12.07 19:17",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/her3hgiz/3911b388096a4193b23932ae846e9805.png",
+          "url": "https://link.coupang.com/a/jhN9Yu72js",
+          "_ts": 1796638634.42329
+        },
+        {
           "name": "고메 치즈 함박 스테이크, 152g, 5개",
           "price": "7,950원",
           "discount_rate": 29,
@@ -1347,15 +1356,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/czbmdk8j/35d44c6dc4ee492ea2eb3b9ce48c8549.jpg",
           "url": "https://link.coupang.com/a/i9vN52AkaO",
           "_ts": 1796206773.362241
-        },
-        {
-          "name": "오랄비 바이탈리티 크로스액션 전동칫솔, 블랙, 1개, D100",
-          "price": "18,400원",
-          "discount_rate": 34,
-          "priceAt": "12.02 18:42",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/4371/0dcd03159eea56298203546dfe8e7a19c5321e15c34ae33f533893a3950f.jpg",
-          "url": "https://link.coupang.com/a/i9tbsejlAq",
-          "_ts": 1796204569.8531048
         }
       ]
     },
@@ -2204,16 +2204,6 @@
           "url": "https://toss.shopping/_m/3j3LfsPc",
           "_ts": 1796212270.420015,
           "_product_id": "2635661055"
-        },
-        {
-          "name": "블랙 트러플 하몽 크래커, 20g, 40개입, 1개",
-          "price": "8,480원",
-          "discount_rate": 43,
-          "priceAt": "12.02 19:02",
-          "image": "https://shopping.toss.im/live/taca/ai/v2/MjZhZWRh/QU9XdFJzbHVGalR4elk1aG1TemttTmx4aVo2ZWpLbHdaN21RWHphVzA3Rmg.png",
-          "url": "https://toss.shopping/_m/rf5o6AMj",
-          "_ts": 1796205752.3771899,
-          "_product_id": "2533582545"
         }
       ]
     },
