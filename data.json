@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "프링글스 오리지날, 53g, 12개",
+          "price": "8,460원",
+          "discount_rate": 34,
+          "priceAt": "12.07 18:40",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2416874690990393-3431bcbd-cfb8-4c23-9206-75cfa89bfe09.jpg",
+          "url": "https://link.coupang.com/a/jhLw2lLTZQ",
+          "_ts": 1796636426.985304
+        },
+        {
           "name": "자유시간 미니 쿠키앤크림 초코바, 272g, 2개",
           "price": "8,960원",
           "discount_rate": 25,
