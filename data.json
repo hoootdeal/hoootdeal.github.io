@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "클룹 제로소다 복숭아, 500ml, 24개",
+          "price": "16,280원",
+          "discount_rate": 38,
+          "priceAt": "12.07 16:56",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2808487594159265-8d17dea9-c0ce-4a21-86ca-6799eb293a03.jpg",
+          "url": "https://link.coupang.com/a/jhD7aN11DE",
+          "_ts": 1796630200.2836301
+        },
+        {
           "name": "마니커 닭터의자연 무항생제 인증 1등급 닭 아랫날개 윙 (냉장), 500g, 1개",
           "price": "5,830원",
           "discount_rate": 28,
@@ -1320,15 +1329,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/b48d1304-6b77-47c3-96cf-f587c7b7cff713693827062441336803.png",
           "url": "https://link.coupang.com/a/i9m8Gh3S4i",
           "_ts": 1796199493.0523012
-        },
-        {
-          "name": "하이뮨 프로틴 밸런스 액티브 딸기, 250ml, 36개",
-          "price": "38,860원",
-          "discount_rate": 27,
-          "priceAt": "12.02 16:45",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2005724214621727-beb3fd1f-5837-4bc5-ba83-76174f5a9550.jpg",
-          "url": "https://link.coupang.com/a/i9kNhgGk4i",
-          "_ts": 1796197524.4009652
         }
       ]
     },
