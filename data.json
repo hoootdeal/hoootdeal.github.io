@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "몽쉘 생크림 케이크 카카오, 408g, 1개",
+          "price": "3,320원",
+          "discount_rate": 29,
+          "priceAt": "12.07 17:35",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/489430126293542-d0612e51-671c-4ea5-b5e6-dbaf257e7071.jpg",
+          "url": "https://link.coupang.com/a/jhGUtCZubT",
+          "_ts": 1796632546.351111
+        },
+        {
           "name": "클룹 제로소다 복숭아, 500ml, 24개",
           "price": "16,280원",
           "discount_rate": 38,
@@ -1320,15 +1329,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/abc855ef-852b-474d-b8f4-9f0a28a48638185100323621632561.png",
           "url": "https://link.coupang.com/a/i9ql5Oqzim",
           "_ts": 1796202193.320561
-        },
-        {
-          "name": "맘스쿠킹 아가밥 15개월부터, 140g, 2개, 소고기라따뚜이",
-          "price": "3,600원",
-          "discount_rate": 49,
-          "priceAt": "12.02 17:18",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/b48d1304-6b77-47c3-96cf-f587c7b7cff713693827062441336803.png",
-          "url": "https://link.coupang.com/a/i9m8Gh3S4i",
-          "_ts": 1796199493.0523012
         }
       ]
     },
@@ -2179,16 +2179,6 @@
           "url": "https://toss.shopping/_m/rf5o6AMj",
           "_ts": 1796205752.3771899,
           "_product_id": "2533582545"
-        },
-        {
-          "name": "서귀포 조생 감귤, 최고15Brix, 10kg, 1개",
-          "price": "11,800원",
-          "discount_rate": 70,
-          "priceAt": "12.02 17:25",
-          "image": "https://shopping.toss.im/live/temp/2026-11-12/825daeff-7676-4ebe-9877-62eea3834a46.jpeg",
-          "url": "https://toss.shopping/_m/HB6xA0zn",
-          "_ts": 1796199931.372662,
-          "_product_id": "2725837549"
         }
       ]
     },
