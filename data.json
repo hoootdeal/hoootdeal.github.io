@@ -1347,24 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/564fd6d4-4b27-4076-b6b2-cdeddc04d21c8450160312271557467.png",
           "url": "https://link.coupang.com/a/japxRPMm4a",
           "_ts": 1796253570.60054
-        },
-        {
-          "name": "덴마크 하이 그릭요거트, 2개, 1개입, 400g",
-          "price": "4,650원",
-          "discount_rate": 30,
-          "priceAt": "12.03 07:52",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/79054209158161-f6eb8bae-1702-4657-a175-d3abd01ff8f6.jpg",
-          "url": "https://link.coupang.com/a/janB4powXk",
-          "_ts": 1796251949.420063
-        },
-        {
-          "name": "에치와이 헬리코박터 프로젝트 윌 마시는 요구르트, 2개, 1개입, 500ml",
-          "price": "5,400원",
-          "discount_rate": 34,
-          "priceAt": "12.03 07:32",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/f0ec0b55-3007-4c50-b9e1-ff7922ce7bf44549593956462806321.png",
-          "url": "https://link.coupang.com/a/jamc6jv4CW",
-          "_ts": 1796250772.47391
         }
       ]
     },
@@ -1373,6 +1355,36 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "이롬 황성주 박사의 국산콩 두유 무가당, 190ml, 48팩",
+          "price": "21,350원",
+          "discount_rate": 57,
+          "priceAt": "12.08 08:02",
+          "image": "https://shopping.toss.im/live/taca/ai/MDBiZTMz/QUp6VHpSNWpORFo3T2VSVHE2MlVUTThqVExlMzJ6R1k4NVRVWThuT2c3OFU.png",
+          "url": "https://toss.shopping/_m/NWCJ1vlt",
+          "_ts": 1796684563.45018,
+          "_flash": true
+        },
+        {
+          "name": "들녘 전통압착 더 진한 통들깨 백퍼센트 들기름, 350ml, 4개",
+          "price": "20,990원",
+          "discount_rate": 62,
+          "priceAt": "12.08 08:02",
+          "image": "https://shopping.toss.im/live/temp/2026-05-29/8bb65e99-d3b9-4254-9923-b34cedfc5e1b.jpeg",
+          "url": "https://toss.shopping/_m/RiUtJy63",
+          "_ts": 1796684563.4501472,
+          "_flash": true
+        },
+        {
+          "name": "연세두유 뼈를 생각한 고칼슘 두유 호두&아몬드, 190ml, 48팩",
+          "price": "18,250원",
+          "discount_rate": 54,
+          "priceAt": "12.08 08:02",
+          "image": "https://shopping.toss.im/live/temp/2026-10-30/9277f5c0-65f5-40b8-837f-c814c42eda9f.png",
+          "url": "https://toss.shopping/_m/rK6CG1lo",
+          "_ts": 1796684563.4501069,
+          "_flash": true
+        },
         {
           "name": "파파네정육점 통삼겹살, 수육용, 1kg, 2개",
           "price": "14,900원",
