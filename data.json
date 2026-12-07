@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "가나 프리미엄 랑드샤 쇼콜라 초콜릿, 91g, 2개",
+          "price": "4,620원",
+          "discount_rate": 34,
+          "priceAt": "12.07 19:48",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/157504610862574-cc63cf9b-515e-4fe1-be25-9cf16bdf2a63.jpg",
+          "url": "https://link.coupang.com/a/jhQniCVJme",
+          "_ts": 1796640492.698935
+        },
+        {
           "name": "네스프레소 버츄오 멜로지오 캡슐커피, 12.5g, 10개입, 1개",
           "price": "8,000원",
           "discount_rate": 27,
@@ -1338,24 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/47062458201596-1f274955-018d-4d82-9ab8-c028cd5f7971.jpg",
           "url": "https://link.coupang.com/a/i9yZLMgNu8",
           "_ts": 1796209451.214015
-        },
-        {
-          "name": "풀무원 제대로 채운 김치왕만두 (냉동), 1개, 1.4kg",
-          "price": "7,770원",
-          "discount_rate": 38,
-          "priceAt": "12.02 19:42",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/523c/fd011684a16d72cc6ce1d42cd9365dac1cf0170a87461ad60504d1cc63e7.jpg",
-          "url": "https://link.coupang.com/a/i9xq9AJOXA",
-          "_ts": 1796208139.092006
-        },
-        {
-          "name": "더바른 카스테라 호박 인절미 (냉동), 1kg, 1개입, 1개",
-          "price": "11,900원",
-          "discount_rate": 24,
-          "priceAt": "12.02 19:19",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/czbmdk8j/35d44c6dc4ee492ea2eb3b9ce48c8549.jpg",
-          "url": "https://link.coupang.com/a/i9vN52AkaO",
-          "_ts": 1796206773.362241
         }
       ]
     },
