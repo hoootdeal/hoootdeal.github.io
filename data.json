@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "싱크대 배수구 탈수 거름망 + 스텐 싱크 커버 STS304, 1개",
+          "price": "14,430원",
+          "discount_rate": 41,
+          "priceAt": "12.08 10:13",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/9d24/f2db1bd5d51ca6ab486f94dc67a9a63942190ab975cd4a563fc5a4e3a4d5.jpg",
+          "url": "https://link.coupang.com/a/jiQcZqQCB2",
+          "_ts": 1796692408.3177412
+        },
+        {
           "name": "청정원 잇츠팜 햄통조림, 190g, 3개",
           "price": "5,860원",
           "discount_rate": 54,
@@ -1320,24 +1329,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/85153023628298-3e2ed400-0573-444f-ba2d-3859dc1efa6e.jpg",
           "url": "https://link.coupang.com/a/jaxQZ75TtQ",
           "_ts": 1796260546.710408
-        },
-        {
-          "name": "광동제약 썬키스트 오렌지 탄산 소다, 355ml, 48개",
-          "price": "26,310원",
-          "discount_rate": 63,
-          "priceAt": "12.03 10:03",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/155315974182676-ab66cf7f-95f9-4213-9dd2-debfdf392031.jpg",
-          "url": "https://link.coupang.com/a/jawYvpPUOq",
-          "_ts": 1796259808.5225542
-        },
-        {
-          "name": "CJ씨푸드 주부 초밥왕 새콤달콤 유부초밥, 320g, 2개",
-          "price": "5,380원",
-          "discount_rate": 39,
-          "priceAt": "12.03 09:52",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/462740450765477-20deb0a3-585a-451f-8711-f42acba9cf9d.jpg",
-          "url": "https://link.coupang.com/a/jawcAxq0iq",
-          "_ts": 1796259159.370035
         }
       ]
     },
@@ -2062,15 +2053,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-08-04/33f23eb9-b38c-4a5d-acee-cb344af89fc5.jpg",
           "url": "https://toss.shopping/_m/dbXIAxW3",
           "_ts": 1796269966.716894
-        },
-        {
-          "name": "고기중독 매운 돼지갈비찜, 800g, 3개",
-          "price": "21,550원",
-          "discount_rate": 69,
-          "priceAt": "12.03 10:11",
-          "image": "https://shopping.toss.im/live/taca/ai/N2YxODg0/TEJ0aHMyWTNEREpwODJzd3l5L0xBRHd2TE1EemM3UjY0bk5hNThxT3RZUT0.png",
-          "url": "https://toss.shopping/_m/HKDgeTNd",
-          "_ts": 1796260311.684979
         }
       ]
     }
