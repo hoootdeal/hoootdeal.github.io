@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "팔도 아리 모던누들 후추라볶이 140g, 4개",
+          "price": "2,840원",
+          "discount_rate": 34,
+          "priceAt": "12.08 12:44",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/06/01/9/2/c6119d83-e6a4-4b6d-8c8f-6625139c5118.png",
+          "url": "https://link.coupang.com/a/ji0YewLuZE",
+          "_ts": 1796701446.5946
+        },
+        {
           "name": "야바 그래놀라 초콜릿 바닐라 시리얼, 3개, 400g",
           "price": "14,220원",
           "discount_rate": 44,
@@ -1320,15 +1329,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/458787157615672-72e4a9a5-3f09-4d08-bb48-9e26a6bc6949.jpg",
           "url": "https://link.coupang.com/a/jaJewBwS4a",
           "_ts": 1796270100.7558641
-        },
-        {
-          "name": "오뚜기 경양식 돈까스 소스, 455g, 2개",
-          "price": "5,080원",
-          "discount_rate": 31,
-          "priceAt": "12.03 12:17",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/63542713190872-2639f6f9-2a48-40d7-8ec9-3f1e7e37cdfd.jpg",
-          "url": "https://link.coupang.com/a/jaGzp88zsa",
-          "_ts": 1796267866.29392
         }
       ]
     },
