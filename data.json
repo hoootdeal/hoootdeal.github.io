@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "청정원 잇츠팜 햄통조림, 190g, 3개",
+          "price": "5,860원",
+          "discount_rate": 54,
+          "priceAt": "12.08 09:52",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/60878434947241-4ee02356-5c44-451a-9aa5-a4ab2f8cfab2.jpg",
+          "url": "https://link.coupang.com/a/jiOG0Mv09Y",
+          "_ts": 1796691138.742492
+        },
+        {
           "name": "솔리몬 스퀴즈드 레몬즙, 1L, 2개",
           "price": "8,900원",
           "discount_rate": 32,
@@ -1329,33 +1338,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/462740450765477-20deb0a3-585a-451f-8711-f42acba9cf9d.jpg",
           "url": "https://link.coupang.com/a/jawcAxq0iq",
           "_ts": 1796259159.370035
-        },
-        {
-          "name": "밀&쿡 두끼 쫄볶이 (냉동), 490g, 2개",
-          "price": "5,280원",
-          "discount_rate": 47,
-          "priceAt": "12.03 09:19",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/0ncgct3t/e740eeea4a384efeb47af45d6bd5edbb.jpg",
-          "url": "https://link.coupang.com/a/jatOCPEdr2",
-          "_ts": 1796257156.201633
-        },
-        {
-          "name": "코코라 올레즈 초코 파티 크래커, 120개, 10g",
-          "price": "8,450원",
-          "discount_rate": 44,
-          "priceAt": "12.03 08:55",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/29147623042514-8492f848-cc8b-499f-8fb3-857cb28754e5.jpg",
-          "url": "https://link.coupang.com/a/jar83cf1VY",
-          "_ts": 1796255757.82017
-        },
-        {
-          "name": "롯데웰푸드 등심통돈까스 (냉동), 300g, 2개",
-          "price": "9,480원",
-          "discount_rate": 28,
-          "priceAt": "12.03 08:19",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/564fd6d4-4b27-4076-b6b2-cdeddc04d21c8450160312271557467.png",
-          "url": "https://link.coupang.com/a/japxRPMm4a",
-          "_ts": 1796253570.60054
         }
       ]
     },
