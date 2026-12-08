@@ -1320,24 +1320,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/63542713190872-2639f6f9-2a48-40d7-8ec9-3f1e7e37cdfd.jpg",
           "url": "https://link.coupang.com/a/jaGzp88zsa",
           "_ts": 1796267866.29392
-        },
-        {
-          "name": "스팸 25% 라이트 노캡, 120g, 5개",
-          "price": "11,750원",
-          "discount_rate": 31,
-          "priceAt": "12.03 11:42",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/02/07/15/0/7e9e48ec-232f-4aa2-b43a-c5139795ca8d.jpg",
-          "url": "https://link.coupang.com/a/jaD2eMN3oy",
-          "_ts": 1796265738.0761988
-        },
-        {
-          "name": "백설 햇당면, 500g, 6개",
-          "price": "17,620원",
-          "discount_rate": 40,
-          "priceAt": "12.03 11:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/81644217943625-eb38d512-0066-4fbd-b245-fcbfcc01c862.jpg",
-          "url": "https://link.coupang.com/a/jaDuEeBYHs",
-          "_ts": 1796265284.380555
         }
       ]
     },
@@ -1346,6 +1328,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "홍주부 시원한배 무생채, 2kg, 1개",
+          "price": "9,680원",
+          "discount_rate": 48,
+          "priceAt": "12.08 11:57",
+          "image": "https://shopping.toss.im/live/taca/ai/NDg3Nzhm/QUpPeDhwbi9JMGRJQSt3UGJnZW9acCtlSHorN1B3citMUHdPOG93QVB5SEE.png",
+          "url": "https://toss.shopping/_m/xZvcF2Su",
+          "_ts": 1796698654.525015
+        },
         {
           "name": "던킨 블루베리 미니 베이글, 50g, 5개입, 3개",
           "price": "12,760원",
