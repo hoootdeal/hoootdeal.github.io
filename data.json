@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "테이크얼라이브 망고 멸균, 200ml, 24개",
+          "price": "7,900원",
+          "discount_rate": 23,
+          "priceAt": "12.08 14:04",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/07/20/17/0/c05541a1-35a6-47fa-b3ae-4db233c50277.png",
+          "url": "https://link.coupang.com/a/ji6I5pbtIW",
+          "_ts": 1796706278.873527
+        },
+        {
           "name": "갭 히말라야 키즈 부츠",
           "price": "42,750원",
           "discount_rate": 64,
@@ -1329,15 +1338,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/6a7a0003-f81d-4ca7-a0fb-44b35fdb79356841513172472351459.png",
           "url": "https://link.coupang.com/a/jaPOh6RvlA",
           "_ts": 1796275623.53965
-        },
-        {
-          "name": "더미식 우렁 된장찌개, 350g, 2개",
-          "price": "6,980원",
-          "discount_rate": 35,
-          "priceAt": "12.03 13:47",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/65178023182608-a3726f3b-037e-4bda-9700-bc9835a16b9c.jpg",
-          "url": "https://link.coupang.com/a/jaM0FlN73Q",
-          "_ts": 1796273270.4643662
         }
       ]
     },
