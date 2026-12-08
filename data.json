@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "동원뉴트리플랜 어덜트 고양이 하루영양 주식캔 면역&유리너리, 가다랑어, 85g, 24개",
+          "price": "12,800원",
+          "discount_rate": 47,
+          "priceAt": "12.08 20:59",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/417312939883916-dbaf74c0-3666-4ff1-b8e7-58d5afba6081.png",
+          "url": "https://link.coupang.com/a/jjAkSuYS8y",
+          "_ts": 1796731140.4491708
+        },
+        {
           "name": "롬앤 베어 물 틴트, 08디핀레드, 1개",
           "price": "3,900원",
           "discount_rate": 47,
@@ -1338,15 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/3dfbb126-d6e4-40b6-93f5-c248f90127494463868029104122055.png",
           "url": "https://link.coupang.com/a/jbi0lvD8Lu",
           "_ts": 1796300136.5679228
-        },
-        {
-          "name": "바바김밥 돈즙팡 돼지불고기김밥 (냉동), 4개, 240g",
-          "price": "7,980원",
-          "discount_rate": 34,
-          "priceAt": "12.03 20:53",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/633305547007984-a58979ca-524b-4c90-8203-7b84b3bdd927.png",
-          "url": "https://link.coupang.com/a/jbhpj6B6nk",
-          "_ts": 1796298796.744688
         }
       ]
     },
