@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "삼양 사또밥, 67g, 60개",
+          "price": "31,860원",
+          "discount_rate": 24,
+          "priceAt": "12.09 07:35",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/630c6b55-b16d-4cb8-a4eb-69bb0608cbc2440883141651215504.png",
+          "url": "https://link.coupang.com/a/jkjPs6AggK",
+          "_ts": 1796769338.1352441
+        },
+        {
           "name": "오뚜기 라면사리 멀티팩 110g, 40개",
           "price": "9,170원",
           "discount_rate": 27,
