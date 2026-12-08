@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "에어후레쉬 크리스탈워터 실내용 대용량 방향제 본품, 400ml, 2개, 블랙체리향",
+          "price": "7,800원",
+          "discount_rate": 36,
+          "priceAt": "12.08 11:26",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/4936224244741505-94bac626-d055-4c36-8f79-7037c37e28c0.jpg",
+          "url": "https://link.coupang.com/a/jiVoK3PI9k",
+          "_ts": 1796696769.288427
+        },
+        {
           "name": "롯데웰푸드 에이비씨 초콜릿, 72g, 6개",
           "price": "9,530원",
           "discount_rate": 27,
@@ -1329,15 +1338,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/81644217943625-eb38d512-0066-4fbd-b245-fcbfcc01c862.jpg",
           "url": "https://link.coupang.com/a/jaDuEeBYHs",
           "_ts": 1796265284.380555
-        },
-        {
-          "name": "풀무원 큰네모 유부초밥, 395g, 1개",
-          "price": "3,990원",
-          "discount_rate": 34,
-          "priceAt": "12.03 11:18",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2022/12/15/15/7/411d9322-095f-42d8-983f-5918f9a585ca.jpg",
-          "url": "https://link.coupang.com/a/jaCjwtPz6O",
-          "_ts": 1796264291.919554
         }
       ]
     },
