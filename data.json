@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "텐케 두가지맛 파이, 168g, 2개",
+          "price": "7,120원",
+          "discount_rate": 58,
+          "priceAt": "12.09 08:11",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/30758695275959-c5660aa0-7557-45a4-bfd8-42e464edfa33.png",
+          "url": "https://link.coupang.com/a/jkmnfZjGea",
+          "_ts": 1796771473.984224
+        },
+        {
           "name": "삼양 사또밥, 67g, 60개",
           "price": "31,860원",
           "discount_rate": 24,
@@ -2068,66 +2077,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-09-04/a83819ac-4c7e-4fa3-96b3-36c8b4ffe8e4.png",
           "url": "https://toss.shopping/_m/REMvht3A",
           "_ts": 1796350526.4323719
-        },
-        {
-          "name": "어촌명가 간장 깐새우장, 1kg, 1개",
-          "price": "13,840원",
-          "discount_rate": 53,
-          "priceAt": "12.04 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/YzEwNmVk/QU9mRzVlQ2xyVHBNTm5ha2tjOE1zek5rYklXc1Y5T3UyRkx3bjlQNzhsd0k.png",
-          "url": "https://toss.shopping/_m/tpHTTrDy",
-          "_ts": 1796339017.360223,
-          "_flash": true
-        },
-        {
-          "name": "클리어 미용티슈, 2겹, 300매, 6개",
-          "price": "7,010원",
-          "discount_rate": 52,
-          "priceAt": "12.04 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-04-30/346efa4b-0a91-4c9b-836e-49337dfc4eee.jpeg",
-          "url": "https://toss.shopping/_m/91i5OrU1",
-          "_ts": 1796339017.360189,
-          "_flash": true
-        },
-        {
-          "name": "한돈 뒷고기, 1+등급, 500g, 2개",
-          "price": "10,380원",
-          "discount_rate": 74,
-          "priceAt": "12.04 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/MGY1MTI4/Y2tCRXBpa3lqeURKTEUzMlMxQjR5V0I4ZHRNdU55OFBYN1loTlpEbWkzYz0.png",
-          "url": "https://toss.shopping/_m/n3ILOqK9",
-          "_ts": 1796339017.3601449,
-          "_flash": true
-        },
-        {
-          "name": "G7 퓨어블랙 커피, 2g, 200개입, 1개",
-          "price": "26,900원",
-          "discount_rate": 40,
-          "priceAt": "12.04 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/NTc1ZThl/QUpsaHJSdGs4OWpHZTA0MlBKNDB3YkhnOFI1TFB4dHB0TFZPbHNuQ3NHbFc.png",
-          "url": "https://toss.shopping/_m/lt44Cx81",
-          "_ts": 1796338988.833868,
-          "_flash": true
-        },
-        {
-          "name": "배스킨라빈스 이상한나라의 솜사탕 우유 190ml, 24개",
-          "price": "9,500원",
-          "discount_rate": 67,
-          "priceAt": "12.04 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-04-22/0855b55b-fdcf-4e3f-8616-f08103934dbe.png",
-          "url": "https://toss.shopping/_m/zxHsr6H4",
-          "_ts": 1796338988.833857,
-          "_flash": true
-        },
-        {
-          "name": "48W PD3.0 초고속 LED 2포트 차량용충전기, 블랙, 1개 + CtoC 케이블, 1m, 1개",
-          "price": "5,960원",
-          "discount_rate": 64,
-          "priceAt": "12.04 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/ZDBiNjAw/YVlqNU00NU5NVERzenFhOEEyUHN4RGNUS01YekU2Z2N6V01qT0NYZW1nTT0.png",
-          "url": "https://toss.shopping/_m/1uMjBZyo",
-          "_ts": 1796338988.8338392,
-          "_flash": true
         }
       ]
     }
