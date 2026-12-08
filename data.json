@@ -1347,6 +1347,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "순창샘물 무라벨 생수, 1L, 24병",
+          "price": "6,748원",
+          "discount_rate": 43,
+          "priceAt": "12.08 16:34",
+          "image": "https://shopping.toss.im/live/taca/ai/NTg5MTgz/QVBHWjgrUEh3UXljUGo2VEZ1UnVmRDdJNVNHOGE1em5ZL1BaTitIdndjZ2M.png",
+          "url": "https://toss.shopping/_m/DqDNDzps",
+          "_ts": 1796715272.1799638
+        },
+        {
           "name": "프로프룻 제주 노지 감귤 최대15brix, 5kg, 1박스",
           "price": "7,310원",
           "discount_rate": 85,
