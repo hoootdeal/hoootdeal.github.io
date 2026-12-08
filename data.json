@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "롯데웰푸드 에이비씨 초콜릿, 72g, 6개",
+          "price": "9,530원",
+          "discount_rate": 27,
+          "priceAt": "12.08 11:00",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/337794751939174-62910d40-d3a0-4576-8cdc-c8beb9b457f5.png",
+          "url": "https://link.coupang.com/a/jiTzO0BAwC",
+          "_ts": 1796695239.162111
+        },
+        {
           "name": "면사랑 해물짬뽕 1인분 (냉동), 363g, 3개",
           "price": "8,960원",
           "discount_rate": 25,
@@ -1329,15 +1338,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2022/12/15/15/7/411d9322-095f-42d8-983f-5918f9a585ca.jpg",
           "url": "https://link.coupang.com/a/jaCjwtPz6O",
           "_ts": 1796264291.919554
-        },
-        {
-          "name": "삼립 소화가 잘되는 우유가 들어간 생크림빵 (냉동), 95g, 2개입, 2개",
-          "price": "4,990원",
-          "discount_rate": 35,
-          "priceAt": "12.03 10:44",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1677903873521180-52db65c0-01c8-4b31-9d85-b487699e43b7.jpg",
-          "url": "https://link.coupang.com/a/jazS3GQ0l2",
-          "_ts": 1796262253.297765
         }
       ]
     },
