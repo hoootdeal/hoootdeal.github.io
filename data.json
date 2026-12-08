@@ -1338,15 +1338,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1fe899b6-6c66-4e1c-a6bf-19f64d925246411364671633582367.png",
           "url": "https://link.coupang.com/a/jbeNty2Jbg",
           "_ts": 1796296607.4607291
-        },
-        {
-          "name": "농협 EPC 무항생제 인증 특란 1.8kg, 30구, 1개",
-          "price": "7,990원",
-          "discount_rate": 31,
-          "priceAt": "12.03 19:44",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/1qabcbar/1823f1871ee4484f86f774b1bd0575c0.jpg",
-          "url": "https://link.coupang.com/a/jbctfwqAkS",
-          "_ts": 1796294649.999325
         }
       ]
     },
@@ -1355,6 +1346,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "꿀돼지 삼겹살, 1kg, 5팩",
+          "price": "38,900원",
+          "discount_rate": 51,
+          "priceAt": "12.08 20:02",
+          "image": "https://shopping.toss.im/live/temp/2026-11-25/9551523e-c8c6-4a43-b8fc-788f5dd2f9f2.jpeg",
+          "url": "https://toss.shopping/_m/R9R2jVGk",
+          "_ts": 1796727761.6205928
+        },
         {
           "name": "폰타나 파르마 콰트로치즈 크림, 430g, 3개",
           "price": "11,080원",
@@ -2080,15 +2080,6 @@
           "image": "https://shopping.toss.im/live/temp/2025-09-09/7e80429c-ffe5-40b3-b662-536eb6c818a7.png",
           "url": "https://toss.shopping/_m/fC2Bo24r",
           "_ts": 1796296719.029971
-        },
-        {
-          "name": "란센 초음파 렌즈세척기, BPL-04, 화이트, 1개",
-          "price": "10,900원",
-          "discount_rate": 81,
-          "priceAt": "12.03 19:58",
-          "image": "https://shopping.toss.im/live/temp/2026-09-17/07401430-f927-404f-992f-ef2c92a0d715.jpeg",
-          "url": "https://toss.shopping/_m/Dh9sDDc2",
-          "_ts": 1796295528.930208
         }
       ]
     }
