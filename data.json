@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오즈랜드 초코와플, 21.4g, 20개",
+          "price": "8,160원",
+          "discount_rate": 28,
+          "priceAt": "12.08 19:05",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/image_audit/stage/manual/690993bec61d4eea2cb9a8709b6234678406ac840ce3dd2a16121de79c27_1782090565749.jpg",
+          "url": "https://link.coupang.com/a/jjscoAaWKO",
+          "_ts": 1796724307.88099
+        },
+        {
           "name": "글래드 프레스앤씰 매직랩, 40m, 12개",
           "price": "75,000원",
           "discount_rate": 48,
@@ -1338,15 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/261230187350937-947439d2-1cbe-42d0-b95f-593c32a29b93.jpg",
           "url": "https://link.coupang.com/a/ja9ZAVyFUW",
           "_ts": 1796292569.6768022
-        },
-        {
-          "name": "비비고 찰보리 감자만두 (냉동), 400g, 4개입",
-          "price": "10,480원",
-          "discount_rate": 36,
-          "priceAt": "12.03 18:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2502053673047365-3222b602-7167-4906-bb8f-b18a0ff83b79.jpg",
-          "url": "https://link.coupang.com/a/ja7wj6NHa0",
-          "_ts": 1796290492.6267252
         }
       ]
     },
