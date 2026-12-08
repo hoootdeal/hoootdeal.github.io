@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "제니베이커리 2믹스 쿠키 S, 320g, 1개",
+          "price": "18,120원",
+          "discount_rate": 29,
+          "priceAt": "12.09 08:27",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/gkvwm3vp/807c1a727bd94bc6b2018e8c1a41186f.jpg",
+          "url": "https://link.coupang.com/a/jknwu7SNoW",
+          "_ts": 1796772440.21242
+        },
+        {
           "name": "텐케 두가지맛 파이, 168g, 2개",
           "price": "7,120원",
           "discount_rate": 58,
@@ -1365,15 +1374,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/320342467364406-88d00970-fba4-4789-a36e-49583e51d21d.png",
           "url": "https://link.coupang.com/a/jb6PeZTXps",
           "_ts": 1796341965.707575
-        },
-        {
-          "name": "연세두유 고소한 아몬드 앤 잣, 190ml, 16개",
-          "price": "7,540원",
-          "discount_rate": 33,
-          "priceAt": "12.04 08:13",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/08/11/16/2/c00f3872-7b6e-497f-b4c8-e42a74057910.jpg",
-          "url": "https://link.coupang.com/a/jb32xhIrMi",
-          "_ts": 1796339629.091296
         }
       ]
     },
