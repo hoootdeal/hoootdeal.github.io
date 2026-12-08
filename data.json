@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "돈시몬 착즙 만다린 감귤 주스, 1L, 1개",
+          "price": "3,180원",
+          "discount_rate": 40,
+          "priceAt": "12.09 07:32",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/24d3/3ba1a3672efae6a190876cf93e8184e27e5b638825b5abf333452e60da93.jpg",
+          "url": "https://link.coupang.com/a/jkjzBl0cZU",
+          "_ts": 1796769123.431477
+        },
+        {
           "name": "페브리즈 섬유탈취제 은은한 꽃향 리필, 320ml, 4개",
           "price": "12,600원",
           "discount_rate": 33,
@@ -1338,15 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/08/11/16/2/c00f3872-7b6e-497f-b4c8-e42a74057910.jpg",
           "url": "https://link.coupang.com/a/jb32xhIrMi",
           "_ts": 1796339629.091296
-        },
-        {
-          "name": "풀무원 진한사골곰탕, 500g, 5개",
-          "price": "4,950원",
-          "discount_rate": 50,
-          "priceAt": "12.04 07:20",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/255529030502748-54c44cc2-5758-4169-b618-705faa636be8.png",
-          "url": "https://link.coupang.com/a/jb0dskRQ4a",
-          "_ts": 1796336415.009829
         }
       ]
     },
