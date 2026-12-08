@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "하늘보리, 1L, 12개",
+          "price": "9,900원",
+          "discount_rate": 23,
+          "priceAt": "12.08 15:34",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/0b05/97965b65b18440f5893df76bfdb4ba2780cc6a7eab38aa4e8b8bc62649f4.jpg",
+          "url": "https://link.coupang.com/a/jjc9bDZHzw",
+          "_ts": 1796711671.282926
+        },
+        {
           "name": "메디펫 응고형 매직 고양이 두부 모래, 10L, 5개, 무향",
           "price": "19,900원",
           "discount_rate": 38,
