@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "굿데이 강아지 건강한 육포, 소고기, 300g, 2개",
+          "price": "13,180원",
+          "discount_rate": 46,
+          "priceAt": "12.08 16:29",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2020/05/19/13/4/c9093b26-37b5-485c-9114-f15a30d564f5.jpg",
+          "url": "https://link.coupang.com/a/jjg37ZHWWy",
+          "_ts": 1796714960.697952
+        },
+        {
           "name": "스테들러 마스 슈퍼 점보 연필 2B, 혼합 색상, 6개",
           "price": "4,980원",
           "discount_rate": 48,
@@ -1329,15 +1338,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/451511028069556-2f9993ba-6d1c-4220-afbc-c3f58c979567.jpg",
           "url": "https://link.coupang.com/a/ja09jvnPjM",
           "_ts": 1796285143.686825
-        },
-        {
-          "name": "맑은물에 국산콩 맷돌촌두부, 300g, 2개",
-          "price": "3,500원",
-          "discount_rate": 38,
-          "priceAt": "12.03 16:29",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/697d55e7-2232-4207-bf00-46c69bcc776e7531038465539973477.png",
-          "url": "https://link.coupang.com/a/jaYwveOWZg",
-          "_ts": 1796282940.365796
         }
       ]
     },
