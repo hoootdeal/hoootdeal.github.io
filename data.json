@@ -1338,15 +1338,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/f1fb1c7d-0416-4224-a0af-2c3448c8fb3d2402218402527249640.png",
           "url": "https://link.coupang.com/a/ja5dSkGZye",
           "_ts": 1796288566.113225
-        },
-        {
-          "name": "라카나스타 통밀 또띠아 20cm, 320g, 2개",
-          "price": "4,480원",
-          "discount_rate": 39,
-          "priceAt": "12.03 17:05",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/451511028069556-2f9993ba-6d1c-4220-afbc-c3f58c979567.jpg",
-          "url": "https://link.coupang.com/a/ja09jvnPjM",
-          "_ts": 1796285143.686825
         }
       ]
     },
@@ -1355,6 +1346,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "올챌린지 천연펄프 화장지, 3겹, 30m, 30롤, 2팩",
+          "price": "16,900원",
+          "discount_rate": 66,
+          "priceAt": "12.08 17:41",
+          "image": "https://shopping.toss.im/live/temp/2026-03-05/e493168a-4cca-4b16-9c8e-2afc92a09991.jpeg",
+          "url": "https://toss.shopping/_m/PLbOusue",
+          "_ts": 1796719263.650663
+        },
         {
           "name": "순창샘물 무라벨 생수, 1L, 24병",
           "price": "6,748원",
