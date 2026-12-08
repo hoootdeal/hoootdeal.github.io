@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "태화 니트릴 다용도 장갑 100p, 블랙, 대, 1개",
+          "price": "4,250원",
+          "discount_rate": 47,
+          "priceAt": "12.08 14:42",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/9rdb3j1k/71a3798d12964acb88326e27e7695445.jpg",
+          "url": "https://link.coupang.com/a/ji9sz3PtcW",
+          "_ts": 1796708574.1849039
+        },
+        {
           "name": "테이크얼라이브 망고 멸균, 200ml, 24개",
           "price": "7,900원",
           "discount_rate": 23,
@@ -1329,15 +1338,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/123912041547198-91e8fd69-c80f-410a-be1a-6614189b9abd.jpg",
           "url": "https://link.coupang.com/a/jaRbgwaPC0",
           "_ts": 1796276773.7176871
-        },
-        {
-          "name": "성경순만두 대구 전통 납작만두 (냉동), 450g, 2개",
-          "price": "5,980원",
-          "discount_rate": 45,
-          "priceAt": "12.03 14:27",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/6a7a0003-f81d-4ca7-a0fb-44b35fdb79356841513172472351459.png",
-          "url": "https://link.coupang.com/a/jaPOh6RvlA",
-          "_ts": 1796275623.53965
         }
       ]
     },
