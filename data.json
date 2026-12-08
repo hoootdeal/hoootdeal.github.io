@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "아리 모던누들 고추장버터 135g, 4개",
+          "price": "2,840원",
+          "discount_rate": 49,
+          "priceAt": "12.08 13:21",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/06/01/16/7/5f0bca78-4be6-4fcb-89db-1ee05823d2a4.png",
+          "url": "https://link.coupang.com/a/ji3E073JG8",
+          "_ts": 1796703704.903726
+        },
+        {
           "name": "클룹 제로소다 포도, 250ml, 48개",
           "price": "16,280원",
           "discount_rate": 39,
@@ -1311,33 +1320,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/65178023182608-a3726f3b-037e-4bda-9700-bc9835a16b9c.jpg",
           "url": "https://link.coupang.com/a/jaM0FlN73Q",
           "_ts": 1796273270.4643662
-        },
-        {
-          "name": "데체코 리가토니, 500g, 2개",
-          "price": "5,980원",
-          "discount_rate": 33,
-          "priceAt": "12.03 13:12",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/18491864533514-043dd106-417c-4c0f-8383-ac0da01d1a18.jpg",
-          "url": "https://link.coupang.com/a/jaKuQwYx2a",
-          "_ts": 1796271164.788343
-        },
-        {
-          "name": "라이트앤조이 당을줄인 청송사과쨈, 290g, 2개",
-          "price": "4,980원",
-          "discount_rate": 38,
-          "priceAt": "12.03 12:58",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/835822597484882-451b7708-ab6f-46c6-b40b-4bec98efa5e8.jpg",
-          "url": "https://link.coupang.com/a/jaJsZI246e",
-          "_ts": 1796270295.427449
-        },
-        {
-          "name": "바릴라 푸실리, 500g, 2개",
-          "price": "5,280원",
-          "discount_rate": 49,
-          "priceAt": "12.03 12:55",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/458787157615672-72e4a9a5-3f09-4d08-bb48-9e26a6bc6949.jpg",
-          "url": "https://link.coupang.com/a/jaJewBwS4a",
-          "_ts": 1796270100.7558641
         }
       ]
     },
@@ -2071,15 +2053,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/MWVmZTkz/QVAvaHcrN0FEaENPNS93LzR3QWNmd0VkVVExL2U4eTQxOENXL3ZDZ0VlQnk.png",
           "url": "https://toss.shopping/_m/FzIODudf",
           "_ts": 1796271990.267088
-        },
-        {
-          "name": "그린너트 하루견과 스마트플러스+, 18g, 30봉",
-          "price": "10,080원",
-          "discount_rate": 66,
-          "priceAt": "12.03 12:52",
-          "image": "https://shopping.toss.im/live/temp/2026-08-04/33f23eb9-b38c-4a5d-acee-cb344af89fc5.jpg",
-          "url": "https://toss.shopping/_m/dbXIAxW3",
-          "_ts": 1796269966.716894
         }
       ]
     }
