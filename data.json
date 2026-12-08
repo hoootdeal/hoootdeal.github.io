@@ -1338,15 +1338,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2502053673047365-3222b602-7167-4906-bb8f-b18a0ff83b79.jpg",
           "url": "https://link.coupang.com/a/ja7wj6NHa0",
           "_ts": 1796290492.6267252
-        },
-        {
-          "name": "팔도 비빔장 시그니처, 310g, 2개",
-          "price": "4,880원",
-          "discount_rate": 43,
-          "priceAt": "12.03 18:02",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/f1fb1c7d-0416-4224-a0af-2c3448c8fb3d2402218402527249640.png",
-          "url": "https://link.coupang.com/a/ja5dSkGZye",
-          "_ts": 1796288566.113225
         }
       ]
     },
@@ -1355,6 +1346,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "폰타나 파르마 콰트로치즈 크림, 430g, 3개",
+          "price": "11,080원",
+          "discount_rate": 69,
+          "priceAt": "12.08 18:04",
+          "image": "https://shopping.toss.im/live/taca/ai/NzI1NmQ0/QUx6bFp6eXpITmpaYk9ObTdYanBadm5PVEk2YmNmRTVQWG5oY3oxNTZYdG0.png",
+          "url": "https://toss.shopping/_m/1uuHk8xq",
+          "_ts": 1796720666.635063
+        },
         {
           "name": "올챌린지 천연펄프 화장지, 3겹, 30m, 30롤, 2팩",
           "price": "16,900원",
