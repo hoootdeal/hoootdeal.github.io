@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "글래드 프레스앤씰 매직랩, 40m, 12개",
+          "price": "75,000원",
+          "discount_rate": 48,
+          "priceAt": "12.08 18:28",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/b7890f42-0e97-4329-a680-f4659803095f11727097434269684623.png",
+          "url": "https://link.coupang.com/a/jjpAeN0uMS",
+          "_ts": 1796722110.943478
+        },
+        {
           "name": "에이쁘 블러 틴 팟 5.3g, 24 감자 버터, 1개",
           "price": "4,190원",
           "discount_rate": 51,
@@ -2080,15 +2089,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-09-17/07401430-f927-404f-992f-ef2c92a0d715.jpeg",
           "url": "https://toss.shopping/_m/Dh9sDDc2",
           "_ts": 1796295528.930208
-        },
-        {
-          "name": "동원참치 라이트 스탠다드, 85g, 6캔",
-          "price": "10,800원",
-          "discount_rate": 36,
-          "priceAt": "12.03 18:16",
-          "image": "https://shopping.toss.im/live/temp/2026-05-21/f2ae4c12-c6b6-4462-b74b-5ad315859d14.jpeg",
-          "url": "https://toss.shopping/_m/HcBmLAFr",
-          "_ts": 1796289394.696706
         }
       ]
     }
