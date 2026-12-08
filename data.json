@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "락앤락 비스프리 에코슬림물병, LBLU, 500ml, 4개",
+          "price": "8,840원",
+          "discount_rate": 50,
+          "priceAt": "12.08 21:39",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/8gl9dfnn/2470b5f69e9b4531a6f58888a668bb79.jpg",
+          "url": "https://link.coupang.com/a/jjDfoMVvB6",
+          "_ts": 1796733583.959605
+        },
+        {
           "name": "동원뉴트리플랜 어덜트 고양이 하루영양 주식캔 면역&유리너리, 가다랑어, 85g, 24개",
           "price": "12,800원",
           "discount_rate": 47,
@@ -1338,15 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/94661513428389-177c5bc8-dd29-4c06-ba21-8086fd22247b.jpg",
           "url": "https://link.coupang.com/a/jblX0a8W5s",
           "_ts": 1796302622.400308
-        },
-        {
-          "name": "립톤 아이스티 분말 레몬맛, 1.5kg, 1개입, 3개",
-          "price": "16,040원",
-          "discount_rate": 54,
-          "priceAt": "12.03 21:15",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/3dfbb126-d6e4-40b6-93f5-c248f90127494463868029104122055.png",
-          "url": "https://link.coupang.com/a/jbi0lvD8Lu",
-          "_ts": 1796300136.5679228
         }
       ]
     },
