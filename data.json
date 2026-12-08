@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "스테들러 마스 슈퍼 점보 연필 2B, 혼합 색상, 6개",
+          "price": "4,980원",
+          "discount_rate": 48,
+          "priceAt": "12.08 16:14",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/587960018689669-0f845938-bfe1-4cd6-9457-d6d3f2cf5838.png",
+          "url": "https://link.coupang.com/a/jjf0BClyTY",
+          "_ts": 1796714071.3942242
+        },
+        {
           "name": "하늘보리, 1L, 12개",
           "price": "9,900원",
           "discount_rate": 23,
@@ -1329,15 +1338,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/697d55e7-2232-4207-bf00-46c69bcc776e7531038465539973477.png",
           "url": "https://link.coupang.com/a/jaYwveOWZg",
           "_ts": 1796282940.365796
-        },
-        {
-          "name": "델몬트 슈퍼 스위트콘, 380g, 8개",
-          "price": "7,920원",
-          "discount_rate": 35,
-          "priceAt": "12.03 15:54",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/3350e795-8a11-46c4-8a64-68faef03ec5b2551405715483161000.png",
-          "url": "https://link.coupang.com/a/jaV3dR4q9Q",
-          "_ts": 1796280865.5243351
         }
       ]
     },
@@ -2062,15 +2062,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-05-21/f2ae4c12-c6b6-4462-b74b-5ad315859d14.jpeg",
           "url": "https://toss.shopping/_m/HcBmLAFr",
           "_ts": 1796289394.696706
-        },
-        {
-          "name": "또치네농산 국내산 흙당근, 중, 3kg, 1박스",
-          "price": "8,530원",
-          "discount_rate": 66,
-          "priceAt": "12.03 16:00",
-          "image": "https://shopping.toss.im/live/taca/ai/YjQyYTJh/QU9NTWk4TkF5Z3BVR3RUWGtsRzZISzBnRGNIc25Dby9pLzN5RjJvMmVoNEc.png",
-          "url": "https://toss.shopping/_m/Nzoaevb6",
-          "_ts": 1796281248.513728
         }
       ]
     }
