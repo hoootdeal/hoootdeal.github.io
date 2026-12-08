@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "롬앤 베어 물 틴트, 08디핀레드, 1개",
+          "price": "3,900원",
+          "discount_rate": 47,
+          "priceAt": "12.08 20:50",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/173369270905484-c259652c-249a-4763-b553-c87999d7241a.jpg",
+          "url": "https://link.coupang.com/a/jjzHumevGm",
+          "_ts": 1796730606.3772612
+        },
+        {
           "name": "농협 EPC 무항생제 인증 특란 1.8kg, 30구, 1개",
           "price": "6,990원",
           "discount_rate": 38,
@@ -1338,15 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/633305547007984-a58979ca-524b-4c90-8203-7b84b3bdd927.png",
           "url": "https://link.coupang.com/a/jbhpj6B6nk",
           "_ts": 1796298796.744688
-        },
-        {
-          "name": "면사랑 중화면 5개입 (냉동), 1.15kg, 3개",
-          "price": "8,060원",
-          "discount_rate": 37,
-          "priceAt": "12.03 20:16",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1fe899b6-6c66-4e1c-a6bf-19f64d925246411364671633582367.png",
-          "url": "https://link.coupang.com/a/jbeNty2Jbg",
-          "_ts": 1796296607.4607291
         }
       ]
     },
@@ -2080,15 +2080,6 @@
           "url": "https://toss.shopping/_m/fNNQx34x",
           "_ts": 1796310130.426188,
           "_flash": true
-        },
-        {
-          "name": "오레오 화이트 크림, 100g, 3개",
-          "price": "5,200원",
-          "discount_rate": 42,
-          "priceAt": "12.03 20:18",
-          "image": "https://shopping.toss.im/live/temp/2025-09-09/7e80429c-ffe5-40b3-b662-536eb6c818a7.png",
-          "url": "https://toss.shopping/_m/fC2Bo24r",
-          "_ts": 1796296719.029971
         }
       ]
     }
