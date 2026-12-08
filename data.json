@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "미국산 프라임 등심 스테이크 (냉장), 500g, 1개",
+          "price": "17,900원",
+          "discount_rate": 40,
+          "priceAt": "12.08 13:34",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/3708850103136-b7951437-8bc1-48d9-a059-9630eae95add.jpg",
+          "url": "https://link.coupang.com/a/ji4BPao1Tw",
+          "_ts": 1796704499.8707142
+        },
+        {
           "name": "아리 모던누들 고추장버터 135g, 4개",
           "price": "2,840원",
           "discount_rate": 49,
@@ -2044,15 +2053,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/YjQyYTJh/QU9NTWk4TkF5Z3BVR3RUWGtsRzZISzBnRGNIc25Dby9pLzN5RjJvMmVoNEc.png",
           "url": "https://toss.shopping/_m/Nzoaevb6",
           "_ts": 1796281248.513728
-        },
-        {
-          "name": "블랙 보온보냉백 도시락 가방, 선인장 소 1개 + 대 1개, 2개",
-          "price": "7,870원",
-          "discount_rate": 58,
-          "priceAt": "12.03 13:26",
-          "image": "https://shopping.toss.im/live/taca/ai/MWVmZTkz/QVAvaHcrN0FEaENPNS93LzR3QWNmd0VkVVExL2U4eTQxOENXL3ZDZ0VlQnk.png",
-          "url": "https://toss.shopping/_m/FzIODudf",
-          "_ts": 1796271990.267088
         }
       ]
     }
