@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "참그린 트루워시 식기세척기 액체세제, 920ml, 1개",
+          "price": "3,450원",
+          "discount_rate": 47,
+          "priceAt": "12.09 12:06",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/433488501332410-7eabcaad-a017-4032-867e-3cbcdee10cd9.jpg",
+          "url": "https://link.coupang.com/a/jkDbPNjbno",
+          "_ts": 1796785592.959527
+        },
+        {
           "name": "프릴 시크릿 오브 베이킹소다 플러스 퓨어레몬향, 700ml, 2개",
           "price": "7,030원",
           "discount_rate": 32,
@@ -1347,15 +1356,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2055146795116-6e287bd1-589d-41ea-8c4f-be73c58c1005.jpg",
           "url": "https://link.coupang.com/a/jclZl9Np24",
           "_ts": 1796354697.4319391
-        },
-        {
-          "name": "곰곰 국내산 딸기, 500g(중과), 1팩",
-          "price": "9,900원",
-          "discount_rate": 38,
-          "priceAt": "12.04 11:51",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/3378442993477919-fb776395-1b79-4df9-a7f0-268cd6cfd092.jpg",
-          "url": "https://link.coupang.com/a/jcjAtIQgVw",
-          "_ts": 1796352682.092232
         }
       ]
     },
