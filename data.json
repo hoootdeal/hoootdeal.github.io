@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "얼라이브 원스데일리 멀티비타민, 60정, 3개",
+          "price": "32,610원",
+          "discount_rate": 50,
+          "priceAt": "12.09 11:20",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/290298848929800-e224bbb1-f03a-4611-81c5-a279372bfbe0.jpg",
+          "url": "https://link.coupang.com/a/jkzRExvxsa",
+          "_ts": 1796782800.569231
+        },
+        {
           "name": "요미요미 핑크퐁 요미 롱롱뻥 과자, 사과, 24g, 2개",
           "price": "4,300원",
           "discount_rate": 39,
@@ -1338,24 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/3378442993477919-fb776395-1b79-4df9-a7f0-268cd6cfd092.jpg",
           "url": "https://link.coupang.com/a/jcjAtIQgVw",
           "_ts": 1796352682.092232
-        },
-        {
-          "name": "아우라 스타일러 시트 페어 앤 프리지아 본품, 20개입, 2개",
-          "price": "11,040원",
-          "discount_rate": 33,
-          "priceAt": "12.04 11:11",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/295338653584227-7df944a4-7e2e-45d5-a15c-777903d05ffa.jpg",
-          "url": "https://link.coupang.com/a/jcgHE53sMS",
-          "_ts": 1796350261.656249
-        },
-        {
-          "name": "네스프레소 버츄오 팝 캡슐커피머신, GCV2, 혼합색상",
-          "price": "77,780원",
-          "discount_rate": 40,
-          "priceAt": "12.04 10:51",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2023/12/12/17/7/a6b480d1-540f-42d6-80cd-0793d2706c75.jpg",
-          "url": "https://link.coupang.com/a/jcfk2FwjZc",
-          "_ts": 1796349115.096574
         }
       ]
     },
@@ -2059,15 +2050,6 @@
           "image": "https://shopping.toss.im/live/temp/2025-06-24/b71fcd03-5ba5-417f-9c63-2181ead9daac.jpeg",
           "url": "https://toss.shopping/_m/3fUK64U8",
           "_ts": 1796354644.443739
-        },
-        {
-          "name": "배스킨라빈스 레인보우 샤베트 워터, 500ml, 6개 + 피치요거트 워터, 500ml, 6개, 1세트",
-          "price": "8,500원",
-          "discount_rate": 71,
-          "priceAt": "12.04 11:15",
-          "image": "https://shopping.toss.im/live/temp/2026-09-04/a83819ac-4c7e-4fa3-96b3-36c8b4ffe8e4.png",
-          "url": "https://toss.shopping/_m/REMvht3A",
-          "_ts": 1796350526.4323719
         }
       ]
     }
