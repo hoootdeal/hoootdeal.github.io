@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "풀무원 칼국수 김치, 400g, 1개",
+          "price": "3,990원",
+          "discount_rate": 50,
+          "priceAt": "12.10 07:06",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/3yv30ihf/b8a97781ed0e4b1f9e7ff477a9f65b8e.jpg",
+          "url": "https://link.coupang.com/a/jlWGLV02E0",
+          "_ts": 1796854019.6753962
+        },
+        {
           "name": "필라델피아 크림치즈, 190g, 1개입, 2개",
           "price": "5,980원",
           "discount_rate": 31,
