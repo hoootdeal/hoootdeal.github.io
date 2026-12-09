@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "CJ 바삭칩 트러플향 고단백 쌀과자, 45g, 3개",
+          "price": "3,750원",
+          "discount_rate": 37,
+          "priceAt": "12.09 12:28",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/272930021465744-13badc87-7ab0-476f-9c06-5f6f34632bc4.jpg",
+          "url": "https://link.coupang.com/a/jkEMgl1OFw",
+          "_ts": 1796786924.939848
+        },
+        {
           "name": "참그린 트루워시 식기세척기 액체세제, 920ml, 1개",
           "price": "3,450원",
           "discount_rate": 47,
@@ -1347,15 +1356,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1767035181951557-3acc97b5-b185-42c7-9d96-6be7bf21b6fd.jpg",
           "url": "https://link.coupang.com/a/jcoGYVg9ZY",
           "_ts": 1796356965.2089422
-        },
-        {
-          "name": "미스티 크리스피 오트 초코쿠키, 700g, 1개",
-          "price": "8,900원",
-          "discount_rate": 31,
-          "priceAt": "12.04 12:24",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2055146795116-6e287bd1-589d-41ea-8c4f-be73c58c1005.jpg",
-          "url": "https://link.coupang.com/a/jclZl9Np24",
-          "_ts": 1796354697.4319391
         }
       ]
     },
@@ -2050,15 +2050,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/ZWM2YTc4/YWVXV0laWWFhYzc4Zno5QjFQckovaXRsYmUvSjV6d2JOakRUNVRaeDAyVT0.png",
           "url": "https://toss.shopping/_m/D38hz5z9",
           "_ts": 1796360815.1122072
-        },
-        {
-          "name": "피죤 건조기용 시트 섬유유연제 옐로미모사, 80매, 3개",
-          "price": "12,940원",
-          "discount_rate": 60,
-          "priceAt": "12.04 12:24",
-          "image": "https://shopping.toss.im/live/temp/2025-06-24/b71fcd03-5ba5-417f-9c63-2181ead9daac.jpeg",
-          "url": "https://toss.shopping/_m/3fUK64U8",
-          "_ts": 1796354644.443739
         }
       ]
     }
