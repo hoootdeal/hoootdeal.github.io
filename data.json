@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "곰곰 국내산 딸기, 500g(중과), 1팩",
+          "price": "8,990원",
+          "discount_rate": 39,
+          "priceAt": "12.09 13:12",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3378442993477919-fb776395-1b79-4df9-a7f0-268cd6cfd092.jpg",
+          "url": "https://link.coupang.com/a/jkHUz2KTQa",
+          "_ts": 1796789557.046099
+        },
+        {
           "name": "KC인증 퍼티 슬라임 박사퍼티 손에 안 묻는 유리퍼티, 투명, 45g, 2개",
           "price": "5,960원",
           "discount_rate": 36,
@@ -1365,15 +1374,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/0d88/b3d8926cdf72a360ff216a70d89b8599bdb84436580a441fd688934d50f1.jpg",
           "url": "https://link.coupang.com/a/jcpxNjDjt8",
           "_ts": 1796357681.63445
-        },
-        {
-          "name": "국내산 꽈리고추, 300g, 1개",
-          "price": "2,990원",
-          "discount_rate": 41,
-          "priceAt": "12.04 13:02",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1767035181951557-3acc97b5-b185-42c7-9d96-6be7bf21b6fd.jpg",
-          "url": "https://link.coupang.com/a/jcoGYVg9ZY",
-          "_ts": 1796356965.2089422
         }
       ]
     },
