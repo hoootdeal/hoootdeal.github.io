@@ -1383,15 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/a9aa75fa-01e8-4e4a-a151-d064b34faaaf571357622812133946.png",
           "url": "https://link.coupang.com/a/jdJeMyR4jk",
           "_ts": 1796426273.867315
-        },
-        {
-          "name": "오뚜기제주담음 제주청귤 고등어구이 3미 (냉동), 1개, 222g",
-          "price": "9,980원",
-          "discount_rate": 37,
-          "priceAt": "12.04 22:22",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/epd96p5g/6f58d5d93cc94075b59811d481d3e561.jpg",
-          "url": "https://link.coupang.com/a/jc2HgQxhVA",
-          "_ts": 1796390558.3563352
         }
       ]
     },
@@ -2055,36 +2046,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-08-21/d289f62f-61d3-4143-b707-8a62b8fc5858.png",
           "url": "https://toss.shopping/_m/zOvy6OYo",
           "_ts": 1796425375.661092,
-          "_flash": true
-        },
-        {
-          "name": "피죤 무균무때 뿌리는 락스세제 욕실청소용, 500ml, 4개",
-          "price": "9,800원",
-          "discount_rate": 62,
-          "priceAt": "12.05 00:02",
-          "image": "https://shopping.toss.im/live/temp/2026-10-01/aca23495-461a-40af-ae29-a8dd95a1faad.jpeg",
-          "url": "https://toss.shopping/_m/lHAkcHjq",
-          "_ts": 1796396520.756775,
-          "_flash": true
-        },
-        {
-          "name": "일양 눈건강 루테인 지아잔틴 골드, 500mg, 30캡슐, 2개",
-          "price": "13,900원",
-          "discount_rate": 88,
-          "priceAt": "12.05 00:02",
-          "image": "https://shopping.toss.im/live/temp/2026-08-18/12de4540-b728-4b08-a5af-a47bed9b7f85.jpeg",
-          "url": "https://toss.shopping/_m/L41PsiDm",
-          "_ts": 1796396520.756754,
-          "_flash": true
-        },
-        {
-          "name": "살림백서 오브제 퍼퓸 바디워시, 화이트머스크, 1L, 2개",
-          "price": "9,500원",
-          "discount_rate": 76,
-          "priceAt": "12.05 00:02",
-          "image": "https://shopping.toss.im/live/temp/2026-10-28/0ba5bce8-f5c8-4da0-96a0-ee8e0ccb5140.jpeg",
-          "url": "https://toss.shopping/_m/nWRu3vlC",
-          "_ts": 1796396520.756727,
           "_flash": true
         }
       ]
