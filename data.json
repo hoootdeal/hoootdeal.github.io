@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "사옹원 프리미엄 해물파전 (냉동), 300g, 2개",
+          "price": "3,560원",
+          "discount_rate": 57,
+          "priceAt": "12.10 08:26",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/452986010227197-4f7ca4be-7457-4661-9a8b-56d3f8af60fd.jpg",
+          "url": "https://link.coupang.com/a/jl2pdpXSoK",
+          "_ts": 1796858818.9943612
+        },
+        {
           "name": "순샘 주방세제 용기 프레시 베리향, 3L, 1개",
           "price": "4,050원",
           "discount_rate": 83,
@@ -1437,15 +1446,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/64884936124424-70c03672-b311-420d-b8d4-619faf947c10.jpg",
           "url": "https://link.coupang.com/a/jdLgQgewBE",
           "_ts": 1796427980.374249
-        },
-        {
-          "name": "쁘띠구르망 4프로마쥬 슈레드 치즈, 500g, 1개입, 2개",
-          "price": "11,880원",
-          "discount_rate": 40,
-          "priceAt": "12.05 08:17",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/a9aa75fa-01e8-4e4a-a151-d064b34faaaf571357622812133946.png",
-          "url": "https://link.coupang.com/a/jdJeMyR4jk",
-          "_ts": 1796426273.867315
         }
       ]
     },
@@ -2110,66 +2110,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/YmY4MjRh/QVA2VGJUd0pQcFlCMHZwTnE2K0Z1bjVZYjc1UndiN2xxMjdaa3UyNVpHa1M.png",
           "url": "https://toss.shopping/_m/3AAWZWEe",
           "_ts": 1796435773.379413
-        },
-        {
-          "name": "마흐트 프리미엄 실리콘 조리도구, MCT-00300, 크림화이트, 6종, 1세트",
-          "price": "9,600원",
-          "discount_rate": 67,
-          "priceAt": "12.05 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-02-14/4c25d618-7690-4bc4-9344-f48b47a7123b.png",
-          "url": "https://toss.shopping/_m/hMYLJbxc",
-          "_ts": 1796425403.961008,
-          "_flash": true
-        },
-        {
-          "name": "서문시장 손맛 칼제비, 418g, 4개",
-          "price": "8,720원",
-          "discount_rate": 51,
-          "priceAt": "12.05 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/v2/YzMwMzgy/QUp4M04rNVdmMHR1ZktTcDk5bS9KU2JXaEpXWlduMm5RT2lRVlVJTDYxcUk.png",
-          "url": "https://toss.shopping/_m/JG6WBnBe",
-          "_ts": 1796425403.960983,
-          "_flash": true
-        },
-        {
-          "name": "천연사이다 제로, 250ml, 30개",
-          "price": "9,600원",
-          "discount_rate": 41,
-          "priceAt": "12.05 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/MDBmM2Vm/QUs0VUxjNzI2MDVuUE1abHZzRzdrbUhqdDU1eE5IbHB5NnRVRmk2N1ZKWng.png",
-          "url": "https://toss.shopping/_m/jJjEItkv",
-          "_ts": 1796425403.960951,
-          "_flash": true
-        },
-        {
-          "name": "꿀이구마 한입 미니 약과, 1kg, 1개",
-          "price": "7,900원",
-          "discount_rate": 46,
-          "priceAt": "12.05 08:02",
-          "image": "https://shopping.toss.im/live/taca/ai/ZmVlZTVm/QUxTV0dhVGJ0TWEwV3pTVWxKN2xtN1FtNDA5aFJ0RmpaMm1aVXVUQzVMd2E.png",
-          "url": "https://toss.shopping/_m/VBW9qm5k",
-          "_ts": 1796425375.661151,
-          "_flash": true
-        },
-        {
-          "name": "맥스앤맥스 이지밀 데일리 혼합 식기세트, 다이닝볼 4개 + 원형 핸들 플레이트 2개 + 사각 핸들 플레이트 2개, 1세트",
-          "price": "8,390원",
-          "discount_rate": 63,
-          "priceAt": "12.05 08:02",
-          "image": "https://shopping.toss.im/live/temp/2026-09-21/c82bc6e3-f7b1-4a4d-9c0b-097d7c1d697d.jpeg",
-          "url": "https://toss.shopping/_m/PH03XGpc",
-          "_ts": 1796425375.661126,
-          "_flash": true
-        },
-        {
-          "name": "프로프룻 껍질째 먹는 세척사과, 5kg, 1박스",
-          "price": "12,730원",
-          "discount_rate": 78,
-          "priceAt": "12.05 08:02",
-          "image": "https://shopping.toss.im/live/temp/2026-08-21/d289f62f-61d3-4143-b707-8a62b8fc5858.png",
-          "url": "https://toss.shopping/_m/zOvy6OYo",
-          "_ts": 1796425375.661092,
-          "_flash": true
         }
       ]
     }
