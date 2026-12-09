@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "삼진어묵 꼬치사각 (냉동), 1.016kg, 1개",
+          "price": "11,550원",
+          "discount_rate": 30,
+          "priceAt": "12.09 17:55",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2021/05/06/18/7/871fcfba-09c7-42c1-b5ef-e6e1510e7aa9.jpg",
+          "url": "https://link.coupang.com/a/jk19GgERHM",
+          "_ts": 1796806555.084927
+        },
+        {
           "name": "베이스어스 마그네틱 미니 무선 초고속 보조배터리 충전 파워뱅크 5000mAh 20W + C타입-C타입 충전케이블 30cm 세트, PPCXM05, 클러스터 블랙",
           "price": "14,340원",
           "discount_rate": 43,
@@ -1338,15 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/cd3d6022-b8d0-4acc-bf72-367cd569865f1082423378143973509.png",
           "url": "https://link.coupang.com/a/jcJPTvWjO8",
           "_ts": 1796374721.177972
-        },
-        {
-          "name": "CJ제일제당 동치미 물냉면 2인분 908g + 함흥비빔냉면 474.4g, 1.382kg, 1세트",
-          "price": "5,680원",
-          "discount_rate": 34,
-          "priceAt": "12.04 17:26",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1268294749368346-5e7a30d6-bbbb-48ba-a1c4-794cc0e6c656.jpg",
-          "url": "https://link.coupang.com/a/jcHxwY3V3k",
-          "_ts": 1796372791.566279
         }
       ]
     },
