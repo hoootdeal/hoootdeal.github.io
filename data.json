@@ -1455,6 +1455,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "동화약품 퀵앤써액 복숭아향, 12ml, 8포, 4박스",
+          "price": "14,830원",
+          "discount_rate": 90,
+          "priceAt": "12.10 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/MTc5OWJh/QU5tREhaazNPYk01blp4NlJuTmhSc2JjdWVaTEpubGp3ejNSbThQWjRYdzg.png",
+          "url": "https://toss.shopping/_m/LLkjy4w3",
+          "_ts": 1796857313.121674,
+          "_flash": true
+        },
+        {
+          "name": "던킨 대파크림치즈팝콘, 80g, 20개",
+          "price": "14,900원",
+          "discount_rate": 62,
+          "priceAt": "12.10 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-10-20/147f0e98-7126-40bb-b0ce-534d50e66e6b.png",
+          "url": "https://toss.shopping/_m/ZseeKtmo",
+          "_ts": 1796857313.121635,
+          "_flash": true
+        },
+        {
+          "name": "소소락 장칼국수 6인분 + 얼큰수제비 6인분, 1세트",
+          "price": "10,630원",
+          "discount_rate": 55,
+          "priceAt": "12.10 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/OTlkNzE2/QUxKRG1WdG50VGNzcVZGcVRYZHNMUGVreURkTEdQWGM3RXdtNWZEdHMraE4.png",
+          "url": "https://toss.shopping/_m/bjHxaya4",
+          "_ts": 1796857313.1216042,
+          "_flash": true
+        },
+        {
           "name": "농협안심 탄탄대로쌀, 햅쌀, 상등급, 당일도정, 단일품종, 새청무, 10kg, 1개",
           "price": "28,300원",
           "discount_rate": 49,
