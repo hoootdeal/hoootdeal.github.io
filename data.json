@@ -1356,6 +1356,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "팔도 도시락 컵라면, 86g, 12개",
+          "price": "12,300원",
+          "discount_rate": 27,
+          "priceAt": "12.09 18:33",
+          "image": "https://shopping.toss.im/live/taca/ai/ZDY4MWFk/TFd5TWJMR1RNbHRPVzhtWGpTd3c1RERoVGx2UEU5dTJPVTgwN09UODNqTT0.png",
+          "url": "https://toss.shopping/_m/TBzBOsd4",
+          "_ts": 1796808824.821107
+        },
+        {
           "name": "동원 통그릴 비엔나, 1kg, 2봉",
           "price": "19,900원",
           "discount_rate": 43,
