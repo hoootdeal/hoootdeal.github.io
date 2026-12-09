@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "바브키즈 아동용 기모 핀턱 조거 팬츠, 블랙, 21호(170)",
+          "price": "15,440원",
+          "discount_rate": 64,
+          "priceAt": "12.09 21:45",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/m6bf4b5g/f93ec14212ab480786ae331953938a44.jpg",
+          "url": "https://link.coupang.com/a/jlixEgIDIb",
+          "_ts": 1796820312.215947
+        },
+        {
           "name": "쿠피 PDRN 연어 앰플, 30ml, 1개",
           "price": "10,730원",
           "discount_rate": 51,
@@ -1374,15 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/epd96p5g/6f58d5d93cc94075b59811d481d3e561.jpg",
           "url": "https://link.coupang.com/a/jc2HgQxhVA",
           "_ts": 1796390558.3563352
-        },
-        {
-          "name": "삼진어묵 깐깐한 떡말이 3개입, 156g, 2봉",
-          "price": "5,600원",
-          "discount_rate": 31,
-          "priceAt": "12.04 21:10",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/66142746711216-064e3bee-b735-4628-aedd-319a5cc7b732.jpg",
-          "url": "https://link.coupang.com/a/jcXvGfeC8y",
-          "_ts": 1796386201.9828732
         }
       ]
     },
@@ -2077,15 +2077,6 @@
           "url": "https://toss.shopping/_m/nWRu3vlC",
           "_ts": 1796396520.756727,
           "_flash": true
-        },
-        {
-          "name": "맥스앤맥스 이지밀 냉동밥&국 소분 밀폐용기, 20종세트, 350ml 아이보리 12개 + 700ml 올리브그린 8개, 1세트",
-          "price": "9,900원",
-          "discount_rate": 66,
-          "priceAt": "12.04 21:21",
-          "image": "https://shopping.toss.im/live/temp/2026-08-03/a8c0ca14-34eb-45c6-bede-da24aaf71a61.jpeg",
-          "url": "https://toss.shopping/_m/R7ClyAbD",
-          "_ts": 1796386884.908056
         }
       ]
     }
