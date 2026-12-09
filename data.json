@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "칠갑농산 메밀국수, 1kg, 2개",
+          "price": "8,460원",
+          "discount_rate": 23,
+          "priceAt": "12.09 09:21",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/281668781719140-bb7fb121-17ed-4313-a2ca-e11db7c73451.png",
+          "url": "https://link.coupang.com/a/jkrohM1Gg0",
+          "_ts": 1796775687.072125
+        },
+        {
           "name": "롯데웰푸드 칸쵸 초코, 196g, 2개",
           "price": "4,960원",
           "discount_rate": 27,
@@ -1356,33 +1365,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/2791/6ece3cd6a62056826f9746892dcc141af74eb21b2c2583401dfa54b7dce7.png",
           "url": "https://link.coupang.com/a/jb8WXl3L4e",
           "_ts": 1796343749.316163
-        },
-        {
-          "name": "팜내츄럴 강아지 발포껌, 사사미크런치S, 280g, 1개",
-          "price": "8,000원",
-          "discount_rate": 30,
-          "priceAt": "12.04 09:20",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/01/26/10/2/01815c61-505e-46ff-a285-60654f448721.jpg",
-          "url": "https://link.coupang.com/a/jb8NvVkDGm",
-          "_ts": 1796343621.3501499
-        },
-        {
-          "name": "롯데웰푸드 쌀로별 고소한맛, 78g, 4개",
-          "price": "3,780원",
-          "discount_rate": 25,
-          "priceAt": "12.04 08:53",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/91ccc5b8-405a-4619-a84e-652f3d5f6f5910327742567048698605.png",
-          "url": "https://link.coupang.com/a/jb6THU8flI",
-          "_ts": 1796342025.30922
-        },
-        {
-          "name": "오뚜기 스위트콘, 340g, 3개",
-          "price": "3,870원",
-          "discount_rate": 33,
-          "priceAt": "12.04 08:52",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/320342467364406-88d00970-fba4-4789-a36e-49583e51d21d.png",
-          "url": "https://link.coupang.com/a/jb6PeZTXps",
-          "_ts": 1796341965.707575
         }
       ]
     },
