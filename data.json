@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "유한메디카 당케어 엔 탑 혈당 유산균 10.5g, 30정, 2개",
+          "price": "9,300원",
+          "discount_rate": 35,
+          "priceAt": "12.09 09:56",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3270665182244-536d9660-3c53-4d61-b510-4820a1472aad.jpg",
+          "url": "https://link.coupang.com/a/jktR28mzBY",
+          "_ts": 1796777769.272185
+        },
+        {
           "name": "칠갑농산 메밀국수, 1kg, 2개",
           "price": "8,460원",
           "discount_rate": 23,
@@ -1347,24 +1356,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/327784429060188-80c1e05f-1765-4a0d-9240-fa8b2bde7070.jpg",
           "url": "https://link.coupang.com/a/jcdDhYSmvA",
           "_ts": 1796347682.7897222
-        },
-        {
-          "name": "포카리스웨트 무라벨, 340ml, 20개",
-          "price": "12,570원",
-          "discount_rate": 25,
-          "priceAt": "12.04 09:53",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/419385647338911-86003985-7e85-4193-975e-acd880c1fa7e.jpg",
-          "url": "https://link.coupang.com/a/jcbbzo1ASy",
-          "_ts": 1796345625.743136
-        },
-        {
-          "name": "키루에 폴딩 수납장 리빙박스 수납 정리함 접이식 보관함 이동식 트롤리 다용도 수납함 플라스틱 사물함 리빙박스수납박스 대형가정용 장난감 수납장 옷정리함, 4단, 투명",
-          "price": "31,500원",
-          "discount_rate": 39,
-          "priceAt": "12.04 09:22",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/2791/6ece3cd6a62056826f9746892dcc141af74eb21b2c2583401dfa54b7dce7.png",
-          "url": "https://link.coupang.com/a/jb8WXl3L4e",
-          "_ts": 1796343749.316163
         }
       ]
     },
