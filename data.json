@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "팔도 아리 모던누들 트러플불고기 130g, 4개",
+          "price": "2,840원",
+          "discount_rate": 49,
+          "priceAt": "12.09 15:26",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/06/01/9/7/16d9bae8-e6df-46bd-9252-e67d10e8b10a.png",
+          "url": "https://link.coupang.com/a/jkRs1UXQcK",
+          "_ts": 1796797577.865176
+        },
+        {
           "name": "피죤 강력탈취 섬유유연제 핑크로즈 본품, 3.1L, 4개",
           "price": "13,600원",
           "discount_rate": 20,
@@ -1347,24 +1356,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/109657994225647-f9ccc581-aeb0-4038-9ae3-aa90d20e177c.jpg",
           "url": "https://link.coupang.com/a/jczYvWKrgi",
           "_ts": 1796366441.560498
-        },
-        {
-          "name": "요미요미 100% 유기농 주스 사과 배 포도, 125ml, 8개",
-          "price": "4,300원",
-          "discount_rate": 47,
-          "priceAt": "12.04 15:05",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/67efd986-ec51-46a8-8bac-4804c6e5a12d12490024733337127610.png",
-          "url": "https://link.coupang.com/a/jcxqKmMoH6",
-          "_ts": 1796364305.275645
-        },
-        {
-          "name": "이롬 과채습관 그린, 190ml, 16개",
-          "price": "7,400원",
-          "discount_rate": 29,
-          "priceAt": "12.04 15:02",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/2ff3/718a691cf7bccb2790c514424db245c63e80026003dfe8da5b5983ca5f7b.jpg",
-          "url": "https://link.coupang.com/a/jcxhfCs5Ei",
-          "_ts": 1796364177.252697
         }
       ]
     },
