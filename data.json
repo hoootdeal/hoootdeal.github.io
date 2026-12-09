@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "베이스어스 마그네틱 미니 무선 초고속 보조배터리 충전 파워뱅크 5000mAh 20W + C타입-C타입 충전케이블 30cm 세트, PPCXM05, 클러스터 블랙",
+          "price": "14,340원",
+          "discount_rate": 43,
+          "priceAt": "12.09 17:16",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/9842/9cc76edc7281f64483d4e6f31c4e1a35549ba1fe82f69c40f7b49bf9ec4d.jpg",
+          "url": "https://link.coupang.com/a/jkZiXKn0XA",
+          "_ts": 1796804162.039454
+        },
+        {
           "name": "듀라셀 오리지널 알카라인 AA 건전지 20p + AAA 건전지 20p, 40개입, 1세트",
           "price": "20,230원",
           "discount_rate": 23,
@@ -1338,15 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1268294749368346-5e7a30d6-bbbb-48ba-a1c4-794cc0e6c656.jpg",
           "url": "https://link.coupang.com/a/jcHxwY3V3k",
           "_ts": 1796372791.566279
-        },
-        {
-          "name": "금미옥 국물떡볶이 (밀떡) (냉동), 480g, 2개",
-          "price": "6,980원",
-          "discount_rate": 35,
-          "priceAt": "12.04 16:51",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/479666679855976-e0d7de29-6b36-4ce8-8184-1a8d01756fc3.jpg",
-          "url": "https://link.coupang.com/a/jcE0nUf5y0",
-          "_ts": 1796370661.916668
         }
       ]
     },
@@ -2032,15 +2032,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-11-23/15e55d10-6cc7-4c6e-9c4e-b84003a59308.jpeg",
           "url": "https://toss.shopping/_m/VR1VlvBb",
           "_ts": 1796377252.5141382
-        },
-        {
-          "name": "에브리워터 무라벨, 500ml, 40개",
-          "price": "6,870원",
-          "discount_rate": 65,
-          "priceAt": "12.04 17:15",
-          "image": "https://shopping.toss.im/live/temp/2026-02-17/32d41410-98f1-42d9-a442-9e8820fad904.jpeg",
-          "url": "https://toss.shopping/_m/l2Xvm6oc",
-          "_ts": 1796372132.9698539
         }
       ]
     }
