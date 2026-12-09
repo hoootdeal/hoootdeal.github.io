@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "하코야 살얼음 동동 냉메밀소바 2인분 (냉동), 948g, 2개",
+          "price": "4,950원",
+          "discount_rate": 50,
+          "priceAt": "12.10 08:00",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/ab07diit/f4fee26b701e4f848a1c30ef05e3de98.jpg",
+          "url": "https://link.coupang.com/a/jl0uZpgOmy",
+          "_ts": 1796857219.840367
+        },
+        {
           "name": "고메 포테이토치즈 핫도그 (냉동), 100g, 4개입, 1개",
           "price": "4,490원",
           "discount_rate": 49,
