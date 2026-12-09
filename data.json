@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "풀무원 실의 힘 매일아침 순생나또, 49.5g, 12개입, 1개",
+          "price": "6,660원",
+          "discount_rate": 37,
+          "priceAt": "12.09 14:40",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1105346508799529-45f49edc-c60a-4a27-8ad2-aad11d54def8.jpg",
+          "url": "https://link.coupang.com/a/jkOaqbPiq4",
+          "_ts": 1796794809.5355608
+        },
+        {
           "name": "스피세프 데일리 여성 트레이닝바지 와이드팬츠, 그레이, L",
           "price": "12,900원",
           "discount_rate": 48,
@@ -1347,15 +1356,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/2ff3/718a691cf7bccb2790c514424db245c63e80026003dfe8da5b5983ca5f7b.jpg",
           "url": "https://link.coupang.com/a/jcxhfCs5Ei",
           "_ts": 1796364177.252697
-        },
-        {
-          "name": "한우 잡뼈 탕용 (냉동), 1개, 2kg",
-          "price": "6,480원",
-          "discount_rate": 41,
-          "priceAt": "12.04 14:29",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/wucjofiz/9369ed7ef1a04fad9294cda0181d31c7.jpg",
-          "url": "https://link.coupang.com/a/jcuRNcag5A",
-          "_ts": 1796362152.333409
         }
       ]
     },
