@@ -1365,6 +1365,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "슈가로로 애사비 스파클링 플러스 자몽, 500ml, 24개",
+          "price": "15,790원",
+          "discount_rate": 78,
+          "priceAt": "12.09 10:13",
+          "image": "https://shopping.toss.im/live/temp/2026-04-10/e91e2fd2-0e1a-49c1-a6ef-854be1b7d1ba.jpeg",
+          "url": "https://toss.shopping/_m/5oHjxqyu",
+          "_ts": 1796778808.222902
+        },
+        {
           "name": "가쯔 쿡스 전자레인지 찜기, 인디핑크, 1L, 2개",
           "price": "5,530원",
           "discount_rate": 65,
