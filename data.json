@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "웰라쥬 리얼 시카 카밍 95 트러블 앰플, 50ml, 2개",
+          "price": "10,640원",
+          "discount_rate": 48,
+          "priceAt": "12.09 19:03",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/29868592974716-e2b4c80b-c2ac-4e8e-b961-005b2e7f861f.jpg",
+          "url": "https://link.coupang.com/a/jk6Zh3jvWe",
+          "_ts": 1796810612.665942
+        },
+        {
           "name": "코코도르 고체탈취제 숲속새벽공기, 300g, 1개",
           "price": "8,260원",
           "discount_rate": 43,
@@ -1338,15 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/534693868546485-202d2562-d4b7-4d70-84c0-ace73bff00db.jpg",
           "url": "https://link.coupang.com/a/jcSvmPlsKi",
           "_ts": 1796382001.170774
-        },
-        {
-          "name": "더보누르 프리미엄 두꺼운 기모 겨울 양말 5켤레 세트",
-          "price": "8,450원",
-          "discount_rate": 33,
-          "priceAt": "12.04 18:38",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/image_audit/prod/f5035f7e-8ba6-530c-9ce1-cf7cbc47f357.png",
-          "url": "https://link.coupang.com/a/jcMFjpNwfA",
-          "_ts": 1796377095.987255
         }
       ]
     },
@@ -2041,15 +2041,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-08-03/a8c0ca14-34eb-45c6-bede-da24aaf71a61.jpeg",
           "url": "https://toss.shopping/_m/R7ClyAbD",
           "_ts": 1796386884.908056
-        },
-        {
-          "name": "프로프룻 햇 제주 콜라비, 특품, 5kg, 1박스",
-          "price": "9,500원",
-          "discount_rate": 80,
-          "priceAt": "12.04 18:40",
-          "image": "https://shopping.toss.im/live/temp/2026-11-23/15e55d10-6cc7-4c6e-9c4e-b84003a59308.jpeg",
-          "url": "https://toss.shopping/_m/VR1VlvBb",
-          "_ts": 1796377252.5141382
         }
       ]
     }
