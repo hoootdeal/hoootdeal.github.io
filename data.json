@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "MODOOJ 초코킥, 15g, 30개",
+          "price": "6,700원",
+          "discount_rate": 23,
+          "priceAt": "12.09 19:35",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/e98d/fccdd4f6c6daa480fe49b2fbe5957c55ef3a65c850b0c0ba4ebc6719355a.jpg",
+          "url": "https://link.coupang.com/a/jk9gnA99G0",
+          "_ts": 1796812522.542475
+        },
+        {
           "name": "지아자 산양유 나이트크림, 50ml, 3개",
           "price": "10,900원",
           "discount_rate": 32,
