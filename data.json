@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "스타벅스 미디엄 로스트 아메리카노 원두커피믹스, 1.1g, 30개입, 1개",
+          "price": "6,970원",
+          "discount_rate": 31,
+          "priceAt": "12.11 08:25",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/42a5/329f18046272cfaf0c18d676f3942665043814bccbd794a95db90a43f4a3.jpg",
+          "url": "https://link.coupang.com/a/jnHbobgWse",
+          "_ts": 1796945114.9278998
+        },
+        {
           "name": "포트메리온 보타닉가든 스타터 2인 식기세트 5p, 세트C, 대접시 + 공기 2p + 대접 2p, 1세트",
           "price": "43,430원",
           "discount_rate": 39,
@@ -1536,15 +1545,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/274132032794699-463091fd-02f9-405a-9e7b-9d8cc02dbec9.jpg",
           "url": "https://link.coupang.com/a/jfpSgjatZk",
           "_ts": 1796514129.998972
-        },
-        {
-          "name": "솔가 스킨 네일 & 헤어 타블렛, 120정, 1개",
-          "price": "16,130원",
-          "discount_rate": 25,
-          "priceAt": "12.06 08:16",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/19ad/b8a104db2cbc6fd149ef512613ef53f15f3c91fa241c342031b3309e17b9.jpg",
-          "url": "https://link.coupang.com/a/jfn22MN7JY",
-          "_ts": 1796512596.139372
         }
       ]
     },
@@ -2170,66 +2170,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-07-10/f6fcb109-4772-4cab-8119-bb96b4edd760.png",
           "url": "https://toss.shopping/_m/niFowHqn",
           "_ts": 1796519271.452148
-        },
-        {
-          "name": "온테이블 구운조미감태, 16매, 60g",
-          "price": "9,880원",
-          "discount_rate": 57,
-          "priceAt": "12.06 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/ZDMyMWZm/QU42NytkdjVyZVkvanM4WnIyZTEzdXM3RlJWc2RzUjNXcGtFMVREa1VhcVY.png",
-          "url": "https://toss.shopping/_m/hVlRIDnz",
-          "_ts": 1796511824.2890391,
-          "_flash": true
-        },
-        {
-          "name": "바른 돼지국밥, 500g, 5개",
-          "price": "13,900원",
-          "discount_rate": 48,
-          "priceAt": "12.06 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-06-15/fc748c01-e1e5-4ced-899e-85bb69ecf463.jpeg",
-          "url": "https://toss.shopping/_m/bdYlBmS",
-          "_ts": 1796511824.2890072,
-          "_flash": true
-        },
-        {
-          "name": "동원샘물 라벨 혼용, 2L, 12개",
-          "price": "6,490원",
-          "discount_rate": 53,
-          "priceAt": "12.06 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-05-03/0c973450-9468-4252-aea0-0cd86d13eb99.jpeg",
-          "url": "https://toss.shopping/_m/ZlUM0k8D",
-          "_ts": 1796511824.288966,
-          "_flash": true
-        },
-        {
-          "name": "로마나 달콤바삭 황금 고구마칩, 320g, 6개",
-          "price": "15,900원",
-          "discount_rate": 73,
-          "priceAt": "12.06 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/ODc3NzYw/VnVPalJ2RldYTjVhbkpvV09GYVhWT1phWXBHaDBwbGswMURXbTV5MEtTMD0.png",
-          "url": "https://toss.shopping/_m/hcWTytkp",
-          "_ts": 1796511797.755181,
-          "_flash": true
-        },
-        {
-          "name": "에센스웨어 25W PD PPS GaN C타입 초고속 충전기 + 60W C to C 1m 케이블 세트, 화이트, 1세트",
-          "price": "5,200원",
-          "discount_rate": 52,
-          "priceAt": "12.06 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-05-14/20a4eb03-fa74-4e51-895c-1ae2aef86006.jpeg",
-          "url": "https://toss.shopping/_m/dvfLZhMk",
-          "_ts": 1796511797.755164,
-          "_flash": true
-        },
-        {
-          "name": "유별난 이북식 왕만두, 1kg, 3봉",
-          "price": "20,670원",
-          "discount_rate": 54,
-          "priceAt": "12.06 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-06-22/58ae19b7-3542-4464-9218-1a922979f224.jpeg",
-          "url": "https://toss.shopping/_m/1k3HELcg",
-          "_ts": 1796511797.755136,
-          "_flash": true
         }
       ]
     }
