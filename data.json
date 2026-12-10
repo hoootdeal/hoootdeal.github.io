@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "홈스타 향 락스, 2L, 1개",
+          "price": "3,600원",
+          "discount_rate": 39,
+          "priceAt": "12.10 15:32",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/05/12/11/1/9a582dc8-3547-412b-96ba-1f863026740b.png",
+          "url": "https://link.coupang.com/a/jmwL6FS18u",
+          "_ts": 1796884320.915766
+        },
+        {
           "name": "뱀부하우스 누가크래커, 140g, 1개",
           "price": "5,430원",
           "discount_rate": 37,
@@ -1491,15 +1500,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/556641318235612-d7b60a9f-08ab-41ad-b9c2-b787e4769679.jpg",
           "url": "https://link.coupang.com/a/jefTXAKTDM",
           "_ts": 1796453702.199689
-        },
-        {
-          "name": "코멧 위생롤백, 중(M)(25 x 35cm), 600개입, 1개",
-          "price": "4,780원",
-          "discount_rate": 36,
-          "priceAt": "12.05 15:20",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2643757609479011-58ac954c-1f80-42e1-861d-fe726a84d1d1.jpg",
-          "url": "https://link.coupang.com/a/jedscluzGm",
-          "_ts": 1796451645.452512
         }
       ]
     },
