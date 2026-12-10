@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "마더네스트 프로폴리스 스프레이 위드 마누카 허니, 30ml, 1개",
+          "price": "9,900원",
+          "discount_rate": 28,
+          "priceAt": "12.10 16:13",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1445742546366228-007661bd-be40-4fe3-a6d1-59bfdddddedd.png",
+          "url": "https://link.coupang.com/a/jmzIancHWC",
+          "_ts": 1796886786.828127
+        },
+        {
           "name": "홈스타 향 락스, 2L, 1개",
           "price": "3,600원",
           "discount_rate": 39,
@@ -1491,15 +1500,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/a3b8be49-db13-4738-9f02-243d140539bb11949650944319092774.png",
           "url": "https://link.coupang.com/a/jeiu49qSqG",
           "_ts": 1796455882.8479218
-        },
-        {
-          "name": "곰곰 고당도 12.5brix 감귤, 800g, 1개",
-          "price": "6,330원",
-          "discount_rate": 43,
-          "priceAt": "12.05 15:55",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/556641318235612-d7b60a9f-08ab-41ad-b9c2-b787e4769679.jpg",
-          "url": "https://link.coupang.com/a/jefTXAKTDM",
-          "_ts": 1796453702.199689
         }
       ]
     },
