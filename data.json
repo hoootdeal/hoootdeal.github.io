@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오늘차림 한돈 양념 불고기, 600g, 3개",
+          "price": "17,550원",
+          "discount_rate": 29,
+          "priceAt": "12.10 13:21",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/73837620286375-402e967a-89bd-455a-a462-dc8ca5307960.jpg",
+          "url": "https://link.coupang.com/a/jmnr6scurc",
+          "_ts": 1796876491.614743
+        },
+        {
           "name": "미정당 쌀 국물떡볶이 (냉동), 530g, 1개",
           "price": "2,950원",
           "discount_rate": 40,
@@ -2137,15 +2146,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-10-13/1705a4aa-a1bb-46a6-a2b5-2b3cd4d07f0d.jpeg",
           "url": "https://toss.shopping/_m/xo7Ap7v8",
           "_ts": 1796461523.1951518
-        },
-        {
-          "name": "맛장군 오늘담근 생김치 겉절이, 4kg, 1개",
-          "price": "15,100원",
-          "discount_rate": 59,
-          "priceAt": "12.05 13:04",
-          "image": "https://shopping.toss.im/live/taca/ai/YjM4MDY0/ZW15MThmWGpjczZ0SGNTSG53d2UvaDYwK0lmNzNIaG5ZVkFOZVZWK291QT0.png",
-          "url": "https://toss.shopping/_m/HzbOM3M4",
-          "_ts": 1796443496.0462568
         }
       ]
     }
