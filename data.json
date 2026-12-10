@@ -1554,6 +1554,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "멈칫 섬유향수, 소프트블루솝, 250ml, 2개",
+          "price": "9,090원",
+          "discount_rate": 77,
+          "priceAt": "12.11 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-05-28/9a8427b3-81b3-467f-ada7-5e16df3186c0.jpeg",
+          "url": "https://toss.shopping/_m/f8cSKPCt",
+          "_ts": 1796943670.76921,
+          "_flash": true
+        },
+        {
+          "name": "빼빼로 6입 하트 선물세트, 초코 2개 + 아몬드 2개 + 화이트쿠키 2개, 256g, 1세트",
+          "price": "10,000원",
+          "discount_rate": 33,
+          "priceAt": "12.11 08:01",
+          "image": "https://shopping.toss.im/live/temp/2024-11-05/94436185-321a-4b1e-a547-68f1a0d8d383.jpeg",
+          "url": "https://toss.shopping/_m/bdeuiADi",
+          "_ts": 1796943670.7691782,
+          "_flash": true
+        },
+        {
+          "name": "플로비즈 시그니처 야생화꿀, 2kg, 4개",
+          "price": "41,220원",
+          "discount_rate": 77,
+          "priceAt": "12.11 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/ZTZiM2Ni/T2VQZTVza2V2T1BlbnJRdklVek11ZGMwYkRuZVBEdkYxOEhsT3RQZ2RUbz0.png",
+          "url": "https://toss.shopping/_m/nMnGfkr5",
+          "_ts": 1796943670.7691479,
+          "_flash": true
+        },
+        {
           "name": "마음을파는청년 경북 부사사과, 15brix, 5kg, 1박스",
           "price": "11,300원",
           "discount_rate": 68,
