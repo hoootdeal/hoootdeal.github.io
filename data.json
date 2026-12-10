@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오타후쿠 텐까스 새우맛 우동 후레이크, 100g, 1개",
+          "price": "3,690원",
+          "discount_rate": 33,
+          "priceAt": "12.10 20:52",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/04/15/10/9/af35d27f-c3b0-494e-a889-493f754a259f.jpg",
+          "url": "https://link.coupang.com/a/jmTHlc29vM",
+          "_ts": 1796903565.053827
+        },
+        {
           "name": "허쉬 초콜릿 드링크 딸기 멸균우유, 190ml, 24개",
           "price": "14,090원",
           "discount_rate": 31,
@@ -2155,15 +2164,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-01-16/6e6ab859-a330-49c9-be99-c53db98116a3.jpeg",
           "url": "https://toss.shopping/_m/1Hoxhacm",
           "_ts": 1796473112.8271968
-        },
-        {
-          "name": "달콤쫀득 영동 상주 햇곶감, 500g, 3봉",
-          "price": "20,825원",
-          "discount_rate": 70,
-          "priceAt": "12.05 20:51",
-          "image": "https://shopping.toss.im/live/taca/ai/NzA2ZTQ1/QUptYllsaW5uNnRXdDJnMFppVG1KSXdsakprN2Radk1sbGl6R0NicXA3SmE.png",
-          "url": "https://toss.shopping/_m/JHoxZyYq",
-          "_ts": 1796471498.060692
         }
       ]
     }
