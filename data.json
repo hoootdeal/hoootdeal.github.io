@@ -1473,6 +1473,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "목우촌 주부9단 프랑크 소시지, 500g, 5개",
+          "price": "18,000원",
+          "discount_rate": 59,
+          "priceAt": "12.10 10:10",
+          "image": "https://shopping.toss.im/live/temp/2025-08-27/9649e8fe-d02e-41bf-a1b6-731c2c8becbd.jpeg",
+          "url": "https://toss.shopping/_m/XyaibO05",
+          "_ts": 1796865053.004132
+        },
+        {
           "name": "동화약품 퀵앤써액 복숭아향, 12ml, 8포, 4박스",
           "price": "14,830원",
           "discount_rate": 90,
