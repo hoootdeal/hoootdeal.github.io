@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "코코도르 고체탈취제 우디호텔, 300g, 1개",
+          "price": "7,670원",
+          "discount_rate": 47,
+          "priceAt": "12.10 11:55",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/06/12/14/9/80101d83-13b9-4503-a8ed-50b25a94dd1c.jpg",
+          "url": "https://link.coupang.com/a/jmhixhssjk",
+          "_ts": 1796871325.727246
+        },
+        {
           "name": "이롬 황성주 박사의 국산콩 두유 검은콩, 190ml, 24개",
           "price": "9,860원",
           "discount_rate": 27,
@@ -1455,15 +1464,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1554804058981573-93ccb547-7025-4e3f-85f8-e9d057eca14e.jpg",
           "url": "https://link.coupang.com/a/jd72xnHnGK",
           "_ts": 1796447098.56715
-        },
-        {
-          "name": "프레샤인 사과, 1kg(소과, 6입내), 1봉",
-          "price": "3,980원",
-          "discount_rate": 38,
-          "priceAt": "12.05 11:20",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/160971438795961-8f5c6544-3fd4-4b1f-91bd-2a214c69bc55.jpg",
-          "url": "https://link.coupang.com/a/jdWgkMyFpc",
-          "_ts": 1796437209.354736
         }
       ]
     },
