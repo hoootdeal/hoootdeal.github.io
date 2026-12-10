@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "허쉬 초콜릿 드링크 딸기 멸균우유, 190ml, 24개",
+          "price": "14,090원",
+          "discount_rate": 31,
+          "priceAt": "12.10 20:12",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1213139874598419-74c5cd13-f627-4351-8433-601c88d69f38.jpg",
+          "url": "https://link.coupang.com/a/jmQN3ODUdw",
+          "_ts": 1796901138.248121
+        },
+        {
           "name": "노멀라이프 국내제조 고탄력 올나감 방지 팬티 스타킹 20D 5p 세트, 스킨, FREE",
           "price": "9,900원",
           "discount_rate": 47,
@@ -1491,15 +1500,6 @@
           "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/167796047425705-264d706f-3789-425f-be50-d099beda432c.jpg",
           "url": "https://link.coupang.com/a/jeEB0Uute8",
           "_ts": 1796474448.43225
-        },
-        {
-          "name": "래핑카우 벨큐브 파티믹스, 5.2g, 24개입, 1개",
-          "price": "6,360원",
-          "discount_rate": 31,
-          "priceAt": "12.05 20:10",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2023/03/02/14/1/f5f9940e-237c-46ee-a892-25e925d332a2.jpg",
-          "url": "https://link.coupang.com/a/jex8177dvM",
-          "_ts": 1796469018.823646
         }
       ]
     },
