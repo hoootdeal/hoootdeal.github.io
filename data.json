@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "뱀부하우스 누가크래커, 140g, 1개",
+          "price": "5,430원",
+          "discount_rate": 37,
+          "priceAt": "12.10 14:35",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/ba5e/5810188a4321b236cef9a08ad714a823c6cc07266fb3d3a7b48f18c68a5f.jpg",
+          "url": "https://link.coupang.com/a/jmsIQVsB5N",
+          "_ts": 1796880917.110025
+        },
+        {
           "name": "에이지투웨니스 노블 글로우 커버 쿠션 파운데이션 12g + 리필 12g, 21호 뉴트럴 아이..., 1개, 21호 뉴트럴 아이보리",
           "price": "15,900원",
           "discount_rate": 36,
@@ -1491,24 +1500,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2643757609479011-58ac954c-1f80-42e1-861d-fe726a84d1d1.jpg",
           "url": "https://link.coupang.com/a/jedscluzGm",
           "_ts": 1796451645.452512
-        },
-        {
-          "name": "닌텐도 스위치 OLED 본체 네온 + 스포츠타이틀 + 필름 + 레그스트랩",
-          "price": "490,000원",
-          "discount_rate": 47,
-          "priceAt": "12.05 14:33",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1227030600683283-4a65910f-dc85-45a1-a3d3-2458d6ae2467.jpg",
-          "url": "https://link.coupang.com/a/jd94hPFfll",
-          "_ts": 1796448801.874341
-        },
-        {
-          "name": "요미요미 100% 유기농 주스 사과 배, 125ml, 8개",
-          "price": "4,300원",
-          "discount_rate": 47,
-          "priceAt": "12.05 14:04",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1554804058981573-93ccb547-7025-4e3f-85f8-e9d057eca14e.jpg",
-          "url": "https://link.coupang.com/a/jd72xnHnGK",
-          "_ts": 1796447098.56715
         }
       ]
     },
