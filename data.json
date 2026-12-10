@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "고은담 명인이 만든 보리차 진액, 290g, 1개",
+          "price": "9,900원",
+          "discount_rate": 33,
+          "priceAt": "12.10 10:41",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1002080271723-c7345b9e-345e-4e51-ab32-a9a28191f7dc.jpg",
+          "url": "https://link.coupang.com/a/jmb2B9BGqi",
+          "_ts": 1796866911.0976598
+        },
+        {
           "name": "김정문알로에 라 센스 로에 큐어 피토 그린 앰플S, 50ml, 1개",
           "price": "7,560원",
           "discount_rate": 36,
@@ -1455,15 +1464,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/15334537394512-c8be3501-c116-4a05-833e-55a8dac21207.jpg",
           "url": "https://link.coupang.com/a/jdTWX48h1p",
           "_ts": 1796435269.941378
-        },
-        {
-          "name": "풀무원 얄피꽉찬 쌀 물만두 (냉동), 1kg, 5개",
-          "price": "27,610원",
-          "discount_rate": 54,
-          "priceAt": "12.05 10:29",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/878215478401323-3bd6ff47-5561-4c2b-873b-8b4521d4653a.jpg",
-          "url": "https://link.coupang.com/a/jdSCjTiloa",
-          "_ts": 1796434150.9665651
         }
       ]
     },
