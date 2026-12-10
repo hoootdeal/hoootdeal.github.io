@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "곰곰 고당도 12.5brix 감귤, 1kg(로열과), 1개",
+          "price": "7,040원",
+          "discount_rate": 30,
+          "priceAt": "12.10 22:08",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2711457921615327-b1167a4f-0918-4c15-906b-484f7d918aee.jpg",
+          "url": "https://link.coupang.com/a/jmY5J4F5hc",
+          "_ts": 1796908094.806824
+        },
+        {
           "name": "파티스마트 숙취해소 소프트 츄스 믹스베리 10개, 29.5g, 4개",
           "price": "19,890원",
           "discount_rate": 25,
@@ -1509,15 +1518,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/404888252390023-9e3a77bc-a3a8-4eb3-94ef-cd218eeff0d0.jpg",
           "url": "https://link.coupang.com/a/jflnXQRTVc",
           "_ts": 1796510360.2354639
-        },
-        {
-          "name": "수려한 본 클렌징 폼, 160ml, 2개",
-          "price": "12,600원",
-          "discount_rate": 35,
-          "priceAt": "12.05 21:40",
-          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/167796047425705-264d706f-3789-425f-be50-d099beda432c.jpg",
-          "url": "https://link.coupang.com/a/jeEB0Uute8",
-          "_ts": 1796474448.43225
         }
       ]
     },
