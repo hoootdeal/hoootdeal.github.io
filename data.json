@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "켈로그 크랜베리 아몬드 그래놀라 시리얼, 1.2kg, 1개",
+          "price": "7,670원",
+          "discount_rate": 33,
+          "priceAt": "12.10 09:25",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/139939990292112-c91d9e91-211d-445a-b75c-d821e13c7ee4.jpg",
+          "url": "https://link.coupang.com/a/jl6Cgo0GPs",
+          "_ts": 1796862356.004312
+        },
+        {
           "name": "자연실록 무항생제 인증 태양초 닭볶음탕 밀키트, 600g, 1개",
           "price": "5,010원",
           "discount_rate": 62,
@@ -1446,15 +1455,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/992b7a0f-c446-4166-9cd8-7467fb44ab0612150352603108702353.png",
           "url": "https://link.coupang.com/a/jdPZ4QnCay",
           "_ts": 1796431954.682415
-        },
-        {
-          "name": "라이트앤조이 당을줄인논산딸기쨈, 480g, 5개",
-          "price": "20,600원",
-          "discount_rate": 54,
-          "priceAt": "12.05 09:19",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/c7e882a7-d05d-467f-9ac0-4330d12773a83301458962546826520.png",
-          "url": "https://link.coupang.com/a/jdNBnaK0g8",
-          "_ts": 1796429940.4271731
         }
       ]
     },
