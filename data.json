@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "배스킨라빈스 민트초코 우유, 190ml, 24개",
+          "price": "11,920원",
+          "discount_rate": 37,
+          "priceAt": "12.10 18:22",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1155570306024914-e9962cfd-802d-46a3-8836-be46bf1e68cf.jpg",
+          "url": "https://link.coupang.com/a/jmIYV5Q9HU",
+          "_ts": 1796894568.107123
+        },
+        {
           "name": "에디슨 2단계 스텐 젓가락 스푼 포크 케이스 세트, 민트, 젓가락 + 스푼 + 포크 + 케이스, 1개",
           "price": "10,900원",
           "discount_rate": 31,
@@ -1500,15 +1509,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/6c31/3a275166abe08a349ed59f914bb9fff49bb4709a04fa6566545bf3d67ca1.jpg",
           "url": "https://link.coupang.com/a/jeqDV6eqKO",
           "_ts": 1796462718.740864
-        },
-        {
-          "name": "올곧 바바김밥 매콤제육김밥 (냉동), 230g, 2개",
-          "price": "3,990원",
-          "discount_rate": 33,
-          "priceAt": "12.05 17:59",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/3200478003612590-70039def-a8e1-4a5b-9da9-bda45ac02067.jpg",
-          "url": "https://link.coupang.com/a/jeoM2x7Yl2",
-          "_ts": 1796461163.548969
         }
       ]
     },
@@ -2182,15 +2182,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/YjkxZWEw/QVBjR1kvL1J5ZndZR0luMlltSjJIWWZybEJpOTduUm1ZVFZVK1B4VndCY0Q.png",
           "url": "https://toss.shopping/_m/rybSyyal",
           "_ts": 1796464113.731807
-        },
-        {
-          "name": "후디스 소화편한 우유 바나나, 190ml, 24개",
-          "price": "10,829원",
-          "discount_rate": 67,
-          "priceAt": "12.05 18:05",
-          "image": "https://shopping.toss.im/live/temp/2026-10-13/1705a4aa-a1bb-46a6-a2b5-2b3cd4d07f0d.jpeg",
-          "url": "https://toss.shopping/_m/xo7Ap7v8",
-          "_ts": 1796461523.1951518
         }
       ]
     }
