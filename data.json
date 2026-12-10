@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "노멀라이프 국내제조 고탄력 올나감 방지 팬티 스타킹 20D 5p 세트, 스킨, FREE",
+          "price": "9,900원",
+          "discount_rate": 47,
+          "priceAt": "12.10 19:58",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1469869268035-9ee12ffb-d47f-4bec-a9b2-26cde3ce35c0.png",
+          "url": "https://link.coupang.com/a/jmPN2YTaCa",
+          "_ts": 1796900299.112499
+        },
+        {
           "name": "NUNUHANA 슬림형 다용도 이동식 틈새 트롤리, 화이트, 4단",
           "price": "7,710원",
           "discount_rate": 59,
@@ -1491,24 +1500,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2023/03/02/14/1/f5f9940e-237c-46ee-a892-25e925d332a2.jpg",
           "url": "https://link.coupang.com/a/jex8177dvM",
           "_ts": 1796469018.823646
-        },
-        {
-          "name": "노컨셉 온무드 차렵이불 침구세트",
-          "price": "19,940원",
-          "discount_rate": 62,
-          "priceAt": "12.05 19:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2023/09/04/18/0/b264505c-666c-4fc1-b9b1-cc3cd0f7e820.jpg",
-          "url": "https://link.coupang.com/a/jevzdRpzHg",
-          "_ts": 1796466854.7463748
-        },
-        {
-          "name": "립톤 콤부차 레몬, 5g, 1개, 30개입",
-          "price": "5,370원",
-          "discount_rate": 70,
-          "priceAt": "12.05 19:33",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/08/26/17/9/cdbc14ce-8f18-4a72-afda-016b6f06535f.jpg",
-          "url": "https://link.coupang.com/a/jevxRnu36i",
-          "_ts": 1796466834.516462
         }
       ]
     },
@@ -2173,15 +2164,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/NzA2ZTQ1/QUptYllsaW5uNnRXdDJnMFppVG1KSXdsakprN2Radk1sbGl6R0NicXA3SmE.png",
           "url": "https://toss.shopping/_m/JHoxZyYq",
           "_ts": 1796471498.060692
-        },
-        {
-          "name": "코리아푸드 백옥콘 강냉이, 1.4kg, 1개",
-          "price": "7,784원",
-          "discount_rate": 44,
-          "priceAt": "12.05 19:56",
-          "image": "https://shopping.toss.im/live/taca/ai/YTAxMDhk/QUoyRVBNVWFwMHFqd3FMUm1OV2N3SzJDTElNdGswTWt4MVJpNC8valBYSU4.png",
-          "url": "https://toss.shopping/_m/DFf3pSN4",
-          "_ts": 1796468187.21069
         }
       ]
     }
