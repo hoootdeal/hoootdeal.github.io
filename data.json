@@ -1554,6 +1554,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "개별포장 리얼초코 수제 브라우니, 35g, 20개",
+          "price": "14,540원",
+          "discount_rate": 30,
+          "priceAt": "12.11 08:01",
+          "image": "https://shopping.toss.im/live/temp/2025-10-20/c801363c-4424-4da4-b3ba-ffe8cc3ec046.jpeg",
+          "url": "https://toss.shopping/_m/TCo5yJUv",
+          "_ts": 1796943701.36461,
+          "_flash": true
+        },
+        {
+          "name": "대한민국농수산 착한감자탕, 3kg, 1개",
+          "price": "11,900원",
+          "discount_rate": 69,
+          "priceAt": "12.11 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/YTYyY2Uz/QVBEb25jd2JIRW5ObXp5enczTWxFaTloTVR4enRqTWs4ZVExMDV4YTBvdGg.png",
+          "url": "https://toss.shopping/_m/95RLprWp",
+          "_ts": 1796943701.364587,
+          "_flash": true
+        },
+        {
+          "name": "테오푸드 오뎅도리탕, 1.2kg, 2개",
+          "price": "27,940원",
+          "discount_rate": 64,
+          "priceAt": "12.11 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/MGM5NzM3/VG05aDhEK21NT1lxSEZxeVUrNm44WlVZbjJ6WGFoVkRzcXN0aG9vOUJncz0.png",
+          "url": "https://toss.shopping/_m/BIGgTYaj",
+          "_ts": 1796943701.364556,
+          "_flash": true
+        },
+        {
           "name": "멈칫 섬유향수, 소프트블루솝, 250ml, 2개",
           "price": "9,090원",
           "discount_rate": 77,
