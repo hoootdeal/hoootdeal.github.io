@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "파티스마트 숙취해소 소프트 츄스 믹스베리 10개, 29.5g, 4개",
+          "price": "19,890원",
+          "discount_rate": 25,
+          "priceAt": "12.10 21:29",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/0bc8c632-dbc8-422f-a517-f8f43ae8bf747014248639888330026.png",
+          "url": "https://link.coupang.com/a/jmWkxf3rFc",
+          "_ts": 1796905775.267429
+        },
+        {
           "name": "오타후쿠 텐까스 새우맛 우동 후레이크, 100g, 1개",
           "price": "3,690원",
           "discount_rate": 33,
@@ -2164,15 +2173,6 @@
           "url": "https://toss.shopping/_m/TGfOeDSD",
           "_ts": 1796482912.7777128,
           "_flash": true
-        },
-        {
-          "name": "레이데이 비타민C 에너지 앰플, 13ml, 5개",
-          "price": "8,450원",
-          "discount_rate": 81,
-          "priceAt": "12.05 21:18",
-          "image": "https://shopping.toss.im/live/temp/2026-01-16/6e6ab859-a330-49c9-be99-c53db98116a3.jpeg",
-          "url": "https://toss.shopping/_m/1Hoxhacm",
-          "_ts": 1796473112.8271968
         }
       ]
     }
