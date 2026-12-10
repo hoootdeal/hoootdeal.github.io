@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "리솔라 멸균 우유, 1L, 24개",
+          "price": "27,370원",
+          "discount_rate": 31,
+          "priceAt": "12.10 19:04",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/cce085ff-81f4-4586-8e10-16f70232674a2079735834611341657.png",
+          "url": "https://link.coupang.com/a/jmLXBOS9RI",
+          "_ts": 1796897070.427169
+        },
+        {
           "name": "배스킨라빈스 민트초코 우유, 190ml, 24개",
           "price": "11,920원",
           "discount_rate": 37,
@@ -1491,24 +1500,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/08/26/17/9/cdbc14ce-8f18-4a72-afda-016b6f06535f.jpg",
           "url": "https://link.coupang.com/a/jevxRnu36i",
           "_ts": 1796466834.516462
-        },
-        {
-          "name": "제이멜라 인 프랑스 스파클링 로제 토너 패드 150ml, 70매입, 2개",
-          "price": "8,000원",
-          "discount_rate": 42,
-          "priceAt": "12.05 19:01",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/540517518221191-f3ccebb2-f4e0-4cd6-bd82-1c4a06b9c777.jpg",
-          "url": "https://link.coupang.com/a/jetcB1jf2W",
-          "_ts": 1796464867.1183958
-        },
-        {
-          "name": "쓰임 스테이블 접시 소, 6개, 단품, 화이트",
-          "price": "7,900원",
-          "discount_rate": 67,
-          "priceAt": "12.05 18:25",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/6c31/3a275166abe08a349ed59f914bb9fff49bb4709a04fa6566545bf3d67ca1.jpg",
-          "url": "https://link.coupang.com/a/jeqDV6eqKO",
-          "_ts": 1796462718.740864
         }
       ]
     },
@@ -2173,15 +2164,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/YTAxMDhk/QUoyRVBNVWFwMHFqd3FMUm1OV2N3SzJDTElNdGswTWt4MVJpNC8valBYSU4.png",
           "url": "https://toss.shopping/_m/DFf3pSN4",
           "_ts": 1796468187.21069
-        },
-        {
-          "name": "사운독스 노이즈 캔슬링 무선 이어폰, Y-07, 화이트, 1개",
-          "price": "16,900원",
-          "discount_rate": 81,
-          "priceAt": "12.05 18:48",
-          "image": "https://shopping.toss.im/live/taca/ai/YjkxZWEw/QVBjR1kvL1J5ZndZR0luMlltSjJIWWZybEJpOTduUm1ZVFZVK1B4VndCY0Q.png",
-          "url": "https://toss.shopping/_m/rybSyyal",
-          "_ts": 1796464113.731807
         }
       ]
     }
