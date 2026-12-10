@@ -1509,6 +1509,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "푸드앳홈 다진 마늘, 1kg, 1팩",
+          "price": "5,980원",
+          "discount_rate": 65,
+          "priceAt": "12.10 14:49",
+          "image": "https://shopping.toss.im/live/taca/ai/OWNlYTg0/QU5MT3ZMYkR5UERITGJoRHo3NGNQMGhRUGZ3czYvQ1F0WWZqYjlSYUJoZ1k.png",
+          "url": "https://toss.shopping/_m/BhHCJiot",
+          "_ts": 1796881761.360283
+        },
+        {
           "name": "불곰하사 핫핸드 핫팩, 100g, 30개",
           "price": "8,030원",
           "discount_rate": 31,
