@@ -1509,15 +1509,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/211009997578691-4d54ecc0-5406-4699-ace4-ce606d8d3fc7.jpg",
           "url": "https://link.coupang.com/a/jg2uNvKErA",
           "_ts": 1796598613.415019
-        },
-        {
-          "name": "오리온 고소미, 216g, 3개",
-          "price": "6,040원",
-          "discount_rate": 24,
-          "priceAt": "12.07 07:56",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/a5689a7d-3483-461c-941c-a29cc941e4153645933168688094265.png",
-          "url": "https://link.coupang.com/a/jg1tWwfSlU",
-          "_ts": 1796597762.8877451
         }
       ]
     },
@@ -1526,6 +1517,36 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "교동 사골곰탕, 500g, 18개",
+          "price": "11,900원",
+          "discount_rate": 77,
+          "priceAt": "12.12 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/YTYwZmFj/QUtrN2N2RTVLVWJaOGVuNDJUTWtnOUZrcEoyWmpKUVRhMzVVYmlXNVVwSHk.png",
+          "url": "https://toss.shopping/_m/5HYn5sUz",
+          "_ts": 1797030066.624943,
+          "_flash": true
+        },
+        {
+          "name": "이불 옷 정리 압축파우치, MEGA, 2개입, 1세트",
+          "price": "13,700원",
+          "discount_rate": 45,
+          "priceAt": "12.12 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-10-08/899644ac-e130-4e91-b2a8-43b45b4d8b9c.jpeg",
+          "url": "https://toss.shopping/_m/DtNK8jj8",
+          "_ts": 1797030066.624918,
+          "_flash": true
+        },
+        {
+          "name": "복음자리 식물성 크림치즈, 무화과, 190g, 1개 + 블루베리, 190g, 1개",
+          "price": "11,450원",
+          "discount_rate": 23,
+          "priceAt": "12.12 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-05-21/897c66cf-11d4-428a-ba84-a3eac46feca3.png",
+          "url": "https://toss.shopping/_m/l2J8GU0k",
+          "_ts": 1797030066.624884,
+          "_flash": true
+        },
         {
           "name": "현대농산 국내산 찹쌀, 5kg, 1개",
           "price": "15,700원",
