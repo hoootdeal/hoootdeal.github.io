@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "건강하닭 할라피뇨 앤 치즈 소시지, 728g, 1개",
+          "price": "7,600원",
+          "discount_rate": 37,
+          "priceAt": "12.11 20:51",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/227908617776168-4c8e2d05-22a7-42c8-b70f-f3d5bd6be285.jpg",
+          "url": "https://link.coupang.com/a/joyvUa7Dyu",
+          "_ts": 1796989896.815083
+        },
+        {
           "name": "엠앤엠즈 크리스피 펀사이즈 초콜릿, 144g, 2개",
           "price": "9,970원",
           "discount_rate": 28,
@@ -1509,15 +1518,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/7203239594392-efa14a46-db1f-45f7-9a74-940c2d94cfa9.jpg",
           "url": "https://link.coupang.com/a/jgi0GwhGbA",
           "_ts": 1796560424.160971
-        },
-        {
-          "name": "딜라잇가든 망고 (냉동), 1kg, 1봉",
-          "price": "5,370원",
-          "discount_rate": 34,
-          "priceAt": "12.06 20:49",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/428358765474109-423b3d3c-46e0-4cfb-ba82-3978ef71f16e.jpg",
-          "url": "https://link.coupang.com/a/jgfPk737JI",
-          "_ts": 1796557752.326699
         }
       ]
     },
