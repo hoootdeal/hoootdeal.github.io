@@ -1545,6 +1545,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "밥클럽 아침밥, 210g, 36개",
+          "price": "25,900원",
+          "discount_rate": 35,
+          "priceAt": "12.11 10:07",
+          "image": "https://shopping.toss.im/live/taca/ai/ZTRjZGM2/QUpOdWdoNlVuSmxtZCthbDJrcTFqeWwva0RUTHEzVHl1YkJTU0tIZWFZdFc.png",
+          "url": "https://toss.shopping/_m/TWkJKz9i",
+          "_ts": 1796951270.22964
+        },
+        {
           "name": "개별포장 리얼초코 수제 브라우니, 35g, 20개",
           "price": "14,540원",
           "discount_rate": 30,
