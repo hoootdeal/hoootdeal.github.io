@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "세브란스케어 연세대학교 당밸런스 구수한맛 미니, 150ml, 24개",
+          "price": "20,930원",
+          "discount_rate": 43,
+          "priceAt": "12.11 09:02",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/09/01/11/0/db5e8162-1b1b-437c-baf7-29a128f9345c.jpg",
+          "url": "https://link.coupang.com/a/jnJR6L97xA",
+          "_ts": 1796947373.108049
+        },
+        {
           "name": "스타벅스 미디엄 로스트 아메리카노 원두커피믹스, 1.1g, 30개입, 1개",
           "price": "6,970원",
           "discount_rate": 31,
@@ -1536,15 +1545,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/6008216891582090-faa2c8a6-fa11-400a-a858-8651e013875b.jpg",
           "url": "https://link.coupang.com/a/jfsOEL5arA",
           "_ts": 1796516599.557599
-        },
-        {
-          "name": "바릴라 엔젤헤어 파스타면, 2개, 500g",
-          "price": "4,480원",
-          "discount_rate": 37,
-          "priceAt": "12.06 08:42",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/274132032794699-463091fd-02f9-405a-9e7b-9d8cc02dbec9.jpg",
-          "url": "https://link.coupang.com/a/jfpSgjatZk",
-          "_ts": 1796514129.998972
         }
       ]
     },
