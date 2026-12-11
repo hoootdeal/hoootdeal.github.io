@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "행복한쇼핑몰 아동용 히트업 발열 기모 내의 상하의세트, 75호, 네이비",
+          "price": "5,900원",
+          "discount_rate": 69,
+          "priceAt": "12.12 07:16",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/10/30/10/2/8c1d3ad7-0d00-4147-9d1f-72c2f12f9564.png",
+          "url": "https://link.coupang.com/a/jphbIXxJxk",
+          "_ts": 1797027406.880712
+        },
+        {
           "name": "몰티져스 트러플 밀크 초콜릿, 200g, 2개",
           "price": "11,260원",
           "discount_rate": 39,
@@ -1500,24 +1509,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/a5689a7d-3483-461c-941c-a29cc941e4153645933168688094265.png",
           "url": "https://link.coupang.com/a/jg1tWwfSlU",
           "_ts": 1796597762.8877451
-        },
-        {
-          "name": "곰곰 설향딸기, 500g(M), 1팩",
-          "price": "8,990원",
-          "discount_rate": 39,
-          "priceAt": "12.07 07:14",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/3378613400487502-d7d50459-a12d-4a36-9eb7-880069dfd644.jpg",
-          "url": "https://link.coupang.com/a/jgYxPu81e0",
-          "_ts": 1796595296.341776
-        },
-        {
-          "name": "서울우유 1급A우유, 2.3L, 1개",
-          "price": "5,300원",
-          "discount_rate": 28,
-          "priceAt": "12.07 07:06",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/31538432386165-74a6c0f0-448c-480f-9c9e-bf3db0c4dc3f.jpg",
-          "url": "https://link.coupang.com/a/jgXWeLltdc",
-          "_ts": 1796594786.517348
         }
       ]
     },
