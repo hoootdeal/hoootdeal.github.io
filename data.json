@@ -1509,15 +1509,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/428358765474109-423b3d3c-46e0-4cfb-ba82-3978ef71f16e.jpg",
           "url": "https://link.coupang.com/a/jgfPk737JI",
           "_ts": 1796557752.326699
-        },
-        {
-          "name": "무지개맨션 타이 업 커버 립틴트, 03 핑크스텝, 1개",
-          "price": "6,900원",
-          "discount_rate": 39,
-          "priceAt": "12.06 20:09",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1211264141791062-f76dd0e3-fea5-4759-b753-07de81ad1bf9.jpg",
-          "url": "https://link.coupang.com/a/jgcYDg530u",
-          "_ts": 1796555359.206976
         }
       ]
     },
@@ -1526,6 +1517,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "현대농산 국내산 찹쌀, 5kg, 1개",
+          "price": "15,700원",
+          "discount_rate": 44,
+          "priceAt": "12.11 20:19",
+          "image": "https://shopping.toss.im/372/live/product/737285031/3725fb7d-b550-458d-a46d-4285e788ca70.jpg",
+          "url": "https://toss.shopping/_m/1jHPuRW",
+          "_ts": 1796987973.38167
+        },
         {
           "name": "목우촌 주부9단 살코기햄, 1kg, 2개",
           "price": "20,400원",
