@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "네이쳐러브메레 유아 오리지널 섬유유연제 허브가든향 리필, 1.3L, 8개",
+          "price": "20,900원",
+          "discount_rate": 44,
+          "priceAt": "12.11 15:34",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/ca9781c2-0b7c-4dc9-a3cc-5b12552c55579156867800602564952.png",
+          "url": "https://link.coupang.com/a/jobRZTPBQa",
+          "_ts": 1796970880.941337
+        },
+        {
           "name": "신지모루 자력강화 3장 수납 모션 애니메이션 맥세이프 M 비카 가죽 카드지갑 케이스, 라벤더, 1개",
           "price": "7,900원",
           "discount_rate": 43,
@@ -1527,15 +1536,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/a1c1b301-aabe-46a2-9eb2-5f8e99f689313528027260052355079.png",
           "url": "https://link.coupang.com/a/jfVDwMl4X6",
           "_ts": 1796540799.14658
-        },
-        {
-          "name": "프레시몬 레드용과, 3kg, 1개",
-          "price": "13,150원",
-          "discount_rate": 40,
-          "priceAt": "12.06 15:25",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2644608501914491-8e423ec9-aaec-4d3f-a424-cccd9c382f80.jpg",
-          "url": "https://link.coupang.com/a/jfSG7WXC3M",
-          "_ts": 1796538329.956855
         }
       ]
     },
