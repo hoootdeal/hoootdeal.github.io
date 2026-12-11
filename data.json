@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "곰곰 설향딸기, 500g(M), 1팩",
+          "price": "8,800원",
+          "discount_rate": 36,
+          "priceAt": "12.12 08:28",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/3378613400487502-d7d50459-a12d-4a36-9eb7-880069dfd644.jpg",
+          "url": "https://link.coupang.com/a/jpmhNlbCai",
+          "_ts": 1797031685.559603
+        },
+        {
           "name": "배스킨라빈스 베리베리 스트로베리 우유, 190ml, 24개",
           "price": "11,170원",
           "discount_rate": 24,
@@ -1500,15 +1509,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/12654990752304-08f97314-1ba8-41de-b403-e978d8b6d522.jpg",
           "url": "https://link.coupang.com/a/jg5oHgXjYi",
           "_ts": 1796601051.062028
-        },
-        {
-          "name": "완전두유 검은콩 검은참깨 고칼슘, 190ml, 16개",
-          "price": "4,830원",
-          "discount_rate": 30,
-          "priceAt": "12.07 08:10",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/211009997578691-4d54ecc0-5406-4699-ace4-ce606d8d3fc7.jpg",
-          "url": "https://link.coupang.com/a/jg2uNvKErA",
-          "_ts": 1796598613.415019
         }
       ]
     },
@@ -2113,66 +2113,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-07-06/a2d7490a-bb0e-4f2c-89b4-b89db1fc7a43.png",
           "url": "https://toss.shopping/_m/bATJNjKe",
           "_ts": 1796606417.0521102
-        },
-        {
-          "name": "올챌린지 뽑아쓰는 3겹 키친타월 그레이, 100매, 9개",
-          "price": "6,900원",
-          "discount_rate": 65,
-          "priceAt": "12.07 08:04",
-          "image": "https://shopping.toss.im/live/taca/ai/NDdmYzU2/QUpaVFN6bExPMHBMWEppV09iV2tVc1JLbENwTUtXWjRTNjFyZVdOalM0MFo.png",
-          "url": "https://toss.shopping/_m/9Cpi9ekh",
-          "_ts": 1796598249.240912,
-          "_flash": true
-        },
-        {
-          "name": "풍연 굳지않는 쑥+백미 절편세트, 50g, 20개",
-          "price": "7,780원",
-          "discount_rate": 61,
-          "priceAt": "12.07 08:04",
-          "image": "https://shopping.toss.im/live/taca/ai/ZjMxZmVl/ZTVoNWpkWTVacm41azhmTVRreDdNN0o1dExIazVOd3VtTVl5azNPeGEyMD0.png",
-          "url": "https://toss.shopping/_m/nzSgUbOf",
-          "_ts": 1796598249.240888,
-          "_flash": true
-        },
-        {
-          "name": "테팔 셰프드 프랑스 궁중팬, 28cm, 1개",
-          "price": "19,990원",
-          "discount_rate": 89,
-          "priceAt": "12.07 08:04",
-          "image": "https://shopping.toss.im/live/taca/ai/ZTZjNTE5/VExiU2FTeVV0U2tTa3BWa1ZHbHNscGxwSnBhaksxclNqV3l0UzFLVVMwcz0.png",
-          "url": "https://toss.shopping/_m/Z4G4rBxC",
-          "_ts": 1796598249.2408519,
-          "_flash": true
-        },
-        {
-          "name": "연세우유 저지방 우유, 190ml, 48개",
-          "price": "22,900원",
-          "discount_rate": 47,
-          "priceAt": "12.07 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-10-22/29e8ed7e-f7e8-4a2f-9a42-cd9e516097a2.jpeg",
-          "url": "https://toss.shopping/_m/9S85bP01",
-          "_ts": 1796598221.175902,
-          "_flash": true
-        },
-        {
-          "name": "누벨린 디펜턴 토탈 솔루션 앰플 세럼, 30ml, 2개",
-          "price": "13,850원",
-          "discount_rate": 84,
-          "priceAt": "12.07 08:03",
-          "image": "https://shopping.toss.im/live/temp/2026-02-24/9baed7ef-d970-4470-a73e-ae10683da11a.jpeg",
-          "url": "https://toss.shopping/_m/NHVWdNAd",
-          "_ts": 1796598221.175877,
-          "_flash": true
-        },
-        {
-          "name": "영진약품 초임계 알티지오메가3 퓨어골드, 30.96g, 30캡슐, 3박스",
-          "price": "17,200원",
-          "discount_rate": 94,
-          "priceAt": "12.07 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/OGFjNzI4/QU01Ym1aUXpqNmVHdlk0NzJXMkdINDc0ZWVTMEVyQnNNOGp4K0h2QzlCZUU.png",
-          "url": "https://toss.shopping/_m/B9LF6gNp",
-          "_ts": 1796598221.175838,
-          "_flash": true
         }
       ]
     }
