@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "널담 고단백 저당 네모바게트 치즈올리브 (냉동), 90g, 20개, 1개입",
+          "price": "15,930원",
+          "discount_rate": 33,
+          "priceAt": "12.11 09:43",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/181349866774907-ca153a83-8f59-40be-8dee-102826c4924c.jpg",
+          "url": "https://link.coupang.com/a/jnMNmImL7I",
+          "_ts": 1796949827.033988
+        },
+        {
           "name": "세브란스케어 연세대학교 당밸런스 구수한맛 미니, 150ml, 24개",
           "price": "20,930원",
           "discount_rate": 43,
@@ -1527,24 +1536,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/05/13/16/6/c1fdd9be-9346-40d3-a185-f58dd0bc7c7a.jpg",
           "url": "https://link.coupang.com/a/jfv4CgIcN2",
           "_ts": 1796519334.991341
-        },
-        {
-          "name": "타요 익스트림 자동 버블건, 타요, 1개",
-          "price": "8,300원",
-          "discount_rate": 33,
-          "priceAt": "12.06 09:36",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/8b66/492b0dcac337a60b0dadfa1d99d3267d08ae734c56854dde604fb0108151.jpg",
-          "url": "https://link.coupang.com/a/jftKfR5qyO",
-          "_ts": 1796517380.2666008
-        },
-        {
-          "name": "주원산오리 싸먹는 오리슬라이스, 80g, 12개",
-          "price": "16,830원",
-          "discount_rate": 34,
-          "priceAt": "12.06 09:23",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/6008216891582090-faa2c8a6-fa11-400a-a858-8651e013875b.jpg",
-          "url": "https://link.coupang.com/a/jfsOEL5arA",
-          "_ts": 1796516599.557599
         }
       ]
     },
