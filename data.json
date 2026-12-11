@@ -1518,15 +1518,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/31538432386165-74a6c0f0-448c-480f-9c9e-bf3db0c4dc3f.jpg",
           "url": "https://link.coupang.com/a/jgXWeLltdc",
           "_ts": 1796594786.517348
-        },
-        {
-          "name": "청정원 클래식 돈카츠 소스, 400g, 2개",
-          "price": "3,180원",
-          "discount_rate": 47,
-          "priceAt": "12.06 21:33",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/7203239594392-efa14a46-db1f-45f7-9a74-940c2d94cfa9.jpg",
-          "url": "https://link.coupang.com/a/jgi0GwhGbA",
-          "_ts": 1796560424.160971
         }
       ]
     },
@@ -2131,45 +2122,6 @@
           "url": "https://toss.shopping/_m/B9LF6gNp",
           "_ts": 1796598221.175838,
           "_flash": true
-        },
-        {
-          "name": "샤오커오라 비타팝스, 1kg, 1개",
-          "price": "18,950원",
-          "discount_rate": 53,
-          "priceAt": "12.07 00:01",
-          "image": "https://shopping.toss.im/live/temp/2025-12-24/6ecb1b73-4022-4807-8b02-1f49c892053d.jpeg",
-          "url": "https://toss.shopping/_m/BrPzPuRw",
-          "_ts": 1796569315.701654,
-          "_flash": true
-        },
-        {
-          "name": "연세두유 고단백 플레인 무가당 12g, 190ml, 32개",
-          "price": "18,900원",
-          "discount_rate": 52,
-          "priceAt": "12.07 00:01",
-          "image": "https://shopping.toss.im/live/temp/2026-10-19/953487e9-6267-4a74-9294-dac8ea561652.jpeg",
-          "url": "https://toss.shopping/_m/no4Vwm4j",
-          "_ts": 1796569315.7016242,
-          "_flash": true
-        },
-        {
-          "name": "슈틸루스터 클린 풋 전동 무선 발각질제거기, 화이트, 1개",
-          "price": "19,900원",
-          "discount_rate": 75,
-          "priceAt": "12.07 00:01",
-          "image": "https://shopping.toss.im/live/taca/ai/ZTk3MmIz/QUlld0xROXFXOExZc1lhL01lRHNXcmxhUjdEZXBiZzlKMXR0d2w1KzFLMlo.png",
-          "url": "https://toss.shopping/_m/DJgXsKRr",
-          "_ts": 1796569315.701588,
-          "_flash": true
-        },
-        {
-          "name": "제주도산 극조생 햇귤, 10kg, 1박스",
-          "price": "9,990원",
-          "discount_rate": 77,
-          "priceAt": "12.06 21:50",
-          "image": "https://shopping.toss.im/live/temp/2026-11-10/13adb5de-39f5-45f1-87c3-97a1e0b0d3be.png",
-          "url": "https://toss.shopping/_m/tIVVPDmB",
-          "_ts": 1796561429.7490938
         }
       ]
     }
