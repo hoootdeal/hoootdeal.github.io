@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "신지모루 자력강화 3장 수납 모션 애니메이션 맥세이프 M 비카 가죽 카드지갑 케이스, 라벤더, 1개",
+          "price": "7,900원",
+          "discount_rate": 43,
+          "priceAt": "12.11 15:01",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/13015979980541-d4e4fc67-0743-4264-88ba-029047123706.jpg",
+          "url": "https://link.coupang.com/a/jn9t9axBJY",
+          "_ts": 1796968878.647874
+        },
+        {
           "name": "아로마티카 바이탈라이징 로즈마리 컨센트레이티드 에센스, 100ml, 1개",
           "price": "8,900원",
           "discount_rate": 43,
@@ -1527,15 +1536,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2644608501914491-8e423ec9-aaec-4d3f-a424-cccd9c382f80.jpg",
           "url": "https://link.coupang.com/a/jfSG7WXC3M",
           "_ts": 1796538329.956855
-        },
-        {
-          "name": "바세린 립 테라피 컬러 플러스 케어 밤, 4.2g, 3개, 애플 마티니",
-          "price": "11,970원",
-          "discount_rate": 60,
-          "priceAt": "12.06 14:44",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/ff0a832f-0c3f-407a-b501-d9caa55beb874628329807212172430.png",
-          "url": "https://link.coupang.com/a/jfPNdcJczc",
-          "_ts": 1796535892.866244
         }
       ]
     },
@@ -2161,15 +2161,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/NzBkMTZj/TlJnNnhzWmg1aEk4Snc1bU1POWFucUhXYXZ3bmRHaGkxeGcvY0U2b3RiZz0.png",
           "url": "https://toss.shopping/_m/d9IFMl2p",
           "_ts": 1796542891.861202
-        },
-        {
-          "name": "국내산 세척사과, 2kg, 1박스",
-          "price": "7,390원",
-          "discount_rate": 70,
-          "priceAt": "12.06 14:29",
-          "image": "https://shopping.toss.im/live/temp/2026-08-07/a632e06d-22bc-4d02-a12a-6a532bc5197a.png",
-          "url": "https://toss.shopping/_m/jgHyJeDs",
-          "_ts": 1796534984.243829
         }
       ]
     }
