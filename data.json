@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "까페리얼 아메리카노 블랙 무라벨, 20개, 350ml",
+          "price": "11,690원",
+          "discount_rate": 38,
+          "priceAt": "12.11 19:07",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/154912394493690-c67aabc5-d3c2-4ee2-951e-3563a9a444a3.jpg",
+          "url": "https://link.coupang.com/a/joq51uzk84",
+          "_ts": 1796983669.276124
+        },
+        {
           "name": "영주마실 사과 소과 5~6개입, 1개, 1kg",
           "price": "4,200원",
           "discount_rate": 30,
@@ -1509,15 +1518,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/08/29/17/6/f9059840-e526-43ce-b2e1-7d4fe99de91f.jpg",
           "url": "https://link.coupang.com/a/jf96BourKK",
           "_ts": 1796552947.316895
-        },
-        {
-          "name": "닥터지 스킨부스트 PDRN 선 세럼 SPF50+ PA++++, 50ml, 2개",
-          "price": "16,380원",
-          "discount_rate": 30,
-          "priceAt": "12.06 18:48",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/38f863ed-2108-4474-9b15-83593628e2c27218614521780924644.png",
-          "url": "https://link.coupang.com/a/jf7dM58KYK",
-          "_ts": 1796550525.415015
         }
       ]
     },
