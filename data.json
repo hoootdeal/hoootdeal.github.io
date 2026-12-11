@@ -1518,6 +1518,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "삼천포 쫄쫄이 오징어 굽지않고 바로먹는 오징어, 300g, 8~10미",
+          "price": "20,620원",
+          "discount_rate": 37,
+          "priceAt": "12.12 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/MGI1MDE4/RzhsNjc0Wms2NDN1MXZNOFI3SDFqRlBqcUY0WXFjanZyMVFGZWo1VS80RT0.png",
+          "url": "https://toss.shopping/_m/FP5MIQeg",
+          "_ts": 1797030095.866364,
+          "_flash": true
+        },
+        {
+          "name": "애슐리 크런치즈엣지 피자, 트리플치즈 395g 1개 + 포테이토 495g 1개 + 페퍼로니 385g 1개, 1세트",
+          "price": "20,850원",
+          "discount_rate": 39,
+          "priceAt": "12.12 08:01",
+          "image": "https://shopping.toss.im/live/temp/2025-06-19/7d45bb8e-fc69-4f33-a86c-41aba68b9dd3.jpeg",
+          "url": "https://toss.shopping/_m/B779uZL3",
+          "_ts": 1797030095.8663418,
+          "_flash": true
+        },
+        {
+          "name": "바른 전라도 열무자박이 김치, 1kg, 1개",
+          "price": "6,600원",
+          "discount_rate": 64,
+          "priceAt": "12.12 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-08-29/57a4c3f8-d74a-4fba-8fdc-89198de4a4fa.jpeg",
+          "url": "https://toss.shopping/_m/1UItnORl",
+          "_ts": 1797030095.866312,
+          "_flash": true
+        },
+        {
           "name": "교동 사골곰탕, 500g, 18개",
           "price": "11,900원",
           "discount_rate": 77,
