@@ -1527,6 +1527,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "깨끗한나라 순수 프리미엄 명가, 3겹, 30m, 30롤, 1개",
+          "price": "16,190원",
+          "discount_rate": 40,
+          "priceAt": "12.11 17:51",
+          "image": "https://shopping.toss.im/live/taca/ai/ODk0ZGQ2/Y0w1OHJvdEIwems4VkEvRzhSbXRHVXp2ZU9hempvZWJmREZKYWJ0RTk5UT0.png",
+          "url": "https://toss.shopping/_m/DWtF5cfv",
+          "_ts": 1796979065.590114
+        },
+        {
           "name": "바리스타룰스 원데이 무라벨, 아메리카노, 350ml, 20개",
           "price": "14,090원",
           "discount_rate": 71,
