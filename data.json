@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "배스킨라빈스 베리베리 스트로베리 우유, 190ml, 24개",
+          "price": "11,170원",
+          "discount_rate": 24,
+          "priceAt": "12.12 07:53",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/50559711779578-9a756e43-5dfc-40e4-a276-d486914b496c.jpg",
+          "url": "https://link.coupang.com/a/jpjMnL45ng",
+          "_ts": 1797029582.011656
+        },
+        {
           "name": "행복한쇼핑몰 아동용 히트업 발열 기모 내의 상하의세트, 75호, 네이비",
           "price": "5,900원",
           "discount_rate": 69,
