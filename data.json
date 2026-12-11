@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "팔도 아리 모던누들 봉골레, 125g, 4개",
+          "price": "2,840원",
+          "discount_rate": 40,
+          "priceAt": "12.11 16:11",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/06/01/11/1/9d69f6ba-89d0-42c1-b71f-0c3983c673ed.png",
+          "url": "https://link.coupang.com/a/joevzH2xYi",
+          "_ts": 1796973094.8105018
+        },
+        {
           "name": "네이쳐러브메레 유아 오리지널 섬유유연제 허브가든향 리필, 1.3L, 8개",
           "price": "20,900원",
           "discount_rate": 44,
@@ -1527,15 +1536,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/699738310956041-082c5bd5-43a8-4d30-a83a-4a38b371c804.jpg",
           "url": "https://link.coupang.com/a/jfXlJbu35g",
           "_ts": 1796542236.547405
-        },
-        {
-          "name": "더미식 육즙새우교자 (냉동), 315g, 8개",
-          "price": "19,800원",
-          "discount_rate": 27,
-          "priceAt": "12.06 16:06",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/a1c1b301-aabe-46a2-9eb2-5f8e99f689313528027260052355079.png",
-          "url": "https://link.coupang.com/a/jfVDwMl4X6",
-          "_ts": 1796540799.14658
         }
       ]
     },
