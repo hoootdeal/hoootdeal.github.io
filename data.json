@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "아로마티카 바이탈라이징 로즈마리 컨센트레이티드 에센스, 100ml, 1개",
+          "price": "8,900원",
+          "discount_rate": 43,
+          "priceAt": "12.11 14:23",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/996499799045417-710962b7-77c6-4476-aa0a-0e65ab0a515b.jpg",
+          "url": "https://link.coupang.com/a/jn6M1Sfe3M",
+          "_ts": 1796966615.744106
+        },
+        {
           "name": "삼성전자 일반 306L 2도어 냉장고 방문설치, 그레이, RB30D4051S9",
           "price": "306,190원",
           "discount_rate": 52,
@@ -1527,15 +1536,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/ff0a832f-0c3f-407a-b501-d9caa55beb874628329807212172430.png",
           "url": "https://link.coupang.com/a/jfPNdcJczc",
           "_ts": 1796535892.866244
-        },
-        {
-          "name": "널담 마카롱 감동세트 8종 (냉동), 50g, 8개입, 2세트",
-          "price": "16,540원",
-          "discount_rate": 27,
-          "priceAt": "12.06 14:05",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/6982207469104381-4e8df4e2-ca97-4a0f-b543-63b4458fe08e.jpg",
-          "url": "https://link.coupang.com/a/jfMZDjCouG",
-          "_ts": 1796533540.4186711
         }
       ]
     },
