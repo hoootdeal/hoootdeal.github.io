@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "삼성전자 일반 306L 2도어 냉장고 방문설치, 그레이, RB30D4051S9",
+          "price": "306,190원",
+          "discount_rate": 52,
+          "priceAt": "12.11 13:36",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/34224491800435-03ecfea4-15c6-4713-987a-6bee62c9aa37.jpg",
+          "url": "https://link.coupang.com/a/jn3pAwNGjQ",
+          "_ts": 1796963778.154855
+        },
+        {
           "name": "바프 군옥수수맛 아몬드, 190g, 5개",
           "price": "13,290원",
           "discount_rate": 35,
@@ -1527,15 +1536,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/6982207469104381-4e8df4e2-ca97-4a0f-b543-63b4458fe08e.jpg",
           "url": "https://link.coupang.com/a/jfMZDjCouG",
           "_ts": 1796533540.4186711
-        },
-        {
-          "name": "오뚜기 참깨 돈까스 소스, 470g, 2개",
-          "price": "4,350원",
-          "discount_rate": 29,
-          "priceAt": "12.06 13:30",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/51606102513892-5edda5fc-6fae-4e23-a723-587640c3090b.png",
-          "url": "https://link.coupang.com/a/jfKrBKsyiG",
-          "_ts": 1796531402.327041
         }
       ]
     },
