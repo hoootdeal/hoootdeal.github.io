@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "바프 군옥수수맛 아몬드, 190g, 5개",
+          "price": "13,290원",
+          "discount_rate": 35,
+          "priceAt": "12.11 13:24",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/95189235725571-26275634-8b2c-405f-b88c-f5409ccf5323.jpg",
+          "url": "https://link.coupang.com/a/jn2zfpIzeK",
+          "_ts": 1796963070.919958
+        },
+        {
           "name": "마녀공장 히알루론 하이드레이팅 선크림 SPF50+ PA++++, 35ml, 2개",
           "price": "10,190원",
           "discount_rate": 47,
@@ -2152,15 +2161,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-08-07/a632e06d-22bc-4d02-a12a-6a532bc5197a.png",
           "url": "https://toss.shopping/_m/jgHyJeDs",
           "_ts": 1796534984.243829
-        },
-        {
-          "name": "이지앤프리 에어클립 김보관용기, 1L, 2개",
-          "price": "6,590원",
-          "discount_rate": 59,
-          "priceAt": "12.06 13:22",
-          "image": "https://shopping.toss.im/live/temp/2026-09-08/e3d23a22-2b87-4fac-a59d-cb8876295539.jpg",
-          "url": "https://toss.shopping/_m/tzNaifhq",
-          "_ts": 1796530976.694788
         }
       ]
     }
