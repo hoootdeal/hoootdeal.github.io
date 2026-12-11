@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "켈로그 현미 푸레이크, 550g, 1개",
+          "price": "4,400원",
+          "discount_rate": 56,
+          "priceAt": "12.11 19:39",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/02/11/17/5/9138d29d-a056-4939-8a72-690cb386dd76.jpg",
+          "url": "https://link.coupang.com/a/jotlRBU7Xw",
+          "_ts": 1796985569.756626
+        },
+        {
           "name": "까페리얼 아메리카노 블랙 무라벨, 20개, 350ml",
           "price": "11,690원",
           "discount_rate": 38,
@@ -2143,15 +2152,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-11-10/13adb5de-39f5-45f1-87c3-97a1e0b0d3be.png",
           "url": "https://toss.shopping/_m/tIVVPDmB",
           "_ts": 1796561429.7490938
-        },
-        {
-          "name": "팬택 파스텔 초고속 45W C to C 케이블 세트, 3개입, 색상 랜덤, 2m, 1개",
-          "price": "7,800원",
-          "discount_rate": 53,
-          "priceAt": "12.06 19:39",
-          "image": "https://shopping.toss.im/live/taca/ai/MTI3MDli/WVR4OVFlVStEK0Z3L3ZZQkMrZjRQQTVUKzQ0RWNYWHUvZ01EL1B2SWpnTT0.png",
-          "url": "https://toss.shopping/_m/fqTt9h6t",
-          "_ts": 1796553563.580703
         }
       ]
     }
