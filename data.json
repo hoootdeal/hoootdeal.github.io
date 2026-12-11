@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "케라시스 두피스파 비듬케어 샴푸 아쿠아블루, 750ml, 1개",
+          "price": "6,360원",
+          "discount_rate": 47,
+          "priceAt": "12.11 17:49",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/48456341807110-f70bd5c2-d104-4aac-b3e9-20ad588d55b4.png",
+          "url": "https://link.coupang.com/a/jolsVisbO8",
+          "_ts": 1796978941.636267
+        },
+        {
           "name": "라이트앤조이 애플사이다비니거, 345ml, 1개",
           "price": "2,980원",
           "discount_rate": 41,
@@ -1509,15 +1518,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/07/09/9/8/91f4f197-c145-4ccd-ba07-88f4f7af5f96.jpg",
           "url": "https://link.coupang.com/a/jf4QETwxtQ",
           "_ts": 1796548532.305526
-        },
-        {
-          "name": "수려한 본 탄력 아이크림, 25ml, 2개",
-          "price": "37,530원",
-          "discount_rate": 34,
-          "priceAt": "12.06 17:35",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/543931504427262-3f54d064-2577-4039-9829-3c6e85cfc23b.jpg",
-          "url": "https://link.coupang.com/a/jf1Z9d5X2H",
-          "_ts": 1796546141.7131362
         }
       ]
     },
