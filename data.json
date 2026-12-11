@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "풀무원 제대로 채운 김치왕만두 (냉동), 1.4kg, 1개",
+          "price": "7,770원",
+          "discount_rate": 36,
+          "priceAt": "12.11 10:48",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/523c/fd011684a16d72cc6ce1d42cd9365dac1cf0170a87461ad60504d1cc63e7.jpg",
+          "url": "https://link.coupang.com/a/jnRqHpHWTs",
+          "_ts": 1796953718.86306
+        },
+        {
           "name": "랩신 항균 스프레이 용기형 리필, 390ml, 1개",
           "price": "5,100원",
           "discount_rate": 38,
@@ -1527,15 +1536,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/7fdf/d6ec8e87ed6a2eed056e7411b558da46f070ca1bac7e316af3cd54c02ded.jpg",
           "url": "https://link.coupang.com/a/jfBCaqWfK0",
           "_ts": 1796523987.28253
-        },
-        {
-          "name": "풀무원 아임 리얼 스트로베리, 700ml, 2개",
-          "price": "10,980원",
-          "discount_rate": 29,
-          "priceAt": "12.06 10:43",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/15523532816992-0cec9c35-6aba-4a04-830a-28b41062120b.jpg",
-          "url": "https://link.coupang.com/a/jfyx5WfdE4",
-          "_ts": 1796521413.228472
         }
       ]
     },
