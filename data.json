@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "영주마실 사과 소과 5~6개입, 1개, 1kg",
+          "price": "4,200원",
+          "discount_rate": 30,
+          "priceAt": "12.11 18:28",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/lano5xas/bff458b641a64ba2846f31697154fa92.jpg",
+          "url": "https://link.coupang.com/a/joojteUKOq",
+          "_ts": 1796981332.795957
+        },
+        {
           "name": "케라시스 두피스파 비듬케어 샴푸 아쿠아블루, 750ml, 1개",
           "price": "6,360원",
           "discount_rate": 47,
@@ -1509,15 +1518,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/38f863ed-2108-4474-9b15-83593628e2c27218614521780924644.png",
           "url": "https://link.coupang.com/a/jf7dM58KYK",
           "_ts": 1796550525.415015
-        },
-        {
-          "name": "샤바스 국내산 프리미엄 미오르 욕실화, 딥그린, 270mm, 1개",
-          "price": "5,330원",
-          "discount_rate": 53,
-          "priceAt": "12.06 18:15",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/07/09/9/8/91f4f197-c145-4ccd-ba07-88f4f7af5f96.jpg",
-          "url": "https://link.coupang.com/a/jf4QETwxtQ",
-          "_ts": 1796548532.305526
         }
       ]
     },
