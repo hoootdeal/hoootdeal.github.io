@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "타바스코 핫소스, 150ml, 1개",
+          "price": "6,730원",
+          "discount_rate": 23,
+          "priceAt": "12.12 11:12",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/a12b/9c8ae87a289d0d60820f1ff03d2bff02cdd9cd9bfff07cd806f7494d900d.jpg",
+          "url": "https://link.coupang.com/a/jpx0BxRSTY",
+          "_ts": 1797041529.7884438
+        },
+        {
           "name": "널담 고단백 저당 네모바게트 크랜베리호두 (냉동), 90g, 20개, 1개입",
           "price": "14,980원",
           "discount_rate": 23,
@@ -1500,15 +1509,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/inaqxxtq/d8ff691cebae4acaa74606e6b06ab664.jpg",
           "url": "https://link.coupang.com/a/jhhL4Y4l4K",
           "_ts": 1796611445.051569
-        },
-        {
-          "name": "마루찬 고츠모리 시오 야끼소바 156g 12개",
-          "price": "21,760원",
-          "discount_rate": 34,
-          "priceAt": "12.07 11:06",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/32e5/451854112fdd7e62c1b97ce4d90c091bf42a70c8dbfe312291406bc0cadd.jpg",
-          "url": "https://link.coupang.com/a/jhe39wr3vw",
-          "_ts": 1796609167.984865
         }
       ]
     },
