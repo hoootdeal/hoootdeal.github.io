@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "크라운 콘칲 44g x 3p + 카라멜콘 땅콩 46g x 3p + 못말리는 신짱 73g x 3p + 죠리퐁 50g x 3p 세트, 1세트",
+          "price": "6,980원",
+          "discount_rate": 29,
+          "priceAt": "12.13 07:23",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1133498175169246-3e11b781-f129-4eb1-9d95-2c484ace9928.jpg",
+          "url": "https://link.coupang.com/a/jqWBCwb7ZI",
+          "_ts": 1797114236.423954
+        },
+        {
           "name": "락앤락 클래식 대용량 파통 밀폐용기, 2개, 3.4L",
           "price": "7,380원",
           "discount_rate": 34,
@@ -1401,24 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/c4da1792-065f-47fa-b2bf-d84821713638376988147895344424.png",
           "url": "https://link.coupang.com/a/jiEBdUJSDI",
           "_ts": 1796682663.214304
-        },
-        {
-          "name": "매직캔 프리베 리필봉투 PLUS 280R10B, 280ml, 1박스",
-          "price": "16,400원",
-          "discount_rate": 34,
-          "priceAt": "12.08 07:09",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/d386/6e7b2093ea9fba0a6fd37f21040d2e5c0f2a67753724612368944965827c.jpg",
-          "url": "https://link.coupang.com/a/jiC3XxnEOW",
-          "_ts": 1796681373.045488
-        },
-        {
-          "name": "오리온 비쵸비 딸기, 125g, 3개",
-          "price": "6,040원",
-          "discount_rate": 24,
-          "priceAt": "12.08 07:05",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/144320394134863-ef987afd-bf5a-40ea-83dd-eb533198bc01.jpg",
-          "url": "https://link.coupang.com/a/jiCKS2egUe",
-          "_ts": 1796681114.541439
         }
       ]
     },
