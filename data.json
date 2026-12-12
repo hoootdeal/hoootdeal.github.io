@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "닐슨메시 바닐라 빈 페이스트, 118g, 2개",
+          "price": "40,340원",
+          "discount_rate": 33,
+          "priceAt": "12.12 20:06",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/8388/1f4eaab55c1f658d6837adac634fe4bb975a0d760f6888bf704e1dadeb92.jpg",
+          "url": "https://link.coupang.com/a/jqadBGXk96",
+          "_ts": 1797073612.047248
+        },
+        {
           "name": "파스퇴르 바른목장 우유, 250ml, 20개",
           "price": "17,250원",
           "discount_rate": 27,
@@ -1437,15 +1446,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/37243353531561-95a32fb5-203b-41d9-bbe6-4cbecc0ce17b.jpg",
           "url": "https://link.coupang.com/a/jhS871OpPM",
           "_ts": 1796642820.479773
-        },
-        {
-          "name": "가나 프리미엄 랑드샤 쇼콜라 초콜릿, 91g, 2개",
-          "price": "4,620원",
-          "discount_rate": 34,
-          "priceAt": "12.07 19:48",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/157504610862574-cc63cf9b-515e-4fe1-be25-9cf16bdf2a63.jpg",
-          "url": "https://link.coupang.com/a/jhQniCVJme",
-          "_ts": 1796640492.698935
         }
       ]
     },
