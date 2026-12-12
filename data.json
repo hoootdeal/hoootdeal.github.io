@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "해찬들 고기전용 쌈장, 200g, 2개",
+          "price": "3,640원",
+          "discount_rate": 51,
+          "priceAt": "12.12 17:33",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/104225718260269-7d69e095-a681-4e1b-8dad-c5c9e41ed14f.png",
+          "url": "https://link.coupang.com/a/jpZe6yTcxo",
+          "_ts": 1797064396.094173
+        },
+        {
           "name": "바겐슈타이거 연마제 없는 스텐 사각 트레이 세트, No.03(355 x 265 x 50 mm), 밧드 + 랙 + 트레이, 1세트",
           "price": "10,900원",
           "discount_rate": 34,
@@ -1455,15 +1464,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/489430126293542-d0612e51-671c-4ea5-b5e6-dbaf257e7071.jpg",
           "url": "https://link.coupang.com/a/jhGUtCZubT",
           "_ts": 1796632546.351111
-        },
-        {
-          "name": "클룹 제로소다 복숭아, 500ml, 24개",
-          "price": "16,280원",
-          "discount_rate": 38,
-          "priceAt": "12.07 16:56",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2808487594159265-8d17dea9-c0ce-4a21-86ca-6799eb293a03.jpg",
-          "url": "https://link.coupang.com/a/jhD7aN11DE",
-          "_ts": 1796630200.2836301
         }
       ]
     },
