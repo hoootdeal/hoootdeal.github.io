@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "잭슨스 아보카도 오일 고구마칩 씨솔트, 142g, 1개",
+          "price": "5,110원",
+          "discount_rate": 27,
+          "priceAt": "12.13 08:51",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1399306265619032-ce35cd12-8e8a-4862-8353-b35414a0634b.jpg",
+          "url": "https://link.coupang.com/a/jq2Ta0pNIG",
+          "_ts": 1797119512.454145
+        },
+        {
           "name": "델몬트 골드파인, 545g, 1개",
           "price": "6,550원",
           "discount_rate": 25,
