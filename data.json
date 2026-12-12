@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "루나 컨실 블렌더 팔레트 6g, 1호 클리어 커버, 1개",
+          "price": "10,030원",
+          "discount_rate": 34,
+          "priceAt": "12.12 12:32",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6670/3d8ee713d18a2bc6d3e152f44a63c468977e4ba649e89eea2ca6fba4fe4b.jpg",
+          "url": "https://link.coupang.com/a/jpDJZ8osFg",
+          "_ts": 1797046343.157911
+        },
+        {
           "name": "아동용 몬풋 키즈 컬러 스트라이프 중목5족, 아이보리, S(4~6세)",
           "price": "3,900원",
           "discount_rate": 78,
@@ -1491,24 +1500,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/4dd4/273c1609f20e400e19ade03e4977e5a7545910a44721d629979edb4a70c3.jpg",
           "url": "https://link.coupang.com/a/jhmS5QBYFo",
           "_ts": 1796615736.748659
-        },
-        {
-          "name": "하인즈 토마토 바질 파스타 소스, 350g, 3개",
-          "price": "5,520원",
-          "discount_rate": 69,
-          "priceAt": "12.07 12:22",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/ee047813-8403-4c46-a583-ee768207e82c4953484096121152475.png",
-          "url": "https://link.coupang.com/a/jhku4zHy6m",
-          "_ts": 1796613731.143778
-        },
-        {
-          "name": "롯데웰푸드 드림카카오 72% 초콜릿, 86g, 2개",
-          "price": "4,830원",
-          "discount_rate": 30,
-          "priceAt": "12.07 12:15",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/167960305513169-fb718cac-a25d-4664-8799-7928775b0e3e.jpg",
-          "url": "https://link.coupang.com/a/jhj19w6v1M",
-          "_ts": 1796613340.2948868
         }
       ]
     },
@@ -2104,15 +2095,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-01-14/fe57a0c4-4032-4ef0-98eb-219baf585ad1.jpeg",
           "url": "https://toss.shopping/_m/fJoedoLj",
           "_ts": 1796619179.634426
-        },
-        {
-          "name": "구이삼 소곱창 모둠 한판, 610g, 1팩",
-          "price": "11,100원",
-          "discount_rate": 63,
-          "priceAt": "12.07 12:31",
-          "image": "https://shopping.toss.im/live/taca/ai/v2/ODM4ZGY1/QU1RZjZQZHpoaTRNTE85enpIYjBabUgyaUYrZXdadjVPVTdZKzZRc0lnVGI.png",
-          "url": "https://toss.shopping/_m/NTQfNbXt",
-          "_ts": 1796614298.67552
         }
       ]
     }
