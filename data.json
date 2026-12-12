@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "폴메디슨 키즈 아토 표백제 + 계량스푼 세트, 1kg, 1개",
+          "price": "8,300원",
+          "discount_rate": 32,
+          "priceAt": "12.12 09:46",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1848799273798672-877fcd7a-3483-489c-b29a-6855f6d16ea7.jpg",
+          "url": "https://link.coupang.com/a/jprSmuRQRg",
+          "_ts": 1797036381.4645472
+        },
+        {
           "name": "마이키즈 딸기맛, 150ml, 144개",
           "price": "121,640원",
           "discount_rate": 62,
@@ -1491,15 +1500,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/2d69/92d27a9cba3f3dfa2ff0cf632d4eef542608d16dd13949d48f087c27608d.jpg",
           "url": "https://link.coupang.com/a/jhbZ3SugfY",
           "_ts": 1796606595.6935759
-        },
-        {
-          "name": "프렌치카페 커피믹스 스틱 마일드, 11.1g, 50개입, 1개",
-          "price": "5,950원",
-          "discount_rate": 26,
-          "priceAt": "12.07 09:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/267359549606058-816eee99-3c69-45df-8b09-5f4cc85e8143.jpg",
-          "url": "https://link.coupang.com/a/jg8Tk0I5GS",
-          "_ts": 1796603986.09159
         }
       ]
     },
