@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "파스퇴르 바른목장 우유, 250ml, 20개",
+          "price": "17,250원",
+          "discount_rate": 27,
+          "priceAt": "12.12 19:42",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/251609515910513-c30ff633-fc98-4586-879e-06284a29a2f1.jpg",
+          "url": "https://link.coupang.com/a/jp8sHbizwy",
+          "_ts": 1797072135.527
+        },
+        {
           "name": "퍼실 딥클린 플러스 라벤더젤 드럼용 액상세제 리필, 2L, 6개",
           "price": "38,170원",
           "discount_rate": 72,
@@ -1437,15 +1446,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/157504610862574-cc63cf9b-515e-4fe1-be25-9cf16bdf2a63.jpg",
           "url": "https://link.coupang.com/a/jhQniCVJme",
           "_ts": 1796640492.698935
-        },
-        {
-          "name": "네스프레소 버츄오 멜로지오 캡슐커피, 12.5g, 10개입, 1개",
-          "price": "8,000원",
-          "discount_rate": 27,
-          "priceAt": "12.07 19:17",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/her3hgiz/3911b388096a4193b23932ae846e9805.png",
-          "url": "https://link.coupang.com/a/jhN9Yu72js",
-          "_ts": 1796638634.42329
         }
       ]
     },
