@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "마이키즈 딸기맛, 150ml, 144개",
+          "price": "121,640원",
+          "discount_rate": 62,
+          "priceAt": "12.12 09:11",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/25336768396060-242c9442-eafc-4923-a747-cc9ebb2f9919.png",
+          "url": "https://link.coupang.com/a/jppmc1ThxQ",
+          "_ts": 1797034265.3217468
+        },
+        {
           "name": "곰곰 설향딸기, 500g(M), 1팩",
           "price": "8,800원",
           "discount_rate": 36,
@@ -1491,24 +1500,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/267359549606058-816eee99-3c69-45df-8b09-5f4cc85e8143.jpg",
           "url": "https://link.coupang.com/a/jg8Tk0I5GS",
           "_ts": 1796603986.09159
-        },
-        {
-          "name": "풀무원 새콤달콤 유부초밥 4인분, 330g, 2개",
-          "price": "6,490원",
-          "discount_rate": 26,
-          "priceAt": "12.07 08:56",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/7e46c616-f8dc-4c27-bf2f-b54de11c13664249700412624544935.png",
-          "url": "https://link.coupang.com/a/jg5PU38kIm",
-          "_ts": 1796601419.0918431
-        },
-        {
-          "name": "푸마 9-T 운동화 39817404",
-          "price": "26,460원",
-          "discount_rate": 32,
-          "priceAt": "12.07 08:50",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/12654990752304-08f97314-1ba8-41de-b403-e978d8b6d522.jpg",
-          "url": "https://link.coupang.com/a/jg5oHgXjYi",
-          "_ts": 1796601051.062028
         }
       ]
     },
