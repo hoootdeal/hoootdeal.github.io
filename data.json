@@ -1437,15 +1437,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1303830780348865-1833195b-f7ba-47eb-8d26-680a06aa514d.jpg",
           "url": "https://link.coupang.com/a/jhXqwNgZa0",
           "_ts": 1796646413.608205
-        },
-        {
-          "name": "불스원 3IN1 장벽 유리 크리너, 600ml, 1개",
-          "price": "4,550원",
-          "discount_rate": 30,
-          "priceAt": "12.07 21:03",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2024/04/20/11/4/dafdecbb-5981-4175-8c75-d5a18837d622.jpg",
-          "url": "https://link.coupang.com/a/jhVI9Mzrhs",
-          "_ts": 1796644986.862786
         }
       ]
     },
@@ -1454,6 +1445,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "맛춤상회 토시살, 200g, 2팩 + 안창살, 200g, 3팩",
+          "price": "27,600원",
+          "discount_rate": 44,
+          "priceAt": "12.12 21:14",
+          "image": "https://shopping.toss.im/live/taca/ai/ZmZkMWNm/SCtsYVZ0YW5SNGw1bXRBMk9kWUtRN1N4UEttcWRrbFNpOUt3ZE5QeFJocz0.png",
+          "url": "https://toss.shopping/_m/fJ78p0n7",
+          "_ts": 1797077660.282953
+        },
         {
           "name": "사조대림 마일드참치, 85g, 10개",
           "price": "15,900원",
@@ -2050,15 +2050,6 @@
           "url": "https://toss.shopping/_m/rK6CG1lo",
           "_ts": 1796684563.4501069,
           "_flash": true
-        },
-        {
-          "name": "파파네정육점 통삼겹살, 수육용, 1kg, 2개",
-          "price": "14,900원",
-          "discount_rate": 61,
-          "priceAt": "12.07 20:54",
-          "image": "https://shopping.toss.im/live/temp/2025-02-11/7c310022-457f-454e-8a9e-3febca69d059.jpeg",
-          "url": "https://toss.shopping/_m/tYRvmUnm",
-          "_ts": 1796644497.7341561
         }
       ]
     }
