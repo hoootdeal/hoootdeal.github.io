@@ -1455,6 +1455,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "믈레코비타 아이러브밀크 3.5% 우유, 1L, 12개",
+          "price": "15,696원",
+          "discount_rate": 57,
+          "priceAt": "12.12 15:10",
+          "image": "https://shopping.toss.im/live/temp/2025-08-29/dc11c172-4cb2-4934-9e16-cd13ce84054c.jpeg",
+          "url": "https://toss.shopping/_m/121nikjf",
+          "_ts": 1797055854.1353621
+        },
+        {
           "name": "소노정 등심불고기, 500g, 3팩",
           "price": "12,050원",
           "discount_rate": 55,
