@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "유로푸드 유기농 레몬주스, 500ml, 2개",
+          "price": "8,790원",
+          "discount_rate": 26,
+          "priceAt": "12.13 08:03",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/97926624493614-a16df7d1-6099-48f4-a3d7-42cafc7f27fb.jpg",
+          "url": "https://link.coupang.com/a/jqZsql46nc",
+          "_ts": 1797116629.469564
+        },
+        {
           "name": "크라운 콘칲 44g x 3p + 카라멜콘 땅콩 46g x 3p + 못말리는 신짱 73g x 3p + 죠리퐁 50g x 3p 세트, 1세트",
           "price": "6,980원",
           "discount_rate": 29,
@@ -2014,66 +2023,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/NDg3Nzhm/QUpPeDhwbi9JMGRJQSt3UGJnZW9acCtlSHorN1B3citMUHdPOG93QVB5SEE.png",
           "url": "https://toss.shopping/_m/xZvcF2Su",
           "_ts": 1796698654.525015
-        },
-        {
-          "name": "던킨 블루베리 미니 베이글, 50g, 5개입, 3개",
-          "price": "12,760원",
-          "discount_rate": 35,
-          "priceAt": "12.08 08:03",
-          "image": "https://shopping.toss.im/live/temp/2025-03-28/dfce886e-5e70-43bc-ab45-c0b10951395d.jpeg",
-          "url": "https://toss.shopping/_m/7HK0jCS4",
-          "_ts": 1796684590.633902,
-          "_flash": true
-        },
-        {
-          "name": "슬림떡볶이 로제맛, 230g, 4개",
-          "price": "6,350원",
-          "discount_rate": 59,
-          "priceAt": "12.08 08:03",
-          "image": "https://shopping.toss.im/live/taca/ai/v2/MzgzYjc2/QUlYSDJaK1huZzlNUHh0dVhleFo4YXp3ZkpoeEJmbE10djZodDA2QUZIbno.png",
-          "url": "https://toss.shopping/_m/3lrWbCFy",
-          "_ts": 1796684590.633891,
-          "_flash": true
-        },
-        {
-          "name": "쥬비스푸드 더 건강한 현미한끼 4종, 180g, 4개입, 1세트",
-          "price": "7,600원",
-          "discount_rate": 61,
-          "priceAt": "12.08 08:03",
-          "image": "https://shopping.toss.im/live/product/2340529/4e0ff5e2-4876-436f-a1ab-d61e51e70d6d.jpeg",
-          "url": "https://toss.shopping/_m/xqzBqWAf",
-          "_ts": 1796684590.633878,
-          "_flash": true
-        },
-        {
-          "name": "이롬 황성주 박사의 국산콩 두유 무가당, 190ml, 48팩",
-          "price": "21,350원",
-          "discount_rate": 57,
-          "priceAt": "12.08 08:02",
-          "image": "https://shopping.toss.im/live/taca/ai/MDBiZTMz/QUp6VHpSNWpORFo3T2VSVHE2MlVUTThqVExlMzJ6R1k4NVRVWThuT2c3OFU.png",
-          "url": "https://toss.shopping/_m/NWCJ1vlt",
-          "_ts": 1796684563.45018,
-          "_flash": true
-        },
-        {
-          "name": "들녘 전통압착 더 진한 통들깨 백퍼센트 들기름, 350ml, 4개",
-          "price": "20,990원",
-          "discount_rate": 62,
-          "priceAt": "12.08 08:02",
-          "image": "https://shopping.toss.im/live/temp/2026-05-29/8bb65e99-d3b9-4254-9923-b34cedfc5e1b.jpeg",
-          "url": "https://toss.shopping/_m/RiUtJy63",
-          "_ts": 1796684563.4501472,
-          "_flash": true
-        },
-        {
-          "name": "연세두유 뼈를 생각한 고칼슘 두유 호두&아몬드, 190ml, 48팩",
-          "price": "18,250원",
-          "discount_rate": 54,
-          "priceAt": "12.08 08:02",
-          "image": "https://shopping.toss.im/live/temp/2026-10-30/9277f5c0-65f5-40b8-837f-c814c42eda9f.png",
-          "url": "https://toss.shopping/_m/rK6CG1lo",
-          "_ts": 1796684563.4501069,
-          "_flash": true
         }
       ]
     }
