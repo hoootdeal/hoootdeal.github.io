@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "멜라노씨씨 딥클리어 효소 세안, 130g, 2개",
+          "price": "10,690원",
+          "discount_rate": 30,
+          "priceAt": "12.12 13:10",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/ad26/7b9c9260375b150afdc9de7bf3e62b46a7edcd5eb424e582dcd7219a2fef.jpg",
+          "url": "https://link.coupang.com/a/jpGscBosvI",
+          "_ts": 1797048620.871592
+        },
+        {
           "name": "루나 컨실 블렌더 팔레트 6g, 1호 클리어 커버, 1개",
           "price": "10,030원",
           "discount_rate": 34,
@@ -1455,15 +1464,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/4694796173706-1a1180d7-5bbf-4e39-bf73-b16f828b08b2.png",
           "url": "https://link.coupang.com/a/jhpmNwza0W",
           "_ts": 1796617818.552226
-        },
-        {
-          "name": "마이노멀 저당 저칼로리 알룰로스, 500g, 1개",
-          "price": "4,880원",
-          "discount_rate": 32,
-          "priceAt": "12.07 13:08",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1377670231344522-f765872e-30cb-48e8-ab6b-fb58e152358d.jpg",
-          "url": "https://link.coupang.com/a/jhnQqrjomy",
-          "_ts": 1796616538.932826
         }
       ]
     },
