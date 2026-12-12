@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "바칠레 다온 4인 홈세트 18p, 혼합색상, 식기 18p, 1세트",
+          "price": "27,900원",
+          "discount_rate": 23,
+          "priceAt": "12.12 15:07",
+          "image": "https://img4a.coupangcdn.com/image/retail/images/553261514598171-318e7543-e0f8-4913-a7c1-89c9c6a627b9.jpg",
+          "url": "https://link.coupang.com/a/jpOQ171bDo",
+          "_ts": 1797055672.748745
+        },
+        {
           "name": "오늘부터 즉석 현미 발효 간편 조리 실온 1분 비빔 곤약밥 김간장맛, 110g, 12개",
           "price": "24,470원",
           "discount_rate": 25,
@@ -1437,33 +1446,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/2b9e/15dcf76be0e4003a6af22d2c96b89a70435418c484645192a5a5c75e74b7.jpg",
           "url": "https://link.coupang.com/a/jhyZv4y8L6",
           "_ts": 1796625897.499518
-        },
-        {
-          "name": "호주산 블랙앵거스 윗등심 구이용 (냉장), 400g, 1개",
-          "price": "14,301원",
-          "discount_rate": 28,
-          "priceAt": "12.07 15:03",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/67635980693960-d56d87f3-d555-4a2b-bdd8-236485d9852b.jpg",
-          "url": "https://link.coupang.com/a/jhv2iNIzjo",
-          "_ts": 1796623415.9645681
-        },
-        {
-          "name": "핑크퐁 아동용 앞치마 토시 두건 세트 PO189",
-          "price": "16,520원",
-          "discount_rate": 36,
-          "priceAt": "12.07 14:46",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/1wmgcrdf/e9b6f8313b92464ead689f9d0107c19c.jpg",
-          "url": "https://link.coupang.com/a/jhuOXNhgpU",
-          "_ts": 1796622396.5215528
-        },
-        {
-          "name": "존쿡델리미트 사각 잠봉, 400g, 1개",
-          "price": "6,350원",
-          "discount_rate": 37,
-          "priceAt": "12.07 14:13",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/10323314882887-10cf865c-7efb-46c7-a10c-938738ea26ef.jpg",
-          "url": "https://link.coupang.com/a/jhsqkjC6BE",
-          "_ts": 1796620386.8168588
         }
       ]
     },
@@ -2068,15 +2050,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/v2/MDkxZDUx/QU52Z21LSFI4ZUg3QkoxLzhPZGVRMTF5ZEJvNkdnTnJSZTNWSjhpRGZ0VWk.png",
           "url": "https://toss.shopping/_m/bHi6PwVp",
           "_ts": 1796627873.7252579
-        },
-        {
-          "name": "올리 프리미엄 워싱소다, 3kg, 2개",
-          "price": "6,990원",
-          "discount_rate": 53,
-          "priceAt": "12.07 13:52",
-          "image": "https://shopping.toss.im/live/temp/2026-01-14/fe57a0c4-4032-4ef0-98eb-219baf585ad1.jpeg",
-          "url": "https://toss.shopping/_m/fJoedoLj",
-          "_ts": 1796619179.634426
         }
       ]
     }
