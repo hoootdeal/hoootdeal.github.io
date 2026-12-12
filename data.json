@@ -1473,6 +1473,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "자동 변기세정제 맥스, 320g, 4개",
+          "price": "5,490원",
+          "discount_rate": 63,
+          "priceAt": "12.12 15:44",
+          "image": "https://shopping.toss.im/live/temp/2026-08-26/4e3daee7-51fd-498a-b856-0a5fae0723e1.png",
+          "url": "https://toss.shopping/_m/50EgoECa",
+          "_ts": 1797057841.2362409
+        },
+        {
           "name": "믈레코비타 아이러브밀크 3.5% 우유, 1L, 12개",
           "price": "15,696원",
           "discount_rate": 57,
