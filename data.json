@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오늘부터 즉석 현미 발효 간편 조리 실온 1분 비빔 곤약밥 김간장맛, 110g, 12개",
+          "price": "24,470원",
+          "discount_rate": 25,
+          "priceAt": "12.12 13:49",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/492535306555577-60c2b234-5f73-47c7-85f4-6387bcc45ec0.jpg",
+          "url": "https://link.coupang.com/a/jpJe2jfbW0",
+          "_ts": 1797050959.538341
+        },
+        {
           "name": "코카콜라 오리지널 무라벨, 370ml, 30개",
           "price": "19,680원",
           "discount_rate": 29,
@@ -1455,24 +1464,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/10323314882887-10cf865c-7efb-46c7-a10c-938738ea26ef.jpg",
           "url": "https://link.coupang.com/a/jhsqkjC6BE",
           "_ts": 1796620386.8168588
-        },
-        {
-          "name": "해태제과 맛동산, 38g, 20개",
-          "price": "7,970원",
-          "discount_rate": 27,
-          "priceAt": "12.07 13:31",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/410429236197103-55ac2abd-46cb-4ddd-ada2-f97c8359c263.jpg",
-          "url": "https://link.coupang.com/a/jhpsHT3hCK",
-          "_ts": 1796617896.3011
-        },
-        {
-          "name": "삼양 볶음 간짬뽕, 15개",
-          "price": "8,870원",
-          "discount_rate": 31,
-          "priceAt": "12.07 13:30",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/4694796173706-1a1180d7-5bbf-4e39-bf73-b16f828b08b2.png",
-          "url": "https://link.coupang.com/a/jhpmNwza0W",
-          "_ts": 1796617818.552226
         }
       ]
     },
