@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "돈시몬 생과일 착즙 100% 오렌지주스, 1L, 6개",
+          "price": "20,920원",
+          "discount_rate": 25,
+          "priceAt": "12.12 18:52",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/127353735344897-66e883d1-df30-4e8a-bfb4-0098c6aa55d9.jpg",
+          "url": "https://link.coupang.com/a/jp4UmvaVPg",
+          "_ts": 1797069152.818516
+        },
+        {
           "name": "웅진 내사랑 오렌지 드링크, 185ml, 24개",
           "price": "6,270원",
           "discount_rate": 32,
@@ -1428,24 +1437,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/her3hgiz/3911b388096a4193b23932ae846e9805.png",
           "url": "https://link.coupang.com/a/jhN9Yu72js",
           "_ts": 1796638634.42329
-        },
-        {
-          "name": "고메 치즈 함박 스테이크, 152g, 5개",
-          "price": "7,950원",
-          "discount_rate": 29,
-          "priceAt": "12.07 18:40",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/c65a7204-2103-48b2-98bb-9645a14f305f3090064996401747413.png",
-          "url": "https://link.coupang.com/a/jhLy0zHvDE",
-          "_ts": 1796636452.6677
-        },
-        {
-          "name": "프링글스 오리지날, 53g, 12개",
-          "price": "8,460원",
-          "discount_rate": 34,
-          "priceAt": "12.07 18:40",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2416874690990393-3431bcbd-cfb8-4c23-9206-75cfa89bfe09.jpg",
-          "url": "https://link.coupang.com/a/jhLw2lLTZQ",
-          "_ts": 1796636426.985304
         }
       ]
     },
