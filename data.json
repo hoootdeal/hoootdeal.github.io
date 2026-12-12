@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "널담 고단백 저당 네모바게트 크랜베리호두 (냉동), 90g, 20개, 1개입",
+          "price": "14,980원",
+          "discount_rate": 23,
+          "priceAt": "12.12 10:59",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/181891988489303-ca798ca6-6a23-4813-8d48-79660b3ef79d.jpg",
+          "url": "https://link.coupang.com/a/jpw4SRDFnw",
+          "_ts": 1797040748.647551
+        },
+        {
           "name": "뉴트리디데이 프리미엄 멀티비타민 골드, 90정, 1개",
           "price": "7,310원",
           "discount_rate": 32,
@@ -1500,15 +1509,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/32e5/451854112fdd7e62c1b97ce4d90c091bf42a70c8dbfe312291406bc0cadd.jpg",
           "url": "https://link.coupang.com/a/jhe39wr3vw",
           "_ts": 1796609167.984865
-        },
-        {
-          "name": "모리나가 소금카라멜 시오카라멜 83g X 3개",
-          "price": "7,120원",
-          "discount_rate": 27,
-          "priceAt": "12.07 10:23",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/2d69/92d27a9cba3f3dfa2ff0cf632d4eef542608d16dd13949d48f087c27608d.jpg",
-          "url": "https://link.coupang.com/a/jhbZ3SugfY",
-          "_ts": 1796606595.6935759
         }
       ]
     },
@@ -2113,15 +2113,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/v2/ODM4ZGY1/QU1RZjZQZHpoaTRNTE85enpIYjBabUgyaUYrZXdadjVPVTdZKzZRc0lnVGI.png",
           "url": "https://toss.shopping/_m/NTQfNbXt",
           "_ts": 1796614298.67552
-        },
-        {
-          "name": "이장네 전통압착 참기름 + 들기름 세트, 350ml 1병 + 350ml 1병, 1세트",
-          "price": "11,060원",
-          "discount_rate": 57,
-          "priceAt": "12.07 10:20",
-          "image": "https://shopping.toss.im/live/temp/2026-07-06/a2d7490a-bb0e-4f2c-89b4-b89db1fc7a43.png",
-          "url": "https://toss.shopping/_m/bATJNjKe",
-          "_ts": 1796606417.0521102
         }
       ]
     }
