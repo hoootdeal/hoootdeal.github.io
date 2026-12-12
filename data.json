@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "셰프초이스 한돈 양념 돼지 불고기, 1kg, 2개",
+          "price": "15,150원",
+          "discount_rate": 41,
+          "priceAt": "12.12 20:45",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/f2e14c5b-a829-412b-9005-9e781e562f871379455737712823221.png",
+          "url": "https://link.coupang.com/a/jqcZkxHhTx",
+          "_ts": 1797075937.44532
+        },
+        {
           "name": "닐슨메시 바닐라 빈 페이스트, 118g, 2개",
           "price": "40,340원",
           "discount_rate": 33,
@@ -1437,15 +1446,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2024/04/20/11/4/dafdecbb-5981-4175-8c75-d5a18837d622.jpg",
           "url": "https://link.coupang.com/a/jhVI9Mzrhs",
           "_ts": 1796644986.862786
-        },
-        {
-          "name": "면사랑 바지락칼국수 1인분 (냉동), 332g, 4개",
-          "price": "9,960원",
-          "discount_rate": 47,
-          "priceAt": "12.07 20:27",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/37243353531561-95a32fb5-203b-41d9-bbe6-4cbecc0ce17b.jpg",
-          "url": "https://link.coupang.com/a/jhS871OpPM",
-          "_ts": 1796642820.479773
         }
       ]
     },
