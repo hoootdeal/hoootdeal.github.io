@@ -1410,6 +1410,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "셰프초이스 동그랑땡, 2kg, 1개",
+          "price": "13,900원",
+          "discount_rate": 46,
+          "priceAt": "12.13 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-07-01/c531b0a1-b43a-4e3b-9457-853e56f55bab.png",
+          "url": "https://toss.shopping/_m/FgqKH6rr",
+          "_ts": 1797116493.399024,
+          "_flash": true
+        },
+        {
+          "name": "산과들에 윤서의달밤, 30g, 20봉",
+          "price": "10,530원",
+          "discount_rate": 59,
+          "priceAt": "12.13 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-08-07/d3842a8f-f17f-4c65-abcf-1abbd9080a7a.jpeg",
+          "url": "https://toss.shopping/_m/pI2tV1Wa",
+          "_ts": 1797116493.398995,
+          "_flash": true
+        },
+        {
+          "name": "쟌슨빌 더진한 부대찌개, 500g, 3개",
+          "price": "12,850원",
+          "discount_rate": 32,
+          "priceAt": "12.13 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/YTllMTcz/WkdsdGlkcG5rbGpHK3BqeGxJYkd6SXd5MmtnY1RteEJlTU9Eak9QTHpqdz0.png",
+          "url": "https://toss.shopping/_m/jPGlstXC",
+          "_ts": 1797116493.398964,
+          "_flash": true
+        },
+        {
           "name": "유한메디카 리포좀 비타민C 엔 탑 항산화 면역 케어, 60정, 2개",
           "price": "11,950원",
           "discount_rate": 86,
