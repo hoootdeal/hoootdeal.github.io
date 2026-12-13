@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "더자리 크리미워싱 웨어러블 자수 다운필 패딩 담요, 무무라벤더, M(75 x 125 cm)",
+          "price": "8,090원",
+          "discount_rate": 63,
+          "priceAt": "12.13 13:39",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1146682366376477-1b606283-0bfc-4e63-9fdb-50ff328cb134.jpg",
+          "url": "https://link.coupang.com/a/jrnqlWl4Y8",
+          "_ts": 1797136750.818302
+        },
+        {
           "name": "일리윤 세라마이드 아토 선로션 SPF50+ PA++++, 330ml, 2개",
           "price": "29,900원",
           "discount_rate": 50,
@@ -1419,24 +1428,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/3345/a70ecfed83789a5d6a04bed0feebd6a4b1354c9ccf92277c805ab9cac987.jpg",
           "url": "https://link.coupang.com/a/ji46gKVGii",
           "_ts": 1796704913.881561
-        },
-        {
-          "name": "미국산 프라임 등심 스테이크 (냉장), 500g, 1개",
-          "price": "17,900원",
-          "discount_rate": 40,
-          "priceAt": "12.08 13:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/3708850103136-b7951437-8bc1-48d9-a059-9630eae95add.jpg",
-          "url": "https://link.coupang.com/a/ji4BPao1Tw",
-          "_ts": 1796704499.8707142
-        },
-        {
-          "name": "아리 모던누들 고추장버터 135g, 4개",
-          "price": "2,840원",
-          "discount_rate": 49,
-          "priceAt": "12.08 13:21",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/06/01/16/7/5f0bca78-4be6-4fcb-89db-1ee05823d2a4.png",
-          "url": "https://link.coupang.com/a/ji3E073JG8",
-          "_ts": 1796703704.903726
         }
       ]
     },
