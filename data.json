@@ -1410,15 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/173369270905484-c259652c-249a-4763-b553-c87999d7241a.jpg",
           "url": "https://link.coupang.com/a/jjzHumevGm",
           "_ts": 1796730606.3772612
-        },
-        {
-          "name": "농협 EPC 무항생제 인증 특란 1.8kg, 30구, 1개",
-          "price": "6,990원",
-          "discount_rate": 38,
-          "priceAt": "12.08 20:14",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/1qabcbar/1823f1871ee4484f86f774b1bd0575c0.jpg",
-          "url": "https://link.coupang.com/a/jjxacKCmnk",
-          "_ts": 1796728476.872562
         }
       ]
     },
@@ -1427,6 +1418,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "앙쥬 모이스처 알로에 폼클렌징, 100ml, 10개",
+          "price": "9,600원",
+          "discount_rate": 90,
+          "priceAt": "12.13 20:15",
+          "image": "https://shopping.toss.im/live/temp/2026-06-25/0f2c8f13-0664-482b-b301-7ac54c902d94.png",
+          "url": "https://toss.shopping/_m/7bViW8eB",
+          "_ts": 1797160503.22189
+        },
         {
           "name": "햅쌀 백진주쌀, 10kg, 1박스",
           "price": "33,860원",
@@ -2014,15 +2014,6 @@
           "url": "https://toss.shopping/_m/BsoN7Amv",
           "_ts": 1796770870.727795,
           "_flash": true
-        },
-        {
-          "name": "꿀돼지 삼겹살, 1kg, 5팩",
-          "price": "38,900원",
-          "discount_rate": 51,
-          "priceAt": "12.08 20:02",
-          "image": "https://shopping.toss.im/live/temp/2026-11-25/9551523e-c8c6-4a43-b8fc-788f5dd2f9f2.jpeg",
-          "url": "https://toss.shopping/_m/R9R2jVGk",
-          "_ts": 1796727761.6205928
         }
       ]
     }
