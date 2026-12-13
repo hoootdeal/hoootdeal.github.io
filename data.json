@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "에뛰드 립 앤 아이 리무버, 320ml, 1개",
+          "price": "5,950원",
+          "discount_rate": 50,
+          "priceAt": "12.14 08:48",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/09/04/11/6/2f0a8008-3f3d-4389-bda5-1a7fe2f029d1.jpg",
+          "url": "https://link.coupang.com/a/jsHzH7wviC",
+          "_ts": 1797205729.830862
+        },
+        {
           "name": "마녀공장 딥 포어 클렌징 소다폼, 150ml, 1개",
           "price": "5,620원",
           "discount_rate": 51,
@@ -1374,24 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/281668781719140-bb7fb121-17ed-4313-a2ca-e11db7c73451.png",
           "url": "https://link.coupang.com/a/jkrohM1Gg0",
           "_ts": 1796775687.072125
-        },
-        {
-          "name": "롯데웰푸드 칸쵸 초코, 196g, 2개",
-          "price": "4,960원",
-          "discount_rate": 27,
-          "priceAt": "12.09 08:42",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/67769551259862-f7d3fab5-f51a-4736-9177-ba6d7494760c.png",
-          "url": "https://link.coupang.com/a/jkoApuqmM8",
-          "_ts": 1796773329.973181
-        },
-        {
-          "name": "제니베이커리 2믹스 쿠키 S, 320g, 1개",
-          "price": "18,120원",
-          "discount_rate": 29,
-          "priceAt": "12.09 08:27",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/gkvwm3vp/807c1a727bd94bc6b2018e8c1a41186f.jpg",
-          "url": "https://link.coupang.com/a/jknwu7SNoW",
-          "_ts": 1796772440.21242
         }
       ]
     },
