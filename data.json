@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "일리윤 세라마이드 아토 선로션 SPF50+ PA++++, 330ml, 2개",
+          "price": "29,900원",
+          "discount_rate": 50,
+          "priceAt": "12.13 13:03",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1b18406e-f6e7-4fda-8944-02eb3bf6cd814319371336207680385.png",
+          "url": "https://link.coupang.com/a/jrkRJciPq8",
+          "_ts": 1797134602.676387
+        },
+        {
           "name": "아토팜 MLE 페이스 유아로션, 80ml, 1개",
           "price": "10,680원",
           "discount_rate": 47,
@@ -1428,24 +1437,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/06/01/16/7/5f0bca78-4be6-4fcb-89db-1ee05823d2a4.png",
           "url": "https://link.coupang.com/a/ji3E073JG8",
           "_ts": 1796703704.903726
-        },
-        {
-          "name": "클룹 제로소다 포도, 250ml, 48개",
-          "price": "16,280원",
-          "discount_rate": 39,
-          "priceAt": "12.08 12:47",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/32043892440285-8c253e9d-17ac-4752-929e-432324667882.jpg",
-          "url": "https://link.coupang.com/a/ji1eJh5ApU",
-          "_ts": 1796701670.4770648
-        },
-        {
-          "name": "팔도 아리 모던누들 후추라볶이 140g, 4개",
-          "price": "2,840원",
-          "discount_rate": 34,
-          "priceAt": "12.08 12:44",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/06/01/9/2/c6119d83-e6a4-4b6d-8c8f-6625139c5118.png",
-          "url": "https://link.coupang.com/a/ji0YewLuZE",
-          "_ts": 1796701446.5946
         }
       ]
     },
