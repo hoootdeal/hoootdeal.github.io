@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "종가 총각김치, 5kg, 1개",
+          "price": "28,970원",
+          "discount_rate": 41,
+          "priceAt": "12.13 17:51",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/130008414280373-a4b151b9-a829-4949-bc88-d94b5e2662e0.jpg",
+          "url": "https://link.coupang.com/a/jrFtZvpsiq",
+          "_ts": 1797151914.6463091
+        },
+        {
           "name": "주원산오리 싸먹는 오리슬라이스, 80g, 12개",
           "price": "16,150원",
           "discount_rate": 37,
@@ -1401,15 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/b7890f42-0e97-4329-a680-f4659803095f11727097434269684623.png",
           "url": "https://link.coupang.com/a/jjpAeN0uMS",
           "_ts": 1796722110.943478
-        },
-        {
-          "name": "에이쁘 블러 틴 팟 5.3g, 24 감자 버터, 1개",
-          "price": "4,190원",
-          "discount_rate": 51,
-          "priceAt": "12.08 17:44",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/10/07/14/4/ea322988-41fa-4447-9659-db83bb2eafec.jpg",
-          "url": "https://link.coupang.com/a/jjmqGlOE2f",
-          "_ts": 1796719463.098233
         }
       ]
     },
@@ -2014,15 +2014,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/NzI1NmQ0/QUx6bFp6eXpITmpaYk9ObTdYanBadm5PVEk2YmNmRTVQWG5oY3oxNTZYdG0.png",
           "url": "https://toss.shopping/_m/1uuHk8xq",
           "_ts": 1796720666.635063
-        },
-        {
-          "name": "올챌린지 천연펄프 화장지, 3겹, 30m, 30롤, 2팩",
-          "price": "16,900원",
-          "discount_rate": 66,
-          "priceAt": "12.08 17:41",
-          "image": "https://shopping.toss.im/live/temp/2026-03-05/e493168a-4cca-4b16-9c8e-2afc92a09991.jpeg",
-          "url": "https://toss.shopping/_m/PLbOusue",
-          "_ts": 1796719263.650663
         }
       ]
     }
