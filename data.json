@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "닌텐도 스위치 OLED 본체 네온 + 스포츠타이틀 + 필름 + 레그스트랩",
+          "price": "490,000원",
+          "discount_rate": 45,
+          "priceAt": "12.13 16:18",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1227030600683283-4a65910f-dc85-45a1-a3d3-2458d6ae2467.jpg",
+          "url": "https://link.coupang.com/a/jryPcZlyCa",
+          "_ts": 1797146325.2485561
+        },
+        {
           "name": "라피네 파스타볼, 화이트, 4개",
           "price": "14,430원",
           "discount_rate": 38,
@@ -1401,15 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2020/05/19/13/4/c9093b26-37b5-485c-9114-f15a30d564f5.jpg",
           "url": "https://link.coupang.com/a/jjg37ZHWWy",
           "_ts": 1796714960.697952
-        },
-        {
-          "name": "스테들러 마스 슈퍼 점보 연필 2B, 혼합 색상, 6개",
-          "price": "4,980원",
-          "discount_rate": 48,
-          "priceAt": "12.08 16:14",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/587960018689669-0f845938-bfe1-4cd6-9457-d6d3f2cf5838.png",
-          "url": "https://link.coupang.com/a/jjf0BClyTY",
-          "_ts": 1796714071.3942242
         }
       ]
     },
