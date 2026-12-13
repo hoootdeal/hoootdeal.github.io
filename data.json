@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "비네이쳐스 마디에데 근육 관절패치, 40매입, 1개, 1g",
+          "price": "6,880원",
+          "discount_rate": 38,
+          "priceAt": "12.13 11:15",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/359927398489608-3d52d421-fd66-416c-abf8-5027fcb45819.jpg",
+          "url": "https://link.coupang.com/a/jrc9HG34tE",
+          "_ts": 1797128130.779171
+        },
+        {
           "name": "에뛰드 대용량 마이 래쉬 세럼 속눈썹 영양제, 18g, 1개",
           "price": "4,450원",
           "discount_rate": 43,
@@ -1428,15 +1437,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/4936224244741505-94bac626-d055-4c36-8f79-7037c37e28c0.jpg",
           "url": "https://link.coupang.com/a/jiVoK3PI9k",
           "_ts": 1796696769.288427
-        },
-        {
-          "name": "롯데웰푸드 에이비씨 초콜릿, 72g, 6개",
-          "price": "9,530원",
-          "discount_rate": 27,
-          "priceAt": "12.08 11:00",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/337794751939174-62910d40-d3a0-4576-8cdc-c8beb9b457f5.png",
-          "url": "https://link.coupang.com/a/jiTzO0BAwC",
-          "_ts": 1796695239.162111
         }
       ]
     },
