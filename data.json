@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "헬스헬퍼 맥스컷 다이어트 유산균 비피더스 락토 비타민B 아연 9g, 20정, 1개",
+          "price": "11,500원",
+          "discount_rate": 47,
+          "priceAt": "12.13 15:05",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/04/03/12/4/7708e079-474f-43af-8e7e-d40f6968f14b.png",
+          "url": "https://link.coupang.com/a/jrtAmRGhlk",
+          "_ts": 1797141924.5792918
+        },
+        {
           "name": "글라스락 렌지쿡 촉촉한 햇밥용기 정사각, 440ml, 3개",
           "price": "11,900원",
           "discount_rate": 67,
@@ -1419,15 +1428,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1744870715000901-59f6ed00-4a77-4b2c-9116-726dbe57a2e7.jpg",
           "url": "https://link.coupang.com/a/jjbRKl2HSu",
           "_ts": 1796710594.998046
-        },
-        {
-          "name": "태화 니트릴 다용도 장갑 100p, 블랙, 대, 1개",
-          "price": "4,250원",
-          "discount_rate": 47,
-          "priceAt": "12.08 14:42",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/9rdb3j1k/71a3798d12964acb88326e27e7695445.jpg",
-          "url": "https://link.coupang.com/a/ji9sz3PtcW",
-          "_ts": 1796708574.1849039
         }
       ]
     },
