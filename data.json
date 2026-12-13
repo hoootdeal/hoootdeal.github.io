@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "토니모리 겟잇 틴트 워터풀 버터, 11 윈터뱅쇼, 1개",
+          "price": "9,720원",
+          "discount_rate": 39,
+          "priceAt": "12.13 11:50",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/11/13/15/5/4de9883b-84d5-4f98-9cfd-c630f1110e2a.jpg",
+          "url": "https://link.coupang.com/a/jrfCEvHxo4",
+          "_ts": 1797130203.868035
+        },
+        {
           "name": "비네이쳐스 마디에데 근육 관절패치, 40매입, 1개, 1g",
           "price": "6,880원",
           "discount_rate": 38,
@@ -1428,15 +1437,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/67504955818141-f305f398-eb20-4b0f-abac-31870b8b1dc6.jpg",
           "url": "https://link.coupang.com/a/jiXOTrE36y",
           "_ts": 1796698801.629206
-        },
-        {
-          "name": "에어후레쉬 크리스탈워터 실내용 대용량 방향제 본품, 400ml, 2개, 블랙체리향",
-          "price": "7,800원",
-          "discount_rate": 36,
-          "priceAt": "12.08 11:26",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/4936224244741505-94bac626-d055-4c36-8f79-7037c37e28c0.jpg",
-          "url": "https://link.coupang.com/a/jiVoK3PI9k",
-          "_ts": 1796696769.288427
         }
       ]
     },
