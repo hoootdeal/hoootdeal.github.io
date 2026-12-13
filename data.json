@@ -1410,15 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/10/07/14/4/ea322988-41fa-4447-9659-db83bb2eafec.jpg",
           "url": "https://link.coupang.com/a/jjmqGlOE2f",
           "_ts": 1796719463.098233
-        },
-        {
-          "name": "저스트클릭 네임펜 S, Black, 12개",
-          "price": "6,370원",
-          "discount_rate": 52,
-          "priceAt": "12.08 17:04",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/177089472304023-3372646d-cfdf-45f0-b1da-6510a73e2ab4.jpg",
-          "url": "https://link.coupang.com/a/jjjzNQhf4u",
-          "_ts": 1796717068.558251
         }
       ]
     },
@@ -1427,6 +1418,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "웅진 애사비 청귤하귤맛, 500ml, 24개",
+          "price": "12,900원",
+          "discount_rate": 55,
+          "priceAt": "12.13 17:23",
+          "image": "https://shopping.toss.im/live/temp/2026-08-11/3adaf1d8-dfeb-4e92-a2a3-fb8ecc827572.jpeg",
+          "url": "https://toss.shopping/_m/x3bFaHim",
+          "_ts": 1797150186.693347
+        },
         {
           "name": "사리원 송탄식 부대찌개, 400g, 4팩",
           "price": "11,900원",
