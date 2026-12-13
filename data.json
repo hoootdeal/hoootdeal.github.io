@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "카누 스모키 다크 로스트 네스프레소 호환 캡슐커피, 5.7g, 10개입, 3개",
+          "price": "11,270원",
+          "discount_rate": 33,
+          "priceAt": "12.14 08:18",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/96866452771219-c126b52d-8ebd-41da-bb55-3d187a6b1a26.jpg",
+          "url": "https://link.coupang.com/a/jsFroTyyRM",
+          "_ts": 1797203936.5805702
+        },
+        {
           "name": "닥터지 레드 블레미쉬 오일 컨트롤 페이퍼, 70매입, 2개",
           "price": "4,000원",
           "discount_rate": 51,
@@ -1374,15 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/gkvwm3vp/807c1a727bd94bc6b2018e8c1a41186f.jpg",
           "url": "https://link.coupang.com/a/jknwu7SNoW",
           "_ts": 1796772440.21242
-        },
-        {
-          "name": "텐케 두가지맛 파이, 168g, 2개",
-          "price": "7,120원",
-          "discount_rate": 58,
-          "priceAt": "12.09 08:11",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/30758695275959-c5660aa0-7557-45a4-bfd8-42e464edfa33.png",
-          "url": "https://link.coupang.com/a/jkmnfZjGea",
-          "_ts": 1796771473.984224
         }
       ]
     },
