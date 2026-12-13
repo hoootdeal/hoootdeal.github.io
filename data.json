@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "웰츠 고양이 기능성 사료, 다이어트(체중유지), 6kg, 1개",
+          "price": "37,690원",
+          "discount_rate": 36,
+          "priceAt": "12.13 19:11",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/prod/7e0b5cd4-e9c3-4ee5-b18b-822c59cff959_fixing_v2.png",
+          "url": "https://link.coupang.com/a/jrLcpwe6tF",
+          "_ts": 1797156715.8219469
+        },
+        {
           "name": "하늘보리, 1L, 12개",
           "price": "8,910원",
           "discount_rate": 31,
@@ -1401,15 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/58791191400465-03ac3c22-f8c4-425e-b545-415a79821f28.jpg",
           "url": "https://link.coupang.com/a/jjuELC5m1I",
           "_ts": 1796726370.6315992
-        },
-        {
-          "name": "오즈랜드 초코와플, 21.4g, 20개",
-          "price": "8,160원",
-          "discount_rate": 28,
-          "priceAt": "12.08 19:05",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/image_audit/stage/manual/690993bec61d4eea2cb9a8709b6234678406ac840ce3dd2a16121de79c27_1782090565749.jpg",
-          "url": "https://link.coupang.com/a/jjscoAaWKO",
-          "_ts": 1796724307.88099
         }
       ]
     },
