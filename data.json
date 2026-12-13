@@ -1392,6 +1392,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "홀리데이즈 브로멜라인 리얼 파인애플 발효효소, 3g, 30포, 3개",
+          "price": "12,700원",
+          "discount_rate": 71,
+          "priceAt": "12.14 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-01-26/0efee99c-5da0-45f8-9016-6b96b4ecddd0.jpeg",
+          "url": "https://toss.shopping/_m/VZuh8sOb",
+          "_ts": 1797202882.686997,
+          "_flash": true
+        },
+        {
+          "name": "빌트루 엑스트라버진 100% 올리브오일 식물성 캡슐, 30캡슐, 4박스",
+          "price": "14,580원",
+          "discount_rate": 58,
+          "priceAt": "12.14 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/MTVjODQ3/QU5oNG5tY041MjR6ek9HWHN6YzMvRG5hTUdVNTZ4eVlmQnJCTDhjYnhTZUY.png",
+          "url": "https://toss.shopping/_m/N9v4uWNo",
+          "_ts": 1797202882.686975,
+          "_flash": true
+        },
+        {
+          "name": "산들내음 산림방사 유정란, 난각번호 1번, 60구, 1박스",
+          "price": "21,684원",
+          "discount_rate": 61,
+          "priceAt": "12.14 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/MDc5ODhh/QVBBY01NMEE0YksydGdiYnB4TjlZSmJNWTRkTkU0S2VjSkJQV0dkQkxOZmw.png",
+          "url": "https://toss.shopping/_m/F5Mxnua3",
+          "_ts": 1797202882.686943,
+          "_flash": true
+        },
+        {
           "name": "앙쥬 모이스처 알로에 폼클렌징, 100ml, 10개",
           "price": "9,600원",
           "discount_rate": 90,
@@ -1956,36 +1986,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/Njk2ZGNm/QU9UcFRqTXprem5KbkQ3RE9UbDdiTTlOMFcwKzVPa1pqRE9NTmpTTWJNdkQ.png",
           "url": "https://toss.shopping/_m/5fgoU6E3",
           "_ts": 1796770897.299103,
-          "_flash": true
-        },
-        {
-          "name": "화과방 설레는 복숭아크림찰떡, 40g, 8개입, 2박스",
-          "price": "12,660원",
-          "discount_rate": 39,
-          "priceAt": "12.09 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-02-24/b7160fba-c9fb-42aa-9c9b-f82c8026f116.jpeg",
-          "url": "https://toss.shopping/_m/biHSh1zh",
-          "_ts": 1796770870.727851,
-          "_flash": true
-        },
-        {
-          "name": "남양유업 불가리스 락토프리 그릭요거트, 400g, 8개",
-          "price": "21,270원",
-          "discount_rate": 55,
-          "priceAt": "12.09 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/YmMzNzFk/QUxzQmhURDNBSEpLSEtpS24ySCtKYk1MZms4a29OK3p3RzIxSkh1VFRWbUc.png",
-          "url": "https://toss.shopping/_m/9mpOPERz",
-          "_ts": 1796770870.7278259,
-          "_flash": true
-        },
-        {
-          "name": "살림시대 퍼퓸 향기 부스터, 화이트 플라워향, 일반 드럼 겸용, 250g, 2개",
-          "price": "9,990원",
-          "discount_rate": 80,
-          "priceAt": "12.09 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/OWNlMWI0/YnVTY2s1blNPYWd6bURlU2ErU2JaSk5PczB4bk9HZVpPemgrTWt4eVhMWT0.png",
-          "url": "https://toss.shopping/_m/BsoN7Amv",
-          "_ts": 1796770870.727795,
           "_flash": true
         }
       ]
