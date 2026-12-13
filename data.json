@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "탐사 반려동물 동결건조 간식, 북어, 120g, 1개",
+          "price": "8,800원",
+          "discount_rate": 35,
+          "priceAt": "12.13 12:12",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/49743570987341-4eafec80-f9db-4559-84fd-c555431399b1.jpg",
+          "url": "https://link.coupang.com/a/jrhfPdSSui",
+          "_ts": 1797131571.977314
+        },
+        {
           "name": "토니모리 겟잇 틴트 워터풀 버터, 11 윈터뱅쇼, 1개",
           "price": "9,720원",
           "discount_rate": 39,
@@ -1428,15 +1437,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/06/01/9/2/c6119d83-e6a4-4b6d-8c8f-6625139c5118.png",
           "url": "https://link.coupang.com/a/ji0YewLuZE",
           "_ts": 1796701446.5946
-        },
-        {
-          "name": "야바 그래놀라 초콜릿 바닐라 시리얼, 3개, 400g",
-          "price": "14,220원",
-          "discount_rate": 44,
-          "priceAt": "12.08 12:00",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/67504955818141-f305f398-eb20-4b0f-abac-31870b8b1dc6.jpg",
-          "url": "https://link.coupang.com/a/jiXOTrE36y",
-          "_ts": 1796698801.629206
         }
       ]
     },
@@ -2050,15 +2050,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-09-10/727e15a6-ef63-40e3-9d2a-03832f4bd058.jpeg",
           "url": "https://toss.shopping/_m/vGnK2Xbc",
           "_ts": 1796699846.0006669
-        },
-        {
-          "name": "홍주부 시원한배 무생채, 2kg, 1개",
-          "price": "9,680원",
-          "discount_rate": 48,
-          "priceAt": "12.08 11:57",
-          "image": "https://shopping.toss.im/live/taca/ai/NDg3Nzhm/QUpPeDhwbi9JMGRJQSt3UGJnZW9acCtlSHorN1B3citMUHdPOG93QVB5SEE.png",
-          "url": "https://toss.shopping/_m/xZvcF2Su",
-          "_ts": 1796698654.525015
         }
       ]
     }
