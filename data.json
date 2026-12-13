@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "곰곰 아삭한 숙주나물, 300g, 6봉",
+          "price": "4,710원",
+          "discount_rate": 34,
+          "priceAt": "12.13 19:44",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/582121039032188-00c0d502-a6d2-4177-af58-87ba7e7d508b.jpg",
+          "url": "https://link.coupang.com/a/jrNxADp60O",
+          "_ts": 1797158681.9315681
+        },
+        {
           "name": "TBK 인생 목뼈 순살 감자탕 (냉동), 900g, 3개",
           "price": "15,400원",
           "discount_rate": 33,
@@ -1410,15 +1419,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/1qabcbar/1823f1871ee4484f86f774b1bd0575c0.jpg",
           "url": "https://link.coupang.com/a/jjxacKCmnk",
           "_ts": 1796728476.872562
-        },
-        {
-          "name": "데코리아 접착식 방수 시트지, 투명, 폭 50cm x 길이 5m",
-          "price": "5,900원",
-          "discount_rate": 47,
-          "priceAt": "12.08 19:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/58791191400465-03ac3c22-f8c4-425e-b545-415a79821f28.jpg",
-          "url": "https://link.coupang.com/a/jjuELC5m1I",
-          "_ts": 1796726370.6315992
         }
       ]
     },
