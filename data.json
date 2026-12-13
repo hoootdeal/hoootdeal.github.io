@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "닥터지 레드 블레미쉬 오일 컨트롤 페이퍼, 70매입, 2개",
+          "price": "4,000원",
+          "discount_rate": 51,
+          "priceAt": "12.14 07:41",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/69367606602812-d8d44463-ec3b-4737-9893-be69b16ebbce.jpg",
+          "url": "https://link.coupang.com/a/jsCK1qmzV6",
+          "_ts": 1797201683.654567
+        },
+        {
           "name": "팬택 25W 1포트 파스텔 초고속충전기+ 45W 2m C to C 케이블 세트, 1세트, 핑크",
           "price": "5,600원",
           "discount_rate": 38,
@@ -1374,33 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/30758695275959-c5660aa0-7557-45a4-bfd8-42e464edfa33.png",
           "url": "https://link.coupang.com/a/jkmnfZjGea",
           "_ts": 1796771473.984224
-        },
-        {
-          "name": "삼양 사또밥, 67g, 60개",
-          "price": "31,860원",
-          "discount_rate": 24,
-          "priceAt": "12.09 07:35",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/630c6b55-b16d-4cb8-a4eb-69bb0608cbc2440883141651215504.png",
-          "url": "https://link.coupang.com/a/jkjPs6AggK",
-          "_ts": 1796769338.1352441
-        },
-        {
-          "name": "오뚜기 라면사리 멀티팩 110g, 40개",
-          "price": "9,170원",
-          "discount_rate": 27,
-          "priceAt": "12.09 07:32",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/348020173126804-8c97811d-7ef1-4f72-8c81-be4cc7ce5f12.jpg",
-          "url": "https://link.coupang.com/a/jkjABnumuO",
-          "_ts": 1796769143.632405
-        },
-        {
-          "name": "돈시몬 착즙 만다린 감귤 주스, 1L, 1개",
-          "price": "3,180원",
-          "discount_rate": 40,
-          "priceAt": "12.09 07:32",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/24d3/3ba1a3672efae6a190876cf93e8184e27e5b638825b5abf333452e60da93.jpg",
-          "url": "https://link.coupang.com/a/jkjzBl0cZU",
-          "_ts": 1796769123.431477
         }
       ]
     },
