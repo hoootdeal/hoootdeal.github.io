@@ -1392,6 +1392,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "청년참기름, 350ml, 1개 + 청년들기름, 350ml, 1개",
+          "price": "16,030원",
+          "discount_rate": 69,
+          "priceAt": "12.14 08:01",
+          "image": "https://shopping.toss.im/live/product/74175/aefb4ffd-b4e4-4de5-93dc-d5009423eb1b.jpeg",
+          "url": "https://toss.shopping/_m/tE3BtLGf",
+          "_ts": 1797202909.272544,
+          "_flash": true
+        },
+        {
+          "name": "간이 되어있는 촉촉한 삶은계란 감동란, 50g, 30구, 1판",
+          "price": "26,710원",
+          "discount_rate": 34,
+          "priceAt": "12.14 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/ZmUwYjhi/ZWt0NXZUSjA3MktjTEJiTWFhUmlvWVQvUkRWWmpsRXI0YkRRRXhwTDhIND0.png",
+          "url": "https://toss.shopping/_m/bfMvkDo",
+          "_ts": 1797202909.272524,
+          "_flash": true
+        },
+        {
+          "name": "생활픽 하트 수세미, 12입, 1세트",
+          "price": "7,010원",
+          "discount_rate": 55,
+          "priceAt": "12.14 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-12-04/9336d616-7aa8-4460-9e3c-e90ba550666e.png",
+          "url": "https://toss.shopping/_m/xRmeNk6e",
+          "_ts": 1797202909.272497,
+          "_flash": true
+        },
+        {
           "name": "홀리데이즈 브로멜라인 리얼 파인애플 발효효소, 3g, 30포, 3개",
           "price": "12,700원",
           "discount_rate": 71,
@@ -1957,36 +1987,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-04-10/e91e2fd2-0e1a-49c1-a6ef-854be1b7d1ba.jpeg",
           "url": "https://toss.shopping/_m/5oHjxqyu",
           "_ts": 1796778808.222902
-        },
-        {
-          "name": "가쯔 쿡스 전자레인지 찜기, 인디핑크, 1L, 2개",
-          "price": "5,530원",
-          "discount_rate": 65,
-          "priceAt": "12.09 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/NzA5ZTg4/RTIydFFxelpHYVNUWm5KYk1tbXBKcG1Na25sTFZwenZiM2hVTDVld2FGMD0.png",
-          "url": "https://toss.shopping/_m/j1jkOo8a",
-          "_ts": 1796770897.299167,
-          "_flash": true
-        },
-        {
-          "name": "시래기 곱창전골, 1kg, 2개",
-          "price": "13,330원",
-          "discount_rate": 68,
-          "priceAt": "12.09 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-09-28/9cea9812-e99c-4bbd-afc3-01755e3fd4bf.png",
-          "url": "https://toss.shopping/_m/B7VoCjo1",
-          "_ts": 1796770897.2991412,
-          "_flash": true
-        },
-        {
-          "name": "포지타노 카스텔리모 레몬 사탕, 62g, 5개",
-          "price": "8,600원",
-          "discount_rate": 42,
-          "priceAt": "12.09 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/Njk2ZGNm/QU9UcFRqTXprem5KbkQ3RE9UbDdiTTlOMFcwKzVPa1pqRE9NTmpTTWJNdkQ.png",
-          "url": "https://toss.shopping/_m/5fgoU6E3",
-          "_ts": 1796770897.299103,
-          "_flash": true
         }
       ]
     }
