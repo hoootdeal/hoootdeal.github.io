@@ -1419,6 +1419,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "햅쌀 백진주쌀, 10kg, 1박스",
+          "price": "33,860원",
+          "discount_rate": 27,
+          "priceAt": "12.13 18:52",
+          "image": "https://shopping.toss.im/live/temp/2026-10-12/d2bc461e-fef5-4be3-95f1-c27949b12a62.jpeg",
+          "url": "https://toss.shopping/_m/rlp4J9zD",
+          "_ts": 1797155531.398381
+        },
+        {
           "name": "웅진 애사비 청귤하귤맛, 500ml, 24개",
           "price": "12,900원",
           "discount_rate": 55,
