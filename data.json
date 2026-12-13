@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "비코지 국내제조 통기성 좋은 세탁 빨래바구니 45L, 그레이",
+          "price": "4,260원",
+          "discount_rate": 42,
+          "priceAt": "12.13 21:32",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/237759209731680-30183734-aea5-4559-a6d3-b16dbce4a1ed.png",
+          "url": "https://link.coupang.com/a/jrVesiG0wC",
+          "_ts": 1797165139.583136
+        },
+        {
           "name": "포트메리온 보타닉가든 테라스 만두그릇 폭스글로브, 화이트 + 그린 +..., 1개, 화이트 + 그린 + 핑크",
           "price": "15,930원",
           "discount_rate": 30,
@@ -1401,15 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/8gl9dfnn/2470b5f69e9b4531a6f58888a668bb79.jpg",
           "url": "https://link.coupang.com/a/jjDfoMVvB6",
           "_ts": 1796733583.959605
-        },
-        {
-          "name": "동원뉴트리플랜 어덜트 고양이 하루영양 주식캔 면역&유리너리, 가다랑어, 85g, 24개",
-          "price": "12,800원",
-          "discount_rate": 47,
-          "priceAt": "12.08 20:59",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/417312939883916-dbaf74c0-3666-4ff1-b8e7-58d5afba6081.png",
-          "url": "https://link.coupang.com/a/jjAkSuYS8y",
-          "_ts": 1796731140.4491708
         }
       ]
     },
