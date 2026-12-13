@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "에뛰드 대용량 마이 래쉬 세럼 속눈썹 영양제, 18g, 1개",
+          "price": "4,450원",
+          "discount_rate": 43,
+          "priceAt": "12.13 10:33",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/06/04/11/2/38f55bf4-17db-4413-aff6-43f1d507ec6e.jpg",
+          "url": "https://link.coupang.com/a/jq973M216q",
+          "_ts": 1797125592.584147
+        },
+        {
           "name": "갭 캠프 패딩 슬리퍼, 베이지, 240",
           "price": "28,900원",
           "discount_rate": 42,
@@ -1428,33 +1437,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/337794751939174-62910d40-d3a0-4576-8cdc-c8beb9b457f5.png",
           "url": "https://link.coupang.com/a/jiTzO0BAwC",
           "_ts": 1796695239.162111
-        },
-        {
-          "name": "면사랑 해물짬뽕 1인분 (냉동), 363g, 3개",
-          "price": "8,960원",
-          "discount_rate": 25,
-          "priceAt": "12.08 10:21",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/5790613778432-6888fc2f-dfa0-430e-afe5-ebe2c9c3c217.jpg",
-          "url": "https://link.coupang.com/a/jiQKWTNivY",
-          "_ts": 1796692868.5598989
-        },
-        {
-          "name": "오휘 루즈 리얼 립스틱, 1개, 커튼콜핑크",
-          "price": "17,900원",
-          "discount_rate": 40,
-          "priceAt": "12.08 10:15",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1039083962588091-b4d73aa4-be63-4811-a0a2-622d8a75eac3.jpg",
-          "url": "https://link.coupang.com/a/jiQl1R1XDo",
-          "_ts": 1796692531.040631
-        },
-        {
-          "name": "싱크대 배수구 탈수 거름망 + 스텐 싱크 커버 STS304, 1개",
-          "price": "14,430원",
-          "discount_rate": 41,
-          "priceAt": "12.08 10:13",
-          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/9d24/f2db1bd5d51ca6ab486f94dc67a9a63942190ab975cd4a563fc5a4e3a4d5.jpg",
-          "url": "https://link.coupang.com/a/jiQcZqQCB2",
-          "_ts": 1796692408.3177412
         }
       ]
     },
