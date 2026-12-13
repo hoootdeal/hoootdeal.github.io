@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "하늘보리, 1L, 12개",
+          "price": "8,910원",
+          "discount_rate": 31,
+          "priceAt": "12.13 18:30",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/0b05/97965b65b18440f5893df76bfdb4ba2780cc6a7eab38aa4e8b8bc62649f4.jpg",
+          "url": "https://link.coupang.com/a/jrIgO7rrHw",
+          "_ts": 1797154257.2732038
+        },
+        {
           "name": "종가 총각김치, 5kg, 1개",
           "price": "28,970원",
           "discount_rate": 41,
@@ -1401,15 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/image_audit/stage/manual/690993bec61d4eea2cb9a8709b6234678406ac840ce3dd2a16121de79c27_1782090565749.jpg",
           "url": "https://link.coupang.com/a/jjscoAaWKO",
           "_ts": 1796724307.88099
-        },
-        {
-          "name": "글래드 프레스앤씰 매직랩, 40m, 12개",
-          "price": "75,000원",
-          "discount_rate": 48,
-          "priceAt": "12.08 18:28",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/b7890f42-0e97-4329-a680-f4659803095f11727097434269684623.png",
-          "url": "https://link.coupang.com/a/jjpAeN0uMS",
-          "_ts": 1796722110.943478
         }
       ]
     },
@@ -2005,15 +2005,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-11-25/9551523e-c8c6-4a43-b8fc-788f5dd2f9f2.jpeg",
           "url": "https://toss.shopping/_m/R9R2jVGk",
           "_ts": 1796727761.6205928
-        },
-        {
-          "name": "폰타나 파르마 콰트로치즈 크림, 430g, 3개",
-          "price": "11,080원",
-          "discount_rate": 69,
-          "priceAt": "12.08 18:04",
-          "image": "https://shopping.toss.im/live/taca/ai/NzI1NmQ0/QUx6bFp6eXpITmpaYk9ObTdYanBadm5PVEk2YmNmRTVQWG5oY3oxNTZYdG0.png",
-          "url": "https://toss.shopping/_m/1uuHk8xq",
-          "_ts": 1796720666.635063
         }
       ]
     }
