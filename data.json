@@ -1455,15 +1455,6 @@
           "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/9d24/f2db1bd5d51ca6ab486f94dc67a9a63942190ab975cd4a563fc5a4e3a4d5.jpg",
           "url": "https://link.coupang.com/a/jiQcZqQCB2",
           "_ts": 1796692408.3177412
-        },
-        {
-          "name": "청정원 잇츠팜 햄통조림, 190g, 3개",
-          "price": "5,860원",
-          "discount_rate": 54,
-          "priceAt": "12.08 09:52",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/60878434947241-4ee02356-5c44-451a-9aa5-a4ab2f8cfab2.jpg",
-          "url": "https://link.coupang.com/a/jiOG0Mv09Y",
-          "_ts": 1796691138.742492
         }
       ]
     },
@@ -1472,6 +1463,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "소소락 시대 순살 돈까스, 130g, 10개",
+          "price": "12,900원",
+          "discount_rate": 55,
+          "priceAt": "12.13 09:55",
+          "image": "https://shopping.toss.im/live/temp/2026-07-08/2d0f1d19-a39d-4ecb-bf56-3837d9f9f8d1.jpeg",
+          "url": "https://toss.shopping/_m/r7KSbfFn",
+          "_ts": 1797123344.982052
+        },
         {
           "name": "셰프초이스 동그랑땡, 2kg, 1개",
           "price": "13,900원",
