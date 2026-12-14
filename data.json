@@ -1437,15 +1437,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/29868592974716-e2b4c80b-c2ac-4e8e-b961-005b2e7f861f.jpg",
           "url": "https://link.coupang.com/a/jk6Zh3jvWe",
           "_ts": 1796810612.665942
-        },
-        {
-          "name": "코코도르 고체탈취제 숲속새벽공기, 300g, 1개",
-          "price": "8,260원",
-          "discount_rate": 43,
-          "priceAt": "12.09 18:28",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/06/12/14/6/5d0f74e5-f1c7-4d22-b7d8-ebaa40ba601d.jpg",
-          "url": "https://link.coupang.com/a/jk4tvTDBFk",
-          "_ts": 1796808500.0585501
         }
       ]
     },
@@ -1454,6 +1445,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "더 빅토리아, 플레인, 500ml, 20개",
+          "price": "9,900원",
+          "discount_rate": 44,
+          "priceAt": "12.14 18:57",
+          "image": "https://shopping.toss.im/live/taca/ai/NWQ4OTBi/QU0zanR1dTNHOGtrTjRQc1REOUxiWWVTdkVzUWJVU1NiRzlrdG14TlpNMlQ.png",
+          "url": "https://toss.shopping/_m/7LbM4Gxb",
+          "_ts": 1797242221.903538
+        },
         {
           "name": "앙쥬 마유코팅 핸드크림, 100ml, 10개",
           "price": "9,200원",
@@ -2050,15 +2050,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/MzA2MmRi/QUtaczFqaWtKTnFTU25CazVsTE1uYlIyNUdOcnk1bk5rNlhOYVV2R3RGc3o.png",
           "url": "https://toss.shopping/_m/tayuSbuh",
           "_ts": 1796816207.218734
-        },
-        {
-          "name": "팔도 도시락 컵라면, 86g, 12개",
-          "price": "12,300원",
-          "discount_rate": 27,
-          "priceAt": "12.09 18:33",
-          "image": "https://shopping.toss.im/live/taca/ai/ZDY4MWFk/TFd5TWJMR1RNbHRPVzhtWGpTd3c1RERoVGx2UEU5dTJPVTgwN09UODNqTT0.png",
-          "url": "https://toss.shopping/_m/TBzBOsd4",
-          "_ts": 1796808824.821107
         }
       ]
     }
