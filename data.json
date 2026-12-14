@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "울샴푸 이지워시 오리지널 리필, 2.1L, 4개",
+          "price": "14,540원",
+          "discount_rate": 76,
+          "priceAt": "12.14 22:19",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/46362185224560-c5c174d2-6cd2-4cc5-8e5d-15bf5d34b5b9.jpg",
+          "url": "https://link.coupang.com/a/jtDurWAXBI",
+          "_ts": 1797254357.298357
+        },
+        {
           "name": "다향 훈제오리, 600g, 1개",
           "price": "9,500원",
           "discount_rate": 28,
@@ -1428,15 +1437,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/fbebb34b-3097-4131-b6d8-7ed4fb82440514911636515300485526.png",
           "url": "https://link.coupang.com/a/jlkZ0sMLIa",
           "_ts": 1796822376.5181289
-        },
-        {
-          "name": "바브키즈 아동용 기모 핀턱 조거 팬츠, 블랙, 21호(170)",
-          "price": "15,440원",
-          "discount_rate": 64,
-          "priceAt": "12.09 21:45",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/m6bf4b5g/f93ec14212ab480786ae331953938a44.jpg",
-          "url": "https://link.coupang.com/a/jlixEgIDIb",
-          "_ts": 1796820312.215947
         }
       ]
     },
