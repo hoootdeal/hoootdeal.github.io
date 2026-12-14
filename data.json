@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "한촌 설렁탕집 설렁탕, 500g, 6개",
+          "price": "18,900원",
+          "discount_rate": 34,
+          "priceAt": "12.14 09:28",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/245425987824136-d2536d5b-a9ca-4e92-91eb-3aadd8963778.jpg",
+          "url": "https://link.coupang.com/a/jsKriCyooK",
+          "_ts": 1797208133.7190669
+        },
+        {
           "name": "에뛰드 립 앤 아이 리무버, 320ml, 1개",
           "price": "5,950원",
           "discount_rate": 50,
@@ -1374,15 +1383,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3270665182244-536d9660-3c53-4d61-b510-4820a1472aad.jpg",
           "url": "https://link.coupang.com/a/jktR28mzBY",
           "_ts": 1796777769.272185
-        },
-        {
-          "name": "칠갑농산 메밀국수, 1kg, 2개",
-          "price": "8,460원",
-          "discount_rate": 23,
-          "priceAt": "12.09 09:21",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/281668781719140-bb7fb121-17ed-4313-a2ca-e11db7c73451.png",
-          "url": "https://link.coupang.com/a/jkrohM1Gg0",
-          "_ts": 1796775687.072125
         }
       ]
     },
