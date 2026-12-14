@@ -1410,15 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/ebaaf14a-626d-425b-b530-1756b4cad0a215282826042719047888.png",
           "url": "https://link.coupang.com/a/jkAC5dXljE",
           "_ts": 1796783443.5710442
-        },
-        {
-          "name": "얼라이브 원스데일리 멀티비타민, 60정, 3개",
-          "price": "32,610원",
-          "discount_rate": 50,
-          "priceAt": "12.09 11:20",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/290298848929800-e224bbb1-f03a-4611-81c5-a279372bfbe0.jpg",
-          "url": "https://link.coupang.com/a/jkzRExvxsa",
-          "_ts": 1796782800.569231
         }
       ]
     },
@@ -1427,6 +1418,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "애슐리 그릴드 바비큐 폭립, 500g, 2개",
+          "price": "19,040원",
+          "discount_rate": 36,
+          "priceAt": "12.14 11:22",
+          "image": "https://shopping.toss.im/live/temp/2026-09-02/7036f892-7ccd-4ea8-ba20-1bc333f453df.jpeg",
+          "url": "https://toss.shopping/_m/j7pNJP1d",
+          "_ts": 1797214943.224952
+        },
         {
           "name": "청년참기름, 350ml, 1개 + 청년들기름, 350ml, 1개",
           "price": "16,030원",
