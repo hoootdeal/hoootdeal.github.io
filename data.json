@@ -1374,24 +1374,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/452986010227197-4f7ca4be-7457-4661-9a8b-56d3f8af60fd.jpg",
           "url": "https://link.coupang.com/a/jl2pdpXSoK",
           "_ts": 1796858818.9943612
-        },
-        {
-          "name": "순샘 주방세제 용기 프레시 베리향, 3L, 1개",
-          "price": "4,050원",
-          "discount_rate": 83,
-          "priceAt": "12.10 08:01",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/545595729478680-cf511c46-7df8-4911-b01f-8e23572d09cb.jpg",
-          "url": "https://link.coupang.com/a/jl0ykicEU0",
-          "_ts": 1796857264.545046
-        },
-        {
-          "name": "하코야 살얼음 동동 냉메밀소바 2인분 (냉동), 948g, 2개",
-          "price": "4,950원",
-          "discount_rate": 50,
-          "priceAt": "12.10 08:00",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/ab07diit/f4fee26b701e4f848a1c30ef05e3de98.jpg",
-          "url": "https://link.coupang.com/a/jl0uZpgOmy",
-          "_ts": 1796857219.840367
         }
       ]
     },
@@ -1400,6 +1382,36 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "허만두 잎새만두, 알찬고기 1.4kg 1봉 + 알찬김치 1.4kg 1봉, 1세트",
+          "price": "11,800원",
+          "discount_rate": 50,
+          "priceAt": "12.15 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/MThmNTll/QUxOaHNZd1p6Snl4NUxFalBQV2d5MFZTa3FXc3lsRjhVeDJ5MnZRdElWR1Q.png",
+          "url": "https://toss.shopping/_m/DkwAAQV",
+          "_ts": 1797289281.137467,
+          "_flash": true
+        },
+        {
+          "name": "참도깨비 의정부식 1960 부대찌개, 700g, 2팩",
+          "price": "9,910원",
+          "discount_rate": 33,
+          "priceAt": "12.15 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/ZjhiY2Yx/QU05SmttUGsya3JHYzV0anowc0gyd3dsNWdQTHEwN1BISlFNT3pQUXFKWXM.png",
+          "url": "https://toss.shopping/_m/zSNyHuR6",
+          "_ts": 1797289281.137443,
+          "_flash": true
+        },
+        {
+          "name": "할리스 시그니처 아메리카노 미니, 마일드, 0.9g, 100개입, 2개",
+          "price": "15,900원",
+          "discount_rate": 70,
+          "priceAt": "12.15 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/YTAwNGEx/QUtuL1ZLL1Y2cXZXV3BVLyt2L1YxSytGZXNxbFZmdDNXUHFGci9hbFZGS3A.png",
+          "url": "https://toss.shopping/_m/bMMew5Ad",
+          "_ts": 1797289281.1374102,
+          "_flash": true
+        },
         {
           "name": "햇 과메기 10쪽 야채세트, 590g, 1개",
           "price": "11,650원",
