@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "한끼통살 영양주먹밥 곤드레현미(냉동), 100g, 10개",
+          "price": "9,800원",
+          "discount_rate": 31,
+          "priceAt": "12.14 16:41",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/147001141180028-17e8f23e-040c-4fcd-b4a1-193269439b43.jpg",
+          "url": "https://link.coupang.com/a/jtfnMPhEL6",
+          "_ts": 1797234114.596574
+        },
+        {
           "name": "오타후쿠 몬자야끼 새우, 1개, 19g",
           "price": "2,290원",
           "discount_rate": 66,
@@ -2050,15 +2059,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-05-14/ea50ef79-e3b8-480f-b82a-f9b2f09d36ed.jpeg",
           "url": "https://toss.shopping/_m/X1u1gupu",
           "_ts": 1796804475.1417248
-        },
-        {
-          "name": "바덴하임 몽실이 슬라이딩 지퍼백, 소, 20매 + 중, 20매 + 대, 15매 + 특대, 12매, 1세트",
-          "price": "8,900원",
-          "discount_rate": 55,
-          "priceAt": "12.09 16:33",
-          "image": "https://shopping.toss.im/live/temp/2026-08-27/2b541d09-0d68-496b-b566-1d8a7ac4ebda.jpeg",
-          "url": "https://toss.shopping/_m/n0Vu5rTa",
-          "_ts": 1796801621.845842
         }
       ]
     }
