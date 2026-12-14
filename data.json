@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "QCY 에일리 버즈 프로 세미 인이어 ANC 블루투스 이어폰, 블루, HT10",
+          "price": "13,900원",
+          "discount_rate": 35,
+          "priceAt": "12.14 14:38",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/69f9/0d909e90d7618e4b8d45bcb3eb0f0f667a9571f80af06d2f75202978578a.jpg",
+          "url": "https://link.coupang.com/a/js6yHfPOZE",
+          "_ts": 1797226706.080207
+        },
+        {
           "name": "르샤트라1802 스타일러시트 피오니부케 본품, 20매, 1개",
           "price": "4,390원",
           "discount_rate": 38,
@@ -2023,15 +2032,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-08-27/2b541d09-0d68-496b-b566-1d8a7ac4ebda.jpeg",
           "url": "https://toss.shopping/_m/n0Vu5rTa",
           "_ts": 1796801621.845842
-        },
-        {
-          "name": "3대째 달인 광천김, 4g, 40봉",
-          "price": "9,900원",
-          "discount_rate": 58,
-          "priceAt": "12.09 14:18",
-          "image": "https://shopping.toss.im/live/taca/ai/NWU0Yzhh/QUp5dzVOemkxcTlqZXM3Yll6ZTBTMHRtTkhzN2xwUmpQS1BobExSRG9UVEU.png",
-          "url": "https://toss.shopping/_m/Ta3KB4R9",
-          "_ts": 1796793534.586554
         }
       ]
     }
