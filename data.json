@@ -1383,6 +1383,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "메르헨트 코코넛 리페어링 헤어 트리트먼트, 베이비파우더향, 1.5L, 2개",
+          "price": "12,960원",
+          "discount_rate": 67,
+          "priceAt": "12.15 08:01",
+          "image": "https://shopping.toss.im/live/temp/2025-10-14/d86f0bc7-9f90-4c1b-b9ba-e24c35dd9310.jpeg",
+          "url": "https://toss.shopping/_m/zIBG0yM3",
+          "_ts": 1797289310.8503559,
+          "_flash": true
+        },
+        {
+          "name": "살림보감 리셋 초고농축 버블 캡슐세제, 코튼향, 100개입, 1팩",
+          "price": "8,600원",
+          "discount_rate": 75,
+          "priceAt": "12.15 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-10-06/baaf6cb7-35d4-4df5-be98-9eee8e9bd709.jpeg",
+          "url": "https://toss.shopping/_m/PqT67oX3",
+          "_ts": 1797289310.850336,
+          "_flash": true
+        },
+        {
+          "name": "청년 국산 고춧가루, 매운맛, 굵은가루, 1kg, 1개",
+          "price": "20,450원",
+          "discount_rate": 35,
+          "priceAt": "12.15 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/NWNlOGVl/QVBzSWxhZFlEdFNHU1k1V3IyL3VVcHczYmtyZjByeHFVa3FnbzF1clVVY1M.png",
+          "url": "https://toss.shopping/_m/t1HM3IAr",
+          "_ts": 1797289310.850306,
+          "_flash": true
+        },
+        {
           "name": "허만두 잎새만두, 알찬고기 1.4kg 1봉 + 알찬김치 1.4kg 1봉, 1세트",
           "price": "11,800원",
           "discount_rate": 50,
@@ -1986,36 +2016,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/OTlkNzE2/QUxKRG1WdG50VGNzcVZGcVRYZHNMUGVreURkTEdQWGM3RXdtNWZEdHMraE4.png",
           "url": "https://toss.shopping/_m/bjHxaya4",
           "_ts": 1796857313.1216042,
-          "_flash": true
-        },
-        {
-          "name": "농협안심 탄탄대로쌀, 햅쌀, 상등급, 당일도정, 단일품종, 새청무, 10kg, 1개",
-          "price": "28,300원",
-          "discount_rate": 49,
-          "priceAt": "12.10 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-10-19/d133c052-8b15-4dae-8938-737e071a5b18.jpeg",
-          "url": "https://toss.shopping/_m/FrZumZG",
-          "_ts": 1796857283.4405692,
-          "_flash": true
-        },
-        {
-          "name": "예진원 국내산 ABC주스, 80ml, 100개",
-          "price": "19,900원",
-          "discount_rate": 53,
-          "priceAt": "12.10 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/ZjY4Mjlh/YnllVzB5MjV5eVNTV3lScjI0eXd4aXhuMkp5eTlFbGtiYlRHT0ZtMHVjTT0.png",
-          "url": "https://toss.shopping/_m/32k190n8",
-          "_ts": 1796857283.440546,
-          "_flash": true
-        },
-        {
-          "name": "리스앤리드 파이토 PDRN 글로우 세럼, 30ml, 1개",
-          "price": "6,250원",
-          "discount_rate": 85,
-          "priceAt": "12.10 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-08-04/6010e66e-eb67-40b4-ab83-beda6a45a762.jpeg",
-          "url": "https://toss.shopping/_m/ZeD5h2pB",
-          "_ts": 1796857283.440516,
           "_flash": true
         }
       ]
