@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "피지오겔 데일리 모이스처 테라피 마일드 립밥, 혼합색상, 4.2g, 1개",
+          "price": "5,280원",
+          "discount_rate": 46,
+          "priceAt": "12.14 11:32",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/51320377623681-21f75663-b4dd-44da-9f5c-30dc9810ded6.jpg",
+          "url": "https://link.coupang.com/a/jsThQiT6uO",
+          "_ts": 1797215562.389639
+        },
+        {
           "name": "롯데제과 퀘이커 마시는오트밀 오트&그레인, 50g, 20개",
           "price": "13,950원",
           "discount_rate": 52,
@@ -1401,15 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/433488501332410-7eabcaad-a017-4032-867e-3cbcdee10cd9.jpg",
           "url": "https://link.coupang.com/a/jkDbPNjbno",
           "_ts": 1796785592.959527
-        },
-        {
-          "name": "프릴 시크릿 오브 베이킹소다 플러스 퓨어레몬향, 700ml, 2개",
-          "price": "7,030원",
-          "discount_rate": 32,
-          "priceAt": "12.09 11:30",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/ebaaf14a-626d-425b-b530-1756b4cad0a215282826042719047888.png",
-          "url": "https://link.coupang.com/a/jkAC5dXljE",
-          "_ts": 1796783443.5710442
         }
       ]
     },
