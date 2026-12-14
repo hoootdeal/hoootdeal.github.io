@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "크라스탄 오르조 푸포 커피대용차, 120g, 1개입, 3개",
+          "price": "12,100원",
+          "discount_rate": 32,
+          "priceAt": "12.15 08:09",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/65140393187723-0b9ee788-d5ac-4fee-b16c-fe21b442b91b.jpg",
+          "url": "https://link.coupang.com/a/jujHEXFgt2",
+          "_ts": 1797289798.088732
+        },
+        {
           "name": "햇반 흑미밥, 130g, 36개",
           "price": "24,900원",
           "discount_rate": 70,
@@ -1987,36 +1996,6 @@
           "image": "https://shopping.toss.im/live/temp/2025-08-27/9649e8fe-d02e-41bf-a1b6-731c2c8becbd.jpeg",
           "url": "https://toss.shopping/_m/XyaibO05",
           "_ts": 1796865053.004132
-        },
-        {
-          "name": "동화약품 퀵앤써액 복숭아향, 12ml, 8포, 4박스",
-          "price": "14,830원",
-          "discount_rate": 90,
-          "priceAt": "12.10 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/v2/MTc5OWJh/QU5tREhaazNPYk01blp4NlJuTmhSc2JjdWVaTEpubGp3ejNSbThQWjRYdzg.png",
-          "url": "https://toss.shopping/_m/LLkjy4w3",
-          "_ts": 1796857313.121674,
-          "_flash": true
-        },
-        {
-          "name": "던킨 대파크림치즈팝콘, 80g, 20개",
-          "price": "14,900원",
-          "discount_rate": 62,
-          "priceAt": "12.10 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-10-20/147f0e98-7126-40bb-b0ce-534d50e66e6b.png",
-          "url": "https://toss.shopping/_m/ZseeKtmo",
-          "_ts": 1796857313.121635,
-          "_flash": true
-        },
-        {
-          "name": "소소락 장칼국수 6인분 + 얼큰수제비 6인분, 1세트",
-          "price": "10,630원",
-          "discount_rate": 55,
-          "priceAt": "12.10 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/OTlkNzE2/QUxKRG1WdG50VGNzcVZGcVRYZHNMUGVreURkTEdQWGM3RXdtNWZEdHMraE4.png",
-          "url": "https://toss.shopping/_m/bjHxaya4",
-          "_ts": 1796857313.1216042,
-          "_flash": true
         }
       ]
     }
