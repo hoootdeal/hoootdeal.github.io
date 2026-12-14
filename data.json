@@ -1446,6 +1446,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "앙쥬 마유코팅 핸드크림, 100ml, 10개",
+          "price": "9,200원",
+          "discount_rate": 95,
+          "priceAt": "12.14 17:31",
+          "image": "https://shopping.toss.im/live/temp/2025-10-14/b347fb0d-6ec4-4c11-968e-ad52046aac2e.jpeg",
+          "url": "https://toss.shopping/_m/rAyQRT5f",
+          "_ts": 1797237068.8141172
+        },
+        {
           "name": "칠성시장궁중떡집 사색 꿀떡, 1kg, 2개",
           "price": "9,900원",
           "discount_rate": 28,
@@ -2041,15 +2050,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/ZDY4MWFk/TFd5TWJMR1RNbHRPVzhtWGpTd3c1RERoVGx2UEU5dTJPVTgwN09UODNqTT0.png",
           "url": "https://toss.shopping/_m/TBzBOsd4",
           "_ts": 1796808824.821107
-        },
-        {
-          "name": "동원 통그릴 비엔나, 1kg, 2봉",
-          "price": "19,900원",
-          "discount_rate": 43,
-          "priceAt": "12.09 17:21",
-          "image": "https://shopping.toss.im/live/temp/2026-05-14/ea50ef79-e3b8-480f-b82a-f9b2f09d36ed.jpeg",
-          "url": "https://toss.shopping/_m/X1u1gupu",
-          "_ts": 1796804475.1417248
         }
       ]
     }
