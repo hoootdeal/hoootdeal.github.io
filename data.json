@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "동원참치 고추 참치, 135g, 4개",
+          "price": "7,640원",
+          "discount_rate": 33,
+          "priceAt": "12.14 19:41",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/11/20/18/1/51042d6e-3e54-4f49-a17d-2ce97f8ddcd5.jpg",
+          "url": "https://link.coupang.com/a/jtsdOzVKRU",
+          "_ts": 1797244894.111274
+        },
+        {
           "name": "로지텍 PRO X SUPERLIGHT 게이밍 무선 마우스, MR0106, 화이트",
           "price": "89,000원",
           "discount_rate": 30,
@@ -1419,24 +1428,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/95c56e8d-1da7-49b7-911d-e4092a82410c1804284627481842165.png",
           "url": "https://link.coupang.com/a/jlbPnsZgIe",
           "_ts": 1796814674.3937721
-        },
-        {
-          "name": "MODOOJ 초코킥, 15g, 30개",
-          "price": "6,700원",
-          "discount_rate": 23,
-          "priceAt": "12.09 19:35",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/e98d/fccdd4f6c6daa480fe49b2fbe5957c55ef3a65c850b0c0ba4ebc6719355a.jpg",
-          "url": "https://link.coupang.com/a/jk9gnA99G0",
-          "_ts": 1796812522.542475
-        },
-        {
-          "name": "지아자 산양유 나이트크림, 50ml, 3개",
-          "price": "10,900원",
-          "discount_rate": 32,
-          "priceAt": "12.09 19:11",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/d47c/14dd341d7867e7e783423347beea21b025b84f65bb6e53189bfebd6c56af.jpg",
-          "url": "https://link.coupang.com/a/jk7xTFoywS",
-          "_ts": 1796811079.641869
         }
       ]
     },
