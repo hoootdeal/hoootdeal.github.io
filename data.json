@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "풀무원 식감 혁신 본격 밀떡볶이 선릉식 칼칼양념 2인분, 330g, 3개",
+          "price": "5,390원",
+          "discount_rate": 74,
+          "priceAt": "12.14 10:21",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/5ff2e4de-fc16-4d94-af79-e526c0f2bff75566930106023155964.png",
+          "url": "https://link.coupang.com/a/jsObw2JS8a",
+          "_ts": 1797211277.964245
+        },
+        {
           "name": "오레오 치즈케이크 (냉동), 210g, 2개",
           "price": "14,010원",
           "discount_rate": 27,
@@ -1383,15 +1392,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/14686289154543-5d652982-10c1-4808-82bd-2a33c4d89b96.jpg",
           "url": "https://link.coupang.com/a/jkwYmHqoYC",
           "_ts": 1796780371.984555
-        },
-        {
-          "name": "유한메디카 당케어 엔 탑 혈당 유산균 10.5g, 30정, 2개",
-          "price": "9,300원",
-          "discount_rate": 35,
-          "priceAt": "12.09 09:56",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3270665182244-536d9660-3c53-4d61-b510-4820a1472aad.jpg",
-          "url": "https://link.coupang.com/a/jktR28mzBY",
-          "_ts": 1796777769.272185
         }
       ]
     },
@@ -1987,15 +1987,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/NWU0Yzhh/QUp5dzVOemkxcTlqZXM3Yll6ZTBTMHRtTkhzN2xwUmpQS1BobExSRG9UVEU.png",
           "url": "https://toss.shopping/_m/Ta3KB4R9",
           "_ts": 1796793534.586554
-        },
-        {
-          "name": "슈가로로 애사비 스파클링 플러스 자몽, 500ml, 24개",
-          "price": "15,790원",
-          "discount_rate": 78,
-          "priceAt": "12.09 10:13",
-          "image": "https://shopping.toss.im/live/temp/2026-04-10/e91e2fd2-0e1a-49c1-a6ef-854be1b7d1ba.jpeg",
-          "url": "https://toss.shopping/_m/5oHjxqyu",
-          "_ts": 1796778808.222902
         }
       ]
     }
