@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "바브키즈 주니어 아동용 초등생 포인트 기모 팬츠, 11호, 그레이",
+          "price": "12,310원",
+          "discount_rate": 66,
+          "priceAt": "12.14 12:51",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/decnrfun/b44b84a2477c491f86be5d5518beb085.jpg",
+          "url": "https://link.coupang.com/a/jsYTv4VY8i",
+          "_ts": 1797220271.5845602
+        },
+        {
           "name": "널담 마카롱 사랑세트 8종 (냉동), 50g, 8개입, 2세트",
           "price": "13,000원",
           "discount_rate": 45,
@@ -1383,33 +1392,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3378442993477919-fb776395-1b79-4df9-a7f0-268cd6cfd092.jpg",
           "url": "https://link.coupang.com/a/jkHUz2KTQa",
           "_ts": 1796789557.046099
-        },
-        {
-          "name": "KC인증 퍼티 슬라임 박사퍼티 손에 안 묻는 유리퍼티, 투명, 45g, 2개",
-          "price": "5,960원",
-          "discount_rate": 36,
-          "priceAt": "12.09 12:35",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/53a5/6c6337508a0fe24695a0c350f595e49ecb2d283a2e045b2aff1bb36cd7ae.jpg",
-          "url": "https://link.coupang.com/a/jkFgxpmF9o",
-          "_ts": 1796787336.028492
-        },
-        {
-          "name": "양말백서 삼중 쿠션 장목 스포츠 양말 8켤레 세트, FREE, 블랙",
-          "price": "9,800원",
-          "discount_rate": 37,
-          "priceAt": "12.09 12:32",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/d913/2904cf241acb9f68d19fdaddbd7686259bd7fd8a5d8b34ccb566e41f58bd.png",
-          "url": "https://link.coupang.com/a/jkE0Z9AMdo",
-          "_ts": 1796787123.674221
-        },
-        {
-          "name": "CJ 바삭칩 트러플향 고단백 쌀과자, 45g, 3개",
-          "price": "3,750원",
-          "discount_rate": 37,
-          "priceAt": "12.09 12:28",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/272930021465744-13badc87-7ab0-476f-9c06-5f6f34632bc4.jpg",
-          "url": "https://link.coupang.com/a/jkEMgl1OFw",
-          "_ts": 1796786924.939848
         }
       ]
     },
