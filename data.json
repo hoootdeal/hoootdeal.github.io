@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "KitKat 산타 초콜릿, 116g, 2개",
+          "price": "11,300원",
+          "discount_rate": 27,
+          "priceAt": "12.14 10:30",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/118534718861250-c959ac40-95f2-4c5a-bd7d-476383f40d65.jpg",
+          "url": "https://link.coupang.com/a/jsOPicpNsG",
+          "_ts": 1797211816.249869
+        },
+        {
           "name": "풀무원 식감 혁신 본격 밀떡볶이 선릉식 칼칼양념 2인분, 330g, 3개",
           "price": "5,390원",
           "discount_rate": 74,
