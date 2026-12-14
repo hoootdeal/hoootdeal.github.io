@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "닥터자르트 세라마이딘 립밤, 무향, 7g, 1개",
+          "price": "6,460원",
+          "discount_rate": 47,
+          "priceAt": "12.14 10:57",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2023/11/30/17/5/921a0acf-0c91-494c-9ffc-1bfbc6698fdb.png",
+          "url": "https://link.coupang.com/a/jsQMIw46Me",
+          "_ts": 1797213460.8495302
+        },
+        {
           "name": "KitKat 산타 초콜릿, 116g, 2개",
           "price": "11,300원",
           "discount_rate": 27,
@@ -1392,15 +1401,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/290298848929800-e224bbb1-f03a-4611-81c5-a279372bfbe0.jpg",
           "url": "https://link.coupang.com/a/jkzRExvxsa",
           "_ts": 1796782800.569231
-        },
-        {
-          "name": "요미요미 핑크퐁 요미 롱롱뻥 과자, 사과, 24g, 2개",
-          "price": "4,300원",
-          "discount_rate": 39,
-          "priceAt": "12.09 10:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/14686289154543-5d652982-10c1-4808-82bd-2a33c4d89b96.jpg",
-          "url": "https://link.coupang.com/a/jkwYmHqoYC",
-          "_ts": 1796780371.984555
         }
       ]
     },
