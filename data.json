@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "맑은물에 특등급 국산콩 콩물, 1L, 3개",
+          "price": "12,370원",
+          "discount_rate": 25,
+          "priceAt": "12.14 20:17",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/72506454039656-2a2b2d9f-0a0a-45b7-822f-0d008ee8d3db.jpg",
+          "url": "https://link.coupang.com/a/jtuOeFa3Wu",
+          "_ts": 1797247068.127908
+        },
+        {
           "name": "동원참치 고추 참치, 135g, 4개",
           "price": "7,640원",
           "discount_rate": 33,
@@ -1419,15 +1428,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1762247586301008-72328c4d-707d-408a-a2fc-f8926204bae0.jpg",
           "url": "https://link.coupang.com/a/jld8CnYW96",
           "_ts": 1796816615.0342348
-        },
-        {
-          "name": "위칙 파워 효소 액체 세탁세제, 2.3L, 2개",
-          "price": "23,060원",
-          "discount_rate": 40,
-          "priceAt": "12.09 20:11",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/95c56e8d-1da7-49b7-911d-e4092a82410c1804284627481842165.png",
-          "url": "https://link.coupang.com/a/jlbPnsZgIe",
-          "_ts": 1796814674.3937721
         }
       ]
     },
