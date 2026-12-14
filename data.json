@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "백설 저당 제육볶음 양념, 470g, 2개",
+          "price": "5,480원",
+          "discount_rate": 41,
+          "priceAt": "12.14 17:59",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/876bb72d-efea-4057-8020-5267717df8b512218878895628454012.png",
+          "url": "https://link.coupang.com/a/jtkXpLS6Oy",
+          "_ts": 1797238796.734762
+        },
+        {
           "name": "3CE 멀티 아이 컬러 팔레트, 라벤더 문, 1개",
           "price": "15,790원",
           "discount_rate": 46,
@@ -1428,15 +1437,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/06/12/14/6/5d0f74e5-f1c7-4d22-b7d8-ebaa40ba601d.jpg",
           "url": "https://link.coupang.com/a/jk4tvTDBFk",
           "_ts": 1796808500.0585501
-        },
-        {
-          "name": "삼진어묵 꼬치사각 (냉동), 1.016kg, 1개",
-          "price": "11,550원",
-          "discount_rate": 30,
-          "priceAt": "12.09 17:55",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2021/05/06/18/7/871fcfba-09c7-42c1-b5ef-e6e1510e7aa9.jpg",
-          "url": "https://link.coupang.com/a/jk19GgERHM",
-          "_ts": 1796806555.084927
         }
       ]
     },
