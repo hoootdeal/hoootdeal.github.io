@@ -1410,24 +1410,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/06/01/9/7/16d9bae8-e6df-46bd-9252-e67d10e8b10a.png",
           "url": "https://link.coupang.com/a/jkRs1UXQcK",
           "_ts": 1796797577.865176
-        },
-        {
-          "name": "피죤 강력탈취 섬유유연제 핑크로즈 본품, 3.1L, 4개",
-          "price": "13,600원",
-          "discount_rate": 20,
-          "priceAt": "12.09 14:44",
-          "image": "https://image3.coupangcdn.com/image/retail/images/534761818801708-1cc9467c-b924-4012-95fb-917b49a57fee.jpg",
-          "url": "https://link.coupang.com/a/jkOrEhgaMm",
-          "_ts": 1796795042.855882
-        },
-        {
-          "name": "풀무원 실의 힘 매일아침 순생나또, 49.5g, 12개입, 1개",
-          "price": "6,660원",
-          "discount_rate": 37,
-          "priceAt": "12.09 14:40",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1105346508799529-45f49edc-c60a-4a27-8ad2-aad11d54def8.jpg",
-          "url": "https://link.coupang.com/a/jkOaqbPiq4",
-          "_ts": 1796794809.5355608
         }
       ]
     },
@@ -1436,6 +1418,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "펩시 제로 슈거 라임향, 355ml, 24개",
+          "price": "16,790원",
+          "discount_rate": 35,
+          "priceAt": "12.14 14:45",
+          "image": "https://shopping.toss.im/live/taca/ai/YTM1NDcy/TkQva3k4cHhXMkVkbnMyMDQ4dDJTeDQwbVpIRHcydzBiQXVUeTVMMGJEUT0.png",
+          "url": "https://toss.shopping/_m/1ywxnEWo",
+          "_ts": 1797227121.170018
+        },
         {
           "name": "메르헨트 차량용 고체탈취제, 프레쉬 린넨, 250g, 2개",
           "price": "11,110원",
