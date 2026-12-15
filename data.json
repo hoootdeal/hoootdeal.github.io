@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "셰프초이스 케이프라이드 동그랑땡(냉장), 1kg, 1개",
+          "price": "6,550원",
+          "discount_rate": 54,
+          "priceAt": "12.15 11:00",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1860455587084475-171bd368-708e-4c54-a5b4-9237f20d392e.jpg",
+          "url": "https://link.coupang.com/a/juvTESQmwm",
+          "_ts": 1797300036.2728362
+        },
+        {
           "name": "베베숲 홈 유아 섬유유연제 코튼앤크림향 본품, 1L, 1개",
           "price": "10,980원",
           "discount_rate": 35,
@@ -1365,15 +1374,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/332170223195896-0108378e-8124-4f68-b006-f14e8cb188e8.jpg",
           "url": "https://link.coupang.com/a/jmeAWm36Z2",
           "_ts": 1796869055.238174
-        },
-        {
-          "name": "고은담 명인이 만든 보리차 진액, 290g, 1개",
-          "price": "9,900원",
-          "discount_rate": 33,
-          "priceAt": "12.10 10:41",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1002080271723-c7345b9e-345e-4e51-ab32-a9a28191f7dc.jpg",
-          "url": "https://link.coupang.com/a/jmb2B9BGqi",
-          "_ts": 1796866911.0976598
         }
       ]
     },
