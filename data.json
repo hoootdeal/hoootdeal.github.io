@@ -1356,24 +1356,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1469869268035-9ee12ffb-d47f-4bec-a9b2-26cde3ce35c0.png",
           "url": "https://link.coupang.com/a/jmPN2YTaCa",
           "_ts": 1796900299.112499
-        },
-        {
-          "name": "NUNUHANA 슬림형 다용도 이동식 틈새 트롤리, 화이트, 4단",
-          "price": "7,710원",
-          "discount_rate": 59,
-          "priceAt": "12.10 19:15",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/3739/afa36aac8fe9e2f08564ec6dc1a840bf81da0877e6f1608a6e0a1b8203f0.jpg",
-          "url": "https://link.coupang.com/a/jmMJwbIBJA",
-          "_ts": 1796897719.7901928
-        },
-        {
-          "name": "리솔라 멸균 우유, 1L, 24개",
-          "price": "27,370원",
-          "discount_rate": 31,
-          "priceAt": "12.10 19:04",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/cce085ff-81f4-4586-8e10-16f70232674a2079735834611341657.png",
-          "url": "https://link.coupang.com/a/jmLXBOS9RI",
-          "_ts": 1796897070.427169
         }
       ]
     },
@@ -1382,6 +1364,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "한예지 클린터치 위생장갑, 도톰형, 200매, 4팩",
+          "price": "7,900원",
+          "discount_rate": 73,
+          "priceAt": "12.15 19:27",
+          "image": "https://shopping.toss.im/live/temp/2026-10-28/000fcdc3-e18c-48cd-9bff-bc0f7fd227e1.jpeg",
+          "url": "https://toss.shopping/_m/jjP8Rt37",
+          "_ts": 1797330438.254713
+        },
         {
           "name": "농심 신라면, 120g, 5개입, 2봉 + 안성탕면, 125g, 5개입, 1봉 + 너구리, 120g, 5개입, 1봉",
           "price": "18,180원",
@@ -1969,15 +1960,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-11-28/9ad6669a-9e2c-4afa-8bef-0adee05e2b99.jpeg",
           "url": "https://toss.shopping/_m/JP0iJ9je",
           "_ts": 1796904899.6269598
-        },
-        {
-          "name": "매콤 넓적다리, 1.25kg, 1팩",
-          "price": "16,900원",
-          "discount_rate": 51,
-          "priceAt": "12.10 19:17",
-          "image": "https://shopping.toss.im/live/taca/ai/OTgwNTI3/YmFLeThvNldTK1p6U3JpMGFtdFF4Y2UyeXUxSkZnd2w0dHFzY1N6aHBETT0.png",
-          "url": "https://toss.shopping/_m/lXmI0jGz",
-          "_ts": 1796897847.5251079
         }
       ]
     }
