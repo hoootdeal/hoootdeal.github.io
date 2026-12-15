@@ -1356,15 +1356,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/0bc8c632-dbc8-422f-a517-f8f43ae8bf747014248639888330026.png",
           "url": "https://link.coupang.com/a/jmWkxf3rFc",
           "_ts": 1796905775.267429
-        },
-        {
-          "name": "오타후쿠 텐까스 새우맛 우동 후레이크, 100g, 1개",
-          "price": "3,690원",
-          "discount_rate": 33,
-          "priceAt": "12.10 20:52",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/04/15/10/9/af35d27f-c3b0-494e-a889-493f754a259f.jpg",
-          "url": "https://link.coupang.com/a/jmTHlc29vM",
-          "_ts": 1796903565.053827
         }
       ]
     },
@@ -1373,6 +1364,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "청우 초코파이 찰떡, 860g, 1박스",
+          "price": "7,900원",
+          "discount_rate": 60,
+          "priceAt": "12.15 21:12",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/NmMxYzc5/VjhFcUg5WTVxWFM2dEJITlZwNnBhVmN3Q3EwTldpUzErbUFjUEFMRGQ0WT0.png",
+          "url": "https://toss.shopping/_m/X7VGDRFt",
+          "_ts": 1797336752.551135
+        },
         {
           "name": "한예지 클린터치 위생장갑, 도톰형, 200매, 4팩",
           "price": "7,900원",
