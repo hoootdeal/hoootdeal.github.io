@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "헤드앤숄더 프로페셔널 안티 댄드러프 어드밴스드 가려운 두피 케어 샴푸, 470ml, 2개",
+          "price": "25,110원",
+          "discount_rate": 40,
+          "priceAt": "12.15 11:42",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/78293114-e35b-406f-9e0b-a12b7b5259f51107761493473802352.png",
+          "url": "https://link.coupang.com/a/juyRVfiTwi",
+          "_ts": 1797302531.3212779
+        },
+        {
           "name": "셰프초이스 케이프라이드 동그랑땡(냉장), 1kg, 1개",
           "price": "6,550원",
           "discount_rate": 54,
@@ -1365,15 +1374,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/06/12/14/9/80101d83-13b9-4503-a8ed-50b25a94dd1c.jpg",
           "url": "https://link.coupang.com/a/jmhixhssjk",
           "_ts": 1796871325.727246
-        },
-        {
-          "name": "이롬 황성주 박사의 국산콩 두유 검은콩, 190ml, 24개",
-          "price": "9,860원",
-          "discount_rate": 27,
-          "priceAt": "12.10 11:17",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/332170223195896-0108378e-8124-4f68-b006-f14e8cb188e8.jpg",
-          "url": "https://link.coupang.com/a/jmeAWm36Z2",
-          "_ts": 1796869055.238174
         }
       ]
     },
