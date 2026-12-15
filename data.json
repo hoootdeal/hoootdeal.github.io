@@ -1383,6 +1383,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "BHC 뿌링치킨 브리또, 120g, 10개",
+          "price": "22,490원",
+          "discount_rate": 50,
+          "priceAt": "12.15 11:03",
+          "image": "https://shopping.toss.im/live/temp/2026-09-28/aa0c69d2-f66d-4a30-8daa-399a4fb0ebaa.jpeg",
+          "url": "https://toss.shopping/_m/Z4hFzGra",
+          "_ts": 1797300230.0976791
+        },
+        {
           "name": "메르헨트 코코넛 리페어링 헤어 트리트먼트, 베이비파우더향, 1.5L, 2개",
           "price": "12,960원",
           "discount_rate": 67,
