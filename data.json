@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "KitKat 오리지널 초코바, 378g, 1개",
+          "price": "8,990원",
+          "discount_rate": 24,
+          "priceAt": "12.15 18:32",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/05/13/16/8/756d7fb0-ce20-42e6-ad07-87a9118a52ce.jpg",
+          "url": "https://link.coupang.com/a/ju2dOMZWlo",
+          "_ts": 1797327177.428606
+        },
+        {
           "name": "곰곰 바닐라 롤케익, 430g, 1개",
           "price": "7,760원",
           "discount_rate": 24,
@@ -1356,15 +1365,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/cce085ff-81f4-4586-8e10-16f70232674a2079735834611341657.png",
           "url": "https://link.coupang.com/a/jmLXBOS9RI",
           "_ts": 1796897070.427169
-        },
-        {
-          "name": "배스킨라빈스 민트초코 우유, 190ml, 24개",
-          "price": "11,920원",
-          "discount_rate": 37,
-          "priceAt": "12.10 18:22",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1155570306024914-e9962cfd-802d-46a3-8836-be46bf1e68cf.jpg",
-          "url": "https://link.coupang.com/a/jmIYV5Q9HU",
-          "_ts": 1796894568.107123
         }
       ]
     },
