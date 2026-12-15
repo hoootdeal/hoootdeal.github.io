@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "프로쉬 오렌지 멀티 클리너, 500ml, 1개",
+          "price": "5,330원",
+          "discount_rate": 42,
+          "priceAt": "12.15 13:38",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/05/02/12/3/97b0b0de-4232-4d03-a37a-bd080ba96826.png",
+          "url": "https://link.coupang.com/a/juHc6DCMxM",
+          "_ts": 1797309535.345567
+        },
+        {
           "name": "랩신 섬유 항균제 상쾌한 솔잎향 리필, 2L, 1개입, 1개",
           "price": "6,500원",
           "discount_rate": 34,
@@ -1347,24 +1356,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1485603141417737-fd1ce7b7-446a-4381-956c-d1eb57b47704.jpg",
           "url": "https://link.coupang.com/a/jmqsEGrT2a",
           "_ts": 1796879016.7575161
-        },
-        {
-          "name": "불스원 70000 연료첨가제 휘발유, 가솔린/휘발유, 2개",
-          "price": "24,210원",
-          "discount_rate": 31,
-          "priceAt": "12.10 13:31",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/d6bd/188d2fc6975f7af500f04e35e16943a54edc7836591dc0842109d4395461.png",
-          "url": "https://link.coupang.com/a/jmobF5ulJl",
-          "_ts": 1796877108.229704
-        },
-        {
-          "name": "오늘차림 한돈 양념 불고기, 600g, 3개",
-          "price": "17,550원",
-          "discount_rate": 29,
-          "priceAt": "12.10 13:21",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/73837620286375-402e967a-89bd-455a-a462-dc8ca5307960.jpg",
-          "url": "https://link.coupang.com/a/jmnr6scurc",
-          "_ts": 1796876491.614743
         }
       ]
     },
