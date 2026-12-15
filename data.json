@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "순샘 프레시 라임 주방세제, 3L, 1개",
+          "price": "4,210원",
+          "discount_rate": 33,
+          "priceAt": "12.15 12:20",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/4021076875253436-99e80f8b-e184-4374-a81a-e1a912e0812e.jpg",
+          "url": "https://link.coupang.com/a/juBAB4meL7",
+          "_ts": 1797304816.408598
+        },
+        {
           "name": "헤드앤숄더 프로페셔널 안티 댄드러프 어드밴스드 가려운 두피 케어 샴푸, 470ml, 2개",
           "price": "25,110원",
           "discount_rate": 40,
@@ -1365,15 +1374,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/70234339465585-f437a859-084a-464c-8fc2-dc4361ed2ce2.jpg",
           "url": "https://link.coupang.com/a/jmkewvlSzk",
           "_ts": 1796873790.283883
-        },
-        {
-          "name": "코코도르 고체탈취제 우디호텔, 300g, 1개",
-          "price": "7,670원",
-          "discount_rate": 47,
-          "priceAt": "12.10 11:55",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/06/12/14/9/80101d83-13b9-4503-a8ed-50b25a94dd1c.jpg",
-          "url": "https://link.coupang.com/a/jmhixhssjk",
-          "_ts": 1796871325.727246
         }
       ]
     },
@@ -1978,15 +1978,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/OWNlYTg0/QU5MT3ZMYkR5UERITGJoRHo3NGNQMGhRUGZ3czYvQ1F0WWZqYjlSYUJoZ1k.png",
           "url": "https://toss.shopping/_m/BhHCJiot",
           "_ts": 1796881761.360283
-        },
-        {
-          "name": "불곰하사 핫핸드 핫팩, 100g, 30개",
-          "price": "8,030원",
-          "discount_rate": 31,
-          "priceAt": "12.10 12:17",
-          "image": "https://shopping.toss.im/live/temp/2026-12-02/dd74910f-588a-4fa8-a4d7-f37eea38e282.png",
-          "url": "https://toss.shopping/_m/DqS232s3",
-          "_ts": 1796872650.369936
         }
       ]
     }
