@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "베베숲 홈 유아 섬유유연제 코튼앤크림향 본품, 1L, 1개",
+          "price": "10,980원",
+          "discount_rate": 35,
+          "priceAt": "12.15 10:34",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/261139021891574-fda4a509-8408-418b-8c3c-601daa72c404.jpg",
+          "url": "https://link.coupang.com/a/jut0zgRzjg",
+          "_ts": 1797298448.308526
+        },
+        {
           "name": "키오스킨 엑소좀 스킨 밸런싱 패드, 70매입, 2개",
           "price": "15,910원",
           "discount_rate": 47,
@@ -1365,15 +1374,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1002080271723-c7345b9e-345e-4e51-ab32-a9a28191f7dc.jpg",
           "url": "https://link.coupang.com/a/jmb2B9BGqi",
           "_ts": 1796866911.0976598
-        },
-        {
-          "name": "김정문알로에 라 센스 로에 큐어 피토 그린 앰플S, 50ml, 1개",
-          "price": "7,560원",
-          "discount_rate": 36,
-          "priceAt": "12.10 10:07",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/147077382321158-348e50ef-58bd-4271-ab13-0d6725306b99.jpg",
-          "url": "https://link.coupang.com/a/jl9AmBfLZk",
-          "_ts": 1796864848.907431
         }
       ]
     },
@@ -1978,15 +1978,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-12-02/dd74910f-588a-4fa8-a4d7-f37eea38e282.png",
           "url": "https://toss.shopping/_m/DqS232s3",
           "_ts": 1796872650.369936
-        },
-        {
-          "name": "목우촌 주부9단 프랑크 소시지, 500g, 5개",
-          "price": "18,000원",
-          "discount_rate": 59,
-          "priceAt": "12.10 10:10",
-          "image": "https://shopping.toss.im/live/temp/2025-08-27/9649e8fe-d02e-41bf-a1b6-731c2c8becbd.jpeg",
-          "url": "https://toss.shopping/_m/XyaibO05",
-          "_ts": 1796865053.004132
         }
       ]
     }
