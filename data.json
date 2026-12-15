@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "넉넉한 오버핏 누빔 패딩점퍼 /퀼팅점퍼 /깔깔이 /숏패딩 /도톰한 볼륨감 /빅사이즈 /에스티패딩, L, 아이보리",
+          "price": "13,800원",
+          "discount_rate": 36,
+          "priceAt": "12.15 20:13",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/e711/2a09517bcdf462b5393d7e0ed70c76f95cb53aa0be666c2da6e35496efef.jpg",
+          "url": "https://link.coupang.com/a/ju9oRk9c8y",
+          "_ts": 1797333208.2325828
+        },
+        {
           "name": "마인드브릿지 남성용 고밀도 순면 기본 반팔 티셔츠 MATS0101 3p, 85, 블랙",
           "price": "13,320원",
           "discount_rate": 33,
@@ -1347,24 +1356,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/04/15/10/9/af35d27f-c3b0-494e-a889-493f754a259f.jpg",
           "url": "https://link.coupang.com/a/jmTHlc29vM",
           "_ts": 1796903565.053827
-        },
-        {
-          "name": "허쉬 초콜릿 드링크 딸기 멸균우유, 190ml, 24개",
-          "price": "14,090원",
-          "discount_rate": 31,
-          "priceAt": "12.10 20:12",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1213139874598419-74c5cd13-f627-4351-8433-601c88d69f38.jpg",
-          "url": "https://link.coupang.com/a/jmQN3ODUdw",
-          "_ts": 1796901138.248121
-        },
-        {
-          "name": "노멀라이프 국내제조 고탄력 올나감 방지 팬티 스타킹 20D 5p 세트, 스킨, FREE",
-          "price": "9,900원",
-          "discount_rate": 47,
-          "priceAt": "12.10 19:58",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1469869268035-9ee12ffb-d47f-4bec-a9b2-26cde3ce35c0.png",
-          "url": "https://link.coupang.com/a/jmPN2YTaCa",
-          "_ts": 1796900299.112499
         }
       ]
     },
