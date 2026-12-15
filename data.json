@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "고메 딤섬 샤오롱바오 (냉동), 141g, 2개",
+          "price": "4,320원",
+          "discount_rate": 38,
+          "priceAt": "12.15 09:32",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/372866798039711-582b20f0-44dd-4c89-b88f-c020e01043a4.jpg",
+          "url": "https://link.coupang.com/a/jupASSIVTU",
+          "_ts": 1797294743.071498
+        },
+        {
           "name": "델리팜 더 부드러운 식빵 6입, 380g, 4개",
           "price": "11,320원",
           "discount_rate": 43,
@@ -1365,24 +1374,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/09/01/14/5/66a37a52-0266-4548-97f5-365e8e40dbfc.jpg",
           "url": "https://link.coupang.com/a/jl7lYiPwVo",
           "_ts": 1796862973.6375391
-        },
-        {
-          "name": "켈로그 크랜베리 아몬드 그래놀라 시리얼, 1.2kg, 1개",
-          "price": "7,670원",
-          "discount_rate": 33,
-          "priceAt": "12.10 09:25",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/139939990292112-c91d9e91-211d-445a-b75c-d821e13c7ee4.jpg",
-          "url": "https://link.coupang.com/a/jl6Cgo0GPs",
-          "_ts": 1796862356.004312
-        },
-        {
-          "name": "자연실록 무항생제 인증 태양초 닭볶음탕 밀키트, 600g, 1개",
-          "price": "5,010원",
-          "discount_rate": 62,
-          "priceAt": "12.10 09:15",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2020/04/06/18/2/741cf758-0a4b-465c-ad78-bf5a9e588d0e.jpg",
-          "url": "https://link.coupang.com/a/jl5QnlIGJg",
-          "_ts": 1796861706.941329
         }
       ]
     },
