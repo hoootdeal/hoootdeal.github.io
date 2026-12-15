@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "아망떼 소울메이트 장모 극세사 침대패드, 라일락, SS",
+          "price": "17,860원",
+          "discount_rate": 31,
+          "priceAt": "12.15 21:33",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/63427586605856-60496d28-dc84-45cb-98f6-6adb36674074.jpg",
+          "url": "https://link.coupang.com/a/jve5DDEwnc",
+          "_ts": 1797337982.24673
+        },
+        {
           "name": "뷰카 센트 클래식 대용량 디퓨저 선물세트, 일랑일랑, 260ml, 2개",
           "price": "8,350원",
           "discount_rate": 35,
@@ -1347,15 +1356,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2711457921615327-b1167a4f-0918-4c15-906b-484f7d918aee.jpg",
           "url": "https://link.coupang.com/a/jmY5J4F5hc",
           "_ts": 1796908094.806824
-        },
-        {
-          "name": "파티스마트 숙취해소 소프트 츄스 믹스베리 10개, 29.5g, 4개",
-          "price": "19,890원",
-          "discount_rate": 25,
-          "priceAt": "12.10 21:29",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/0bc8c632-dbc8-422f-a517-f8f43ae8bf747014248639888330026.png",
-          "url": "https://link.coupang.com/a/jmWkxf3rFc",
-          "_ts": 1796905775.267429
         }
       ]
     },
@@ -1960,15 +1960,6 @@
           "url": "https://toss.shopping/_m/nMnGfkr5",
           "_ts": 1796943670.7691479,
           "_flash": true
-        },
-        {
-          "name": "마음을파는청년 경북 부사사과, 15brix, 5kg, 1박스",
-          "price": "11,300원",
-          "discount_rate": 68,
-          "priceAt": "12.10 21:14",
-          "image": "https://shopping.toss.im/live/temp/2026-11-28/9ad6669a-9e2c-4afa-8bef-0adee05e2b99.jpeg",
-          "url": "https://toss.shopping/_m/JP0iJ9je",
-          "_ts": 1796904899.6269598
         }
       ]
     }
