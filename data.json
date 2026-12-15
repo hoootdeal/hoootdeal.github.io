@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "액츠 파워젤 드럼용 액상세제 본품, 4.21L, 3개",
+          "price": "19,940원",
+          "discount_rate": 32,
+          "priceAt": "12.15 16:51",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/190489450423660-c398bf75-ce9e-4b5d-8865-a9fba90c1eb4.jpg",
+          "url": "https://link.coupang.com/a/juUYdIRrW0",
+          "_ts": 1797321088.889481
+        },
+        {
           "name": "멕시카나 매콤달콤 닭강정 (냉동), 500g, 4개",
           "price": "19,350원",
           "discount_rate": 32,
@@ -1356,15 +1365,6 @@
           "image": "https://image6.coupangcdn.com/image/retail/images/2024/06/18/14/6/02dbcf8e-8f1a-498c-b985-0920bb245ded.jpg",
           "url": "https://link.coupang.com/a/jmFnhi4LtY",
           "_ts": 1796891540.56834
-        },
-        {
-          "name": "마더네스트 프로폴리스 스프레이 위드 마누카 허니, 30ml, 1개",
-          "price": "9,900원",
-          "discount_rate": 28,
-          "priceAt": "12.10 16:13",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1445742546366228-007661bd-be40-4fe3-a6d1-59bfdddddedd.png",
-          "url": "https://link.coupang.com/a/jmzIancHWC",
-          "_ts": 1796886786.828127
         }
       ]
     },
