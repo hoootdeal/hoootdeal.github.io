@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "몰티져스 다크 버켓, 465g, 4개",
+          "price": "34,380원",
+          "discount_rate": 43,
+          "priceAt": "12.16 11:17",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3a2cb4fc-b3d2-47a4-8ff7-1888a6f1f7ed6273662223602704056.png",
+          "url": "https://link.coupang.com/a/jwb2fheSk0",
+          "_ts": 1797387472.477143
+        },
+        {
           "name": "바닐라코 에센스 스킨 톤업 씨씨 선크림 SPF50+ PA++++, 2개, 50ml",
           "price": "14,000원",
           "discount_rate": 56,
@@ -1338,15 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/4264201145038356-7050c5f2-9513-42b2-98ed-b6d34011af00.jpg",
           "url": "https://link.coupang.com/a/jnT2xqS2AC",
           "_ts": 1796955911.285492
-        },
-        {
-          "name": "풀무원 제대로 채운 김치왕만두 (냉동), 1.4kg, 1개",
-          "price": "7,770원",
-          "discount_rate": 36,
-          "priceAt": "12.11 10:48",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/523c/fd011684a16d72cc6ce1d42cd9365dac1cf0170a87461ad60504d1cc63e7.jpg",
-          "url": "https://link.coupang.com/a/jnRqHpHWTs",
-          "_ts": 1796953718.86306
         }
       ]
     },
