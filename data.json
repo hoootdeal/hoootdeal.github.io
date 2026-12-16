@@ -1329,15 +1329,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/3378613400487502-d7d50459-a12d-4a36-9eb7-880069dfd644.jpg",
           "url": "https://link.coupang.com/a/jpmhNlbCai",
           "_ts": 1797031685.559603
-        },
-        {
-          "name": "배스킨라빈스 베리베리 스트로베리 우유, 190ml, 24개",
-          "price": "11,170원",
-          "discount_rate": 24,
-          "priceAt": "12.12 07:53",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/50559711779578-9a756e43-5dfc-40e4-a276-d486914b496c.jpg",
-          "url": "https://link.coupang.com/a/jpjMnL45ng",
-          "_ts": 1797029582.011656
         }
       ]
     },
@@ -1346,6 +1337,36 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "페페브루노 엑스트라버진 올리브오일, 500ml, 2개",
+          "price": "15,900원",
+          "discount_rate": 67,
+          "priceAt": "12.17 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-01-29/793cd7a4-c856-482d-b13d-ed4d9b8cb564.jpeg",
+          "url": "https://toss.shopping/_m/ZwNTC882",
+          "_ts": 1797462076.447326,
+          "_flash": true
+        },
+        {
+          "name": "셰프초이스 육즙가득 도톰도톰 떡갈비, 2kg, 1개",
+          "price": "15,900원",
+          "discount_rate": 38,
+          "priceAt": "12.17 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-06-23/f38ffe28-178e-40c9-aae9-4f118e14eb6c.png",
+          "url": "https://toss.shopping/_m/DH6EmYpn",
+          "_ts": 1797462076.447304,
+          "_flash": true
+        },
+        {
+          "name": "하늘빛 찰순대, 1kg, 2팩",
+          "price": "11,250원",
+          "discount_rate": 24,
+          "priceAt": "12.17 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/NzE4ZmZh/QUtRa2t0UG1qV3hMbkFBLzhBYitnbHRnMmVBNVBObVZvTVpuTTVTMUthQnA.png",
+          "url": "https://toss.shopping/_m/HX9AfpGb",
+          "_ts": 1797462076.447274,
+          "_flash": true
+        },
         {
           "name": "소소락 순살 닭강정, 양념 500g 1개 + 마늘간장 500g 1개, 1세트",
           "price": "11,900원",
@@ -1929,36 +1950,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-08-29/57a4c3f8-d74a-4fba-8fdc-89198de4a4fa.jpeg",
           "url": "https://toss.shopping/_m/1UItnORl",
           "_ts": 1797030095.866312,
-          "_flash": true
-        },
-        {
-          "name": "교동 사골곰탕, 500g, 18개",
-          "price": "11,900원",
-          "discount_rate": 77,
-          "priceAt": "12.12 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/YTYwZmFj/QUtrN2N2RTVLVWJaOGVuNDJUTWtnOUZrcEoyWmpKUVRhMzVVYmlXNVVwSHk.png",
-          "url": "https://toss.shopping/_m/5HYn5sUz",
-          "_ts": 1797030066.624943,
-          "_flash": true
-        },
-        {
-          "name": "이불 옷 정리 압축파우치, MEGA, 2개입, 1세트",
-          "price": "13,700원",
-          "discount_rate": 45,
-          "priceAt": "12.12 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-10-08/899644ac-e130-4e91-b2a8-43b45b4d8b9c.jpeg",
-          "url": "https://toss.shopping/_m/DtNK8jj8",
-          "_ts": 1797030066.624918,
-          "_flash": true
-        },
-        {
-          "name": "복음자리 식물성 크림치즈, 무화과, 190g, 1개 + 블루베리, 190g, 1개",
-          "price": "11,450원",
-          "discount_rate": 23,
-          "priceAt": "12.12 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-05-21/897c66cf-11d4-428a-ba84-a3eac46feca3.png",
-          "url": "https://toss.shopping/_m/l2J8GU0k",
-          "_ts": 1797030066.624884,
           "_flash": true
         }
       ]
