@@ -1320,24 +1320,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/ca9781c2-0b7c-4dc9-a3cc-5b12552c55579156867800602564952.png",
           "url": "https://link.coupang.com/a/jobRZTPBQa",
           "_ts": 1796970880.941337
-        },
-        {
-          "name": "신지모루 자력강화 3장 수납 모션 애니메이션 맥세이프 M 비카 가죽 카드지갑 케이스, 라벤더, 1개",
-          "price": "7,900원",
-          "discount_rate": 43,
-          "priceAt": "12.11 15:01",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/13015979980541-d4e4fc67-0743-4264-88ba-029047123706.jpg",
-          "url": "https://link.coupang.com/a/jn9t9axBJY",
-          "_ts": 1796968878.647874
-        },
-        {
-          "name": "아로마티카 바이탈라이징 로즈마리 컨센트레이티드 에센스, 100ml, 1개",
-          "price": "8,900원",
-          "discount_rate": 43,
-          "priceAt": "12.11 14:23",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/996499799045417-710962b7-77c6-4476-aa0a-0e65ab0a515b.jpg",
-          "url": "https://link.coupang.com/a/jn6M1Sfe3M",
-          "_ts": 1796966615.744106
         }
       ]
     },
@@ -1346,6 +1328,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "노랑 곱빼기 왕 떡갈비, 160g, 5봉",
+          "price": "9,900원",
+          "discount_rate": 50,
+          "priceAt": "12.16 15:07",
+          "image": "https://shopping.toss.im/955d5c28-ce13-4baa-9f0a-f06de476fcc0.jpg",
+          "url": "https://toss.shopping/_m/zeNByVJ4",
+          "_ts": 1797401242.1347709
+        },
         {
           "name": "더마올로지 8중 히알루론산 대용량 페이셜 수분 로션, 1L, 1+1 구성, 총 2개",
           "price": "13,960원",
