@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "메디힐 당근 수분 진정 패드 250ml, 60매입, 1개",
+          "price": "7,730원",
+          "discount_rate": 33,
+          "priceAt": "12.16 09:51",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/fecc/da6030a72e154189f723f3f7d08d98ab51c007446e62550257a8a722da85.jpg",
+          "url": "https://link.coupang.com/a/jv5Ts5NEBM",
+          "_ts": 1797382317.0602722
+        },
+        {
           "name": "롯데웰푸드 명가 찰떡파이, 210g, 5개",
           "price": "11,500원",
           "discount_rate": 28,
@@ -1329,15 +1338,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/05/15/10/1/90db6607-fe10-4035-952f-dbbbb75e02c7.png",
           "url": "https://link.coupang.com/a/jnO1npwPE4",
           "_ts": 1796951697.262729
-        },
-        {
-          "name": "널담 고단백 저당 네모바게트 치즈올리브 (냉동), 90g, 20개, 1개입",
-          "price": "15,930원",
-          "discount_rate": 33,
-          "priceAt": "12.11 09:43",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/181349866774907-ca153a83-8f59-40be-8dee-102826c4924c.jpg",
-          "url": "https://link.coupang.com/a/jnMNmImL7I",
-          "_ts": 1796949827.033988
         }
       ]
     },
