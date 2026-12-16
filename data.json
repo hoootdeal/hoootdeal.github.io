@@ -1338,15 +1338,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/523c/fd011684a16d72cc6ce1d42cd9365dac1cf0170a87461ad60504d1cc63e7.jpg",
           "url": "https://link.coupang.com/a/jnRqHpHWTs",
           "_ts": 1796953718.86306
-        },
-        {
-          "name": "랩신 항균 스프레이 용기형 리필, 390ml, 1개",
-          "price": "5,100원",
-          "discount_rate": 38,
-          "priceAt": "12.11 10:14",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/05/15/10/1/90db6607-fe10-4035-952f-dbbbb75e02c7.png",
-          "url": "https://link.coupang.com/a/jnO1npwPE4",
-          "_ts": 1796951697.262729
         }
       ]
     },
@@ -1355,6 +1346,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "묵호 흑골뱅이, kg당 70미 내외, 2kg, 1박스",
+          "price": "13,130원",
+          "discount_rate": 52,
+          "priceAt": "12.16 10:29",
+          "image": "https://shopping.toss.im/live/temp/2026-08-03/cb5be246-3c97-4967-9682-b9cbb4c65f49.jpeg",
+          "url": "https://toss.shopping/_m/tKE6M1Js",
+          "_ts": 1797384547.4483771
+        },
         {
           "name": "리스코 크린 롤백 4종세트, 소형 200매 1팩 + 중형 200매 1팩 + 대형 200매 1팩 + 특대형 200매 1팩, 1세트",
           "price": "10,490원",
@@ -1942,15 +1942,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-09-21/0466061f-5a7a-4125-b385-4a3827351a7a.jpeg",
           "url": "https://toss.shopping/_m/tkffcINo",
           "_ts": 1796961594.5701902
-        },
-        {
-          "name": "밥클럽 아침밥, 210g, 36개",
-          "price": "25,900원",
-          "discount_rate": 35,
-          "priceAt": "12.11 10:07",
-          "image": "https://shopping.toss.im/live/taca/ai/ZTRjZGM2/QUpOdWdoNlVuSmxtZCthbDJrcTFqeWwva0RUTHEzVHl1YkJTU0tIZWFZdFc.png",
-          "url": "https://toss.shopping/_m/TWkJKz9i",
-          "_ts": 1796951270.22964
         }
       ]
     }
