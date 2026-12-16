@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "롯데웰푸드 명가 찰떡파이, 210g, 5개",
+          "price": "11,500원",
+          "discount_rate": 28,
+          "priceAt": "12.16 09:40",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/34623612590434-370395ad-f896-4d8b-bf1f-ab3622bf1d8e.jpg",
+          "url": "https://link.coupang.com/a/jv43SlHy4O",
+          "_ts": 1797381618.482574
+        },
+        {
           "name": "피지오겔 아쿠아 포맨 하이드레이팅 젤 로션 올인원, 100ml, 1개",
           "price": "10,580원",
           "discount_rate": 54,
@@ -1329,15 +1338,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/181349866774907-ca153a83-8f59-40be-8dee-102826c4924c.jpg",
           "url": "https://link.coupang.com/a/jnMNmImL7I",
           "_ts": 1796949827.033988
-        },
-        {
-          "name": "세브란스케어 연세대학교 당밸런스 구수한맛 미니, 150ml, 24개",
-          "price": "20,930원",
-          "discount_rate": 43,
-          "priceAt": "12.11 09:02",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/09/01/11/0/db5e8162-1b1b-437c-baf7-29a128f9345c.jpg",
-          "url": "https://link.coupang.com/a/jnJR6L97xA",
-          "_ts": 1796947373.108049
         }
       ]
     },
