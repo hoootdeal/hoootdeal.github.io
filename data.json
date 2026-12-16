@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "BD사이언스 매일 한포 톡! 대용량으로 편리한 유기농 컬리케일 100% BD사이언스, 1g, 100개",
+          "price": "24,900원",
+          "discount_rate": 36,
+          "priceAt": "12.16 15:30",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/d614/c5e08f682b051c5a73374d0a315a9dd82be18c730e6133dae866160753fc.jpg",
+          "url": "https://link.coupang.com/a/jwt6TDJ456",
+          "_ts": 1797402652.012491
+        },
+        {
           "name": "용의궁 용궁에서 온 붕어빵 팥앙금 (냉동), 1kg, 1개입, 3개",
           "price": "22,070원",
           "discount_rate": 33,
