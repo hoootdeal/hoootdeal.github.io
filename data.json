@@ -1302,15 +1302,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/81157410614755-dab0fbe1-d204-40ac-b217-a49e83078e65.jpg",
           "url": "https://link.coupang.com/a/jowgySqoXQ",
           "_ts": 1796988009.25562
-        },
-        {
-          "name": "켈로그 현미 푸레이크, 550g, 1개",
-          "price": "4,400원",
-          "discount_rate": 56,
-          "priceAt": "12.11 19:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/02/11/17/5/9138d29d-a056-4939-8a72-690cb386dd76.jpg",
-          "url": "https://link.coupang.com/a/jotlRBU7Xw",
-          "_ts": 1796985569.756626
         }
       ]
     },
@@ -1319,6 +1310,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "폰타나 제로슈거 드레싱, 오리엔탈 220g + 참깨 220g + 시저 200g + 사우전아일랜드 200g, 1세트",
+          "price": "7,680원",
+          "discount_rate": 61,
+          "priceAt": "12.16 19:48",
+          "image": "https://shopping.toss.im/live/temp/2026-11-06/fe22f170-0339-4710-b8a6-f45411a870e7.jpeg",
+          "url": "https://toss.shopping/_m/rBXPBoAl",
+          "_ts": 1797418082.809261
+        },
         {
           "name": "리르 맥주효모 비오틴 스칼프 밸런스 앰플, 80ml, 1개",
           "price": "11,200원",
@@ -1915,15 +1915,6 @@
           "image": "https://shopping.toss.im/372/live/product/737285031/3725fb7d-b550-458d-a46d-4285e788ca70.jpg",
           "url": "https://toss.shopping/_m/1jHPuRW",
           "_ts": 1796987973.38167
-        },
-        {
-          "name": "목우촌 주부9단 살코기햄, 1kg, 2개",
-          "price": "20,400원",
-          "discount_rate": 33,
-          "priceAt": "12.11 19:39",
-          "image": "https://shopping.toss.im/live/taca/ai/ODNiNmE1/SnBucHZ0aCtsNkZueFd6YW1EdVRKdURPVHNrZmdiRSs4SDVPd1ErQnVUND0.png",
-          "url": "https://toss.shopping/_m/jL78psjr",
-          "_ts": 1796985551.1273332
         }
       ]
     }
