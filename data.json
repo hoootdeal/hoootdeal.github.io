@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "스카트 소프트 앤 스트롱 수세미, 그레이, 100개입, 2개",
+          "price": "7,300원",
+          "discount_rate": 37,
+          "priceAt": "12.16 18:52",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2026/06/22/14/1/a8ee5c9e-92e9-4765-a7de-a2e881f35871.jpg",
+          "url": "https://link.coupang.com/a/jwIxcs96jY",
+          "_ts": 1797414760.745823
+        },
+        {
           "name": "하기스 네이처메이드 밤부 팬티형 기저귀 남여공용 특대형, 5단계, 136매",
           "price": "103,820원",
           "discount_rate": 40,
@@ -1302,15 +1311,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/154912394493690-c67aabc5-d3c2-4ee2-951e-3563a9a444a3.jpg",
           "url": "https://link.coupang.com/a/joq51uzk84",
           "_ts": 1796983669.276124
-        },
-        {
-          "name": "영주마실 사과 소과 5~6개입, 1개, 1kg",
-          "price": "4,200원",
-          "discount_rate": 30,
-          "priceAt": "12.11 18:28",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/lano5xas/bff458b641a64ba2846f31697154fa92.jpg",
-          "url": "https://link.coupang.com/a/joojteUKOq",
-          "_ts": 1796981332.795957
         }
       ]
     },
