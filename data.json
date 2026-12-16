@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "델몬트 베트남산 바나나, 800g, 2개",
+          "price": "2,680원",
+          "discount_rate": 33,
+          "priceAt": "12.16 11:55",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/141558239544814-ce2de84b-6d5c-4103-8cd9-12087e3de3cd.jpg",
+          "url": "https://link.coupang.com/a/jweJJ3oAjk",
+          "_ts": 1797389744.995449
+        },
+        {
           "name": "몰티져스 다크 버켓, 465g, 4개",
           "price": "34,380원",
           "discount_rate": 43,
@@ -1329,24 +1338,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/528745160330338-29c9a758-c802-48fe-b70b-4b0b38a5fd10.jpg",
           "url": "https://link.coupang.com/a/jnZJsoEldQ",
           "_ts": 1796960689.8917289
-        },
-        {
-          "name": "바이오더마 아토덤 피피밤 500ml + 200ml 세트, 1개",
-          "price": "21,860원",
-          "discount_rate": 39,
-          "priceAt": "12.11 11:35",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/236f/f8591f6ece2a74f9678db81184a7ba270782b262f4c43699f4285dcda65e.jpg",
-          "url": "https://link.coupang.com/a/jnUOweLNu0",
-          "_ts": 1796956559.6060338
-        },
-        {
-          "name": "PSK 칠레산 블루베리, 310g, 1개",
-          "price": "7,950원",
-          "discount_rate": 27,
-          "priceAt": "12.11 11:25",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/4264201145038356-7050c5f2-9513-42b2-98ed-b6d34011af00.jpg",
-          "url": "https://link.coupang.com/a/jnT2xqS2AC",
-          "_ts": 1796955911.285492
         }
       ]
     },
