@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "행복한콩 콩비지 파우치, 320g, 2개",
+          "price": "2,870원",
+          "discount_rate": 30,
+          "priceAt": "12.16 13:09",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/c7f282be-3966-4155-9b65-a12fac46bf241064385124264550396.png",
+          "url": "https://link.coupang.com/a/jwjZglltym",
+          "_ts": 1797394151.546286
+        },
+        {
           "name": "스카치 외풍차단 이중 특수비닐, 특대형(3 x 3...., 1개, 특대형(3 x 3.6 m)",
           "price": "4,300원",
           "discount_rate": 30,
@@ -1338,15 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/95189235725571-26275634-8b2c-405f-b88c-f5409ccf5323.jpg",
           "url": "https://link.coupang.com/a/jn2zfpIzeK",
           "_ts": 1796963070.919958
-        },
-        {
-          "name": "마녀공장 히알루론 하이드레이팅 선크림 SPF50+ PA++++, 35ml, 2개",
-          "price": "10,190원",
-          "discount_rate": 47,
-          "priceAt": "12.11 12:44",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/528745160330338-29c9a758-c802-48fe-b70b-4b0b38a5fd10.jpg",
-          "url": "https://link.coupang.com/a/jnZJsoEldQ",
-          "_ts": 1796960689.8917289
         }
       ]
     },
@@ -1951,15 +1951,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-03-19/afab400f-201c-4d79-9f4c-e5eda29d6f19.jpeg",
           "url": "https://toss.shopping/_m/LyQGb4ec",
           "_ts": 1796963860.136158
-        },
-        {
-          "name": "Clear 한장씩 쏙쏙 뽑히는 키친타올, 100매, 3겹, 12팩",
-          "price": "7,000원",
-          "discount_rate": 53,
-          "priceAt": "12.11 12:59",
-          "image": "https://shopping.toss.im/live/temp/2026-09-21/0466061f-5a7a-4125-b385-4a3827351a7a.jpeg",
-          "url": "https://toss.shopping/_m/tkffcINo",
-          "_ts": 1796961594.5701902
         }
       ]
     }
