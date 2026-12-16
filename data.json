@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "홈스타 악취를 부탁해 계피향 본품, 500ml, 2개",
+          "price": "7,800원",
+          "discount_rate": 35,
+          "priceAt": "12.16 16:13",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/523705120487149-a545a44f-a045-4680-99e8-1c4781dc62d9.jpg",
+          "url": "https://link.coupang.com/a/jwxb2HzRXU",
+          "_ts": 1797405238.5063648
+        },
+        {
           "name": "BD사이언스 매일 한포 톡! 대용량으로 편리한 유기농 컬리케일 100% BD사이언스, 1g, 100개",
           "price": "24,900원",
           "discount_rate": 36,
@@ -1311,24 +1320,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/180560973320244-c5608180-aeab-4455-966d-5ebfe62043fe.png",
           "url": "https://link.coupang.com/a/johBp4BEce",
           "_ts": 1796975693.63053
-        },
-        {
-          "name": "팔도 아리 모던누들 봉골레, 125g, 4개",
-          "price": "2,840원",
-          "discount_rate": 40,
-          "priceAt": "12.11 16:11",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/06/01/11/1/9d69f6ba-89d0-42c1-b71f-0c3983c673ed.png",
-          "url": "https://link.coupang.com/a/joevzH2xYi",
-          "_ts": 1796973094.8105018
-        },
-        {
-          "name": "네이쳐러브메레 유아 오리지널 섬유유연제 허브가든향 리필, 1.3L, 8개",
-          "price": "20,900원",
-          "discount_rate": 44,
-          "priceAt": "12.11 15:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/ca9781c2-0b7c-4dc9-a3cc-5b12552c55579156867800602564952.png",
-          "url": "https://link.coupang.com/a/jobRZTPBQa",
-          "_ts": 1796970880.941337
         }
       ]
     },
@@ -1924,15 +1915,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/ODk0ZGQ2/Y0w1OHJvdEIwems4VkEvRzhSbXRHVXp2ZU9hempvZWJmREZKYWJ0RTk5UT0.png",
           "url": "https://toss.shopping/_m/DWtF5cfv",
           "_ts": 1796979065.590114
-        },
-        {
-          "name": "바리스타룰스 원데이 무라벨, 아메리카노, 350ml, 20개",
-          "price": "14,090원",
-          "discount_rate": 71,
-          "priceAt": "12.11 15:48",
-          "image": "https://shopping.toss.im/live/temp/2025-06-23/63c350e7-bdb7-484c-a4f5-ba1697cd9fb5.jpeg",
-          "url": "https://toss.shopping/_m/pKdAErYo",
-          "_ts": 1796971687.246829
         }
       ]
     }
