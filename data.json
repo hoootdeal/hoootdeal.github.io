@@ -1320,6 +1320,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "리르 맥주효모 비오틴 스칼프 밸런스 앰플, 80ml, 1개",
+          "price": "11,200원",
+          "discount_rate": 37,
+          "priceAt": "12.16 18:27",
+          "image": "https://shopping.toss.im/live/temp/2026-12-06/03b7cd0d-2a94-4c9b-8699-245051919231.jpg",
+          "url": "https://toss.shopping/_m/TmfXajk",
+          "_ts": 1797413276.414332
+        },
+        {
           "name": "롯데칠성음료 펩시 제로슈거 라임, 업소용, 245ml, 30개",
           "price": "15,600원",
           "discount_rate": 32,
