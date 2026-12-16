@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "용의궁 용궁에서 온 붕어빵 팥앙금 (냉동), 1kg, 1개입, 3개",
+          "price": "22,070원",
+          "discount_rate": 33,
+          "priceAt": "12.16 13:48",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/234af7c2-64fc-4abb-ba6c-b7438099cded5111595794318555888.png",
+          "url": "https://link.coupang.com/a/jwmPbWv70e",
+          "_ts": 1797396535.706038
+        },
+        {
           "name": "행복한콩 콩비지 파우치, 320g, 2개",
           "price": "2,870원",
           "discount_rate": 30,
@@ -1329,24 +1338,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/996499799045417-710962b7-77c6-4476-aa0a-0e65ab0a515b.jpg",
           "url": "https://link.coupang.com/a/jn6M1Sfe3M",
           "_ts": 1796966615.744106
-        },
-        {
-          "name": "삼성전자 일반 306L 2도어 냉장고 방문설치, 그레이, RB30D4051S9",
-          "price": "306,190원",
-          "discount_rate": 52,
-          "priceAt": "12.11 13:36",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/34224491800435-03ecfea4-15c6-4713-987a-6bee62c9aa37.jpg",
-          "url": "https://link.coupang.com/a/jn3pAwNGjQ",
-          "_ts": 1796963778.154855
-        },
-        {
-          "name": "바프 군옥수수맛 아몬드, 190g, 5개",
-          "price": "13,290원",
-          "discount_rate": 35,
-          "priceAt": "12.11 13:24",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/95189235725571-26275634-8b2c-405f-b88c-f5409ccf5323.jpg",
-          "url": "https://link.coupang.com/a/jn2zfpIzeK",
-          "_ts": 1796963070.919958
         }
       ]
     },
@@ -1942,15 +1933,6 @@
           "image": "https://shopping.toss.im/live/temp/2025-06-23/63c350e7-bdb7-484c-a4f5-ba1697cd9fb5.jpeg",
           "url": "https://toss.shopping/_m/pKdAErYo",
           "_ts": 1796971687.246829
-        },
-        {
-          "name": "고기중독 왕십리 칼집돼지 왕구이, 1kg, 2팩",
-          "price": "14,900원",
-          "discount_rate": 70,
-          "priceAt": "12.11 13:37",
-          "image": "https://shopping.toss.im/live/temp/2026-03-19/afab400f-201c-4d79-9f4c-e5eda29d6f19.jpeg",
-          "url": "https://toss.shopping/_m/LyQGb4ec",
-          "_ts": 1796963860.136158
         }
       ]
     }
