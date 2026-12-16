@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "코주부 오리지널 육포, 50g, 3개",
+          "price": "8,750원",
+          "discount_rate": 31,
+          "priceAt": "12.17 08:50",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/958401315736696-2d620e50-af27-47ba-bda7-df37d862d1db.jpg",
+          "url": "https://link.coupang.com/a/jxGpuiL9EW",
+          "_ts": 1797465031.427543
+        },
+        {
           "name": "유한락스 주방청소용, 600ml, 2개",
           "price": "5,090원",
           "discount_rate": 34,
@@ -1338,15 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/25336768396060-242c9442-eafc-4923-a747-cc9ebb2f9919.png",
           "url": "https://link.coupang.com/a/jppmc1ThxQ",
           "_ts": 1797034265.3217468
-        },
-        {
-          "name": "곰곰 설향딸기, 500g(M), 1팩",
-          "price": "8,800원",
-          "discount_rate": 36,
-          "priceAt": "12.12 08:28",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/3378613400487502-d7d50459-a12d-4a36-9eb7-880069dfd644.jpg",
-          "url": "https://link.coupang.com/a/jpmhNlbCai",
-          "_ts": 1797031685.559603
         }
       ]
     },
