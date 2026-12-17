@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "밀카 초코 그레인 비스켓, 42g, 48개",
+          "price": "25,520원",
+          "discount_rate": 31,
+          "priceAt": "12.17 19:23",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/260796676884349-b0490ac1-e3b1-4331-a20c-80e5276035dc.jpg",
+          "url": "https://link.coupang.com/a/jypDW60Ipw",
+          "_ts": 1797503013.022779
+        },
+        {
           "name": "멘토스 미니 레인보우 츄잉캔디, 1kg, 1개",
           "price": "6,970원",
           "discount_rate": 28,
@@ -1320,24 +1329,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/251609515910513-c30ff633-fc98-4586-879e-06284a29a2f1.jpg",
           "url": "https://link.coupang.com/a/jp8sHbizwy",
           "_ts": 1797072135.527
-        },
-        {
-          "name": "퍼실 딥클린 플러스 라벤더젤 드럼용 액상세제 리필, 2L, 6개",
-          "price": "38,170원",
-          "discount_rate": 72,
-          "priceAt": "12.12 19:08",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/c6340da0-dcb4-49d5-9a65-042ca3bf20905286070545996630373.png",
-          "url": "https://link.coupang.com/a/jp54YvbB6a",
-          "_ts": 1797070138.200505
-        },
-        {
-          "name": "돈시몬 생과일 착즙 100% 오렌지주스, 1L, 6개",
-          "price": "20,920원",
-          "discount_rate": 25,
-          "priceAt": "12.12 18:52",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/127353735344897-66e883d1-df30-4e8a-bfb4-0098c6aa55d9.jpg",
-          "url": "https://link.coupang.com/a/jp4UmvaVPg",
-          "_ts": 1797069152.818516
         }
       ]
     },
@@ -1960,15 +1951,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/ZmZkMWNm/SCtsYVZ0YW5SNGw1bXRBMk9kWUtRN1N4UEttcWRrbFNpOUt3ZE5QeFJocz0.png",
           "url": "https://toss.shopping/_m/fJ78p0n7",
           "_ts": 1797077660.282953
-        },
-        {
-          "name": "사조대림 마일드참치, 85g, 10개",
-          "price": "15,900원",
-          "discount_rate": 29,
-          "priceAt": "12.12 19:16",
-          "image": "https://shopping.toss.im/live/temp/2025-04-02/a1d586fc-731e-49b5-b545-03ab97501e88.jpeg",
-          "url": "https://toss.shopping/_m/3AV7li99",
-          "_ts": 1797070577.675877
         }
       ]
     }
