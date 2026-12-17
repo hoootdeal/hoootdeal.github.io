@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "데니그리스 유기농 사과 식초, 1L, 1개",
+          "price": "6,440원",
+          "discount_rate": 31,
+          "priceAt": "12.18 08:44",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/45561989066597-47a4d20d-4337-4e2d-a3cb-e6dcd1e12206.jpg",
+          "url": "https://link.coupang.com/a/jzkSzv50lE",
+          "_ts": 1797551068.019092
+        },
+        {
           "name": "온종일화롯불 화롯불 포켓형 핫팩 100g, 150개",
           "price": "30,000원",
           "discount_rate": 39,
@@ -1320,15 +1329,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1399306265619032-ce35cd12-8e8a-4862-8353-b35414a0634b.jpg",
           "url": "https://link.coupang.com/a/jq2Ta0pNIG",
           "_ts": 1797119512.454145
-        },
-        {
-          "name": "델몬트 골드파인, 545g, 1개",
-          "price": "6,550원",
-          "discount_rate": 25,
-          "priceAt": "12.13 08:18",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/4527406611773583-a4f9f183-df4f-481f-bc8f-76258c0ea7d2.jpg",
-          "url": "https://link.coupang.com/a/jq0uLoRy8W",
-          "_ts": 1797117505.0060642
         }
       ]
     },
