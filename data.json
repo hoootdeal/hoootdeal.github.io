@@ -1329,15 +1329,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/127353735344897-66e883d1-df30-4e8a-bfb4-0098c6aa55d9.jpg",
           "url": "https://link.coupang.com/a/jp4UmvaVPg",
           "_ts": 1797069152.818516
-        },
-        {
-          "name": "웅진 내사랑 오렌지 드링크, 185ml, 24개",
-          "price": "6,270원",
-          "discount_rate": 32,
-          "priceAt": "12.12 18:12",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/0a41/8e78f5b9c0815b0bbedec6b0089e1f55eae6bf7051b51be5d942e041bacd.jpg",
-          "url": "https://link.coupang.com/a/jp13TrcFdQ",
-          "_ts": 1797066773.588842
         }
       ]
     },
@@ -1346,6 +1337,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "담양농협 죽향쌀, 상등급, 10kg, 1개",
+          "price": "31,300원",
+          "discount_rate": 39,
+          "priceAt": "12.17 18:20",
+          "image": "https://shopping.toss.im/live/taca/ai/OWY3MDNk/QUphY050bEo1NW4ydEZsdExQT0VrbGtlMFdtbTRXdVduSzBzYVd0V2tKYVc.png",
+          "url": "https://toss.shopping/_m/dO4hirRr",
+          "_ts": 1797499254.4991949
+        },
         {
           "name": "모란카노 듀얼 마그네틱 손난로, 1쌍",
           "price": "11,900원",
