@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "야채크래커, 300g, 2개",
+          "price": "3,900원",
+          "discount_rate": 30,
+          "priceAt": "12.17 12:46",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/444c45ff-856c-40bf-9c29-8d8235041f10637869993972222857.png",
+          "url": "https://link.coupang.com/a/jxXglTyUkS",
+          "_ts": 1797479182.167246
+        },
+        {
           "name": "종근당 차전자피 식이섬유 30개입, 204g, 5개",
           "price": "45,450원",
           "discount_rate": 47,
@@ -1329,15 +1338,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/ad26/7b9c9260375b150afdc9de7bf3e62b46a7edcd5eb424e582dcd7219a2fef.jpg",
           "url": "https://link.coupang.com/a/jpGscBosvI",
           "_ts": 1797048620.871592
-        },
-        {
-          "name": "루나 컨실 블렌더 팔레트 6g, 1호 클리어 커버, 1개",
-          "price": "10,030원",
-          "discount_rate": 34,
-          "priceAt": "12.12 12:32",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6670/3d8ee713d18a2bc6d3e152f44a63c468977e4ba649e89eea2ca6fba4fe4b.jpg",
-          "url": "https://link.coupang.com/a/jpDJZ8osFg",
-          "_ts": 1797046343.157911
         }
       ]
     },
@@ -1960,15 +1960,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/NzVmN2Qy/R25OWC9KV050SFlybGthMWR6bUVJYU5XN0NIdkw4UitoR01OYm94bGNkQT0.png",
           "url": "https://toss.shopping/_m/9RdQrIn9",
           "_ts": 1797048527.235727
-        },
-        {
-          "name": "키친플라워 쿠킨 세이프 이중 유리 전기포트, 1.8L, 1개",
-          "price": "13,420원",
-          "discount_rate": 55,
-          "priceAt": "12.12 12:33",
-          "image": "https://shopping.toss.im/live/temp/2025-06-19/1528ece3-823e-438f-bade-1fe1d7110356.jpeg",
-          "url": "https://toss.shopping/_m/FcO2EkN2",
-          "_ts": 1797046393.749183
         }
       ]
     }
