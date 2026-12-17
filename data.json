@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "고로고로 플로어크린 마루용 롱 테이프클리너 본품, 160 x 970 ..., 1개, 160 x 970 mm",
+          "price": "14,450원",
+          "discount_rate": 37,
+          "priceAt": "12.17 13:29",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/f8aa/f2a775c4590c3cd02e69cb15de26d8a1173b30deaab437aa530772b1d8d5.jpg",
+          "url": "https://link.coupang.com/a/jx0kPRiIk8",
+          "_ts": 1797481762.2556438
+        },
+        {
           "name": "야채크래커, 300g, 2개",
           "price": "3,900원",
           "discount_rate": 30,
@@ -1320,24 +1329,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/492535306555577-60c2b234-5f73-47c7-85f4-6387bcc45ec0.jpg",
           "url": "https://link.coupang.com/a/jpJe2jfbW0",
           "_ts": 1797050959.538341
-        },
-        {
-          "name": "코카콜라 오리지널 무라벨, 370ml, 30개",
-          "price": "19,680원",
-          "discount_rate": 29,
-          "priceAt": "12.12 13:10",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1745574504082068-6789080b-4776-450f-8620-53525697d645.jpg",
-          "url": "https://link.coupang.com/a/jpGuAsnMCO",
-          "_ts": 1797048653.376808
-        },
-        {
-          "name": "멜라노씨씨 딥클리어 효소 세안, 130g, 2개",
-          "price": "10,690원",
-          "discount_rate": 30,
-          "priceAt": "12.12 13:10",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/ad26/7b9c9260375b150afdc9de7bf3e62b46a7edcd5eb424e582dcd7219a2fef.jpg",
-          "url": "https://link.coupang.com/a/jpGscBosvI",
-          "_ts": 1797048620.871592
         }
       ]
     },
@@ -1951,15 +1942,6 @@
           "image": "https://shopping.toss.im/live/temp/2025-08-29/dc11c172-4cb2-4934-9e16-cd13ce84054c.jpeg",
           "url": "https://toss.shopping/_m/121nikjf",
           "_ts": 1797055854.1353621
-        },
-        {
-          "name": "소노정 등심불고기, 500g, 3팩",
-          "price": "12,050원",
-          "discount_rate": 55,
-          "priceAt": "12.12 13:08",
-          "image": "https://shopping.toss.im/live/taca/ai/NzVmN2Qy/R25OWC9KV050SFlybGthMWR6bUVJYU5XN0NIdkw4UitoR01OYm94bGNkQT0.png",
-          "url": "https://toss.shopping/_m/9RdQrIn9",
-          "_ts": 1797048527.235727
         }
       ]
     }
