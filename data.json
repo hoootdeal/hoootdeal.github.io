@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "온종일화롯불 화롯불 포켓형 핫팩 100g, 150개",
+          "price": "30,000원",
+          "discount_rate": 39,
+          "priceAt": "12.18 08:04",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/72401aee-d1cf-491b-9502-626c31b0ad3515597538820434214189.png",
+          "url": "https://link.coupang.com/a/jzh0Bg3Wkm",
+          "_ts": 1797548657.75826
+        },
+        {
           "name": "퀘이커 마시는 오트밀 오트&우리쌀, 50g, 20개",
           "price": "13,350원",
           "discount_rate": 52,
@@ -1320,15 +1329,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/4527406611773583-a4f9f183-df4f-481f-bc8f-76258c0ea7d2.jpg",
           "url": "https://link.coupang.com/a/jq0uLoRy8W",
           "_ts": 1797117505.0060642
-        },
-        {
-          "name": "유로푸드 유기농 레몬주스, 500ml, 2개",
-          "price": "8,790원",
-          "discount_rate": 26,
-          "priceAt": "12.13 08:03",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/97926624493614-a16df7d1-6099-48f4-a3d7-42cafc7f27fb.jpg",
-          "url": "https://link.coupang.com/a/jqZsql46nc",
-          "_ts": 1797116629.469564
         }
       ]
     },
