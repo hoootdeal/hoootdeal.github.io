@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "풀무원 장칼국수 2인분, 439g, 2개",
+          "price": "7,980원",
+          "discount_rate": 50,
+          "priceAt": "12.17 20:11",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1455849266564220-f837f88b-6f3c-45c0-8e0a-c536661880b9.jpg",
+          "url": "https://link.coupang.com/a/jys2FcIZRA",
+          "_ts": 1797505864.409652
+        },
+        {
           "name": "밀카 초코 그레인 비스켓, 42g, 48개",
           "price": "25,520원",
           "discount_rate": 31,
@@ -1311,24 +1320,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/f2e14c5b-a829-412b-9005-9e781e562f871379455737712823221.png",
           "url": "https://link.coupang.com/a/jqcZkxHhTx",
           "_ts": 1797075937.44532
-        },
-        {
-          "name": "닐슨메시 바닐라 빈 페이스트, 118g, 2개",
-          "price": "40,340원",
-          "discount_rate": 33,
-          "priceAt": "12.12 20:06",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/8388/1f4eaab55c1f658d6837adac634fe4bb975a0d760f6888bf704e1dadeb92.jpg",
-          "url": "https://link.coupang.com/a/jqadBGXk96",
-          "_ts": 1797073612.047248
-        },
-        {
-          "name": "파스퇴르 바른목장 우유, 250ml, 20개",
-          "price": "17,250원",
-          "discount_rate": 27,
-          "priceAt": "12.12 19:42",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/251609515910513-c30ff633-fc98-4586-879e-06284a29a2f1.jpg",
-          "url": "https://link.coupang.com/a/jp8sHbizwy",
-          "_ts": 1797072135.527
         }
       ]
     },
