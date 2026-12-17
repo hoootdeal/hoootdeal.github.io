@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "하인즈 버거소스, 418g, 1개",
+          "price": "4,110원",
+          "discount_rate": 36,
+          "priceAt": "12.17 14:04",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/ltrtwo36/c4d053194ea44cfea719c0e89b993666.jpg",
+          "url": "https://link.coupang.com/a/jx2RJNvilo",
+          "_ts": 1797483886.3649988
+        },
+        {
           "name": "고로고로 플로어크린 마루용 롱 테이프클리너 본품, 160 x 970 ..., 1개, 160 x 970 mm",
           "price": "14,450원",
           "discount_rate": 37,
@@ -1320,15 +1329,6 @@
           "image": "https://img4a.coupangcdn.com/image/retail/images/553261514598171-318e7543-e0f8-4913-a7c1-89c9c6a627b9.jpg",
           "url": "https://link.coupang.com/a/jpOQ171bDo",
           "_ts": 1797055672.748745
-        },
-        {
-          "name": "오늘부터 즉석 현미 발효 간편 조리 실온 1분 비빔 곤약밥 김간장맛, 110g, 12개",
-          "price": "24,470원",
-          "discount_rate": 25,
-          "priceAt": "12.12 13:49",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/492535306555577-60c2b234-5f73-47c7-85f4-6387bcc45ec0.jpg",
-          "url": "https://link.coupang.com/a/jpJe2jfbW0",
-          "_ts": 1797050959.538341
         }
       ]
     },
