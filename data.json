@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "일리 볼드 로스트 스틱 원두 커피 레귤러, 1.6g, 70개입, 1개",
+          "price": "15,900원",
+          "discount_rate": 32,
+          "priceAt": "12.17 16:59",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b267/7ee9a24774d8a643ba91f47bf984da14c5e7d643541bf84901284020c0ff.jpg",
+          "url": "https://link.coupang.com/a/jyfkZczsWG",
+          "_ts": 1797494358.3249211
+        },
+        {
           "name": "마가렛트 구운모카, 352g, 1개",
           "price": "3,650원",
           "discount_rate": 27,
@@ -1311,24 +1320,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/104225718260269-7d69e095-a681-4e1b-8dad-c5c9e41ed14f.png",
           "url": "https://link.coupang.com/a/jpZe6yTcxo",
           "_ts": 1797064396.094173
-        },
-        {
-          "name": "바겐슈타이거 연마제 없는 스텐 사각 트레이 세트, No.03(355 x 265 x 50 mm), 밧드 + 랙 + 트레이, 1세트",
-          "price": "10,900원",
-          "discount_rate": 34,
-          "priceAt": "12.12 16:53",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/50006596118834-576d072c-d091-4490-ab3e-4c358695b503.jpg",
-          "url": "https://link.coupang.com/a/jpWoedGrgy",
-          "_ts": 1797062000.324584
-        },
-        {
-          "name": "샤바스 부드러운 플랫 물빠짐 욕실화, 화이트, 270mm, 1개",
-          "price": "4,990원",
-          "discount_rate": 38,
-          "priceAt": "12.12 16:37",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/22242839450848-e207d213-7137-41f0-9752-1f145dd46de6.jpg",
-          "url": "https://link.coupang.com/a/jpVgtrUX5V",
-          "_ts": 1797061054.85492
         }
       ]
     },
