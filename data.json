@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "양반 올리브 김, 4.5g, 24개",
+          "price": "7,980원",
+          "discount_rate": 24,
+          "priceAt": "12.17 16:00",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/257319749125896-8c391c08-ac2c-4c9e-89f0-748d3c4be2e7.jpg",
+          "url": "https://link.coupang.com/a/jya8o8PLWu",
+          "_ts": 1797490828.212236
+        },
+        {
           "name": "사푸토 스트링 치즈 라이트, 23.5g, 4개, 24개입",
           "price": "29,960원",
           "discount_rate": 42,
@@ -1320,24 +1329,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/59ad08e6-b974-46e2-824a-2c818af2e81a4661383177815006644.png",
           "url": "https://link.coupang.com/a/jpSRhaaUbQ",
           "_ts": 1797059035.579463
-        },
-        {
-          "name": "뷰티풀데코센스 PE 스탠다드 트리 + LED 세트, 혼합색상, 트리(60cm)",
-          "price": "10,960원",
-          "discount_rate": 69,
-          "priceAt": "12.12 15:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/21174717539771-85e4f80b-fa52-4f20-a1e0-5f0a8d01daab.jpg",
-          "url": "https://link.coupang.com/a/jpQ73xFp3A",
-          "_ts": 1797057583.568641
-        },
-        {
-          "name": "비비드키친 저칼로리 스윗칠리소스, 320g, 2개",
-          "price": "4,550원",
-          "discount_rate": 39,
-          "priceAt": "12.12 15:26",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1479202807015339-032170b8-5db1-4666-a65b-69dfd47a45ff.png",
-          "url": "https://link.coupang.com/a/jpQbD88zPU",
-          "_ts": 1797056792.197136
         }
       ]
     },
@@ -1942,15 +1933,6 @@
           "image": "https://shopping.toss.im/live/temp/2025-04-02/a1d586fc-731e-49b5-b545-03ab97501e88.jpeg",
           "url": "https://toss.shopping/_m/3AV7li99",
           "_ts": 1797070577.675877
-        },
-        {
-          "name": "자동 변기세정제 맥스, 320g, 4개",
-          "price": "5,490원",
-          "discount_rate": 63,
-          "priceAt": "12.12 15:44",
-          "image": "https://shopping.toss.im/live/temp/2026-08-26/4e3daee7-51fd-498a-b856-0a5fae0723e1.png",
-          "url": "https://toss.shopping/_m/50EgoECa",
-          "_ts": 1797057841.2362409
         }
       ]
     }
