@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "쿤달 시그니처 퍼퓸 앤 모이스처라이징 비누 화이트머스크향, 100g, 10개입",
+          "price": "8,250원",
+          "discount_rate": 43,
+          "priceAt": "12.17 10:08",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/4224/19ea4598044006f6d711da638f0666dfd557dc098c0815819e2d3c849f96.jpg",
+          "url": "https://link.coupang.com/a/jxLYkHoMXQ",
+          "_ts": 1797469703.6545541
+        },
+        {
           "name": "리코스 라운드 나쵸칩, 907g, 1개",
           "price": "7,700원",
           "discount_rate": 26,
@@ -1338,15 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2405012734711003-0376b031-efde-4d12-b4a4-6a569a9c3d1d.png",
           "url": "https://link.coupang.com/a/jpucLMgRnE",
           "_ts": 1797038336.302647
-        },
-        {
-          "name": "폴메디슨 키즈 아토 표백제 + 계량스푼 세트, 1kg, 1개",
-          "price": "8,300원",
-          "discount_rate": 32,
-          "priceAt": "12.12 09:46",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1848799273798672-877fcd7a-3483-489c-b29a-6855f6d16ea7.jpg",
-          "url": "https://link.coupang.com/a/jprSmuRQRg",
-          "_ts": 1797036381.4645472
         }
       ]
     },
@@ -1960,15 +1960,6 @@
           "image": "https://shopping.toss.im/live/temp/2025-06-19/1528ece3-823e-438f-bade-1fe1d7110356.jpeg",
           "url": "https://toss.shopping/_m/FcO2EkN2",
           "_ts": 1797046393.749183
-        },
-        {
-          "name": "있나요 피트넛 땅콩버터 100%, 크런치, 500g, 2개",
-          "price": "9,210원",
-          "discount_rate": 64,
-          "priceAt": "12.12 10:02",
-          "image": "https://shopping.toss.im/live/temp/2026-11-25/def24a8a-3dfd-4731-80fc-6d0b43fcf4ce.png",
-          "url": "https://toss.shopping/_m/fu4uwfnz",
-          "_ts": 1797037367.617921
         }
       ]
     }
