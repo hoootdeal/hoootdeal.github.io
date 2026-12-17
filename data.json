@@ -1338,6 +1338,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "국내산 제주흑돼지왕구이, 양념구이, 1kg, 2개",
+          "price": "12,720원",
+          "discount_rate": 44,
+          "priceAt": "12.17 14:14",
+          "image": "https://shopping.toss.im/live/temp/2026-10-16/e4f2e22c-8c8d-4ded-831b-abcb347ab6f7.png",
+          "url": "https://toss.shopping/_m/RXESQ5Rm",
+          "_ts": 1797484492.267256
+        },
+        {
           "name": "메르헨트 퍼퓸 대용량 샴푸, 호텔 딥 우드향, 1L, 2개",
           "price": "9,500원",
           "discount_rate": 68,
