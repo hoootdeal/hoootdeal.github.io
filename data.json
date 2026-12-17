@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "킨더 부에노 미니, 97g, 1개",
+          "price": "3,980원",
+          "discount_rate": 33,
+          "priceAt": "12.17 11:19",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/91207744516165-0c313223-c399-4ba2-abf7-8fb7e128b62d.jpg",
+          "url": "https://link.coupang.com/a/jxQ11Ifqrk",
+          "_ts": 1797473954.851445
+        },
+        {
           "name": "홋카이도 저지 밀크 푸딩, 110g, 3개",
           "price": "8,870원",
           "discount_rate": 26,
@@ -1329,24 +1338,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/475878648667135-61fd47bf-80ec-45ce-b5ed-5ec660d0348b.jpg",
           "url": "https://link.coupang.com/a/jpAmMJdlgi",
           "_ts": 1797043508.5907578
-        },
-        {
-          "name": "타바스코 핫소스, 150ml, 1개",
-          "price": "6,730원",
-          "discount_rate": 23,
-          "priceAt": "12.12 11:12",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/a12b/9c8ae87a289d0d60820f1ff03d2bff02cdd9cd9bfff07cd806f7494d900d.jpg",
-          "url": "https://link.coupang.com/a/jpx0BxRSTY",
-          "_ts": 1797041529.7884438
-        },
-        {
-          "name": "널담 고단백 저당 네모바게트 크랜베리호두 (냉동), 90g, 20개, 1개입",
-          "price": "14,980원",
-          "discount_rate": 23,
-          "priceAt": "12.12 10:59",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/181891988489303-ca798ca6-6a23-4813-8d48-79660b3ef79d.jpg",
-          "url": "https://link.coupang.com/a/jpw4SRDFnw",
-          "_ts": 1797040748.647551
         }
       ]
     },
