@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "홋카이도 저지 밀크 푸딩, 110g, 3개",
+          "price": "8,870원",
+          "discount_rate": 26,
+          "priceAt": "12.17 10:47",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/0e982049-45d8-4c8b-86a3-fbc22bc3305b10001710430749789597.png",
+          "url": "https://link.coupang.com/a/jxOLpuisr6",
+          "_ts": 1797472047.195308
+        },
+        {
           "name": "쿤달 시그니처 퍼퓸 앤 모이스처라이징 비누 화이트머스크향, 100g, 10개입",
           "price": "8,250원",
           "discount_rate": 43,
@@ -1338,15 +1347,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/181891988489303-ca798ca6-6a23-4813-8d48-79660b3ef79d.jpg",
           "url": "https://link.coupang.com/a/jpw4SRDFnw",
           "_ts": 1797040748.647551
-        },
-        {
-          "name": "뉴트리디데이 프리미엄 멀티비타민 골드, 90정, 1개",
-          "price": "7,310원",
-          "discount_rate": 32,
-          "priceAt": "12.12 10:18",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2405012734711003-0376b031-efde-4d12-b4a4-6a569a9c3d1d.png",
-          "url": "https://link.coupang.com/a/jpucLMgRnE",
-          "_ts": 1797038336.302647
         }
       ]
     },
