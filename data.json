@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "사푸토 스트링 치즈 라이트, 23.5g, 4개, 24개입",
+          "price": "29,960원",
+          "discount_rate": 42,
+          "priceAt": "12.17 15:18",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/41536645-377a-4ee6-a524-5f33b43316d51105354451823127674.png",
+          "url": "https://link.coupang.com/a/jx77EhzYqW",
+          "_ts": 1797488300.6843112
+        },
+        {
           "name": "닥터유 다이제 오리지널, 351g, 4개",
           "price": "7,180원",
           "discount_rate": 29,
@@ -1329,15 +1338,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1479202807015339-032170b8-5db1-4666-a65b-69dfd47a45ff.png",
           "url": "https://link.coupang.com/a/jpQbD88zPU",
           "_ts": 1797056792.197136
-        },
-        {
-          "name": "바칠레 다온 4인 홈세트 18p, 혼합색상, 식기 18p, 1세트",
-          "price": "27,900원",
-          "discount_rate": 23,
-          "priceAt": "12.12 15:07",
-          "image": "https://img4a.coupangcdn.com/image/retail/images/553261514598171-318e7543-e0f8-4913-a7c1-89c9c6a627b9.jpg",
-          "url": "https://link.coupang.com/a/jpOQ171bDo",
-          "_ts": 1797055672.748745
         }
       ]
     },
@@ -1951,15 +1951,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-08-26/4e3daee7-51fd-498a-b856-0a5fae0723e1.png",
           "url": "https://toss.shopping/_m/50EgoECa",
           "_ts": 1797057841.2362409
-        },
-        {
-          "name": "믈레코비타 아이러브밀크 3.5% 우유, 1L, 12개",
-          "price": "15,696원",
-          "discount_rate": 57,
-          "priceAt": "12.12 15:10",
-          "image": "https://shopping.toss.im/live/temp/2025-08-29/dc11c172-4cb2-4934-9e16-cd13ce84054c.jpeg",
-          "url": "https://toss.shopping/_m/121nikjf",
-          "_ts": 1797055854.1353621
         }
       ]
     }
