@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "몽크슈 액상 with 알룰로스, 530g, 1개",
+          "price": "4,450원",
+          "discount_rate": 36,
+          "priceAt": "12.18 09:30",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/2945/c8871ff4f064e9146caca42a108cffd72b5982158c0fc2d66ba7ea8b4170.jpg",
+          "url": "https://link.coupang.com/a/jzob6RNxDM",
+          "_ts": 1797553851.685848
+        },
+        {
           "name": "데니그리스 유기농 사과 식초, 1L, 1개",
           "price": "6,440원",
           "discount_rate": 31,
@@ -1293,42 +1302,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/08/31/16/1/8be4b0f7-f0c4-4e1d-bf2c-8bc4f6314d1e.jpg",
           "url": "https://link.coupang.com/a/jq6j0vhgTQ",
           "_ts": 1797122392.8530402
-        },
-        {
-          "name": "세타필 베이비 데일리 로션, 400ml, 2개",
-          "price": "16,940원",
-          "discount_rate": 57,
-          "priceAt": "12.13 09:29",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/110821162718615-5661dec0-fcd6-497a-a7fd-3fdad3ae1233.jpg",
-          "url": "https://link.coupang.com/a/jq5AkhjBJY",
-          "_ts": 1797121775.089818
-        },
-        {
-          "name": "샥즈 오픈핏 2+ 오픈형 스포츠 돌비 오디오 골전도 블루투스 이어셋, 블랙, T921",
-          "price": "133,500원",
-          "discount_rate": 54,
-          "priceAt": "12.13 09:22",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b0a0/7e6ec2a424f4c6a0ac53076fbec1db54cf0122041bf489cfd6e31b4eb86a.png",
-          "url": "https://link.coupang.com/a/jq44cNkBSm",
-          "_ts": 1797121343.524481
-        },
-        {
-          "name": "벨킨 BoostCharge 프로 Qi2 15W 마그네틱 무선 충전 스탠드 보조배터리 10000mAh, BPD008btBK, 블랙",
-          "price": "32,000원",
-          "discount_rate": 31,
-          "priceAt": "12.13 09:14",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/144030457711349-1ad5b30f-66b8-4698-b8b0-84bb7504d7b0.jpg",
-          "url": "https://link.coupang.com/a/jq4tCxg8Z2",
-          "_ts": 1797120844.2057421
-        },
-        {
-          "name": "잭슨스 아보카도 오일 고구마칩 씨솔트, 142g, 1개",
-          "price": "5,110원",
-          "discount_rate": 27,
-          "priceAt": "12.13 08:51",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1399306265619032-ce35cd12-8e8a-4862-8353-b35414a0634b.jpg",
-          "url": "https://link.coupang.com/a/jq2Ta0pNIG",
-          "_ts": 1797119512.454145
         }
       ]
     },
