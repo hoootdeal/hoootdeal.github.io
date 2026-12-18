@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "청정원 요리 올리고당, 700g, 2개",
+          "price": "4,640원",
+          "discount_rate": 33,
+          "priceAt": "12.18 15:54",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/260195440875133-53b32277-bed6-49f3-80f8-d37bd89a5e9b.jpg",
+          "url": "https://link.coupang.com/a/jzPzMAmwsm",
+          "_ts": 1797576842.535316
+        },
+        {
           "name": "포카칩 어니언맛, 66g, 4개",
           "price": "3,560원",
           "discount_rate": 31,
@@ -1293,15 +1302,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1227030600683283-4a65910f-dc85-45a1-a3d3-2458d6ae2467.jpg",
           "url": "https://link.coupang.com/a/jryPcZlyCa",
           "_ts": 1797146325.2485561
-        },
-        {
-          "name": "라피네 파스타볼, 화이트, 4개",
-          "price": "14,430원",
-          "discount_rate": 38,
-          "priceAt": "12.13 15:45",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/cc94e830-7db5-4f8b-a809-67032c1b51211261112590516429437.png",
-          "url": "https://link.coupang.com/a/jrwqsj18EK",
-          "_ts": 1797144313.180724
         }
       ]
     },
