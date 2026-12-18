@@ -1311,6 +1311,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "숨 시그니처 물티슈, 63gsm, 70매, 10팩",
+          "price": "8,490원",
+          "discount_rate": 43,
+          "priceAt": "12.18 12:50",
+          "image": "https://shopping.toss.im/live/taca/ai/ZGFhZTVh/QVB1QlhwdlZ0VmpuUzd3YTV2ODBheFpBcGJsR3EzUXladmY4cTFxb1FkYTU.png",
+          "url": "https://toss.shopping/_m/52g6RlM",
+          "_ts": 1797565853.968492
+        },
+        {
           "name": "반건조 민어, 특왕, 37cm급, 300g, 5팩",
           "price": "34,900원",
           "discount_rate": 65,
