@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "커피빈 자일리톨 무설탕 커피 캔디 사탕, 32g, 5개",
+          "price": "10,900원",
+          "discount_rate": 32,
+          "priceAt": "12.18 19:05",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/images/d902cc86-7b95-47da-bdcc-a17bf882f465914727519771990714.jpg",
+          "url": "https://link.coupang.com/a/jz3eMu9mxM",
+          "_ts": 1797588314.346805
+        },
+        {
           "name": "트윅스 미니스 픽앤믹스, 600g, 1개",
           "price": "9,630원",
           "discount_rate": 29,
@@ -1915,15 +1924,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-06-25/0f2c8f13-0664-482b-b301-7ac54c902d94.png",
           "url": "https://toss.shopping/_m/7bViW8eB",
           "_ts": 1797160503.22189
-        },
-        {
-          "name": "햅쌀 백진주쌀, 10kg, 1박스",
-          "price": "33,860원",
-          "discount_rate": 27,
-          "priceAt": "12.13 18:52",
-          "image": "https://shopping.toss.im/live/temp/2026-10-12/d2bc461e-fef5-4be3-95f1-c27949b12a62.jpeg",
-          "url": "https://toss.shopping/_m/rlp4J9zD",
-          "_ts": 1797155531.398381
         }
       ]
     }
