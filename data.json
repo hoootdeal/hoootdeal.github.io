@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "이멕스무역 코코넛 크래커, 450g, 3개",
+          "price": "14,500원",
+          "discount_rate": 33,
+          "priceAt": "12.18 12:24",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/75b64314-b9f1-43ba-a520-50d3b37370eb1643689640418279748.png",
+          "url": "https://link.coupang.com/a/jzAziFsriS",
+          "_ts": 1797564242.961322
+        },
+        {
           "name": "부리나 포켓형 손난로 일반형 90g, 30개",
           "price": "5,500원",
           "discount_rate": 59,
@@ -1293,24 +1302,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1b18406e-f6e7-4fda-8944-02eb3bf6cd814319371336207680385.png",
           "url": "https://link.coupang.com/a/jrkRJciPq8",
           "_ts": 1797134602.676387
-        },
-        {
-          "name": "아토팜 MLE 페이스 유아로션, 80ml, 1개",
-          "price": "10,680원",
-          "discount_rate": 47,
-          "priceAt": "12.13 12:23",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2740021607357893-4b77647a-519d-475a-ad45-77b3e8195f2f.JPG",
-          "url": "https://link.coupang.com/a/jrhYMA7pls",
-          "_ts": 1797132180.442048
-        },
-        {
-          "name": "탐사 반려동물 동결건조 간식, 북어, 120g, 1개",
-          "price": "8,800원",
-          "discount_rate": 35,
-          "priceAt": "12.13 12:12",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/49743570987341-4eafec80-f9db-4559-84fd-c555431399b1.jpg",
-          "url": "https://link.coupang.com/a/jrhfPdSSui",
-          "_ts": 1797131571.977314
         }
       ]
     },
@@ -1924,15 +1915,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/OWJlNmZm/QUtYTkxqTkhES3p6bnF6NDR4NDlNOE42TkllUHlQRStDUTNEdUw4VUQ4SWM.png",
           "url": "https://toss.shopping/_m/3CedJHSe",
           "_ts": 1797146654.3508039
-        },
-        {
-          "name": "밀크바오밥 퍼퓸 바디로션 베이비파우더, 250ml, 2개",
-          "price": "9,380원",
-          "discount_rate": 56,
-          "priceAt": "12.13 12:15",
-          "image": "https://shopping.toss.im/live/temp/2026-02-26/33d464d7-5cc2-4bb0-b69c-d8064b396f43.jpeg",
-          "url": "https://toss.shopping/_m/DeXsyRk",
-          "_ts": 1797131719.5360608
         }
       ]
     }
