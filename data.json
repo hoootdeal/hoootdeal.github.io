@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "청우식품 초코파이찰떡 10p, 215g, 3개",
+          "price": "7,440원",
+          "discount_rate": 27,
+          "priceAt": "12.18 20:19",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/46934257471097-fe6f041d-1195-460b-8f12-d97233e924ee.jpg",
+          "url": "https://link.coupang.com/a/jz8wFiTyTc",
+          "_ts": 1797592752.48448
+        },
+        {
           "name": "카메다 제과 카메다 감의 씨 6봉투 180g×12봉, 12개",
           "price": "21,290원",
           "discount_rate": 33,
@@ -1284,15 +1293,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/252238330478930-a9a92202-cfa1-49d4-9969-432ddf884f6c.jpg",
           "url": "https://link.coupang.com/a/jrSHLzHEfQ",
           "_ts": 1797163018.3245351
-        },
-        {
-          "name": "곰곰 아삭한 숙주나물, 300g, 6봉",
-          "price": "4,710원",
-          "discount_rate": 34,
-          "priceAt": "12.13 19:44",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/582121039032188-00c0d502-a6d2-4177-af58-87ba7e7d508b.jpg",
-          "url": "https://link.coupang.com/a/jrNxADp60O",
-          "_ts": 1797158681.9315681
         }
       ]
     },
@@ -1906,15 +1906,6 @@
           "url": "https://toss.shopping/_m/F5Mxnua3",
           "_ts": 1797202882.686943,
           "_flash": true
-        },
-        {
-          "name": "앙쥬 모이스처 알로에 폼클렌징, 100ml, 10개",
-          "price": "9,600원",
-          "discount_rate": 90,
-          "priceAt": "12.13 20:15",
-          "image": "https://shopping.toss.im/live/temp/2026-06-25/0f2c8f13-0664-482b-b301-7ac54c902d94.png",
-          "url": "https://toss.shopping/_m/7bViW8eB",
-          "_ts": 1797160503.22189
         }
       ]
     }
