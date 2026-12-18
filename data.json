@@ -1293,15 +1293,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/10/01/14/3/f9b9cec7-5ba0-4f35-b608-79a2c5b40d68.jpg",
           "url": "https://link.coupang.com/a/jrW3acbKV2",
           "_ts": 1797166665.159431
-        },
-        {
-          "name": "비코지 국내제조 통기성 좋은 세탁 빨래바구니 45L, 그레이",
-          "price": "4,260원",
-          "discount_rate": 42,
-          "priceAt": "12.13 21:32",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/237759209731680-30183734-aea5-4559-a6d3-b16dbce4a1ed.png",
-          "url": "https://link.coupang.com/a/jrVesiG0wC",
-          "_ts": 1797165139.583136
         }
       ]
     },
@@ -1310,6 +1301,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "건국유업 멸균우유, 200ml, 24팩",
+          "price": "11,664원",
+          "discount_rate": 51,
+          "priceAt": "12.18 21:46",
+          "image": "https://shopping.toss.im/live/temp/2025-05-14/90dc71c9-2be9-4dbb-bbd5-f5926a9035d2.jpeg",
+          "url": "https://toss.shopping/_m/pSECHMBB",
+          "_ts": 1797598019.3080971
+        },
         {
           "name": "리퀴드 고농축 라벤더 세탁세제, 2.5L, 4개",
           "price": "8,890원",
