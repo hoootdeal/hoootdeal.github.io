@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "3M 코팅장갑 슈퍼그립200 스몰, 그레이, 6개",
+          "price": "7,000원",
+          "discount_rate": 43,
+          "priceAt": "12.18 21:10",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/d4edf775-a3a9-4a78-8283-8218f273074c367571121649169274.png",
+          "url": "https://link.coupang.com/a/jAcarMJY6e",
+          "_ts": 1797595809.251586
+        },
+        {
           "name": "청우식품 초코파이찰떡 10p, 215g, 3개",
           "price": "7,440원",
           "discount_rate": 27,
@@ -1284,15 +1293,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/237759209731680-30183734-aea5-4559-a6d3-b16dbce4a1ed.png",
           "url": "https://link.coupang.com/a/jrVesiG0wC",
           "_ts": 1797165139.583136
-        },
-        {
-          "name": "포트메리온 보타닉가든 테라스 만두그릇 폭스글로브, 화이트 + 그린 +..., 1개, 화이트 + 그린 + 핑크",
-          "price": "15,930원",
-          "discount_rate": 30,
-          "priceAt": "12.13 20:56",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/252238330478930-a9a92202-cfa1-49d4-9969-432ddf884f6c.jpg",
-          "url": "https://link.coupang.com/a/jrSHLzHEfQ",
-          "_ts": 1797163018.3245351
         }
       ]
     },
