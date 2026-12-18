@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "에뛰드 마이 쁘띠 팔레트 6.9g, 02 코랄학계에 루..., 1개, 02 코랄학계에 루시퍼의 등장이라",
+          "price": "8,740원",
+          "discount_rate": 44,
+          "priceAt": "12.19 08:29",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/01/28/17/9/41e2cdf1-734f-4050-987e-d8b4b31fdef4.jpg",
+          "url": "https://link.coupang.com/a/jAYGJydx4m",
+          "_ts": 1797636545.511162
+        },
+        {
           "name": "이디야커피연구소 아이스 아메리카노, 1L, 6개",
           "price": "11,940원",
           "discount_rate": 32,
@@ -1284,24 +1293,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/09/04/11/6/2f0a8008-3f3d-4389-bda5-1a7fe2f029d1.jpg",
           "url": "https://link.coupang.com/a/jsHzH7wviC",
           "_ts": 1797205729.830862
-        },
-        {
-          "name": "마녀공장 딥 포어 클렌징 소다폼, 150ml, 1개",
-          "price": "5,620원",
-          "discount_rate": 51,
-          "priceAt": "12.14 08:21",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/40801828308865-ab99678e-c73d-47b0-b662-6c4a07bfb23f.jpg",
-          "url": "https://link.coupang.com/a/jsFBXJXzGu",
-          "_ts": 1797204079.645505
-        },
-        {
-          "name": "카누 스모키 다크 로스트 네스프레소 호환 캡슐커피, 5.7g, 10개입, 3개",
-          "price": "11,270원",
-          "discount_rate": 33,
-          "priceAt": "12.14 08:18",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/96866452771219-c126b52d-8ebd-41da-bb55-3d187a6b1a26.jpg",
-          "url": "https://link.coupang.com/a/jsFroTyyRM",
-          "_ts": 1797203936.5805702
         }
       ]
     },
