@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "삼양라면 오리지널 컵 65g, 24개",
+          "price": "14,100원",
+          "discount_rate": 23,
+          "priceAt": "12.18 11:17",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/121436701105731-fc7abe49-94f4-402e-9bbc-44338b4cf806.jpg",
+          "url": "https://link.coupang.com/a/jzvN2GQYTI",
+          "_ts": 1797560241.529324
+        },
+        {
           "name": "하림 용가리치킨 (냉동), 850g, 3개",
           "price": "21,370원",
           "discount_rate": 31,
@@ -1293,15 +1302,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/11/13/15/5/4de9883b-84d5-4f98-9cfd-c630f1110e2a.jpg",
           "url": "https://link.coupang.com/a/jrfCEvHxo4",
           "_ts": 1797130203.868035
-        },
-        {
-          "name": "비네이쳐스 마디에데 근육 관절패치, 40매입, 1개, 1g",
-          "price": "6,880원",
-          "discount_rate": 38,
-          "priceAt": "12.13 11:15",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/359927398489608-3d52d421-fd66-416c-abf8-5027fcb45819.jpg",
-          "url": "https://link.coupang.com/a/jrc9HG34tE",
-          "_ts": 1797128130.779171
         }
       ]
     },
