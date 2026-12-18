@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "바프 군옥수수맛 아몬드, 120g, 5개",
+          "price": "10,350원",
+          "discount_rate": 26,
+          "priceAt": "12.18 10:29",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/50982378659669-0444566e-e1a7-4933-b2de-9fae849aee33.jpg",
+          "url": "https://link.coupang.com/a/jzspnrPKZU",
+          "_ts": 1797557390.730618
+        },
+        {
           "name": "아임힐링 오르조 유기농 보리차 식약청 인증 한잔용 보리차, 700mg, 30개입, 1개",
           "price": "8,900원",
           "discount_rate": 25,
@@ -1906,15 +1915,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-02-26/33d464d7-5cc2-4bb0-b69c-d8064b396f43.jpeg",
           "url": "https://toss.shopping/_m/DeXsyRk",
           "_ts": 1797131719.5360608
-        },
-        {
-          "name": "소소락 시대 순살 돈까스, 130g, 10개",
-          "price": "12,900원",
-          "discount_rate": 55,
-          "priceAt": "12.13 09:55",
-          "image": "https://shopping.toss.im/live/temp/2026-07-08/2d0f1d19-a39d-4ecb-bf56-3837d9f9f8d1.jpeg",
-          "url": "https://toss.shopping/_m/r7KSbfFn",
-          "_ts": 1797123344.982052
         }
       ]
     }
