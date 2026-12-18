@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "아임힐링 오르조 유기농 보리차 식약청 인증 한잔용 보리차, 700mg, 30개입, 1개",
+          "price": "8,900원",
+          "discount_rate": 25,
+          "priceAt": "12.18 09:52",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/33cc/dfb1044dcdbc5ae462dc2254d9f257e5a68a4e12e5ad6c9999060388f791.png",
+          "url": "https://link.coupang.com/a/jzpH4qwoSq",
+          "_ts": 1797555123.32184
+        },
+        {
           "name": "몽크슈 액상 with 알룰로스, 530g, 1개",
           "price": "4,450원",
           "discount_rate": 36,
@@ -1284,24 +1293,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/06/04/11/2/38f55bf4-17db-4413-aff6-43f1d507ec6e.jpg",
           "url": "https://link.coupang.com/a/jq973M216q",
           "_ts": 1797125592.584147
-        },
-        {
-          "name": "갭 캠프 패딩 슬리퍼, 베이지, 240",
-          "price": "28,900원",
-          "discount_rate": 42,
-          "priceAt": "12.13 09:51",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/329673622242300-caf20ed0-3e93-444f-bebc-59b077929666.jpg",
-          "url": "https://link.coupang.com/a/jq675CjTno",
-          "_ts": 1797123071.235944
-        },
-        {
-          "name": "백설 1분링 분말스틱 멸치디포리, 60g, 1개",
-          "price": "2,510원",
-          "discount_rate": 37,
-          "priceAt": "12.13 09:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/08/31/16/1/8be4b0f7-f0c4-4e1d-bf2c-8bc4f6314d1e.jpg",
-          "url": "https://link.coupang.com/a/jq6j0vhgTQ",
-          "_ts": 1797122392.8530402
         }
       ]
     },
