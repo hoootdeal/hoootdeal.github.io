@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "롯데제과 카스타드 리얼 크림, 138g, 2개",
+          "price": "3,600원",
+          "discount_rate": 28,
+          "priceAt": "12.18 21:30",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/8615797182915-b9959bc2-9a93-46de-892a-d26b56c026b3.jpg",
+          "url": "https://link.coupang.com/a/jAdEGBCBpI",
+          "_ts": 1797597059.797091
+        },
+        {
           "name": "3M 코팅장갑 슈퍼그립200 스몰, 그레이, 6개",
           "price": "7,000원",
           "discount_rate": 43,
