@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "부리나 포켓형 손난로 일반형 90g, 30개",
+          "price": "5,500원",
+          "discount_rate": 59,
+          "priceAt": "12.18 11:52",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/8230/96e5923edb649e85b77ca4e001387678d86abd9707f9758e66571efaad0d.jpg",
+          "url": "https://link.coupang.com/a/jzyjjulp0K",
+          "_ts": 1797562343.1710641
+        },
+        {
           "name": "Funny Home 304스테인리스 5단 굵기조절 Type-C 충전 전동 후추 그라인더, 1개, 80ml",
           "price": "6,780원",
           "discount_rate": 35,
@@ -1302,15 +1311,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/49743570987341-4eafec80-f9db-4559-84fd-c555431399b1.jpg",
           "url": "https://link.coupang.com/a/jrhfPdSSui",
           "_ts": 1797131571.977314
-        },
-        {
-          "name": "토니모리 겟잇 틴트 워터풀 버터, 11 윈터뱅쇼, 1개",
-          "price": "9,720원",
-          "discount_rate": 39,
-          "priceAt": "12.13 11:50",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/11/13/15/5/4de9883b-84d5-4f98-9cfd-c630f1110e2a.jpg",
-          "url": "https://link.coupang.com/a/jrfCEvHxo4",
-          "_ts": 1797130203.868035
         }
       ]
     },
