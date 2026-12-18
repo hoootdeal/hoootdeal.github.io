@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "유기농마루 정품 맛있는 진짜 국내산 CCA 주스, 2L, 2박스",
+          "price": "30,850원",
+          "discount_rate": 34,
+          "priceAt": "12.18 16:31",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/12484755838065-62df288f-2f4a-4a39-a417-7c08525cf6bb.jpg",
+          "url": "https://link.coupang.com/a/jzSgoRORaK",
+          "_ts": 1797579099.444572
+        },
+        {
           "name": "청정원 요리 올리고당, 700g, 2개",
           "price": "4,640원",
           "discount_rate": 33,
@@ -1284,24 +1293,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/6008216891582090-faa2c8a6-fa11-400a-a858-8651e013875b.jpg",
           "url": "https://link.coupang.com/a/jrAnUtjLLo",
           "_ts": 1797147636.732865
-        },
-        {
-          "name": "카프 PTC 공기순환난방 미니 온풍기, KF-FH01, 화이트",
-          "price": "10,400원",
-          "discount_rate": 46,
-          "priceAt": "12.13 16:19",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/10/15/14/0/771dbf8b-0dec-4ac8-8414-9b8158e113ed.jpg",
-          "url": "https://link.coupang.com/a/jrySz1l1MG",
-          "_ts": 1797146376.681495
-        },
-        {
-          "name": "닌텐도 스위치 OLED 본체 네온 + 스포츠타이틀 + 필름 + 레그스트랩",
-          "price": "490,000원",
-          "discount_rate": 45,
-          "priceAt": "12.13 16:18",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1227030600683283-4a65910f-dc85-45a1-a3d3-2458d6ae2467.jpg",
-          "url": "https://link.coupang.com/a/jryPcZlyCa",
-          "_ts": 1797146325.2485561
         }
       ]
     },
@@ -1924,15 +1915,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-08-11/3adaf1d8-dfeb-4e92-a2a3-fb8ecc827572.jpeg",
           "url": "https://toss.shopping/_m/x3bFaHim",
           "_ts": 1797150186.693347
-        },
-        {
-          "name": "사리원 송탄식 부대찌개, 400g, 4팩",
-          "price": "11,900원",
-          "discount_rate": 61,
-          "priceAt": "12.13 16:24",
-          "image": "https://shopping.toss.im/live/taca/ai/OWJlNmZm/QUtYTkxqTkhES3p6bnF6NDR4NDlNOE42TkllUHlQRStDUTNEdUw4VUQ4SWM.png",
-          "url": "https://toss.shopping/_m/3CedJHSe",
-          "_ts": 1797146654.3508039
         }
       ]
     }
