@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "마녀공장 파데프리 선크림 SPF50+ PA++++, 50ml, 1개",
+          "price": "6,400원",
+          "discount_rate": 50,
+          "priceAt": "12.18 14:11",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/422914672871994-816b3f8f-ce89-40eb-9030-ce8da6421030.png",
+          "url": "https://link.coupang.com/a/jzIdX1cXQW",
+          "_ts": 1797570669.12127
+        },
+        {
           "name": "이클립스 쿨링 소프트 캔디 믹스드 청포도향 + 레몬민트향, 585g, 2개",
           "price": "16,990원",
           "discount_rate": 35,
@@ -1302,15 +1311,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/327038640771557-98ea0dd7-c4ae-4d0e-b8cb-cc65efb64f33.jpg",
           "url": "https://link.coupang.com/a/jrpJYZCF6O",
           "_ts": 1797138701.139649
-        },
-        {
-          "name": "더자리 크리미워싱 웨어러블 자수 다운필 패딩 담요, 무무라벤더, M(75 x 125 cm)",
-          "price": "8,090원",
-          "discount_rate": 63,
-          "priceAt": "12.13 13:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1146682366376477-1b606283-0bfc-4e63-9fdb-50ff328cb134.jpg",
-          "url": "https://link.coupang.com/a/jrnqlWl4Y8",
-          "_ts": 1797136750.818302
         }
       ]
     },
