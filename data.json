@@ -1311,6 +1311,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "고기중독 통삼겹살, 2kg, 1개",
+          "price": "16,900원",
+          "discount_rate": 66,
+          "priceAt": "12.19 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/ZTI0ZDUx/YWFWL0Z1YkRUVHpKSnNXVHVUeVRiTWVHZVR6Q2NRK0diUzJscnBhVTBsaz0.png",
+          "url": "https://toss.shopping/_m/BWLzhqkr",
+          "_ts": 1797634910.2483609,
+          "_flash": true
+        },
+        {
+          "name": "양계장청년 난각1번 자연방사 상황버섯 먹여 키운 무항생제 유정란, 60구, 1박스",
+          "price": "31,500원",
+          "discount_rate": 36,
+          "priceAt": "12.19 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/ZThhMTYy/SVRad25ld3lFVXdHN1dOenROZms3RXNwSE9RU3hCc0hFcDIyOGExakcyWT0.png",
+          "url": "https://toss.shopping/_m/LJ31bWmn",
+          "_ts": 1797634910.248339,
+          "_flash": true
+        },
+        {
+          "name": "오프라이스 한촌 사골 양지고기 설렁탕, 500g, 5개",
+          "price": "14,900원",
+          "discount_rate": 40,
+          "priceAt": "12.19 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-12-09/8c98f1a1-1a85-4c8b-828e-b8809a375862.jpeg",
+          "url": "https://toss.shopping/_m/ji3gbRuj",
+          "_ts": 1797634910.248309,
+          "_flash": true
+        },
+        {
           "name": "바로담은 배추겉절이, 2kg, 2개",
           "price": "19,900원",
           "discount_rate": 42,
@@ -1894,66 +1924,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-09-02/7036f892-7ccd-4ea8-ba20-1bc333f453df.jpeg",
           "url": "https://toss.shopping/_m/j7pNJP1d",
           "_ts": 1797214943.224952
-        },
-        {
-          "name": "청년참기름, 350ml, 1개 + 청년들기름, 350ml, 1개",
-          "price": "16,030원",
-          "discount_rate": 69,
-          "priceAt": "12.14 08:01",
-          "image": "https://shopping.toss.im/live/product/74175/aefb4ffd-b4e4-4de5-93dc-d5009423eb1b.jpeg",
-          "url": "https://toss.shopping/_m/tE3BtLGf",
-          "_ts": 1797202909.272544,
-          "_flash": true
-        },
-        {
-          "name": "간이 되어있는 촉촉한 삶은계란 감동란, 50g, 30구, 1판",
-          "price": "26,710원",
-          "discount_rate": 34,
-          "priceAt": "12.14 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/ZmUwYjhi/ZWt0NXZUSjA3MktjTEJiTWFhUmlvWVQvUkRWWmpsRXI0YkRRRXhwTDhIND0.png",
-          "url": "https://toss.shopping/_m/bfMvkDo",
-          "_ts": 1797202909.272524,
-          "_flash": true
-        },
-        {
-          "name": "생활픽 하트 수세미, 12입, 1세트",
-          "price": "7,010원",
-          "discount_rate": 55,
-          "priceAt": "12.14 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-12-04/9336d616-7aa8-4460-9e3c-e90ba550666e.png",
-          "url": "https://toss.shopping/_m/xRmeNk6e",
-          "_ts": 1797202909.272497,
-          "_flash": true
-        },
-        {
-          "name": "홀리데이즈 브로멜라인 리얼 파인애플 발효효소, 3g, 30포, 3개",
-          "price": "12,700원",
-          "discount_rate": 71,
-          "priceAt": "12.14 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-01-26/0efee99c-5da0-45f8-9016-6b96b4ecddd0.jpeg",
-          "url": "https://toss.shopping/_m/VZuh8sOb",
-          "_ts": 1797202882.686997,
-          "_flash": true
-        },
-        {
-          "name": "빌트루 엑스트라버진 100% 올리브오일 식물성 캡슐, 30캡슐, 4박스",
-          "price": "14,580원",
-          "discount_rate": 58,
-          "priceAt": "12.14 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/v2/MTVjODQ3/QU5oNG5tY041MjR6ek9HWHN6YzMvRG5hTUdVNTZ4eVlmQnJCTDhjYnhTZUY.png",
-          "url": "https://toss.shopping/_m/N9v4uWNo",
-          "_ts": 1797202882.686975,
-          "_flash": true
-        },
-        {
-          "name": "산들내음 산림방사 유정란, 난각번호 1번, 60구, 1박스",
-          "price": "21,684원",
-          "discount_rate": 61,
-          "priceAt": "12.14 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/v2/MDc5ODhh/QVBBY01NMEE0YksydGdiYnB4TjlZSmJNWTRkTkU0S2VjSkJQV0dkQkxOZmw.png",
-          "url": "https://toss.shopping/_m/F5Mxnua3",
-          "_ts": 1797202882.686943,
-          "_flash": true
         }
       ]
     }
