@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "하림 용가리치킨 (냉동), 850g, 3개",
+          "price": "21,370원",
+          "discount_rate": 31,
+          "priceAt": "12.18 10:46",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/82252606968034-bc26551b-d3c5-4698-9239-a334a79baebc.jpg",
+          "url": "https://link.coupang.com/a/jztABHYvNA",
+          "_ts": 1797558381.916675
+        },
+        {
           "name": "바프 군옥수수맛 아몬드, 120g, 5개",
           "price": "10,350원",
           "discount_rate": 26,
@@ -1293,15 +1302,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/359927398489608-3d52d421-fd66-416c-abf8-5027fcb45819.jpg",
           "url": "https://link.coupang.com/a/jrc9HG34tE",
           "_ts": 1797128130.779171
-        },
-        {
-          "name": "에뛰드 대용량 마이 래쉬 세럼 속눈썹 영양제, 18g, 1개",
-          "price": "4,450원",
-          "discount_rate": 43,
-          "priceAt": "12.13 10:33",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/06/04/11/2/38f55bf4-17db-4413-aff6-43f1d507ec6e.jpg",
-          "url": "https://link.coupang.com/a/jq973M216q",
-          "_ts": 1797125592.584147
         }
       ]
     },
