@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "트윅스 미니스 픽앤믹스, 600g, 1개",
+          "price": "9,630원",
+          "discount_rate": 29,
+          "priceAt": "12.18 18:32",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/515594951042079-b0bbb936-2cc7-4b8b-bf72-0cacc8bd81af.jpg",
+          "url": "https://link.coupang.com/a/jz0Ug0T8km",
+          "_ts": 1797586354.703692
+        },
+        {
           "name": "뉴트리디데이 프리미엄 마그네슘 400, 90정, 1개",
           "price": "6,850원",
           "discount_rate": 34,
@@ -1284,15 +1293,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/prod/7e0b5cd4-e9c3-4ee5-b18b-822c59cff959_fixing_v2.png",
           "url": "https://link.coupang.com/a/jrLcpwe6tF",
           "_ts": 1797156715.8219469
-        },
-        {
-          "name": "하늘보리, 1L, 12개",
-          "price": "8,910원",
-          "discount_rate": 31,
-          "priceAt": "12.13 18:30",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/0b05/97965b65b18440f5893df76bfdb4ba2780cc6a7eab38aa4e8b8bc62649f4.jpg",
-          "url": "https://link.coupang.com/a/jrIgO7rrHw",
-          "_ts": 1797154257.2732038
         }
       ]
     },
