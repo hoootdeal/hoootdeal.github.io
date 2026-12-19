@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "네츄라바이오푸즈 엑스트라버진 아보카도 오일, 510ml, 1개",
+          "price": "13,200원",
+          "discount_rate": 33,
+          "priceAt": "12.19 18:26",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1659251017311430-2cca1378-fec2-4ac9-baf6-f69886b76659.jpg",
+          "url": "https://link.coupang.com/a/jBFokT30fI",
+          "_ts": 1797672400.4760692
+        },
+        {
           "name": "멕리듬 스팀 아이마스크 라벤더향, 12매입, 1개",
           "price": "7,190원",
           "discount_rate": 30,
@@ -1221,15 +1230,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/184564453376361-d7f49b32-684f-4675-8419-be7e9ad70593.png",
           "url": "https://link.coupang.com/a/jtmXP1kXeM",
           "_ts": 1797240479.988503
-        },
-        {
-          "name": "백설 저당 제육볶음 양념, 470g, 2개",
-          "price": "5,480원",
-          "discount_rate": 41,
-          "priceAt": "12.14 17:59",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/876bb72d-efea-4057-8020-5267717df8b512218878895628454012.png",
-          "url": "https://link.coupang.com/a/jtkXpLS6Oy",
-          "_ts": 1797238796.734762
         }
       ]
     },
