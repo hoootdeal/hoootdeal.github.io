@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "청정원 순창 우리쌀로 만든 100% 국산 고추장, 1kg, 3개",
+          "price": "29,280원",
+          "discount_rate": 30,
+          "priceAt": "12.20 08:51",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/885238524267959-ca2c5396-4f68-4e91-8c34-059ebde23303.jpg",
+          "url": "https://link.coupang.com/a/jCFdEzVt6q",
+          "_ts": 1797724314.495727
+        },
+        {
           "name": "켈로그 프로틴 그래놀라 시리얼 다크초코볼, 450g, 1개",
           "price": "4,800원",
           "discount_rate": 37,
@@ -1185,24 +1194,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/b9f8cb2f-4345-4bd4-86f2-51ea4a91529e1601972808064051486.png",
           "url": "https://link.coupang.com/a/jumZwql3AW",
           "_ts": 1797292561.5283232
-        },
-        {
-          "name": "스피세프 데일리 여성 트레이닝바지 와이드팬츠",
-          "price": "9,900원",
-          "discount_rate": 60,
-          "priceAt": "12.15 08:10",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/9f8d/9a3f36a454dfe1729ca604a4300509bd1f442af53f1088ac99e48e939fd4.jpg",
-          "url": "https://link.coupang.com/a/jujJwyymFo",
-          "_ts": 1797289823.641291
-        },
-        {
-          "name": "크라스탄 오르조 푸포 커피대용차, 120g, 1개입, 3개",
-          "price": "12,100원",
-          "discount_rate": 32,
-          "priceAt": "12.15 08:09",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/65140393187723-0b9ee788-d5ac-4fee-b16c-fe21b442b91b.jpg",
-          "url": "https://link.coupang.com/a/jujHEXFgt2",
-          "_ts": 1797289798.088732
         }
       ]
     },
