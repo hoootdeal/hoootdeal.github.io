@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "한끼통살 후식주먹밥 참기름김치치즈맛 (냉동), 100g, 10개",
+          "price": "9,400원",
+          "discount_rate": 38,
+          "priceAt": "12.19 19:43",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/681739302718027-67fe69cd-2713-4e7f-9a0d-a7dffbccf511.jpg",
+          "url": "https://link.coupang.com/a/jBKUq3CGbY",
+          "_ts": 1797677036.070322
+        },
+        {
           "name": "이클립스 인텐스민트 캔디, 34g, 8개",
           "price": "10,550원",
           "discount_rate": 26,
@@ -1212,15 +1221,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/72506454039656-2a2b2d9f-0a0a-45b7-822f-0d008ee8d3db.jpg",
           "url": "https://link.coupang.com/a/jtuOeFa3Wu",
           "_ts": 1797247068.127908
-        },
-        {
-          "name": "동원참치 고추 참치, 135g, 4개",
-          "price": "7,640원",
-          "discount_rate": 33,
-          "priceAt": "12.14 19:41",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/11/20/18/1/51042d6e-3e54-4f49-a17d-2ce97f8ddcd5.jpg",
-          "url": "https://link.coupang.com/a/jtsdOzVKRU",
-          "_ts": 1797244894.111274
         }
       ]
     },
