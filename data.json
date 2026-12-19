@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "멕리듬 스팀 아이마스크 라벤더향, 12매입, 1개",
+          "price": "7,190원",
+          "discount_rate": 30,
+          "priceAt": "12.19 17:45",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/11/27/14/1/b304fff1-02b8-451c-9011-4325d5b1c1f8.jpg",
+          "url": "https://link.coupang.com/a/jBCqux8bK0",
+          "_ts": 1797669913.810112
+        },
+        {
           "name": "롯데웰푸드 빈츠 프리미어 황치즈 치플레, 204g, 1개",
           "price": "3,600원",
           "discount_rate": 31,
@@ -1825,15 +1834,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/NWQ4OTBi/QU0zanR1dTNHOGtrTjRQc1REOUxiWWVTdkVzUWJVU1NiRzlrdG14TlpNMlQ.png",
           "url": "https://toss.shopping/_m/7LbM4Gxb",
           "_ts": 1797242221.903538
-        },
-        {
-          "name": "앙쥬 마유코팅 핸드크림, 100ml, 10개",
-          "price": "9,200원",
-          "discount_rate": 95,
-          "priceAt": "12.14 17:31",
-          "image": "https://shopping.toss.im/live/temp/2025-10-14/b347fb0d-6ec4-4c11-968e-ad52046aac2e.jpeg",
-          "url": "https://toss.shopping/_m/rAyQRT5f",
-          "_ts": 1797237068.8141172
         }
       ]
     }
