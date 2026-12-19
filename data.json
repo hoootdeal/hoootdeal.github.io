@@ -1221,15 +1221,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/86bc/8c8aad4371841d688f5b059ede2d928f82f5d3d35aada6da5ba6908b0a4d.jpg",
           "url": "https://link.coupang.com/a/jtpvT53fK8",
           "_ts": 1797242620.003092
-        },
-        {
-          "name": "아로셀 슈퍼 콜라겐 마스크 2.0 ECM BOOST, 4개입, 1개",
-          "price": "14,950원",
-          "discount_rate": 31,
-          "priceAt": "12.14 18:27",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/184564453376361-d7f49b32-684f-4675-8419-be7e9ad70593.png",
-          "url": "https://link.coupang.com/a/jtmXP1kXeM",
-          "_ts": 1797240479.988503
         }
       ]
     },
@@ -1238,6 +1229,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "맥스 앤 맥스 전자레인지 라면 용기, 아이보리 1L 1개 + 올리브그린 1L 1개 + 뚜껑, 2개",
+          "price": "5,900원",
+          "discount_rate": 68,
+          "priceAt": "12.19 18:57",
+          "image": "https://shopping.toss.im/live/temp/2026-03-06/4d9c7749-b71a-4815-9622-50747aeb997a.jpeg",
+          "url": "https://toss.shopping/_m/XZKGyj0A",
+          "_ts": 1797674250.2205591
+        },
         {
           "name": "봄내푸드 춘천닭갈비, 500g, 2개",
           "price": "9,800원",
@@ -1834,15 +1834,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-10-15/0dd43ea9-c142-4973-aaea-f3814880ab9c.jpeg",
           "url": "https://toss.shopping/_m/bJTY5oX7",
           "_ts": 1797249272.3521101
-        },
-        {
-          "name": "더 빅토리아, 플레인, 500ml, 20개",
-          "price": "9,900원",
-          "discount_rate": 44,
-          "priceAt": "12.14 18:57",
-          "image": "https://shopping.toss.im/live/taca/ai/NWQ4OTBi/QU0zanR1dTNHOGtrTjRQc1REOUxiWWVTdkVzUWJVU1NiRzlrdG14TlpNMlQ.png",
-          "url": "https://toss.shopping/_m/7LbM4Gxb",
-          "_ts": 1797242221.903538
         }
       ]
     }
