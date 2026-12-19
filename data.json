@@ -1203,24 +1203,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/46362185224560-c5c174d2-6cd2-4cc5-8e5d-15bf5d34b5b9.jpg",
           "url": "https://link.coupang.com/a/jtDurWAXBI",
           "_ts": 1797254357.298357
-        },
-        {
-          "name": "다향 훈제오리, 600g, 1개",
-          "price": "9,500원",
-          "discount_rate": 28,
-          "priceAt": "12.14 21:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/42717724895218-dfac3d2c-5bbb-411f-9b0b-ac87a7cf9db1.jpg",
-          "url": "https://link.coupang.com/a/jtADPCoaRM",
-          "_ts": 1797251960.8978078
-        },
-        {
-          "name": "착한구두 조이슨 앵클 삭스부츠 BSLTS4c206, 블랙, 245",
-          "price": "20,640원",
-          "discount_rate": 60,
-          "priceAt": "12.14 21:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1177947514044374-ca248eb0-20c9-4638-bfff-f01514061308.jpg",
-          "url": "https://link.coupang.com/a/jtABW62BhY",
-          "_ts": 1797251941.38411
         }
       ]
     },
@@ -1229,6 +1211,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "동원 덴마크 인포켓치즈 오리지널, 20g, 30개",
+          "price": "19,900원",
+          "discount_rate": 33,
+          "priceAt": "12.19 21:49",
+          "image": "https://shopping.toss.im/live/temp/2026-06-16/6c5672e7-5031-499a-a2c0-e1a71a6c445c.jpeg",
+          "url": "https://toss.shopping/_m/FsnlsKls",
+          "_ts": 1797684557.690073
+        },
         {
           "name": "알참참 1+ 등급란 특란, 20구, 3판",
           "price": "16,900원",
