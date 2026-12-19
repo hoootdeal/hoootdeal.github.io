@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "뉴트키즈 칼슘마그네슘비타민D 30p, 60g, 1개",
+          "price": "12,510원",
+          "discount_rate": 35,
+          "priceAt": "12.19 16:45",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/06/21/17/6/28a4bf2c-a2f5-4c61-89eb-3d5413ee2ce7.jpg",
+          "url": "https://link.coupang.com/a/jBx7HVe1fg",
+          "_ts": 1797666301.825979
+        },
+        {
           "name": "필라델피아 크림치즈, 16.67g, 6개입, 4개",
           "price": "9,970원",
           "discount_rate": 29,
@@ -1212,15 +1221,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3582774184661-d47de83f-af4c-428e-bf83-218ef30a8eb6.jpg",
           "url": "https://link.coupang.com/a/jthZHrCe4q",
           "_ts": 1797236306.292481
-        },
-        {
-          "name": "한끼통살 영양주먹밥 곤드레현미(냉동), 100g, 10개",
-          "price": "9,800원",
-          "discount_rate": 31,
-          "priceAt": "12.14 16:41",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/147001141180028-17e8f23e-040c-4fcd-b4a1-193269439b43.jpg",
-          "url": "https://link.coupang.com/a/jtfnMPhEL6",
-          "_ts": 1797234114.596574
         }
       ]
     },
