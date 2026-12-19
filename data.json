@@ -1194,15 +1194,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/65140393187723-0b9ee788-d5ac-4fee-b16c-fe21b442b91b.jpg",
           "url": "https://link.coupang.com/a/jujHEXFgt2",
           "_ts": 1797289798.088732
-        },
-        {
-          "name": "햇반 흑미밥, 130g, 36개",
-          "price": "24,900원",
-          "discount_rate": 70,
-          "priceAt": "12.15 07:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/27501882848895-a8c607a0-f5b5-4a12-9b61-65e579262fd6.jpg",
-          "url": "https://link.coupang.com/a/jug8mGuJJA",
-          "_ts": 1797287641.839936
         }
       ]
     },
@@ -1211,6 +1202,36 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "홀리데이즈 크랜베리 타블렛, 45g, 90정, 2병",
+          "price": "16,900원",
+          "discount_rate": 55,
+          "priceAt": "12.20 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-03-24/f9dcafe0-9574-42aa-8998-2c14214a8bbd.jpeg",
+          "url": "https://toss.shopping/_m/tuxP02TC",
+          "_ts": 1797721275.448766,
+          "_flash": true
+        },
+        {
+          "name": "봄마중 황매실청, 1000ml, 2개",
+          "price": "16,000원",
+          "discount_rate": 32,
+          "priceAt": "12.20 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-08-04/123cf14f-9253-4c93-a816-0fd9f12dd353.jpeg",
+          "url": "https://toss.shopping/_m/hfR3hya5",
+          "_ts": 1797721275.4487429,
+          "_flash": true
+        },
+        {
+          "name": "모나리자 에코 미용티슈, 300매, 12입, 1박스",
+          "price": "14,700원",
+          "discount_rate": 68,
+          "priceAt": "12.20 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-09-08/131ff3ca-add9-4eb4-887d-a5bfc5f03ac0.jpeg",
+          "url": "https://toss.shopping/_m/PjzyV7zd",
+          "_ts": 1797721275.448716,
+          "_flash": true
+        },
         {
           "name": "동원 덴마크 인포켓치즈 오리지널, 20g, 30개",
           "price": "19,900원",
