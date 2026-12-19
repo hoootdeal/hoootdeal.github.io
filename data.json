@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "피지 모락셀라 세탁조 클리너 일반드럼 겸용 2p, 200g, 1개",
+          "price": "6,370원",
+          "discount_rate": 35,
+          "priceAt": "12.19 13:21",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/03/13/20/0/643d6b3d-1604-4c40-b6f2-07a575c837c6.jpg",
+          "url": "https://link.coupang.com/a/jBjyi8bhBI",
+          "_ts": 1797654067.745771
+        },
+        {
           "name": "오늘부터 즉석 현미 발효 간편 조리 실온 1분 비빔 곤약밥 김간장맛, 110g, 6개",
           "price": "12,850원",
           "discount_rate": 26,
@@ -1239,33 +1248,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/04/29/14/8/a3842e91-c0b4-4006-a14b-6e8a7650f821.png",
           "url": "https://link.coupang.com/a/js2gOnn4zQ",
           "_ts": 1797223107.990438
-        },
-        {
-          "name": "롯데웰푸드 에이비씨 초콜릿, 72g, 6개",
-          "price": "9,530원",
-          "discount_rate": 27,
-          "priceAt": "12.14 13:05",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/337794751939174-62910d40-d3a0-4576-8cdc-c8beb9b457f5.png",
-          "url": "https://link.coupang.com/a/jsZUMPkJuC",
-          "_ts": 1797221128.258673
-        },
-        {
-          "name": "주부구단 목우촌 살코기햄, 840g, 4개",
-          "price": "25,880원",
-          "discount_rate": 40,
-          "priceAt": "12.14 13:01",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9382a009-d747-4715-9656-5142d4708bf03973128513579178072.png",
-          "url": "https://link.coupang.com/a/jsZA7tuEEu",
-          "_ts": 1797220860.692714
-        },
-        {
-          "name": "바브키즈 주니어 아동용 초등생 포인트 기모 팬츠, 11호, 그레이",
-          "price": "12,310원",
-          "discount_rate": 66,
-          "priceAt": "12.14 12:51",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/decnrfun/b44b84a2477c491f86be5d5518beb085.jpg",
-          "url": "https://link.coupang.com/a/jsYTv4VY8i",
-          "_ts": 1797220271.5845602
         }
       ]
     },
