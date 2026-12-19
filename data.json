@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "YALE THINK PACK 백팩 37L, Beige, 가로 33cm x 폭 20cm x 높이 51cm",
+          "price": "32,810원",
+          "discount_rate": 43,
+          "priceAt": "12.19 14:34",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/07/15/14/4/70af412f-d9ad-430f-901f-6f0eb86d8b41.jpg",
+          "url": "https://link.coupang.com/a/jBoN452IdE",
+          "_ts": 1797658477.9521909
+        },
+        {
           "name": "도리토스 나쵸치즈맛 과자, 172g, 6개",
           "price": "9,280원",
           "discount_rate": 26,
@@ -1230,24 +1239,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/69f9/0d909e90d7618e4b8d45bcb3eb0f0f667a9571f80af06d2f75202978578a.jpg",
           "url": "https://link.coupang.com/a/js6yHfPOZE",
           "_ts": 1797226706.080207
-        },
-        {
-          "name": "르샤트라1802 스타일러시트 피오니부케 본품, 20매, 1개",
-          "price": "4,390원",
-          "discount_rate": 38,
-          "priceAt": "12.14 14:12",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2e30/4227a7c627b1ec94354a98995dd2011cc53eb23f671fe5ec3e61b26a21f1.jpg",
-          "url": "https://link.coupang.com/a/js4IGUGXym",
-          "_ts": 1797225161.375621
-        },
-        {
-          "name": "에어후레쉬 크리스탈워터 화장실용 방향제 본품, 400ml, 2개, 클린비누향",
-          "price": "6,820원",
-          "discount_rate": 48,
-          "priceAt": "12.14 14:11",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/1468/6b3a4018b8363dfa93b8e3bac5acdbebdb1b86eb868ee6a4a1bc34cd84f7.jpg",
-          "url": "https://link.coupang.com/a/js4BRrz9EG",
-          "_ts": 1797225085.124672
         }
       ]
     },
@@ -1861,15 +1852,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/YTM1NDcy/TkQva3k4cHhXMkVkbnMyMDQ4dDJTeDQwbVpIRHcydzBiQXVUeTVMMGJEUT0.png",
           "url": "https://toss.shopping/_m/1ywxnEWo",
           "_ts": 1797227121.170018
-        },
-        {
-          "name": "메르헨트 차량용 고체탈취제, 프레쉬 린넨, 250g, 2개",
-          "price": "11,110원",
-          "discount_rate": 72,
-          "priceAt": "12.14 13:50",
-          "image": "https://shopping.toss.im/live/temp/2026-07-16/a2b7b7f4-f0de-4a05-8766-cf1d6ba14bc0.jpeg",
-          "url": "https://toss.shopping/_m/jZVZGkc1",
-          "_ts": 1797223809.141917
         }
       ]
     }
