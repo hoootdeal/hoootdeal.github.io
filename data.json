@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "이클립스 인텐스민트 캔디, 34g, 8개",
+          "price": "10,550원",
+          "discount_rate": 26,
+          "priceAt": "12.19 19:06",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/333106189154036-d17863f7-450c-44a9-8135-3acbbe034e76.jpg",
+          "url": "https://link.coupang.com/a/jBIdmDu4Si",
+          "_ts": 1797674773.9147909
+        },
+        {
           "name": "네츄라바이오푸즈 엑스트라버진 아보카도 오일, 510ml, 1개",
           "price": "13,200원",
           "discount_rate": 33,
@@ -1212,15 +1221,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/11/20/18/1/51042d6e-3e54-4f49-a17d-2ce97f8ddcd5.jpg",
           "url": "https://link.coupang.com/a/jtsdOzVKRU",
           "_ts": 1797244894.111274
-        },
-        {
-          "name": "로지텍 PRO X SUPERLIGHT 게이밍 무선 마우스, MR0106, 화이트",
-          "price": "89,000원",
-          "discount_rate": 30,
-          "priceAt": "12.14 19:03",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/86bc/8c8aad4371841d688f5b059ede2d928f82f5d3d35aada6da5ba6908b0a4d.jpg",
-          "url": "https://link.coupang.com/a/jtpvT53fK8",
-          "_ts": 1797242620.003092
         }
       ]
     },
