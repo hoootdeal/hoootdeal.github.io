@@ -1302,6 +1302,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "가락시장521 전기구이 몸통 오징어, 200g, 1개",
+          "price": "9,990원",
+          "discount_rate": 50,
+          "priceAt": "12.19 10:13",
+          "image": "https://shopping.toss.im/live/temp/2026-06-08/04466375-e150-44ed-932f-0024c7d7dc26.jpeg",
+          "url": "https://toss.shopping/_m/zOff7Odn",
+          "_ts": 1797642806.0468748
+        },
+        {
           "name": "고기중독 통삼겹살, 2kg, 1개",
           "price": "16,900원",
           "discount_rate": 66,
