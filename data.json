@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "필라델피아 크림치즈, 16.67g, 6개입, 4개",
+          "price": "9,970원",
+          "discount_rate": 29,
+          "priceAt": "12.19 16:10",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/441157845275010-42562f20-31fd-45a4-9ffc-b659f7c465b8.jpg",
+          "url": "https://link.coupang.com/a/jBvGwCxuh2",
+          "_ts": 1797664251.831289
+        },
+        {
           "name": "나이키 남성용 레볼루션 8 이지온 런닝화 HQ2414, 250, 앤트러사이트 + 블랙 + 앤트러사이트",
           "price": "39,990원",
           "discount_rate": 41,
@@ -1212,24 +1221,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/147001141180028-17e8f23e-040c-4fcd-b4a1-193269439b43.jpg",
           "url": "https://link.coupang.com/a/jtfnMPhEL6",
           "_ts": 1797234114.596574
-        },
-        {
-          "name": "오타후쿠 몬자야끼 새우, 1개, 19g",
-          "price": "2,290원",
-          "discount_rate": 66,
-          "priceAt": "12.14 16:07",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/02/24/11/1/cf540e97-af41-42c4-98b9-9f1de0c70168.jpg",
-          "url": "https://link.coupang.com/a/jtcTTyJlGm",
-          "_ts": 1797232030.3581839
-        },
-        {
-          "name": "마스마룰즈 남녀공용 래빗에코백 + 파우치 세트, 레오파드, 에코백(420 x 350 mm), 파우치(180 x 180 mm)",
-          "price": "23,800원",
-          "discount_rate": 38,
-          "priceAt": "12.14 15:58",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/77881593823244-f2e0e42d-c50d-4fff-b88f-bc3386ec226b.jpg",
-          "url": "https://link.coupang.com/a/jtcgz0yam4",
-          "_ts": 1797231497.253087
         }
       ]
     },
@@ -1843,15 +1834,6 @@
           "image": "https://shopping.toss.im/live/temp/2025-10-14/b347fb0d-6ec4-4c11-968e-ad52046aac2e.jpeg",
           "url": "https://toss.shopping/_m/rAyQRT5f",
           "_ts": 1797237068.8141172
-        },
-        {
-          "name": "칠성시장궁중떡집 사색 꿀떡, 1kg, 2개",
-          "price": "9,900원",
-          "discount_rate": 28,
-          "priceAt": "12.14 15:43",
-          "image": "https://shopping.toss.im/live/taca/ai/YjIyZTAx/QUlja01lWkxhZkdUTExQSE04Unc1OHNjNUQya1lzMVhHQ3JtbkxhVkNrZis.png",
-          "url": "https://toss.shopping/_m/LQbUv6h3",
-          "_ts": 1797230618.956168
         }
       ]
     }
