@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "롯데웰푸드 빈츠 프리미어 황치즈 치플레, 204g, 1개",
+          "price": "3,600원",
+          "discount_rate": 31,
+          "priceAt": "12.19 17:24",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/11/09/12/9/6b6e0456-1522-4aba-87b4-4ba2886186aa.jpg",
+          "url": "https://link.coupang.com/a/jBAWfrouxE",
+          "_ts": 1797668664.938758
+        },
+        {
           "name": "뉴트키즈 칼슘마그네슘비타민D 30p, 60g, 1개",
           "price": "12,510원",
           "discount_rate": 35,
@@ -1212,15 +1221,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/876bb72d-efea-4057-8020-5267717df8b512218878895628454012.png",
           "url": "https://link.coupang.com/a/jtkXpLS6Oy",
           "_ts": 1797238796.734762
-        },
-        {
-          "name": "3CE 멀티 아이 컬러 팔레트, 라벤더 문, 1개",
-          "price": "15,790원",
-          "discount_rate": 46,
-          "priceAt": "12.14 17:18",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3582774184661-d47de83f-af4c-428e-bf83-218ef30a8eb6.jpg",
-          "url": "https://link.coupang.com/a/jthZHrCe4q",
-          "_ts": 1797236306.292481
         }
       ]
     },
