@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오늘부터 즉석 현미 발효 간편 조리 실온 1분 비빔 곤약밥 김간장맛, 110g, 6개",
+          "price": "12,850원",
+          "discount_rate": 26,
+          "priceAt": "12.19 12:42",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/264454618737038-2d7e6b5e-d87f-42fd-88f1-064683a50b0a.jpg",
+          "url": "https://link.coupang.com/a/jBgOVKiiGb",
+          "_ts": 1797651772.723695
+        },
+        {
           "name": "비비고 도톰 동그랑땡 (냉동), 795g, 3개",
           "price": "18,550원",
           "discount_rate": 36,
@@ -1257,15 +1266,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/decnrfun/b44b84a2477c491f86be5d5518beb085.jpg",
           "url": "https://link.coupang.com/a/jsYTv4VY8i",
           "_ts": 1797220271.5845602
-        },
-        {
-          "name": "널담 마카롱 사랑세트 8종 (냉동), 50g, 8개입, 2세트",
-          "price": "13,000원",
-          "discount_rate": 45,
-          "priceAt": "12.14 12:16",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1522139229254226-c5f7d7fa-937b-4169-844e-1bcb72338433.jpg",
-          "url": "https://link.coupang.com/a/jsWoD7UCVo",
-          "_ts": 1797218173.820918
         }
       ]
     },
