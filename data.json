@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "켈로그 프로틴 그래놀라 시리얼 다크초코볼, 450g, 1개",
+          "price": "4,800원",
+          "discount_rate": 37,
+          "priceAt": "12.20 08:06",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/58848851674696-b96b51cb-ce89-4715-918d-a4244caa5862.jpg",
+          "url": "https://link.coupang.com/a/jCBZelw5wi",
+          "_ts": 1797721600.418519
+        },
+        {
           "name": "하코야 파인세라 나이프 A685, 2개, 롱(15cm), 레드",
           "price": "15,450원",
           "discount_rate": 31,
@@ -1816,36 +1825,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-09-28/aa0c69d2-f66d-4a30-8daa-399a4fb0ebaa.jpeg",
           "url": "https://toss.shopping/_m/Z4hFzGra",
           "_ts": 1797300230.0976791
-        },
-        {
-          "name": "메르헨트 코코넛 리페어링 헤어 트리트먼트, 베이비파우더향, 1.5L, 2개",
-          "price": "12,960원",
-          "discount_rate": 67,
-          "priceAt": "12.15 08:01",
-          "image": "https://shopping.toss.im/live/temp/2025-10-14/d86f0bc7-9f90-4c1b-b9ba-e24c35dd9310.jpeg",
-          "url": "https://toss.shopping/_m/zIBG0yM3",
-          "_ts": 1797289310.8503559,
-          "_flash": true
-        },
-        {
-          "name": "살림보감 리셋 초고농축 버블 캡슐세제, 코튼향, 100개입, 1팩",
-          "price": "8,600원",
-          "discount_rate": 75,
-          "priceAt": "12.15 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-10-06/baaf6cb7-35d4-4df5-be98-9eee8e9bd709.jpeg",
-          "url": "https://toss.shopping/_m/PqT67oX3",
-          "_ts": 1797289310.850336,
-          "_flash": true
-        },
-        {
-          "name": "청년 국산 고춧가루, 매운맛, 굵은가루, 1kg, 1개",
-          "price": "20,450원",
-          "discount_rate": 35,
-          "priceAt": "12.15 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/NWNlOGVl/QVBzSWxhZFlEdFNHU1k1V3IyL3VVcHczYmtyZjByeHFVa3FnbzF1clVVY1M.png",
-          "url": "https://toss.shopping/_m/t1HM3IAr",
-          "_ts": 1797289310.850306,
-          "_flash": true
         }
       ]
     }
