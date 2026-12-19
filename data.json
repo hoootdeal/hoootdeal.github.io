@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "도리토스 나쵸치즈맛 과자, 172g, 6개",
+          "price": "9,280원",
+          "discount_rate": 26,
+          "priceAt": "12.19 13:49",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/5627987906710976-8b577f61-b282-434a-8f80-5aa3295a48be.jpg",
+          "url": "https://link.coupang.com/a/jBlyJZjtWm",
+          "_ts": 1797655750.746849
+        },
+        {
           "name": "피지 모락셀라 세탁조 클리너 일반드럼 겸용 2p, 200g, 1개",
           "price": "6,370원",
           "discount_rate": 35,
@@ -1239,15 +1248,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/1468/6b3a4018b8363dfa93b8e3bac5acdbebdb1b86eb868ee6a4a1bc34cd84f7.jpg",
           "url": "https://link.coupang.com/a/js4BRrz9EG",
           "_ts": 1797225085.124672
-        },
-        {
-          "name": "빌리프 모이스춰라이징 밤 소프트 클라우드 클렌저, 1개, 150ml",
-          "price": "9,700원",
-          "discount_rate": 58,
-          "priceAt": "12.14 13:38",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/04/29/14/8/a3842e91-c0b4-4006-a14b-6e8a7650f821.png",
-          "url": "https://link.coupang.com/a/js2gOnn4zQ",
-          "_ts": 1797223107.990438
         }
       ]
     },
