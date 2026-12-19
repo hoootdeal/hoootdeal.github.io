@@ -1221,24 +1221,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/7550/eaa1a86f94ea81fbb4f078c2754f6455ff11ac046d46e2e89ee8822ba03b.jpg",
           "url": "https://link.coupang.com/a/js9Ij5tkLk",
           "_ts": 1797229359.247686
-        },
-        {
-          "name": "바겐슈타이거 연마제 없는 드레인 스텐 박스 3종 세트, 대(245 x 190 x 80 mm), 뚜껑 + 스텐채반 + 스텐박스, 1세트",
-          "price": "17,920원",
-          "discount_rate": 42,
-          "priceAt": "12.14 14:46",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/02/26/17/0/9511166e-a08d-4db9-86c6-c24cb5db6c06.jpg",
-          "url": "https://link.coupang.com/a/js67wthpOC",
-          "_ts": 1797227179.599663
-        },
-        {
-          "name": "QCY 에일리 버즈 프로 세미 인이어 ANC 블루투스 이어폰, 블루, HT10",
-          "price": "13,900원",
-          "discount_rate": 35,
-          "priceAt": "12.14 14:38",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/69f9/0d909e90d7618e4b8d45bcb3eb0f0f667a9571f80af06d2f75202978578a.jpg",
-          "url": "https://link.coupang.com/a/js6yHfPOZE",
-          "_ts": 1797226706.080207
         }
       ]
     },
@@ -1247,6 +1229,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "풀무원 매일아침 순생나또, 49.5g, 30개",
+          "price": "18,900원",
+          "discount_rate": 40,
+          "priceAt": "12.19 15:03",
+          "image": "https://shopping.toss.im/live/taca/ai/ZTYzMmEz/QU5jL3h0azBtVDQ1emsyMmNYc1dTYVBCNHllT2JnYTJXZkxZMjNHSllXV08.png",
+          "url": "https://toss.shopping/_m/7hnqDRSp",
+          "_ts": 1797660222.264605
+        },
         {
           "name": "센티베르 블랙시드 탈모증상완화 대용량 샴푸, 1L, 2개",
           "price": "13,870원",
@@ -1852,15 +1843,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/YjIyZTAx/QUlja01lWkxhZkdUTExQSE04Unc1OHNjNUQya1lzMVhHQ3JtbkxhVkNrZis.png",
           "url": "https://toss.shopping/_m/LQbUv6h3",
           "_ts": 1797230618.956168
-        },
-        {
-          "name": "펩시 제로 슈거 라임향, 355ml, 24개",
-          "price": "16,790원",
-          "discount_rate": 35,
-          "priceAt": "12.14 14:45",
-          "image": "https://shopping.toss.im/live/taca/ai/YTM1NDcy/TkQva3k4cHhXMkVkbnMyMDQ4dDJTeDQwbVpIRHcydzBiQXVUeTVMMGJEUT0.png",
-          "url": "https://toss.shopping/_m/1ywxnEWo",
-          "_ts": 1797227121.170018
         }
       ]
     }
