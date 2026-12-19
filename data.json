@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "연세우유 전용목장 흰우유, 900ml, 4개",
+          "price": "6,120원",
+          "discount_rate": 38,
+          "priceAt": "12.19 11:24",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8163329000317127-c656851d-227a-424b-b7a4-08f30a940fbf.png",
+          "url": "https://link.coupang.com/a/jBbesjoBMa",
+          "_ts": 1797647080.405886
+        },
+        {
           "name": "티젠 카페 오르조, 2.5g, 1개, 40개입",
           "price": "6,660원",
           "discount_rate": 26,
@@ -1257,33 +1266,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/51320377623681-21f75663-b4dd-44da-9f5c-30dc9810ded6.jpg",
           "url": "https://link.coupang.com/a/jsThQiT6uO",
           "_ts": 1797215562.389639
-        },
-        {
-          "name": "롯데제과 퀘이커 마시는오트밀 오트&그레인, 50g, 20개",
-          "price": "13,950원",
-          "discount_rate": 52,
-          "priceAt": "12.14 11:12",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/03/09/9/5/7ef56909-9e9c-4c67-8363-e99f621f7ccc.png",
-          "url": "https://link.coupang.com/a/jsRRzaoSWa",
-          "_ts": 1797214366.503597
-        },
-        {
-          "name": "휘슬러 인덕션 카타니아 프라이팬, 24cm, 1개",
-          "price": "52,900원",
-          "discount_rate": 39,
-          "priceAt": "12.14 11:11",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/8c6e/73175d0530a8dafb53eb59b0f5eae003297e9461b5611b1edf464228b685.jpg",
-          "url": "https://link.coupang.com/a/jsRK1PMk4i",
-          "_ts": 1797214276.794281
-        },
-        {
-          "name": "닥터자르트 세라마이딘 립밤, 무향, 7g, 1개",
-          "price": "6,460원",
-          "discount_rate": 47,
-          "priceAt": "12.14 10:57",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2023/11/30/17/5/921a0acf-0c91-494c-9ffc-1bfbc6698fdb.png",
-          "url": "https://link.coupang.com/a/jsQMIw46Me",
-          "_ts": 1797213460.8495302
         }
       ]
     },
@@ -1906,15 +1888,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-07-16/a2b7b7f4-f0de-4a05-8766-cf1d6ba14bc0.jpeg",
           "url": "https://toss.shopping/_m/jZVZGkc1",
           "_ts": 1797223809.141917
-        },
-        {
-          "name": "애슐리 그릴드 바비큐 폭립, 500g, 2개",
-          "price": "19,040원",
-          "discount_rate": 36,
-          "priceAt": "12.14 11:22",
-          "image": "https://shopping.toss.im/live/temp/2026-09-02/7036f892-7ccd-4ea8-ba20-1bc333f453df.jpeg",
-          "url": "https://toss.shopping/_m/j7pNJP1d",
-          "_ts": 1797214943.224952
         }
       ]
     }
