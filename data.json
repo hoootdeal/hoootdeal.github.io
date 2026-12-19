@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "다담 된장찌개양념, 840g, 2개",
+          "price": "10,490원",
+          "discount_rate": 36,
+          "priceAt": "12.19 20:18",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/bc2caf8a-6725-42d9-bc2c-55ca6028c2cf1412913093151979630.png",
+          "url": "https://link.coupang.com/a/jBNm16Gx6y",
+          "_ts": 1797679102.463114
+        },
+        {
           "name": "한끼통살 후식주먹밥 참기름김치치즈맛 (냉동), 100g, 10개",
           "price": "9,400원",
           "discount_rate": 38,
@@ -1212,15 +1221,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/125846251970135-afdaee90-293d-4ab3-887f-4e9c806626fe.jpg",
           "url": "https://link.coupang.com/a/jtxwInWHRc",
           "_ts": 1797249350.182205
-        },
-        {
-          "name": "맑은물에 특등급 국산콩 콩물, 1L, 3개",
-          "price": "12,370원",
-          "discount_rate": 25,
-          "priceAt": "12.14 20:17",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/72506454039656-2a2b2d9f-0a0a-45b7-822f-0d008ee8d3db.jpg",
-          "url": "https://link.coupang.com/a/jtuOeFa3Wu",
-          "_ts": 1797247068.127908
         }
       ]
     },
