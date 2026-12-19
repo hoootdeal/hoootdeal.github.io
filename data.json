@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "티젠 카페 오르조, 2.5g, 1개, 40개입",
+          "price": "6,660원",
+          "discount_rate": 26,
+          "priceAt": "12.19 10:39",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/73797976809514-74f5f6fe-4487-46d4-8163-48a1437dcfc2.jpg",
+          "url": "https://link.coupang.com/a/jA70VFIIuG",
+          "_ts": 1797644378.682716
+        },
+        {
           "name": "석관동떡볶이 오리지날맛 (밀떡) (냉동), 520g, 4개",
           "price": "14,110원",
           "discount_rate": 29,
@@ -1275,24 +1284,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2023/11/30/17/5/921a0acf-0c91-494c-9ffc-1bfbc6698fdb.png",
           "url": "https://link.coupang.com/a/jsQMIw46Me",
           "_ts": 1797213460.8495302
-        },
-        {
-          "name": "KitKat 산타 초콜릿, 116g, 2개",
-          "price": "11,300원",
-          "discount_rate": 27,
-          "priceAt": "12.14 10:30",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/118534718861250-c959ac40-95f2-4c5a-bd7d-476383f40d65.jpg",
-          "url": "https://link.coupang.com/a/jsOPicpNsG",
-          "_ts": 1797211816.249869
-        },
-        {
-          "name": "풀무원 식감 혁신 본격 밀떡볶이 선릉식 칼칼양념 2인분, 330g, 3개",
-          "price": "5,390원",
-          "discount_rate": 74,
-          "priceAt": "12.14 10:21",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/5ff2e4de-fc16-4d94-af79-e526c0f2bff75566930106023155964.png",
-          "url": "https://link.coupang.com/a/jsObw2JS8a",
-          "_ts": 1797211277.964245
         }
       ]
     },
