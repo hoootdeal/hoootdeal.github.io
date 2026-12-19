@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "비비고 도톰 동그랑땡 (냉동), 795g, 3개",
+          "price": "18,550원",
+          "discount_rate": 36,
+          "priceAt": "12.19 12:06",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/45389051810172-f0aaa6c2-02c5-4519-86b9-acf2ec355534.jpg",
+          "url": "https://link.coupang.com/a/jBefuuww3g",
+          "_ts": 1797649611.3598342
+        },
+        {
           "name": "연세우유 전용목장 흰우유, 900ml, 4개",
           "price": "6,120원",
           "discount_rate": 38,
@@ -1257,15 +1266,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1522139229254226-c5f7d7fa-937b-4169-844e-1bcb72338433.jpg",
           "url": "https://link.coupang.com/a/jsWoD7UCVo",
           "_ts": 1797218173.820918
-        },
-        {
-          "name": "피지오겔 데일리 모이스처 테라피 마일드 립밥, 혼합색상, 4.2g, 1개",
-          "price": "5,280원",
-          "discount_rate": 46,
-          "priceAt": "12.14 11:32",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/51320377623681-21f75663-b4dd-44da-9f5c-30dc9810ded6.jpg",
-          "url": "https://link.coupang.com/a/jsThQiT6uO",
-          "_ts": 1797215562.389639
         }
       ]
     },
