@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "석관동떡볶이 오리지날맛 (밀떡) (냉동), 520g, 4개",
+          "price": "14,110원",
+          "discount_rate": 29,
+          "priceAt": "12.19 09:57",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8621575636807-ba614ffc-7e54-45ce-80f5-3a31cb77b865.jpg",
+          "url": "https://link.coupang.com/a/jA41DhhVEO",
+          "_ts": 1797641868.424054
+        },
+        {
           "name": "더페이스샵 허브데이 365 마스터 블렌딩 클렌징 폼 레몬 & 자몽, 170ml, 1개",
           "price": "2,850원",
           "discount_rate": 42,
@@ -1284,24 +1293,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/5ff2e4de-fc16-4d94-af79-e526c0f2bff75566930106023155964.png",
           "url": "https://link.coupang.com/a/jsObw2JS8a",
           "_ts": 1797211277.964245
-        },
-        {
-          "name": "오레오 치즈케이크 (냉동), 210g, 2개",
-          "price": "14,010원",
-          "discount_rate": 27,
-          "priceAt": "12.14 09:45",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/c1e6e20b-e826-4276-832b-d574768262505582837685919753393.png",
-          "url": "https://link.coupang.com/a/jsLENhE3Jk",
-          "_ts": 1797209157.1401541
-        },
-        {
-          "name": "한촌 설렁탕집 설렁탕, 500g, 6개",
-          "price": "18,900원",
-          "discount_rate": 34,
-          "priceAt": "12.14 09:28",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/245425987824136-d2536d5b-a9ca-4e92-91eb-3aadd8963778.jpg",
-          "url": "https://link.coupang.com/a/jsKriCyooK",
-          "_ts": 1797208133.7190669
         }
       ]
     },
