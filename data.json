@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "G7 블랙 커피, 2g, 100개입, 1개",
+          "price": "10,390원",
+          "discount_rate": 42,
+          "priceAt": "12.21 07:57",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/45f3/84a6e0d08095caa8b16258a7fedf4128831fc4666d15e43fe7c789ae0a77.jpg",
+          "url": "https://link.coupang.com/a/jEgdzE3D0S",
+          "_ts": 1797807439.6207218
+        },
+        {
           "name": "모리나가 하이츄 사우어 레몬맛, 57g, 12개",
           "price": "7,050원",
           "discount_rate": 40,
@@ -1149,15 +1158,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/13b0d201-c45f-4a74-84c6-9457e4c471668680920783022267435.png",
           "url": "https://link.coupang.com/a/jvYLyfHvP2",
           "_ts": 1797376330.858741
-        },
-        {
-          "name": "오타후쿠 오코노미 소스, 500g, 2개",
-          "price": "5,390원",
-          "discount_rate": 42,
-          "priceAt": "12.16 07:28",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/27499716599273-a7612ca1-3aa8-40d3-a4ab-94d2b5dd0a00.jpg",
-          "url": "https://link.coupang.com/a/jvVC7jKeMS",
-          "_ts": 1797373698.806023
         }
       ]
     },
