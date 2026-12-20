@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "바닐라코 에센스 스킨 톤업 BB 틴티드 모이스처라이저 크림 SPF50+ PA++++, 01 로지, 35ml, 2개",
+          "price": "13,620원",
+          "discount_rate": 53,
+          "priceAt": "12.20 10:53",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1069072268853620-76f8d81f-078f-435d-a2ee-5c7646cc4a45.jpg",
+          "url": "https://link.coupang.com/a/jCNT2jsxxs",
+          "_ts": 1797731607.010945
+        },
+        {
           "name": "다향 훈제오리 슬라이스, 400g, 1개",
           "price": "6,650원",
           "discount_rate": 27,
@@ -1176,15 +1185,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1860455587084475-171bd368-708e-4c54-a5b4-9237f20d392e.jpg",
           "url": "https://link.coupang.com/a/juvTESQmwm",
           "_ts": 1797300036.2728362
-        },
-        {
-          "name": "베베숲 홈 유아 섬유유연제 코튼앤크림향 본품, 1L, 1개",
-          "price": "10,980원",
-          "discount_rate": 35,
-          "priceAt": "12.15 10:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/261139021891574-fda4a509-8408-418b-8c3c-601daa72c404.jpg",
-          "url": "https://link.coupang.com/a/jut0zgRzjg",
-          "_ts": 1797298448.308526
         }
       ]
     },
