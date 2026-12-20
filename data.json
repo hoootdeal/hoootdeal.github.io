@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "피죤 건조기용 오리지널 드라이시트 섬유유연제 핑크로즈 본품, 80매, 2개",
+          "price": "8,760원",
+          "discount_rate": 35,
+          "priceAt": "12.20 11:46",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/265200381119219-2e65c9c4-f923-4e6c-a311-bc8c1daa83d9.jpg",
+          "url": "https://link.coupang.com/a/jCRF3bIU9I",
+          "_ts": 1797734775.470232
+        },
+        {
           "name": "퀸센스 데일리 사각 후라이팬, 1세트, 그레이, 27cm",
           "price": "9,900원",
           "discount_rate": 50,
@@ -1176,15 +1185,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/4021076875253436-99e80f8b-e184-4374-a81a-e1a912e0812e.jpg",
           "url": "https://link.coupang.com/a/juBAB4meL7",
           "_ts": 1797304816.408598
-        },
-        {
-          "name": "헤드앤숄더 프로페셔널 안티 댄드러프 어드밴스드 가려운 두피 케어 샴푸, 470ml, 2개",
-          "price": "25,110원",
-          "discount_rate": 40,
-          "priceAt": "12.15 11:42",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/78293114-e35b-406f-9e0b-a12b7b5259f51107761493473802352.png",
-          "url": "https://link.coupang.com/a/juyRVfiTwi",
-          "_ts": 1797302531.3212779
         }
       ]
     },
@@ -1807,15 +1807,6 @@
           "image": "https://shopping.toss.im/live/temp/2025-10-10/2de150dc-4f9f-484e-a640-e4b4fb9c8ea8.jpeg",
           "url": "https://toss.shopping/_m/Z3kumspb",
           "_ts": 1797304859.2116659
-        },
-        {
-          "name": "BHC 뿌링치킨 브리또, 120g, 10개",
-          "price": "22,490원",
-          "discount_rate": 50,
-          "priceAt": "12.15 11:03",
-          "image": "https://shopping.toss.im/live/temp/2026-09-28/aa0c69d2-f66d-4a30-8daa-399a4fb0ebaa.jpeg",
-          "url": "https://toss.shopping/_m/Z4hFzGra",
-          "_ts": 1797300230.0976791
         }
       ]
     }
