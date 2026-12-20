@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "서울우유치즈 까요까요 딸기 (냉장), 72.5g, 3개",
+          "price": "6,970원",
+          "discount_rate": 34,
+          "priceAt": "12.20 20:24",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/283177914078179-bb3156a2-26bb-46a4-909a-e3ecaa98f1cb.jpg",
+          "url": "https://link.coupang.com/a/jDsJfJESPc",
+          "_ts": 1797765882.997185
+        },
+        {
           "name": "코코씸 코코넛 밀크 무설탕 무첨가, 1L, 1개",
           "price": "8,480원",
           "discount_rate": 23,
@@ -1149,15 +1158,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/4bef/d7256b39b7ada387fe9defb44d6fb84056fde9968ef98f2caf83a78f016e.jpg",
           "url": "https://link.coupang.com/a/jvb4HzQxae",
           "_ts": 1797335450.413059
-        },
-        {
-          "name": "넉넉한 오버핏 누빔 패딩점퍼 /퀼팅점퍼 /깔깔이 /숏패딩 /도톰한 볼륨감 /빅사이즈 /에스티패딩, L, 아이보리",
-          "price": "13,800원",
-          "discount_rate": 36,
-          "priceAt": "12.15 20:13",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/e711/2a09517bcdf462b5393d7e0ed70c76f95cb53aa0be666c2da6e35496efef.jpg",
-          "url": "https://link.coupang.com/a/ju9oRk9c8y",
-          "_ts": 1797333208.2325828
         }
       ]
     },
