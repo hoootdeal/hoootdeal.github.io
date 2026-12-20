@@ -1176,6 +1176,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "트루나 군고구마빠, 50g, 10팩",
+          "price": "11,490원",
+          "discount_rate": 42,
+          "priceAt": "12.20 16:50",
+          "image": "https://shopping.toss.im/live/temp/2026-11-13/749db5e5-9a39-4966-b4ef-3a5a037e0392.jpeg",
+          "url": "https://toss.shopping/_m/9bD4AaKx",
+          "_ts": 1797753050.902517
+        },
+        {
           "name": "할리스 블랙아리아 아메리카노, 550ml, 24개",
           "price": "21,700원",
           "discount_rate": 71,
