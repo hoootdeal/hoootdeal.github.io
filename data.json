@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "Apple 정품 애플워치 스포츠 밴드, 네이비 블루, 46mm, M/L, 1개",
+          "price": "47,500원",
+          "discount_rate": 37,
+          "priceAt": "12.20 13:35",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/09/10/16/9/b667ebd1-d798-40ab-baa8-5b38c34558d4.jpg",
+          "url": "https://link.coupang.com/a/jCZsnoGaKj",
+          "_ts": 1797741307.7314959
+        },
+        {
           "name": "QCY HT10 골드라벨 에일리 버즈 프로 플러스 세미 인이어 ANC 블루투스 이어폰, 단일상품, 퍼플",
           "price": "15,250원",
           "discount_rate": 58,
@@ -1176,15 +1185,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/05/02/12/3/97b0b0de-4232-4d03-a37a-bd080ba96826.png",
           "url": "https://link.coupang.com/a/juHc6DCMxM",
           "_ts": 1797309535.345567
-        },
-        {
-          "name": "랩신 섬유 항균제 상쾌한 솔잎향 리필, 2L, 1개입, 1개",
-          "price": "6,500원",
-          "discount_rate": 34,
-          "priceAt": "12.15 13:02",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2024/07/26/14/6/3317ce5f-52a0-464f-97cb-abe68fe991d6.png",
-          "url": "https://link.coupang.com/a/juEA05auvk",
-          "_ts": 1797307339.860349
         }
       ]
     },
