@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "코코팜 피치핑크 복숭아, 240ml, 30개",
+          "price": "12,900원",
+          "discount_rate": 35,
+          "priceAt": "12.20 18:46",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/60675041199487-d868b7a4-2fd5-4fb7-a93b-0232c7886c8a.png",
+          "url": "https://link.coupang.com/a/jDlIP9Cnee",
+          "_ts": 1797759999.4269
+        },
+        {
           "name": "맥널티커피 스테비아 제로슈가 핫초코 라떼, 15g, 30개입, 1개",
           "price": "8,400원",
           "discount_rate": 25,
@@ -1149,15 +1158,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/94711809469508-224ba0ad-6b09-4575-a534-f5689b38f3de.jpg",
           "url": "https://link.coupang.com/a/ju3I5g2tzw",
           "_ts": 1797328441.265076
-        },
-        {
-          "name": "KitKat 오리지널 초코바, 378g, 1개",
-          "price": "8,990원",
-          "discount_rate": 24,
-          "priceAt": "12.15 18:32",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/05/13/16/8/756d7fb0-ce20-42e6-ad07-87a9118a52ce.jpg",
-          "url": "https://link.coupang.com/a/ju2dOMZWlo",
-          "_ts": 1797327177.428606
         }
       ]
     },
