@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "코멧 홈 누빔 매트리스 패드, 네이비, 슈퍼싱글",
+          "price": "7,890원",
+          "discount_rate": 34,
+          "priceAt": "12.20 16:14",
+          "image": "https://img5a.coupangcdn.com/image/retail/images/393669645735-ed0ec7f1-2d9e-4796-a1eb-68c49f1d49e2.jpg",
+          "url": "https://link.coupang.com/a/jDaOYwgz8K",
+          "_ts": 1797750849.158918
+        },
+        {
           "name": "장가네제과 수제 화이트 케이크시트 2호 (냉동), 270g, 1개",
           "price": "5,660원",
           "discount_rate": 24,
@@ -1158,24 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/190489450423660-c398bf75-ce9e-4b5d-8865-a9fba90c1eb4.jpg",
           "url": "https://link.coupang.com/a/juUYdIRrW0",
           "_ts": 1797321088.889481
-        },
-        {
-          "name": "멕시카나 매콤달콤 닭강정 (냉동), 500g, 4개",
-          "price": "19,350원",
-          "discount_rate": 32,
-          "priceAt": "12.15 16:12",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/51262720634229-8c9ec382-7452-48fe-b9f5-7bdd80597396.jpg",
-          "url": "https://link.coupang.com/a/juSa2mqLCK",
-          "_ts": 1797318743.606167
-        },
-        {
-          "name": "바겐슈타이거 303 드라이 스텐 가위, 75 x 205 mm, 혼합색상, 1개",
-          "price": "13,250원",
-          "discount_rate": 45,
-          "priceAt": "12.15 15:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/0249/4092b56f1bad02ad08a956d78fc1317eb70398ae37a1bb395ba82e24dd02.jpg",
-          "url": "https://link.coupang.com/a/juPq6S63uC",
-          "_ts": 1797316443.134579
         }
       ]
     },
@@ -1798,15 +1789,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/MDk3YzY0/QU16UDhGeGVxMWU3L2VaZSt6dXdWNnV6RkdqUk94QzFKT2hVa0FHbFJHLys.png",
           "url": "https://toss.shopping/_m/ZBKfZj5",
           "_ts": 1797322574.26125
-        },
-        {
-          "name": "광천김 3대째 달인 김자반, 60g, 5봉",
-          "price": "7,240원",
-          "discount_rate": 54,
-          "priceAt": "12.15 15:26",
-          "image": "https://shopping.toss.im/live/taca/ai/NTk0MWRl/QUtXN3ZDbFc2M2x6VjZ0NWIycFQ1dGF0T1dmVHJXRzFyMXJVV1hENjFPYk4.png",
-          "url": "https://toss.shopping/_m/RqnHVpo3",
-          "_ts": 1797316011.142915
         }
       ]
     }
