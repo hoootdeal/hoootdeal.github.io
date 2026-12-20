@@ -1149,15 +1149,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/e711/2a09517bcdf462b5393d7e0ed70c76f95cb53aa0be666c2da6e35496efef.jpg",
           "url": "https://link.coupang.com/a/ju9oRk9c8y",
           "_ts": 1797333208.2325828
-        },
-        {
-          "name": "마인드브릿지 남성용 고밀도 순면 기본 반팔 티셔츠 MATS0101 3p, 85, 블랙",
-          "price": "13,320원",
-          "discount_rate": 33,
-          "priceAt": "12.15 19:33",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/05/15/9/8/39091689-5b26-4938-bef9-db9fced23cf0.jpg",
-          "url": "https://link.coupang.com/a/ju6zF5X3xQ",
-          "_ts": 1797330835.927946
         }
       ]
     },
@@ -1166,6 +1157,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "루카스나인 시그니처 더블샷라떼 제로슈거, 13.5g, 30개, 1개",
+          "price": "9,900원",
+          "discount_rate": 31,
+          "priceAt": "12.20 19:35",
+          "image": "https://shopping.toss.im/live/temp/2026-08-27/c471dafc-37d1-4d5b-8869-fa5edaca2397.jpeg",
+          "url": "https://toss.shopping/_m/nlLnH3zq",
+          "_ts": 1797762956.473247
+        },
         {
           "name": "빌리스홈 퍼팩트 클린 실내건조 캡슐세제, 라벤더, 8g, 200개입, 1팩",
           "price": "8,000원",
@@ -1780,15 +1780,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/v2/NmMxYzc5/VjhFcUg5WTVxWFM2dEJITlZwNnBhVmN3Q3EwTldpUzErbUFjUEFMRGQ0WT0.png",
           "url": "https://toss.shopping/_m/X7VGDRFt",
           "_ts": 1797336752.551135
-        },
-        {
-          "name": "한예지 클린터치 위생장갑, 도톰형, 200매, 4팩",
-          "price": "7,900원",
-          "discount_rate": 73,
-          "priceAt": "12.15 19:27",
-          "image": "https://shopping.toss.im/live/temp/2026-10-28/000fcdc3-e18c-48cd-9bff-bc0f7fd227e1.jpeg",
-          "url": "https://toss.shopping/_m/jjP8Rt37",
-          "_ts": 1797330438.254713
         }
       ]
     }
