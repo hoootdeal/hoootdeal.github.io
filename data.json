@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "캘리포니아 셀렉트 팜즈 하바티 슬라이스 치즈, 226g, 1개, 1개입",
+          "price": "5,230원",
+          "discount_rate": 29,
+          "priceAt": "12.20 21:06",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/xvziiagz/9cda61182fbb4fe5bd44afcf4d12c4e7.jpg",
+          "url": "https://link.coupang.com/a/jDvF9O1ioe",
+          "_ts": 1797768362.253268
+        },
+        {
           "name": "서울우유치즈 까요까요 딸기 (냉장), 72.5g, 3개",
           "price": "6,970원",
           "discount_rate": 34,
@@ -1149,15 +1158,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/63427586605856-60496d28-dc84-45cb-98f6-6adb36674074.jpg",
           "url": "https://link.coupang.com/a/jve5DDEwnc",
           "_ts": 1797337982.24673
-        },
-        {
-          "name": "뷰카 센트 클래식 대용량 디퓨저 선물세트, 일랑일랑, 260ml, 2개",
-          "price": "8,350원",
-          "discount_rate": 35,
-          "priceAt": "12.15 20:50",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/4bef/d7256b39b7ada387fe9defb44d6fb84056fde9968ef98f2caf83a78f016e.jpg",
-          "url": "https://link.coupang.com/a/jvb4HzQxae",
-          "_ts": 1797335450.413059
         }
       ]
     },
