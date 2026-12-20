@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "약간매운 라유 110g x 4개 모모야 일본 교자 라멘 소스",
+          "price": "15,960원",
+          "discount_rate": 29,
+          "priceAt": "12.20 19:23",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/df7e/bdeadb07ecd78abc8cd5305d53bde5de46e4e10f807bb06f6110f8dff12b.jpg",
+          "url": "https://link.coupang.com/a/jDolHgJKsS",
+          "_ts": 1797762209.501765
+        },
+        {
           "name": "코코팜 피치핑크 복숭아, 240ml, 30개",
           "price": "12,900원",
           "discount_rate": 35,
@@ -1149,15 +1158,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/05/15/9/8/39091689-5b26-4938-bef9-db9fced23cf0.jpg",
           "url": "https://link.coupang.com/a/ju6zF5X3xQ",
           "_ts": 1797330835.927946
-        },
-        {
-          "name": "하리보 계란프라이 모양 젤리, 80g, 6개",
-          "price": "6,700원",
-          "discount_rate": 30,
-          "priceAt": "12.15 18:54",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/94711809469508-224ba0ad-6b09-4575-a534-f5689b38f3de.jpg",
-          "url": "https://link.coupang.com/a/ju3I5g2tzw",
-          "_ts": 1797328441.265076
         }
       ]
     },
