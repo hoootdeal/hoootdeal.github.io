@@ -1176,15 +1176,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/321485709343309-d17faae1-adfe-4a90-949f-712ab8ee75b7.jpg",
           "url": "https://link.coupang.com/a/juJGPVPR7c",
           "_ts": 1797311616.476939
-        },
-        {
-          "name": "프로쉬 오렌지 멀티 클리너, 500ml, 1개",
-          "price": "5,330원",
-          "discount_rate": 42,
-          "priceAt": "12.15 13:38",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/05/02/12/3/97b0b0de-4232-4d03-a37a-bd080ba96826.png",
-          "url": "https://link.coupang.com/a/juHc6DCMxM",
-          "_ts": 1797309535.345567
         }
       ]
     },
@@ -1193,6 +1184,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "할리스 블랙아리아 아메리카노, 550ml, 24개",
+          "price": "21,700원",
+          "discount_rate": 71,
+          "priceAt": "12.20 13:51",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/OWMwNDcy/QVBIUDhhOFBFd096T0h5K1hNZURRNnM0Zkx3MDlZSExTVkorTmJhdEVNNTU.png",
+          "url": "https://toss.shopping/_m/TaLlqz4A",
+          "_ts": 1797742289.508184
+        },
         {
           "name": "슈틸루스터 휴대용 무선 칫솔살균기 ST-TBS100, 화이트, 1개",
           "price": "12,255원",
