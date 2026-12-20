@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "롬앤 베러 댄 팔레트, 09드리미라일락가든, 1개",
+          "price": "14,600원",
+          "discount_rate": 38,
+          "priceAt": "12.20 16:55",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/116652212814260-e99c814a-6833-4f75-a0ce-76c108d4918f.jpg",
+          "url": "https://link.coupang.com/a/jDdM2yGd6O",
+          "_ts": 1797753338.80849
+        },
+        {
           "name": "코멧 홈 누빔 매트리스 패드, 네이비, 슈퍼싱글",
           "price": "7,890원",
           "discount_rate": 34,
@@ -1158,15 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2487475493103343-8c9cf850-cdde-49af-86f8-722ff0c2b563.jpg",
           "url": "https://link.coupang.com/a/juWmvag0my",
           "_ts": 1797322258.847115
-        },
-        {
-          "name": "액츠 파워젤 드럼용 액상세제 본품, 4.21L, 3개",
-          "price": "19,940원",
-          "discount_rate": 32,
-          "priceAt": "12.15 16:51",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/190489450423660-c398bf75-ce9e-4b5d-8865-a9fba90c1eb4.jpg",
-          "url": "https://link.coupang.com/a/juUYdIRrW0",
-          "_ts": 1797321088.889481
         }
       ]
     },
