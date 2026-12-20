@@ -1176,15 +1176,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/78293114-e35b-406f-9e0b-a12b7b5259f51107761493473802352.png",
           "url": "https://link.coupang.com/a/juyRVfiTwi",
           "_ts": 1797302531.3212779
-        },
-        {
-          "name": "셰프초이스 케이프라이드 동그랑땡(냉장), 1kg, 1개",
-          "price": "6,550원",
-          "discount_rate": 54,
-          "priceAt": "12.15 11:00",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1860455587084475-171bd368-708e-4c54-a5b4-9237f20d392e.jpg",
-          "url": "https://link.coupang.com/a/juvTESQmwm",
-          "_ts": 1797300036.2728362
         }
       ]
     },
@@ -1193,6 +1184,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "국내산 1등급 발골 통 돼지머리, 2.8kg 이상, 1개",
+          "price": "31,200원",
+          "discount_rate": 44,
+          "priceAt": "12.20 11:01",
+          "image": "https://shopping.toss.im/live/taca/ai/NWExODcz/QU1xTWNqUGxwLzFzSy9tTGpOTnIvQTN5TVBKbHgwSU1ad3pwRGhzaHZmdng.png",
+          "url": "https://toss.shopping/_m/rE4bUry6",
+          "_ts": 1797732071.216266
+        },
         {
           "name": "김삼두장인 두부야채어묵바, 150g, 5봉",
           "price": "9,400원",
