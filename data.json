@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "QCY HT10 골드라벨 에일리 버즈 프로 플러스 세미 인이어 ANC 블루투스 이어폰, 단일상품, 퍼플",
+          "price": "15,250원",
+          "discount_rate": 58,
+          "priceAt": "12.20 12:54",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/e73f/c5184ce04584b8acce607fd2a5d5183590c0b2b178e23d6b092824efdd39.png",
+          "url": "https://link.coupang.com/a/jCWxRUyQdE",
+          "_ts": 1797738859.3537989
+        },
+        {
           "name": "피죤 건조기용 오리지널 드라이시트 섬유유연제 핑크로즈 본품, 80매, 2개",
           "price": "8,760원",
           "discount_rate": 35,
@@ -1176,15 +1185,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2024/07/26/14/6/3317ce5f-52a0-464f-97cb-abe68fe991d6.png",
           "url": "https://link.coupang.com/a/juEA05auvk",
           "_ts": 1797307339.860349
-        },
-        {
-          "name": "순샘 프레시 라임 주방세제, 3L, 1개",
-          "price": "4,210원",
-          "discount_rate": 33,
-          "priceAt": "12.15 12:20",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/4021076875253436-99e80f8b-e184-4374-a81a-e1a912e0812e.jpg",
-          "url": "https://link.coupang.com/a/juBAB4meL7",
-          "_ts": 1797304816.408598
         }
       ]
     },
@@ -1798,15 +1798,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/NTk0MWRl/QUtXN3ZDbFc2M2x6VjZ0NWIycFQ1dGF0T1dmVHJXRzFyMXJVV1hENjFPYk4.png",
           "url": "https://toss.shopping/_m/RqnHVpo3",
           "_ts": 1797316011.142915
-        },
-        {
-          "name": "쉼표365 구강청결제 스프레이, 쿨민트향, 14ml, 3개",
-          "price": "7,900원",
-          "discount_rate": 60,
-          "priceAt": "12.15 12:20",
-          "image": "https://shopping.toss.im/live/temp/2025-10-10/2de150dc-4f9f-484e-a640-e4b4fb9c8ea8.jpeg",
-          "url": "https://toss.shopping/_m/Z3kumspb",
-          "_ts": 1797304859.2116659
         }
       ]
     }
