@@ -1176,6 +1176,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "양주골호랑떡 우리쌀 현미 떡국떡, 1kg, 2봉",
+          "price": "14,300원",
+          "discount_rate": 24,
+          "priceAt": "12.21 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/YWRjMDU2/QUpacHA1S3QxaVRNSmF2V003TFREZGdVcDRrN0pFdDB5M0hpWWVURGoyc0g.png",
+          "url": "https://toss.shopping/_m/ZEL8W2ho",
+          "_ts": 1797807680.7835221,
+          "_flash": true
+        },
+        {
+          "name": "애슐리 파스타 3종 세트(봉골레크림빠네 + 투움바빠네 + 갈릭 감바스), 1741g, 1개",
+          "price": "24,990원",
+          "discount_rate": 40,
+          "priceAt": "12.21 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-11-26/730a15ab-4c6f-4589-a44e-af7fdb91f6e1.jpeg",
+          "url": "https://toss.shopping/_m/niiulUOq",
+          "_ts": 1797807680.783499,
+          "_flash": true
+        },
+        {
+          "name": "눈누 계란 2단 찜기 DSSM-01Y, 민트, 1개",
+          "price": "8,300원",
+          "discount_rate": 40,
+          "priceAt": "12.21 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-05-14/8cc33aab-fd63-47db-8eae-82eb24ec9ff0.jpeg",
+          "url": "https://toss.shopping/_m/rwJCKqLA",
+          "_ts": 1797807680.783467,
+          "_flash": true
+        },
+        {
           "name": "오즈랜드 오트 초코칩쿠키, 480g, 1개",
           "price": "6,710원",
           "discount_rate": 60,
