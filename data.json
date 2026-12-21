@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "밀도 셀렉스 단백질 식빵, 480g, 2개",
+          "price": "7,230원",
+          "discount_rate": 28,
+          "priceAt": "12.21 20:56",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/276431119033486-6b657132-2577-47ed-ab81-e0103864f31b.jpg",
+          "url": "https://link.coupang.com/a/jE9Sk5ZUTQ",
+          "_ts": 1797854168.396564
+        },
+        {
           "name": "하림 무항생제 인증 마늘 듬뿍 닭볶음탕 밀키트, 1.085kg, 1개",
           "price": "7,230원",
           "discount_rate": 46,
@@ -1185,15 +1194,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/67634076-356c-4332-8b3b-e1e72e9c598f1729998837109966727.png",
           "url": "https://link.coupang.com/a/jwTk2K2EOi",
           "_ts": 1797423831.940531
-        },
-        {
-          "name": "롬앤 한올 브로우 카라 9g, 05 더스키 로즈, 1개",
-          "price": "5,940원",
-          "discount_rate": 47,
-          "priceAt": "12.16 20:42",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/02/23/9/2/56a067a1-1bc8-421d-9a08-03b20bb99e3f.jpg",
-          "url": "https://link.coupang.com/a/jwQpQKbmeG",
-          "_ts": 1797421377.736018
         }
       ]
     },
