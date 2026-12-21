@@ -1194,6 +1194,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "황매실 발효원액, 1L, 2개",
+          "price": "16,900원",
+          "discount_rate": 34,
+          "priceAt": "12.22 08:01",
+          "image": "https://shopping.toss.im/live/temp/2025-05-19/8ec6096f-e47c-42ff-b0a1-b34946f27eae.jpeg",
+          "url": "https://toss.shopping/_m/TPweuEw2",
+          "_ts": 1797894079.487836,
+          "_flash": true
+        },
+        {
+          "name": "그릭데이 그릭요거트 맛보기 패키지, 100g, 10개입, 1개",
+          "price": "26,800원",
+          "discount_rate": 35,
+          "priceAt": "12.22 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/MmY4MmY4/QUt4ZUN2Yldpem1ST1hUT0RxODIxSy9Ea1RINVRFN09EbXN4dnd0emtURjA.png",
+          "url": "https://toss.shopping/_m/NKu8Tr8a",
+          "_ts": 1797894079.487814,
+          "_flash": true
+        },
+        {
+          "name": "경남제약 혈당 바나바 유산균 락토, 500mg, 3박스",
+          "price": "12,900원",
+          "discount_rate": 65,
+          "priceAt": "12.22 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/YzAxZmQ4/UFp1N2gzTnBzWm5POXM1anJSdGVadkhrcEhzem5CcVUyQnh5NUZya3Jacz0.png",
+          "url": "https://toss.shopping/_m/tjYAEZyw",
+          "_ts": 1797894079.4877849,
+          "_flash": true
+        },
+        {
           "name": "고깃집왕건 고추장 제육볶음, 1kg, 1개",
           "price": "10,800원",
           "discount_rate": 35,
@@ -1776,36 +1806,6 @@
           "image": "https://shopping.toss.im/live/temp/2025-09-19/9ad05558-28ea-43ad-a7cf-60690d430ead.jpeg",
           "url": "https://toss.shopping/_m/XRN6DKB1",
           "_ts": 1797462105.070658,
-          "_flash": true
-        },
-        {
-          "name": "페페브루노 엑스트라버진 올리브오일, 500ml, 2개",
-          "price": "15,900원",
-          "discount_rate": 67,
-          "priceAt": "12.17 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-01-29/793cd7a4-c856-482d-b13d-ed4d9b8cb564.jpeg",
-          "url": "https://toss.shopping/_m/ZwNTC882",
-          "_ts": 1797462076.447326,
-          "_flash": true
-        },
-        {
-          "name": "셰프초이스 육즙가득 도톰도톰 떡갈비, 2kg, 1개",
-          "price": "15,900원",
-          "discount_rate": 38,
-          "priceAt": "12.17 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-06-23/f38ffe28-178e-40c9-aae9-4f118e14eb6c.png",
-          "url": "https://toss.shopping/_m/DH6EmYpn",
-          "_ts": 1797462076.447304,
-          "_flash": true
-        },
-        {
-          "name": "하늘빛 찰순대, 1kg, 2팩",
-          "price": "11,250원",
-          "discount_rate": 24,
-          "priceAt": "12.17 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/NzE4ZmZh/QUtRa2t0UG1qV3hMbkFBLzhBYitnbHRnMmVBNVBObVZvTVpuTTVTMUthQnA.png",
-          "url": "https://toss.shopping/_m/HX9AfpGb",
-          "_ts": 1797462076.447274,
           "_flash": true
         }
       ]
