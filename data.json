@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "프롬더네일 마그넷 젤네일, FG281, 10g, 1개",
+          "price": "5,500원",
+          "discount_rate": 63,
+          "priceAt": "12.22 08:54",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/08/07/15/3/22d2d686-d173-455d-8be0-ae0426fabe28.png",
+          "url": "https://link.coupang.com/a/jFZb6r5M8y",
+          "_ts": 1797897255.313697
+        },
+        {
           "name": "투데이넛 너트한줌 프리미엄 견과 선물세트 30개입 600g, 2세트",
           "price": "29,400원",
           "discount_rate": 30,
@@ -1158,33 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/product/image/vendoritem/2018/12/05/3550034387/b93fceb9-9a8b-4e9e-96e6-de53880c6f42.jpg",
           "url": "https://link.coupang.com/a/jxJjJ7YhMW",
           "_ts": 1797467474.545224
-        },
-        {
-          "name": "코주부 오리지널 육포, 50g, 3개",
-          "price": "8,750원",
-          "discount_rate": 31,
-          "priceAt": "12.17 08:50",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/958401315736696-2d620e50-af27-47ba-bda7-df37d862d1db.jpg",
-          "url": "https://link.coupang.com/a/jxGpuiL9EW",
-          "_ts": 1797465031.427543
-        },
-        {
-          "name": "유한락스 주방청소용, 600ml, 2개",
-          "price": "5,090원",
-          "discount_rate": 34,
-          "priceAt": "12.17 08:18",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/9bed/7e48f65ee472fa5c2c99c60390a1c5f4d66c130174003c3d082e1487ccab.jpg",
-          "url": "https://link.coupang.com/a/jxD7MhOGGq",
-          "_ts": 1797463113.532769
-        },
-        {
-          "name": "롯데웰푸드 빈츠, 102g, 3개",
-          "price": "4,900원",
-          "discount_rate": 32,
-          "priceAt": "12.17 08:16",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/70251861115184-a55c29be-8c10-48f5-b001-24452b37ed95.png",
-          "url": "https://link.coupang.com/a/jxDZBQAEhM",
-          "_ts": 1797463002.324189
         }
       ]
     },
@@ -1807,36 +1789,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/YTI0ODc5/QU9QQjR4a0tjeHlRK3lQU1ROZ3dnZTRiSTFyOC9wTURKV0lMaCtmb3lKVjA.png",
           "url": "https://toss.shopping/_m/fA5XpmX4",
           "_ts": 1797475381.185565
-        },
-        {
-          "name": "풍연 완두배기팥찰떡, 50g, 40개",
-          "price": "23,800원",
-          "discount_rate": 60,
-          "priceAt": "12.17 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/Nzg2Yjhj/QUozeWxOL2Z4d3RaNFllOG9aNXNWSXRiWEQwRi8yQ3RoRjFKNm53QkVSZis.png",
-          "url": "https://toss.shopping/_m/TZvgeaok",
-          "_ts": 1797462105.0707269,
-          "_flash": true
-        },
-        {
-          "name": "써지오 퍼스널탭 3구개별 멀티탭, 그린, 3m, 1개",
-          "price": "9,710원",
-          "discount_rate": 67,
-          "priceAt": "12.17 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/NjI3N2Mx/SXR5bThialBEOURxanZFYTU3WlFxd1l5SHFUajgvdkc3ZzJDT2dud1E3VT0.png",
-          "url": "https://toss.shopping/_m/dMHsiBNd",
-          "_ts": 1797462105.070688,
-          "_flash": true
-        },
-        {
-          "name": "커피 곤약 쫀드기, 저칼로리, 20g, 100개",
-          "price": "22,420원",
-          "discount_rate": 42,
-          "priceAt": "12.17 08:01",
-          "image": "https://shopping.toss.im/live/temp/2025-09-19/9ad05558-28ea-43ad-a7cf-60690d430ead.jpeg",
-          "url": "https://toss.shopping/_m/XRN6DKB1",
-          "_ts": 1797462105.070658,
-          "_flash": true
         }
       ]
     }
