@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "그래놀라하우스 오리지널 리필용, 500g, 1개",
+          "price": "7,840원",
+          "discount_rate": 55,
+          "priceAt": "12.21 17:05",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/image_audit/prod/494031f7-4fe5-4059-93a6-832a64bc5388_fixing_v2.png",
+          "url": "https://link.coupang.com/a/jETnPGRAbs",
+          "_ts": 1797840320.925357
+        },
+        {
           "name": "얼라이브 멀티 비타 구미, 60정, 2개",
           "price": "23,620원",
           "discount_rate": 31,
@@ -1167,15 +1176,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/115621258868353-e28be395-19b6-4b9d-b776-38b3d9357c9f.jpg",
           "url": "https://link.coupang.com/a/jwCN7OOB1E",
           "_ts": 1797409951.9248168
-        },
-        {
-          "name": "삐아 오버 글레이즈 립글로스 4.5g, 19 바닐라 카라멜, 1개",
-          "price": "7,840원",
-          "discount_rate": 51,
-          "priceAt": "12.16 16:49",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/11/11/10/7/3314fcc2-f08b-440d-a47a-d82f1e321adb.jpg",
-          "url": "https://link.coupang.com/a/jwzKTzciNo",
-          "_ts": 1797407390.0200698
         }
       ]
     },
