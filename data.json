@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "백설 1분링 분말스틱 멸치디포리, 60g, 1개",
+          "price": "1,910원",
+          "discount_rate": 52,
+          "priceAt": "12.21 12:43",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/08/31/16/1/8be4b0f7-f0c4-4e1d-bf2c-8bc4f6314d1e.jpg",
+          "url": "https://link.coupang.com/a/jEAFiauG7w",
+          "_ts": 1797824603.652318
+        },
+        {
           "name": "탐사 바닐라시럽, 1L, 1개",
           "price": "7,910원",
           "discount_rate": 32,
@@ -1149,15 +1158,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/c7f282be-3966-4155-9b65-a12fac46bf241064385124264550396.png",
           "url": "https://link.coupang.com/a/jwjZglltym",
           "_ts": 1797394151.546286
-        },
-        {
-          "name": "스카치 외풍차단 이중 특수비닐, 특대형(3 x 3...., 1개, 특대형(3 x 3.6 m)",
-          "price": "4,300원",
-          "discount_rate": 30,
-          "priceAt": "12.16 12:28",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/57af/60e8edc40fedf80cd55538facde29a4d900c63b370f9ad2f1ae657acef4b.jpg",
-          "url": "https://link.coupang.com/a/jwg4lxeZnE",
-          "_ts": 1797391700.605359
         }
       ]
     },
@@ -1798,15 +1798,6 @@
           "image": "https://shopping.toss.im/955d5c28-ce13-4baa-9f0a-f06de476fcc0.jpg",
           "url": "https://toss.shopping/_m/zeNByVJ4",
           "_ts": 1797401242.1347709
-        },
-        {
-          "name": "더마올로지 8중 히알루론산 대용량 페이셜 수분 로션, 1L, 1+1 구성, 총 2개",
-          "price": "13,960원",
-          "discount_rate": 65,
-          "priceAt": "12.16 12:25",
-          "image": "https://shopping.toss.im/live/temp/2026-02-12/aa2dc710-c3db-4ac8-a2c7-cb775708c9e3.jpeg",
-          "url": "https://toss.shopping/_m/xWQzXV74",
-          "_ts": 1797391507.211048
         }
       ]
     }
