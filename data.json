@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "키즈프렌드 아동 경량 와플 패딩 조끼",
+          "price": "7,040원",
+          "discount_rate": 45,
+          "priceAt": "12.21 13:58",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/image_audit/stage/manual/3cf7f2cfd916280e66f6459f9a08c2f0b1128f0cad1bede71fdf4a48094c_1792997871080.png",
+          "url": "https://link.coupang.com/a/jEF2o1X3LM",
+          "_ts": 1797829115.577445
+        },
+        {
           "name": "복음자리 딸기잼, 500g, 2개",
           "price": "10,330원",
           "discount_rate": 25,
@@ -1149,15 +1158,6 @@
           "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/d614/c5e08f682b051c5a73374d0a315a9dd82be18c730e6133dae866160753fc.jpg",
           "url": "https://link.coupang.com/a/jwt6TDJ456",
           "_ts": 1797402652.012491
-        },
-        {
-          "name": "용의궁 용궁에서 온 붕어빵 팥앙금 (냉동), 1kg, 1개입, 3개",
-          "price": "22,070원",
-          "discount_rate": 33,
-          "priceAt": "12.16 13:48",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/234af7c2-64fc-4abb-ba6c-b7438099cded5111595794318555888.png",
-          "url": "https://link.coupang.com/a/jwmPbWv70e",
-          "_ts": 1797396535.706038
         }
       ]
     },
