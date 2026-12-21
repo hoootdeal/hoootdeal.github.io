@@ -1176,6 +1176,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "성분에디터 실크 펩타이드 인텐시브 리프팅앰플, 60ml, 1개",
+          "price": "15,500원",
+          "discount_rate": 79,
+          "priceAt": "12.21 14:35",
+          "image": "https://shopping.toss.im/live/temp/2026-06-08/b7ae3ad7-2bb8-40b1-9e4e-671c2598d040.jpeg",
+          "url": "https://toss.shopping/_m/hFYSd7fk",
+          "_ts": 1797831300.106318
+        },
+        {
           "name": "봉평 메밀국수, 1kg, 3개",
           "price": "17,000원",
           "discount_rate": 52,
