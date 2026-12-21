@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "경자국밥 돼지국밥 (냉동), 700g, 3개",
+          "price": "16,000원",
+          "discount_rate": 29,
+          "priceAt": "12.21 09:42",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/99782d24-9a12-4389-9526-5ab9177f99a514278881566825721050.png",
+          "url": "https://link.coupang.com/a/jEnI23jaRU",
+          "_ts": 1797813739.29422
+        },
+        {
           "name": "꼬북칩 카라멜팝콘맛, 108g, 3개",
           "price": "4,150원",
           "discount_rate": 27,
@@ -1158,24 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/fecc/da6030a72e154189f723f3f7d08d98ab51c007446e62550257a8a722da85.jpg",
           "url": "https://link.coupang.com/a/jv5Ts5NEBM",
           "_ts": 1797382317.0602722
-        },
-        {
-          "name": "롯데웰푸드 명가 찰떡파이, 210g, 5개",
-          "price": "11,500원",
-          "discount_rate": 28,
-          "priceAt": "12.16 09:40",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/34623612590434-370395ad-f896-4d8b-bf1f-ab3622bf1d8e.jpg",
-          "url": "https://link.coupang.com/a/jv43SlHy4O",
-          "_ts": 1797381618.482574
-        },
-        {
-          "name": "피지오겔 아쿠아 포맨 하이드레이팅 젤 로션 올인원, 100ml, 1개",
-          "price": "10,580원",
-          "discount_rate": 54,
-          "priceAt": "12.16 08:30",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/06/04/9/4/d788b9f8-c98c-4c39-98b5-25f82aa9fd8e.jpg",
-          "url": "https://link.coupang.com/a/jvZ4bJMGLQ",
-          "_ts": 1797377425.8354099
         }
       ]
     },
