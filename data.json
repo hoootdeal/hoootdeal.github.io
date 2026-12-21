@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "복음자리 딸기잼, 500g, 2개",
+          "price": "10,330원",
+          "discount_rate": 25,
+          "priceAt": "12.21 13:17",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/889093156628822-ed7522ed-1897-42a8-a4dc-e10aa1e71c39.jpg",
+          "url": "https://link.coupang.com/a/jEC4w9Yp2W",
+          "_ts": 1797826626.246043
+        },
+        {
           "name": "백설 1분링 분말스틱 멸치디포리, 60g, 1개",
           "price": "1,910원",
           "discount_rate": 52,
@@ -1149,15 +1158,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/234af7c2-64fc-4abb-ba6c-b7438099cded5111595794318555888.png",
           "url": "https://link.coupang.com/a/jwmPbWv70e",
           "_ts": 1797396535.706038
-        },
-        {
-          "name": "행복한콩 콩비지 파우치, 320g, 2개",
-          "price": "2,870원",
-          "discount_rate": 30,
-          "priceAt": "12.16 13:09",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/c7f282be-3966-4155-9b65-a12fac46bf241064385124264550396.png",
-          "url": "https://link.coupang.com/a/jwjZglltym",
-          "_ts": 1797394151.546286
         }
       ]
     },
