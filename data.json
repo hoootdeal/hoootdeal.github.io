@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오뚜기 진라면 순한맛 120g, 15개",
+          "price": "6,930원",
+          "discount_rate": 31,
+          "priceAt": "12.21 14:48",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/167889026956268-a9c8c3d1-71c1-40e7-b136-5dedf5d51072.png",
+          "url": "https://link.coupang.com/a/jEJDE2lj9o",
+          "_ts": 1797832137.137863
+        },
+        {
           "name": "팔도 아리 모던누들 후추라볶이 컵 130g, 3개",
           "price": "1,860원",
           "discount_rate": 47,
