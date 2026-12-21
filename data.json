@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "피그인더가든 그린믹스 샐러드 키트 5개입, 1개, 400g",
+          "price": "3,770원",
+          "discount_rate": 30,
+          "priceAt": "12.21 19:05",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/336993725464555-66ec9c7f-ae78-4e35-a2ad-f3ffc541d5ea.jpg",
+          "url": "https://link.coupang.com/a/jE1Zq9R37I",
+          "_ts": 1797847546.3182101
+        },
+        {
           "name": "끌레도르 쿠키앤초코바 (냉동), 90ml, 8개입, 1박스",
           "price": "11,200원",
           "discount_rate": 44,
@@ -1185,15 +1194,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/product/image/vendoritem/2018/07/27/3253914992/389f011f-da86-4789-8eb3-20aa3d267077.jpg",
           "url": "https://link.coupang.com/a/jwKWvoZBme",
           "_ts": 1797416782.288386
-        },
-        {
-          "name": "스카트 소프트 앤 스트롱 수세미, 그레이, 100개입, 2개",
-          "price": "7,300원",
-          "discount_rate": 37,
-          "priceAt": "12.16 18:52",
-          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2026/06/22/14/1/a8ee5c9e-92e9-4765-a7de-a2e881f35871.jpg",
-          "url": "https://link.coupang.com/a/jwIxcs96jY",
-          "_ts": 1797414760.745823
         }
       ]
     },
@@ -1825,15 +1825,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-11-06/fe22f170-0339-4710-b8a6-f45411a870e7.jpeg",
           "url": "https://toss.shopping/_m/rBXPBoAl",
           "_ts": 1797418082.809261
-        },
-        {
-          "name": "리르 맥주효모 비오틴 스칼프 밸런스 앰플, 80ml, 1개",
-          "price": "11,200원",
-          "discount_rate": 37,
-          "priceAt": "12.16 18:27",
-          "image": "https://shopping.toss.im/live/temp/2026-12-06/03b7cd0d-2a94-4c9b-8699-245051919231.jpg",
-          "url": "https://toss.shopping/_m/TmfXajk",
-          "_ts": 1797413276.414332
         }
       ]
     }
