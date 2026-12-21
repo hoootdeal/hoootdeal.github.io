@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "끌레도르 쿠키앤초코바 (냉동), 90ml, 8개입, 1박스",
+          "price": "11,200원",
+          "discount_rate": 44,
+          "priceAt": "12.21 18:26",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1178043303785045-38b9c4e0-fe11-49ca-90ab-c952040ec557.jpg",
+          "url": "https://link.coupang.com/a/jEZcPbJr9E",
+          "_ts": 1797845210.4682481
+        },
+        {
           "name": "피터래빗 웨이퍼, 초코 + 카푸치노향 + 쿠키앤크림 + 바닐라향, 1개",
           "price": "7,330원",
           "discount_rate": 30,
@@ -1825,15 +1834,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-12-06/03b7cd0d-2a94-4c9b-8699-245051919231.jpg",
           "url": "https://toss.shopping/_m/TmfXajk",
           "_ts": 1797413276.414332
-        },
-        {
-          "name": "롯데칠성음료 펩시 제로슈거 라임, 업소용, 245ml, 30개",
-          "price": "15,600원",
-          "discount_rate": 32,
-          "priceAt": "12.16 18:04",
-          "image": "https://shopping.toss.im/645/live/product/772075289/6456f0a9-2a8b-4d25-8d1f-5b6ab0e182dd.jpg",
-          "url": "https://toss.shopping/_m/RqmpWZJl",
-          "_ts": 1797411854.523915
         }
       ]
     }
