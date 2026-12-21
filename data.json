@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "셰프초이스 케이프라이드 동그랑땡(냉장), 1kg, 1개",
+          "price": "6,770원",
+          "discount_rate": 30,
+          "priceAt": "12.21 22:34",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1860455587084475-171bd368-708e-4c54-a5b4-9237f20d392e.jpg",
+          "url": "https://link.coupang.com/a/jFgSjJtdJc",
+          "_ts": 1797860044.518452
+        },
+        {
           "name": "완전두유 검은콩 검은참깨 고칼슘, 190ml, 16개",
           "price": "4,830원",
           "discount_rate": 30,
@@ -1176,15 +1185,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/971853671645769-897cdf22-80b2-44ed-a28d-8cc52960ed09.jpg",
           "url": "https://link.coupang.com/a/jw0fK4tQBM",
           "_ts": 1797429636.44853
-        },
-        {
-          "name": "센카 올 클리어 클렌징 오일, 230ml, 1개",
-          "price": "9,900원",
-          "discount_rate": 32,
-          "priceAt": "12.16 22:31",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/cfe5/ee7e4c0dbea798d157417192d68162ef181a10539bd21483c9d0f6255e6a.jpg",
-          "url": "https://link.coupang.com/a/jwX8R8mpz2",
-          "_ts": 1797427866.924748
         }
       ]
     },
