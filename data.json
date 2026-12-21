@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "탐사 바닐라시럽, 1L, 1개",
+          "price": "7,910원",
+          "discount_rate": 32,
+          "priceAt": "12.21 12:21",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/337381849177617-76dad82d-6a79-4f5e-9cff-b38234427429.jpg",
+          "url": "https://link.coupang.com/a/jEy6Hx9PVs",
+          "_ts": 1797823296.2716742
+        },
+        {
           "name": "가시제거연구소 가자미 생선까스 5개입 (냉동), 550g, 1개",
           "price": "10,080원",
           "discount_rate": 27,
@@ -1149,15 +1158,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/57af/60e8edc40fedf80cd55538facde29a4d900c63b370f9ad2f1ae657acef4b.jpg",
           "url": "https://link.coupang.com/a/jwg4lxeZnE",
           "_ts": 1797391700.605359
-        },
-        {
-          "name": "델몬트 베트남산 바나나, 800g, 2개",
-          "price": "2,680원",
-          "discount_rate": 33,
-          "priceAt": "12.16 11:55",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/141558239544814-ce2de84b-6d5c-4103-8cd9-12087e3de3cd.jpg",
-          "url": "https://link.coupang.com/a/jweJJ3oAjk",
-          "_ts": 1797389744.995449
         }
       ]
     },
