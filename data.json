@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "우주인피자 허니갈릭 페퍼로니 (냉동), 386g, 1개입, 1개",
+          "price": "6,230원",
+          "discount_rate": 30,
+          "priceAt": "12.21 19:40",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/379839483877216-882cdee0-fe98-4978-a79b-45cf714e1fda.jpg",
+          "url": "https://link.coupang.com/a/jE4uKxsgA8",
+          "_ts": 1797849650.219129
+        },
+        {
           "name": "피그인더가든 그린믹스 샐러드 키트 5개입, 1개, 400g",
           "price": "3,770원",
           "discount_rate": 30,
@@ -1185,15 +1194,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/9dc6aefa-8928-4e76-8656-4465726a526910029964966075896953.png",
           "url": "https://link.coupang.com/a/jwNB8pneto",
           "_ts": 1797419024.4474921
-        },
-        {
-          "name": "데자와 로얄 밀크티, 24개, 500ml",
-          "price": "17,100원",
-          "discount_rate": 38,
-          "priceAt": "12.16 19:26",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/product/image/vendoritem/2018/07/27/3253914992/389f011f-da86-4789-8eb3-20aa3d267077.jpg",
-          "url": "https://link.coupang.com/a/jwKWvoZBme",
-          "_ts": 1797416782.288386
         }
       ]
     },
