@@ -1203,6 +1203,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "고깃집왕건 고추장 제육볶음, 1kg, 1개",
+          "price": "10,800원",
+          "discount_rate": 35,
+          "priceAt": "12.21 20:23",
+          "image": "https://shopping.toss.im/live/temp/2026-08-19/9c712c76-a897-4ea2-b0fa-65745c84abb8.jpeg",
+          "url": "https://toss.shopping/_m/jN9Oilad",
+          "_ts": 1797852225.016924
+        },
+        {
           "name": "본죽 동지팥죽, 330g, 3개",
           "price": "10,800원",
           "discount_rate": 35,
