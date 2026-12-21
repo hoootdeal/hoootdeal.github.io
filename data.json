@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "완전두유 검은콩 검은참깨 고칼슘, 190ml, 16개",
+          "price": "4,830원",
+          "discount_rate": 30,
+          "priceAt": "12.21 22:07",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/211009997578691-4d54ecc0-5406-4699-ace4-ce606d8d3fc7.jpg",
+          "url": "https://link.coupang.com/a/jFeWEo2dA4",
+          "_ts": 1797858425.0731268
+        },
+        {
           "name": "데체코 바질 페스토, 190g, 1개",
           "price": "4,210원",
           "discount_rate": 28,
@@ -1176,24 +1185,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/cfe5/ee7e4c0dbea798d157417192d68162ef181a10539bd21483c9d0f6255e6a.jpg",
           "url": "https://link.coupang.com/a/jwX8R8mpz2",
           "_ts": 1797427866.924748
-        },
-        {
-          "name": "강아지 치석제거기구 애견 치석제거기구 강아지 나노 일회용 칫솔, 2개, 흰색",
-          "price": "5,940원",
-          "discount_rate": 41,
-          "priceAt": "12.16 21:50",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/b60d/14396e42e8ee0766c6013362ca601664f5c9fcf0dea5fbc4f7007089f399.png",
-          "url": "https://link.coupang.com/a/jwVc5ZfmGO",
-          "_ts": 1797425404.867554
-        },
-        {
-          "name": "G7 3 in 1 커피믹스, 16g, 50개입, 1개",
-          "price": "9,490원",
-          "discount_rate": 46,
-          "priceAt": "12.16 21:48",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/5c4e/3452f881a55b49709b041f362254b43c4fe899342bebe48fb9f2c38b4f23.jpg",
-          "url": "https://link.coupang.com/a/jwU45GyF3s",
-          "_ts": 1797425294.16942
         }
       ]
     },
@@ -1816,15 +1807,6 @@
           "url": "https://toss.shopping/_m/HX9AfpGb",
           "_ts": 1797462076.447274,
           "_flash": true
-        },
-        {
-          "name": "소소락 순살 닭강정, 양념 500g 1개 + 마늘간장 500g 1개, 1세트",
-          "price": "11,900원",
-          "discount_rate": 57,
-          "priceAt": "12.16 21:46",
-          "image": "https://shopping.toss.im/live/temp/2026-09-04/a12eb1af-d104-4efb-a32b-75ce5fba8814.jpeg",
-          "url": "https://toss.shopping/_m/zzrZUujl",
-          "_ts": 1797425160.943558
         }
       ]
     }
