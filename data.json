@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "홀리카홀리카 멜로우 글라이딩 펜슬 라이너 0.3g, 05 퓨어 멜로우, 1개",
+          "price": "2,700원",
+          "discount_rate": 55,
+          "priceAt": "12.21 16:06",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/81923638440724-208c40ad-f14f-48e0-9eb3-c0f37a5c682b.jpg",
+          "url": "https://link.coupang.com/a/jEPcZQX7IG",
+          "_ts": 1797836816.045037
+        },
+        {
           "name": "오뚜기 진라면 순한맛 120g, 15개",
           "price": "6,930원",
           "discount_rate": 31,
@@ -1167,15 +1176,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/523705120487149-a545a44f-a045-4680-99e8-1c4781dc62d9.jpg",
           "url": "https://link.coupang.com/a/jwxb2HzRXU",
           "_ts": 1797405238.5063648
-        },
-        {
-          "name": "BD사이언스 매일 한포 톡! 대용량으로 편리한 유기농 컬리케일 100% BD사이언스, 1g, 100개",
-          "price": "24,900원",
-          "discount_rate": 36,
-          "priceAt": "12.16 15:30",
-          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/d614/c5e08f682b051c5a73374d0a315a9dd82be18c730e6133dae866160753fc.jpg",
-          "url": "https://link.coupang.com/a/jwt6TDJ456",
-          "_ts": 1797402652.012491
         }
       ]
     },
@@ -1816,15 +1816,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/ZTBkMWM0/TFozaG1EbkdISmFXbXVWVVl6Qnh6azB6VGtsbVFlTXRtVHlPRWpqbGltcz0.png",
           "url": "https://toss.shopping/_m/duCgxbYx",
           "_ts": 1797408436.4325728
-        },
-        {
-          "name": "노랑 곱빼기 왕 떡갈비, 160g, 5봉",
-          "price": "9,900원",
-          "discount_rate": 50,
-          "priceAt": "12.16 15:07",
-          "image": "https://shopping.toss.im/955d5c28-ce13-4baa-9f0a-f06de476fcc0.jpg",
-          "url": "https://toss.shopping/_m/zeNByVJ4",
-          "_ts": 1797401242.1347709
         }
       ]
     }
