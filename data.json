@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "하림 무항생제 인증 마늘 듬뿍 닭볶음탕 밀키트, 1.085kg, 1개",
+          "price": "7,230원",
+          "discount_rate": 46,
+          "priceAt": "12.21 20:18",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/71331662173160-47a3c7b0-0822-4ba0-97f6-2fbe6437260a.jpg",
+          "url": "https://link.coupang.com/a/jE7aXokFoW",
+          "_ts": 1797851902.412502
+        },
+        {
           "name": "우주인피자 허니갈릭 페퍼로니 (냉동), 386g, 1개입, 1개",
           "price": "6,230원",
           "discount_rate": 30,
@@ -1185,15 +1194,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/02/23/9/2/56a067a1-1bc8-421d-9a08-03b20bb99e3f.jpg",
           "url": "https://link.coupang.com/a/jwQpQKbmeG",
           "_ts": 1797421377.736018
-        },
-        {
-          "name": "에치와이 헬리코박터 프로젝트 윌 마시는 요구르트, 3개, 1개입, 500ml",
-          "price": "8,100원",
-          "discount_rate": 28,
-          "priceAt": "12.16 20:03",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/9dc6aefa-8928-4e76-8656-4465726a526910029964966075896953.png",
-          "url": "https://link.coupang.com/a/jwNB8pneto",
-          "_ts": 1797419024.4474921
         }
       ]
     },
@@ -1825,15 +1825,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/NDU1N2Uz/R2J3U3ZLbFczWnhXcXl0VzA2ZVpOdUU4M1NPYVVYYkxMTmxQb2ExVXVYND0.png",
           "url": "https://toss.shopping/_m/BBi4zOfi",
           "_ts": 1797422908.207537
-        },
-        {
-          "name": "폰타나 제로슈거 드레싱, 오리엔탈 220g + 참깨 220g + 시저 200g + 사우전아일랜드 200g, 1세트",
-          "price": "7,680원",
-          "discount_rate": 61,
-          "priceAt": "12.16 19:48",
-          "image": "https://shopping.toss.im/live/temp/2026-11-06/fe22f170-0339-4710-b8a6-f45411a870e7.jpeg",
-          "url": "https://toss.shopping/_m/rBXPBoAl",
-          "_ts": 1797418082.809261
         }
       ]
     }
