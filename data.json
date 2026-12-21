@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "데체코 바질 페스토, 190g, 1개",
+          "price": "4,210원",
+          "discount_rate": 28,
+          "priceAt": "12.21 21:31",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/7d69/8a2f69679c9add173d40bfa6d03693dcd73ea1fe201a1c8419de34102e3c.jpg",
+          "url": "https://link.coupang.com/a/jFcnhb50Fg",
+          "_ts": 1797856265.192254
+        },
+        {
           "name": "밀도 셀렉스 단백질 식빵, 480g, 2개",
           "price": "7,230원",
           "discount_rate": 28,
@@ -1185,15 +1194,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/5c4e/3452f881a55b49709b041f362254b43c4fe899342bebe48fb9f2c38b4f23.jpg",
           "url": "https://link.coupang.com/a/jwU45GyF3s",
           "_ts": 1797425294.16942
-        },
-        {
-          "name": "풀무원 요거트 하루 쑥쑥 딸기, 100ml, 4개입, 4개",
-          "price": "10,250원",
-          "discount_rate": 36,
-          "priceAt": "12.16 21:23",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/67634076-356c-4332-8b3b-e1e72e9c598f1729998837109966727.png",
-          "url": "https://link.coupang.com/a/jwTk2K2EOi",
-          "_ts": 1797423831.940531
         }
       ]
     },
@@ -1825,15 +1825,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-09-04/a12eb1af-d104-4efb-a32b-75ce5fba8814.jpeg",
           "url": "https://toss.shopping/_m/zzrZUujl",
           "_ts": 1797425160.943558
-        },
-        {
-          "name": "수뜰리에 캡슐 표백제, 30개입, 390g, 3팩",
-          "price": "11,680원",
-          "discount_rate": 80,
-          "priceAt": "12.16 21:08",
-          "image": "https://shopping.toss.im/live/taca/ai/NDU1N2Uz/R2J3U3ZLbFczWnhXcXl0VzA2ZVpOdUU4M1NPYVVYYkxMTmxQb2ExVXVYND0.png",
-          "url": "https://toss.shopping/_m/BBi4zOfi",
-          "_ts": 1797422908.207537
         }
       ]
     }
