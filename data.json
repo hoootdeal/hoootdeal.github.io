@@ -1167,15 +1167,6 @@
           "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2026/06/22/14/1/a8ee5c9e-92e9-4765-a7de-a2e881f35871.jpg",
           "url": "https://link.coupang.com/a/jwIxcs96jY",
           "_ts": 1797414760.745823
-        },
-        {
-          "name": "하기스 네이처메이드 밤부 팬티형 기저귀 남여공용 특대형, 5단계, 136매",
-          "price": "103,820원",
-          "discount_rate": 40,
-          "priceAt": "12.16 17:32",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/115621258868353-e28be395-19b6-4b9d-b776-38b3d9357c9f.jpg",
-          "url": "https://link.coupang.com/a/jwCN7OOB1E",
-          "_ts": 1797409951.9248168
         }
       ]
     },
@@ -1184,6 +1175,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "광천파도김 들기름으로 구워 더욱 고소한 광천김, 4g, 32개",
+          "price": "8,750원",
+          "discount_rate": 41,
+          "priceAt": "12.21 17:38",
+          "image": "https://shopping.toss.im/live/taca/ai/YWEzYzA2/QUpadDNrN25OazdKNWpPNThSak9aSTl5Vzk4czd6UnllOGZRc3JhUDFFdlI.png",
+          "url": "https://toss.shopping/_m/9AUNngps",
+          "_ts": 1797842292.552497
+        },
         {
           "name": "셰프애찬 청양 맵짤이, 225g, 2개",
           "price": "11,400원",
@@ -1816,15 +1816,6 @@
           "image": "https://shopping.toss.im/645/live/product/772075289/6456f0a9-2a8b-4d25-8d1f-5b6ab0e182dd.jpg",
           "url": "https://toss.shopping/_m/RqmpWZJl",
           "_ts": 1797411854.523915
-        },
-        {
-          "name": "이프레시 국내산 대추 방울 토마토, 4번과, 2kg, 1개",
-          "price": "6,810원",
-          "discount_rate": 67,
-          "priceAt": "12.16 17:07",
-          "image": "https://shopping.toss.im/live/taca/ai/ZTBkMWM0/TFozaG1EbkdISmFXbXVWVVl6Qnh6azB6VGtsbVFlTXRtVHlPRWpqbGltcz0.png",
-          "url": "https://toss.shopping/_m/duCgxbYx",
-          "_ts": 1797408436.4325728
         }
       ]
     }
