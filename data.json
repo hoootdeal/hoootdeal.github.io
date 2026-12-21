@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "투데이넛 너트한줌 프리미엄 견과 선물세트 30개입 600g, 2세트",
+          "price": "29,400원",
+          "discount_rate": 30,
+          "priceAt": "12.22 07:54",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/251114893847796-32f968eb-d41a-4c89-8fe7-2d2ae499ea36.jpg",
+          "url": "https://link.coupang.com/a/jFUVxYTTJ6",
+          "_ts": 1797893662.5198011
+        },
+        {
           "name": "디에스도씨 남성용 냉감 네이쳐마 반팔 잠옷 상하의세트",
           "price": "6,660원",
           "discount_rate": 37,
@@ -1176,15 +1185,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/70251861115184-a55c29be-8c10-48f5-b001-24452b37ed95.png",
           "url": "https://link.coupang.com/a/jxDZBQAEhM",
           "_ts": 1797463002.324189
-        },
-        {
-          "name": "담터 자판기 우유맛 한잔, 22g, 10개입, 4개",
-          "price": "9,900원",
-          "discount_rate": 36,
-          "priceAt": "12.17 07:38",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/af7deaea-aa5e-445c-976b-162be17871cd5781429837778982075.png",
-          "url": "https://link.coupang.com/a/jxBgDNlqUK",
-          "_ts": 1797460714.137533
         }
       ]
     },
