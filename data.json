@@ -1131,15 +1131,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1455849266564220-f837f88b-6f3c-45c0-8e0a-c536661880b9.jpg",
           "url": "https://link.coupang.com/a/jys2FcIZRA",
           "_ts": 1797505864.409652
-        },
-        {
-          "name": "밀카 초코 그레인 비스켓, 42g, 48개",
-          "price": "25,520원",
-          "discount_rate": 31,
-          "priceAt": "12.17 19:23",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/260796676884349-b0490ac1-e3b1-4331-a20c-80e5276035dc.jpg",
-          "url": "https://link.coupang.com/a/jypDW60Ipw",
-          "_ts": 1797503013.022779
         }
       ]
     },
@@ -1148,6 +1139,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "교동 소고기 미역국, 500g, 10개",
+          "price": "23,700원",
+          "discount_rate": 56,
+          "priceAt": "12.22 19:29",
+          "image": "https://shopping.toss.im/live/temp/2026-09-10/3c1be388-b167-46ca-a268-0321e362b07e.jpeg",
+          "url": "https://toss.shopping/_m/Lr1K7UOb",
+          "_ts": 1797935369.617304
+        },
         {
           "name": "코피코 커피맛 캔디 블리스터 팩, 384g, 2개",
           "price": "12,130원",
