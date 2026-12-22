@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "서울우유 초콜릿, 300ml, 16개",
+          "price": "15,470원",
+          "discount_rate": 30,
+          "priceAt": "12.22 15:15",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/8512363780646-b1b302eb-4c4f-41f9-9911-74239553dcf7.jpg",
+          "url": "https://link.coupang.com/a/jGqqtsT3WS",
+          "_ts": 1797920118.121813
+        },
+        {
           "name": "롯데웰푸드 스카치캔디 세가지맛, 157g, 5개",
           "price": "5,500원",
           "discount_rate": 29,
