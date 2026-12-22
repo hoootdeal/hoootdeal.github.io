@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "프로그 라텍스 컴포트 고무장갑, 베이비핑크, 대(L), 3세트",
+          "price": "3,920원",
+          "discount_rate": 34,
+          "priceAt": "12.22 17:46",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/311992805265722-2100b355-63b3-4e46-a40a-a692e108c00f.jpg",
+          "url": "https://link.coupang.com/a/jGBfhk5Dye",
+          "_ts": 1797929204.6051111
+        },
+        {
           "name": "카파 남녀공용 로베 디 카파 벤치 롱패딩",
           "price": "43,400원",
           "discount_rate": 41,
@@ -1140,24 +1149,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/472817ac-804e-41c7-8565-7268821c88c85412609923959156912.png",
           "url": "https://link.coupang.com/a/jyjTbhtAHI",
           "_ts": 1797498179.460895
-        },
-        {
-          "name": "데체코 올리오 엑스트라 버진 디 올리바 올리브오일, 1L, 2개",
-          "price": "22,780원",
-          "discount_rate": 38,
-          "priceAt": "12.17 17:26",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2726/d7d5bf6e551a71a91ea2683b1f1313af18c771dc5512395ce7d7fcc6c7fe.png",
-          "url": "https://link.coupang.com/a/jyhfDQBjie",
-          "_ts": 1797495970.823352
-        },
-        {
-          "name": "일리 볼드 로스트 스틱 원두 커피 레귤러, 1.6g, 70개입, 1개",
-          "price": "15,900원",
-          "discount_rate": 32,
-          "priceAt": "12.17 16:59",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b267/7ee9a24774d8a643ba91f47bf984da14c5e7d643541bf84901284020c0ff.jpg",
-          "url": "https://link.coupang.com/a/jyfkZczsWG",
-          "_ts": 1797494358.3249211
         }
       ]
     },
@@ -1780,15 +1771,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/OWY3MDNk/QUphY050bEo1NW4ydEZsdExQT0VrbGtlMFdtbTRXdVduSzBzYVd0V2tKYVc.png",
           "url": "https://toss.shopping/_m/dO4hirRr",
           "_ts": 1797499254.4991949
-        },
-        {
-          "name": "모란카노 듀얼 마그네틱 손난로, 1쌍",
-          "price": "11,900원",
-          "discount_rate": 47,
-          "priceAt": "12.17 17:36",
-          "image": "https://shopping.toss.im/live/temp/2026-10-21/9d2e341f-bd8e-4fa3-a7f1-ff9a70b30677.jpeg",
-          "url": "https://toss.shopping/_m/tEbPJASa",
-          "_ts": 1797496616.090734
         }
       ]
     }
