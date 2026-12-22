@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "롯데웰푸드 스카치캔디 세가지맛, 157g, 5개",
+          "price": "5,500원",
+          "discount_rate": 29,
+          "priceAt": "12.22 14:39",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/229216204785084-4406a4e3-5e69-496e-b594-5115eb07c59f.jpg",
+          "url": "https://link.coupang.com/a/jGnQQrFZIG",
+          "_ts": 1797917956.673148
+        },
+        {
           "name": "빼빼로 오리지널, 185g, 1개",
           "price": "2,970원",
           "discount_rate": 38,
@@ -1149,15 +1158,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/41536645-377a-4ee6-a524-5f33b43316d51105354451823127674.png",
           "url": "https://link.coupang.com/a/jx77EhzYqW",
           "_ts": 1797488300.6843112
-        },
-        {
-          "name": "닥터유 다이제 오리지널, 351g, 4개",
-          "price": "7,180원",
-          "discount_rate": 29,
-          "priceAt": "12.17 14:31",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/901171707143513-1c7a484f-654f-4442-9b78-c00507f146f0.jpg",
-          "url": "https://link.coupang.com/a/jx4KEHNFRc",
-          "_ts": 1797485470.451673
         }
       ]
     },
