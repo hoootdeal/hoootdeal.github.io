@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "하인즈 버거소스, 418g, 1개",
+          "price": "4,110원",
+          "discount_rate": 35,
+          "priceAt": "12.23 07:59",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/ltrtwo36/c4d053194ea44cfea719c0e89b993666.jpg",
+          "url": "https://link.coupang.com/a/jHAdz72NB6",
+          "_ts": 1797980394.150347
+        },
+        {
           "name": "슈퍼비비가 크리스피 10가지 야채맛 비스킷, 288g, 3개",
           "price": "8,870원",
           "discount_rate": 43,
@@ -1140,24 +1149,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/72401aee-d1cf-491b-9502-626c31b0ad3515597538820434214189.png",
           "url": "https://link.coupang.com/a/jzh0Bg3Wkm",
           "_ts": 1797548657.75826
-        },
-        {
-          "name": "퀘이커 마시는 오트밀 오트&우리쌀, 50g, 20개",
-          "price": "13,350원",
-          "discount_rate": 52,
-          "priceAt": "12.18 07:51",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/03/09/9/2/e40308c8-23ca-48ca-ab55-8cfef4132f42.png",
-          "url": "https://link.coupang.com/a/jzg5g3hkaG",
-          "_ts": 1797547882.922997
-        },
-        {
-          "name": "브레프 디럭스 변기세정제 자스민 아쿠아, 50g, 3개",
-          "price": "4,860원",
-          "discount_rate": 67,
-          "priceAt": "12.18 07:16",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/332856558520358-a74c987b-3cb2-44d4-be6f-920187f8e1e3.jpg",
-          "url": "https://link.coupang.com/a/jzeCUv2iaa",
-          "_ts": 1797545818.378921
         }
       ]
     },
