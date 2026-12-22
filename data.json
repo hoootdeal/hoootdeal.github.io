@@ -1158,6 +1158,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "코오롱제약 올인원 하루한알 멀티비타민, 60정, 2개",
+          "price": "9,400원",
+          "discount_rate": 66,
+          "priceAt": "12.23 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-08-10/b60d9a5c-9d9f-4124-bc14-d6244563f453.png",
+          "url": "https://toss.shopping/_m/JWx7KuYo",
+          "_ts": 1797980485.830147,
+          "_flash": true
+        },
+        {
+          "name": "수뜰리에 고농축 주방세제, 레몬버베너향, 2.5L, 4개",
+          "price": "10,900원",
+          "discount_rate": 72,
+          "priceAt": "12.23 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-09-13/c5515028-dee6-4397-98ee-41240dbd3a83.png",
+          "url": "https://toss.shopping/_m/vus72zBs",
+          "_ts": 1797980485.830123,
+          "_flash": true
+        },
+        {
+          "name": "통영 생굴, 1kg, 1팩",
+          "price": "13,900원",
+          "discount_rate": 62,
+          "priceAt": "12.23 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-10-08/b04563a7-3f1f-4102-a415-156426db236e.png",
+          "url": "https://toss.shopping/_m/bv08Jutr",
+          "_ts": 1797980485.8300931,
+          "_flash": true
+        },
+        {
           "name": "초록들 솥뚜껑 닭볶음탕, 1kg, 2개",
           "price": "14,720원",
           "discount_rate": 29,
