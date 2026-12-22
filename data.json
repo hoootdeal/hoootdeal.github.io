@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "치토스 US 오리진 치즈맛, 144g, 2개",
+          "price": "4,350원",
+          "discount_rate": 36,
+          "priceAt": "12.22 19:02",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/264276788455075-10f33388-881d-4836-ab71-d35f22f45517.png",
+          "url": "https://link.coupang.com/a/jGGDmiDBa8",
+          "_ts": 1797933728.299982
+        },
+        {
           "name": "킨더 부에노 미니, 97g, 1개",
           "price": "3,980원",
           "discount_rate": 31,
@@ -1131,15 +1140,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/260796676884349-b0490ac1-e3b1-4331-a20c-80e5276035dc.jpg",
           "url": "https://link.coupang.com/a/jypDW60Ipw",
           "_ts": 1797503013.022779
-        },
-        {
-          "name": "멘토스 미니 레인보우 츄잉캔디, 1kg, 1개",
-          "price": "6,970원",
-          "discount_rate": 28,
-          "priceAt": "12.17 18:50",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b431/fb9a1865a9227e0df66b3384da6cca1adcafe81ee6dfcddf8ae7b278f112.jpg",
-          "url": "https://link.coupang.com/a/jyngvulMeO",
-          "_ts": 1797501015.482031
         }
       ]
     },
@@ -1762,15 +1762,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/M2U3YTg4/Wnl4NG00NXpDeTE1ek01bHJ6RnBUMnM1eFp6eHByU05zUEY2Y3BiQnRZMD0.png",
           "url": "https://toss.shopping/_m/5i98b3GD",
           "_ts": 1797511992.847415
-        },
-        {
-          "name": "담양농협 죽향쌀, 상등급, 10kg, 1개",
-          "price": "31,300원",
-          "discount_rate": 39,
-          "priceAt": "12.17 18:20",
-          "image": "https://shopping.toss.im/live/taca/ai/OWY3MDNk/QUphY050bEo1NW4ydEZsdExQT0VrbGtlMFdtbTRXdVduSzBzYVd0V2tKYVc.png",
-          "url": "https://toss.shopping/_m/dO4hirRr",
-          "_ts": 1797499254.4991949
         }
       ]
     }
