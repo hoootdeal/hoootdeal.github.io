@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오뚜기 가뿐한끼 저당 매콤닭가슴살 카레, 130g, 3개",
+          "price": "2,850원",
+          "discount_rate": 43,
+          "priceAt": "12.22 12:24",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/152173026730622-eb6db4c8-2277-46a2-8f44-114befc48689.jpg",
+          "url": "https://link.coupang.com/a/jGedzUt7e0",
+          "_ts": 1797909869.876724
+        },
+        {
           "name": "참 고기엔 참소스, 300g, 3개",
           "price": "4,000원",
           "discount_rate": 25,
@@ -1762,15 +1771,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-10-16/e4f2e22c-8c8d-4ded-831b-abcb347ab6f7.png",
           "url": "https://toss.shopping/_m/RXESQ5Rm",
           "_ts": 1797484492.267256
-        },
-        {
-          "name": "메르헨트 퍼퓸 대용량 샴푸, 호텔 딥 우드향, 1L, 2개",
-          "price": "9,500원",
-          "discount_rate": 68,
-          "priceAt": "12.17 12:17",
-          "image": "https://shopping.toss.im/live/temp/2026-06-23/0cd19b8b-2b07-42a4-9829-c78abef973c7.jpeg",
-          "url": "https://toss.shopping/_m/ns8yZ49t",
-          "_ts": 1797477440.579689
         }
       ]
     }
