@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "모던하우스 STF 더블 스트라이프 핸드타월 65g 34 x 34 cm, 1개, 옐로우",
+          "price": "2,450원",
+          "discount_rate": 34,
+          "priceAt": "12.22 22:10",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/e572qs74/2662260c4f3b42978bf2ff31890c8fd2.jpg",
+          "url": "https://link.coupang.com/a/jGT6kworLw",
+          "_ts": 1797945036.95537
+        },
+        {
           "name": "농심닭다리 핫숯불바베큐, 66g, 3개",
           "price": "3,230원",
           "discount_rate": 25,
@@ -1789,15 +1798,6 @@
           "url": "https://toss.shopping/_m/1oZrCaAz",
           "_ts": 1797548486.58279,
           "_flash": true
-        },
-        {
-          "name": "풀무원 생수, 500ml, 20개",
-          "price": "5,179원",
-          "discount_rate": 41,
-          "priceAt": "12.17 21:53",
-          "image": "https://shopping.toss.im/live/taca/ai/M2U3YTg4/Wnl4NG00NXpDeTE1ek01bHJ6RnBUMnM1eFp6eHByU05zUEY2Y3BiQnRZMD0.png",
-          "url": "https://toss.shopping/_m/5i98b3GD",
-          "_ts": 1797511992.847415
         }
       ]
     }
