@@ -1149,6 +1149,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "코피코 커피맛 캔디 블리스터 팩, 384g, 2개",
+          "price": "12,130원",
+          "discount_rate": 51,
+          "priceAt": "12.22 19:07",
+          "image": "https://shopping.toss.im/live/taca/ai/NTViYjky/QU0yZk16bW1UTXpibVd3OXM1ODUyek5Nek15emt4a05tVms1Tm5sbk9kbU0.png",
+          "url": "https://toss.shopping/_m/PAXkgoFa",
+          "_ts": 1797934032.544587
+        },
+        {
           "name": "농산물마루 국내산 봄동배추, 2kg, 1박스",
           "price": "6,500원",
           "discount_rate": 68,
