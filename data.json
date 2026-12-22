@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "참 고기엔 참소스, 300g, 3개",
+          "price": "4,000원",
+          "discount_rate": 25,
+          "priceAt": "12.22 11:46",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/987193171918995-b351ba79-84c1-47ac-ad34-0ada42c71175.jpg",
+          "url": "https://link.coupang.com/a/jGbwHIHu0G",
+          "_ts": 1797907609.538008
+        },
+        {
           "name": "이너시아 더 퍼펙션 생리대 날개형, 대형, 12개입, 2개",
           "price": "10,070원",
           "discount_rate": 47,
@@ -1140,24 +1149,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/444c45ff-856c-40bf-9c29-8d8235041f10637869993972222857.png",
           "url": "https://link.coupang.com/a/jxXglTyUkS",
           "_ts": 1797479182.167246
-        },
-        {
-          "name": "종근당 차전자피 식이섬유 30개입, 204g, 5개",
-          "price": "45,450원",
-          "discount_rate": 47,
-          "priceAt": "12.17 11:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1773644418030810-01baa9ac-906a-4fac-9a01-56058f2bb4d7.png",
-          "url": "https://link.coupang.com/a/jxR9znB9oq",
-          "_ts": 1797474892.699571
-        },
-        {
-          "name": "킨더 부에노 미니, 97g, 1개",
-          "price": "3,980원",
-          "discount_rate": 33,
-          "priceAt": "12.17 11:19",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/91207744516165-0c313223-c399-4ba2-abf7-8fb7e128b62d.jpg",
-          "url": "https://link.coupang.com/a/jxQ11Ifqrk",
-          "_ts": 1797473954.851445
         }
       ]
     },
@@ -1780,15 +1771,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-06-23/0cd19b8b-2b07-42a4-9829-c78abef973c7.jpeg",
           "url": "https://toss.shopping/_m/ns8yZ49t",
           "_ts": 1797477440.579689
-        },
-        {
-          "name": "옥돌김치 333 포기김치, 3kg, 1개",
-          "price": "19,900원",
-          "discount_rate": 60,
-          "priceAt": "12.17 11:43",
-          "image": "https://shopping.toss.im/live/taca/ai/YTI0ODc5/QU9QQjR4a0tjeHlRK3lQU1ROZ3dnZTRiSTFyOC9wTURKV0lMaCtmb3lKVjA.png",
-          "url": "https://toss.shopping/_m/fA5XpmX4",
-          "_ts": 1797475381.185565
         }
       ]
     }
