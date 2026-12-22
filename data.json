@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "샘표국시 현미소면, 400g, 5개",
+          "price": "11,800원",
+          "discount_rate": 47,
+          "priceAt": "12.22 09:31",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/829489381703570-eb2508f8-f4c5-45a9-b36f-dad2c487a80a.png",
+          "url": "https://link.coupang.com/a/jF1QJToWzY",
+          "_ts": 1797899487.424236
+        },
+        {
           "name": "프롬더네일 마그넷 젤네일, FG281, 10g, 1개",
           "price": "5,500원",
           "discount_rate": 63,
@@ -1158,15 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/4224/19ea4598044006f6d711da638f0666dfd557dc098c0815819e2d3c849f96.jpg",
           "url": "https://link.coupang.com/a/jxLYkHoMXQ",
           "_ts": 1797469703.6545541
-        },
-        {
-          "name": "리코스 라운드 나쵸칩, 907g, 1개",
-          "price": "7,700원",
-          "discount_rate": 26,
-          "priceAt": "12.17 09:31",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/product/image/vendoritem/2018/12/05/3550034387/b93fceb9-9a8b-4e9e-96e6-de53880c6f42.jpg",
-          "url": "https://link.coupang.com/a/jxJjJ7YhMW",
-          "_ts": 1797467474.545224
         }
       ]
     },
