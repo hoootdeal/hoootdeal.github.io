@@ -1149,24 +1149,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b267/7ee9a24774d8a643ba91f47bf984da14c5e7d643541bf84901284020c0ff.jpg",
           "url": "https://link.coupang.com/a/jyfkZczsWG",
           "_ts": 1797494358.3249211
-        },
-        {
-          "name": "마가렛트 구운모카, 352g, 1개",
-          "price": "3,650원",
-          "discount_rate": 27,
-          "priceAt": "12.17 16:25",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/22a2/0e640a98e0d455be9248626c9dee5c4b41fdd62974a67d7f36414b6a82ef.jpg",
-          "url": "https://link.coupang.com/a/jycS5YroUS",
-          "_ts": 1797492301.535647
-        },
-        {
-          "name": "양반 올리브 김, 4.5g, 24개",
-          "price": "7,980원",
-          "discount_rate": 24,
-          "priceAt": "12.17 16:00",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/257319749125896-8c391c08-ac2c-4c9e-89f0-748d3c4be2e7.jpg",
-          "url": "https://link.coupang.com/a/jya8o8PLWu",
-          "_ts": 1797490828.212236
         }
       ]
     },
@@ -1175,6 +1157,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "클리어 대나무 3겹 키친타월, 100매, 9팩",
+          "price": "7,700원",
+          "discount_rate": 40,
+          "priceAt": "12.22 16:40",
+          "image": "https://shopping.toss.im/live/temp/2026-08-31/38428f50-d551-41c5-a496-ff8064f8278e.jpeg",
+          "url": "https://toss.shopping/_m/FqvzrVyf",
+          "_ts": 1797925230.979763
+        },
         {
           "name": "대한우리 경주 황리단길 치즈 십원빵, 120g, 6개",
           "price": "13,990원",
@@ -1789,15 +1780,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-10-21/9d2e341f-bd8e-4fa3-a7f1-ff9a70b30677.jpeg",
           "url": "https://toss.shopping/_m/tEbPJASa",
           "_ts": 1797496616.090734
-        },
-        {
-          "name": "예진원 국내산 도라지배즙, 80ml, 35팩",
-          "price": "8,900원",
-          "discount_rate": 50,
-          "priceAt": "12.17 16:29",
-          "image": "https://shopping.toss.im/live/temp/2026-08-28/1ac04d4a-cece-423c-bf74-e7e53e00db6f.jpeg",
-          "url": "https://toss.shopping/_m/ZNqrK585",
-          "_ts": 1797492575.9518878
         }
       ]
     }
