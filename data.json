@@ -1131,24 +1131,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b431/fb9a1865a9227e0df66b3384da6cca1adcafe81ee6dfcddf8ae7b278f112.jpg",
           "url": "https://link.coupang.com/a/jyngvulMeO",
           "_ts": 1797501015.482031
-        },
-        {
-          "name": "밀키스, 250ml, 60개",
-          "price": "25,190원",
-          "discount_rate": 25,
-          "priceAt": "12.17 18:07",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/87f7/1e909916cea2379e20cb7f9dba0b37d18be22743a5b34c12cfdc483b32ec.jpg",
-          "url": "https://link.coupang.com/a/jykdhEbUVU",
-          "_ts": 1797498451.4405062
-        },
-        {
-          "name": "메고지고 찹쌀누룽지 스위트 쌀과자 18p, 450g, 2개",
-          "price": "7,820원",
-          "discount_rate": 25,
-          "priceAt": "12.17 18:02",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/472817ac-804e-41c7-8565-7268821c88c85412609923959156912.png",
-          "url": "https://link.coupang.com/a/jyjTbhtAHI",
-          "_ts": 1797498179.460895
         }
       ]
     },
@@ -1157,6 +1139,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "농산물마루 국내산 봄동배추, 2kg, 1박스",
+          "price": "6,500원",
+          "discount_rate": 68,
+          "priceAt": "12.22 18:09",
+          "image": "https://shopping.toss.im/live/temp/2025-11-04/25d1d31a-e37f-43a0-8ce0-6931bc30b77b.jpeg",
+          "url": "https://toss.shopping/_m/xbkJib19",
+          "_ts": 1797930543.743284
+        },
         {
           "name": "클리어 대나무 3겹 키친타월, 100매, 9팩",
           "price": "7,700원",
