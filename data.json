@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "Allbarm 순수 시금치팡, 시금치맛, 50g, 6개",
+          "price": "10,100원",
+          "discount_rate": 34,
+          "priceAt": "12.23 08:47",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/5ffdf427-4b08-4db4-8c52-7c4e32550e34733615974026640725.png",
+          "url": "https://link.coupang.com/a/jHDAcLIKwC",
+          "_ts": 1797983220.185334
+        },
+        {
           "name": "하인즈 버거소스, 418g, 1개",
           "price": "4,110원",
           "discount_rate": 35,
@@ -1131,24 +1140,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/2945/c8871ff4f064e9146caca42a108cffd72b5982158c0fc2d66ba7ea8b4170.jpg",
           "url": "https://link.coupang.com/a/jzob6RNxDM",
           "_ts": 1797553851.685848
-        },
-        {
-          "name": "데니그리스 유기농 사과 식초, 1L, 1개",
-          "price": "6,440원",
-          "discount_rate": 31,
-          "priceAt": "12.18 08:44",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/45561989066597-47a4d20d-4337-4e2d-a3cb-e6dcd1e12206.jpg",
-          "url": "https://link.coupang.com/a/jzkSzv50lE",
-          "_ts": 1797551068.019092
-        },
-        {
-          "name": "온종일화롯불 화롯불 포켓형 핫팩 100g, 150개",
-          "price": "30,000원",
-          "discount_rate": 39,
-          "priceAt": "12.18 08:04",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/72401aee-d1cf-491b-9502-626c31b0ad3515597538820434214189.png",
-          "url": "https://link.coupang.com/a/jzh0Bg3Wkm",
-          "_ts": 1797548657.75826
         }
       ]
     },
@@ -1798,36 +1789,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/OWY5MzVh/QUpvL3NqVzNOTm9lZ2hJcG5zbFNHRjl4VDB3bDVZNG9Kd2Fja3V0b2EvdEg.png",
           "url": "https://toss.shopping/_m/XEsbgBY9",
           "_ts": 1797560392.621142
-        },
-        {
-          "name": "메르헨트 퍼퓸 대용량 바디워시, 피치블라썸, 1L, 3개",
-          "price": "14,500원",
-          "discount_rate": 67,
-          "priceAt": "12.18 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-06-02/d21dd090-15f2-4afb-96e6-9f104140e781.jpeg",
-          "url": "https://toss.shopping/_m/jhggFhtB",
-          "_ts": 1797548516.068358,
-          "_flash": true
-        },
-        {
-          "name": "유한메디카 코엔자임 Q10 엔 탑 높은 혈압 케어, 60캡슐, 2개",
-          "price": "16,070원",
-          "discount_rate": 84,
-          "priceAt": "12.18 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/YTBhMjYx/QU5SK2RHazRwNStjVWV1UDFzNGZnUnloNE5JdnZEUjZwN0R3N2hjUGxxSDQ.png",
-          "url": "https://toss.shopping/_m/1aeQApns",
-          "_ts": 1797548516.068331,
-          "_flash": true
-        },
-        {
-          "name": "큰나무 호주산 루피니빈 콩, 1kg, 2개",
-          "price": "10,440원",
-          "discount_rate": 78,
-          "priceAt": "12.18 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-08-25/85af9aa7-6f58-43c9-8b8b-6e99faacbee0.jpeg",
-          "url": "https://toss.shopping/_m/pW7cbhgD",
-          "_ts": 1797548516.068296,
-          "_flash": true
         }
       ]
     }
