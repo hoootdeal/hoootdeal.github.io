@@ -1158,15 +1158,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/257319749125896-8c391c08-ac2c-4c9e-89f0-748d3c4be2e7.jpg",
           "url": "https://link.coupang.com/a/jya8o8PLWu",
           "_ts": 1797490828.212236
-        },
-        {
-          "name": "사푸토 스트링 치즈 라이트, 23.5g, 4개, 24개입",
-          "price": "29,960원",
-          "discount_rate": 42,
-          "priceAt": "12.17 15:18",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/41536645-377a-4ee6-a524-5f33b43316d51105354451823127674.png",
-          "url": "https://link.coupang.com/a/jx77EhzYqW",
-          "_ts": 1797488300.6843112
         }
       ]
     },
@@ -1175,6 +1166,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "대한우리 경주 황리단길 치즈 십원빵, 120g, 6개",
+          "price": "13,990원",
+          "discount_rate": 50,
+          "priceAt": "12.22 15:42",
+          "image": "https://shopping.toss.im/live/taca/ai/ZmRmODhl/QUs1MnNzWmtyeVpHYWxnMms5YWNzTm1tazg1SkdKTEl5UzdiTm1TemE3a2U.png",
+          "url": "https://toss.shopping/_m/blSAOPVf",
+          "_ts": 1797921766.78598
+        },
         {
           "name": "맛꾼 구운란, 대란, 30구, 1개",
           "price": "10,500원",
