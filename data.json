@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "빼빼로 오리지널, 185g, 1개",
+          "price": "2,970원",
+          "discount_rate": 38,
+          "priceAt": "12.22 14:26",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/485813679167180-7d1e635f-85fe-47b8-b366-88c8a53b3b88.jpg",
+          "url": "https://link.coupang.com/a/jGmWsbhlrE",
+          "_ts": 1797917194.458836
+        },
+        {
           "name": "오리온 나 치즈크림, 77g, 6개",
           "price": "5,040원",
           "discount_rate": 27,
@@ -1771,15 +1780,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-08-28/1ac04d4a-cece-423c-bf74-e7e53e00db6f.jpeg",
           "url": "https://toss.shopping/_m/ZNqrK585",
           "_ts": 1797492575.9518878
-        },
-        {
-          "name": "국내산 제주흑돼지왕구이, 양념구이, 1kg, 2개",
-          "price": "12,720원",
-          "discount_rate": 44,
-          "priceAt": "12.17 14:14",
-          "image": "https://shopping.toss.im/live/temp/2026-10-16/e4f2e22c-8c8d-4ded-831b-abcb347ab6f7.png",
-          "url": "https://toss.shopping/_m/RXESQ5Rm",
-          "_ts": 1797484492.267256
         }
       ]
     }
