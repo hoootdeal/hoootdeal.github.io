@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "프롬유 샤워핸들, 오리지널",
+          "price": "39,800원",
+          "discount_rate": 32,
+          "priceAt": "12.23 18:25",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2024/11/20/17/3/ab1854ff-33d7-4862-a81c-657f7d2a0e5e.jpg",
+          "url": "https://link.coupang.com/a/jIiU6siW6u",
+          "_ts": 1798017930.300521
+        },
+        {
           "name": "오뚜기 꼬리까지 가득찬 피자붕어빵 (냉동), 520g, 1개, 1개입",
           "price": "6,980원",
           "discount_rate": 25,
@@ -1131,24 +1140,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/515594951042079-b0bbb936-2cc7-4b8b-bf72-0cacc8bd81af.jpg",
           "url": "https://link.coupang.com/a/jz0Ug0T8km",
           "_ts": 1797586354.703692
-        },
-        {
-          "name": "뉴트리디데이 프리미엄 마그네슘 400, 90정, 1개",
-          "price": "6,850원",
-          "discount_rate": 34,
-          "priceAt": "12.18 17:55",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1014538065028104-c59e7040-16a5-4c77-8746-c2dc0999f6b5.jpg",
-          "url": "https://link.coupang.com/a/jzYeaRKt6y",
-          "_ts": 1797584106.085554
-        },
-        {
-          "name": "롯데웰푸드 바삭바삭 크런키바 (냉동), 4개, 1개입, 80ml",
-          "price": "3,030원",
-          "discount_rate": 43,
-          "priceAt": "12.18 17:16",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/ngsaoykr/361ba28c82d149f8a67ea77480db5978.jpg",
-          "url": "https://link.coupang.com/a/jzVtksr4Jo",
-          "_ts": 1797581791.2188108
         }
       ]
     },
@@ -1789,15 +1780,6 @@
           "image": "https://shopping.toss.im/live/temp/2025-05-14/90dc71c9-2be9-4dbb-bbd5-f5926a9035d2.jpeg",
           "url": "https://toss.shopping/_m/pSECHMBB",
           "_ts": 1797598019.3080971
-        },
-        {
-          "name": "리퀴드 고농축 라벤더 세탁세제, 2.5L, 4개",
-          "price": "8,890원",
-          "discount_rate": 40,
-          "priceAt": "12.18 18:02",
-          "image": "https://shopping.toss.im/live/temp/2026-03-07/24519ddb-8968-4c30-a060-82f45f764398.jpeg",
-          "url": "https://toss.shopping/_m/NwHjwqct",
-          "_ts": 1797584563.6691682
         }
       ]
     }
