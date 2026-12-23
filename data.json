@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "벨킨 쉐어포스 맥세이프 마그네틱 보호 휴대폰 케이스 MSA023qcBR-DY, 스파이더맨, 아이폰 16 Pro",
+          "price": "12,250원",
+          "discount_rate": 79,
+          "priceAt": "12.23 11:27",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/02/14/16/2/acd21736-a1b1-491e-a012-538327bd676b.jpg",
+          "url": "https://link.coupang.com/a/jHO4Zy429c",
+          "_ts": 1797992873.250956
+        },
+        {
           "name": "고맙당 저당 쌈장, 385g, 1개",
           "price": "10,790원",
           "discount_rate": 42,
@@ -1122,24 +1131,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/8230/96e5923edb649e85b77ca4e001387678d86abd9707f9758e66571efaad0d.jpg",
           "url": "https://link.coupang.com/a/jzyjjulp0K",
           "_ts": 1797562343.1710641
-        },
-        {
-          "name": "Funny Home 304스테인리스 5단 굵기조절 Type-C 충전 전동 후추 그라인더, 1개, 80ml",
-          "price": "6,780원",
-          "discount_rate": 35,
-          "priceAt": "12.18 11:26",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/e0d7/f936a5f6d796d664a2df632d1d6b133798819a3cb0bcfef9bab3b9f24cc0.jpg",
-          "url": "https://link.coupang.com/a/jzwt5OpiUu",
-          "_ts": 1797560808.828314
-        },
-        {
-          "name": "삼양라면 오리지널 컵 65g, 24개",
-          "price": "14,100원",
-          "discount_rate": 23,
-          "priceAt": "12.18 11:17",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/121436701105731-fc7abe49-94f4-402e-9bbc-44338b4cf806.jpg",
-          "url": "https://link.coupang.com/a/jzvN2GQYTI",
-          "_ts": 1797560241.529324
         }
       ]
     },
@@ -1780,15 +1771,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/ZGFhZTVh/QVB1QlhwdlZ0VmpuUzd3YTV2ODBheFpBcGJsR3EzUXladmY4cTFxb1FkYTU.png",
           "url": "https://toss.shopping/_m/52g6RlM",
           "_ts": 1797565853.968492
-        },
-        {
-          "name": "반건조 민어, 특왕, 37cm급, 300g, 5팩",
-          "price": "34,900원",
-          "discount_rate": 65,
-          "priceAt": "12.18 11:19",
-          "image": "https://shopping.toss.im/live/taca/ai/OWY5MzVh/QUpvL3NqVzNOTm9lZ2hJcG5zbFNHRjl4VDB3bDVZNG9Kd2Fja3V0b2EvdEg.png",
-          "url": "https://toss.shopping/_m/XEsbgBY9",
-          "_ts": 1797560392.621142
         }
       ]
     }
