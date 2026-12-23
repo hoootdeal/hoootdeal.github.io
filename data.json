@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "삼대오백 크레아틴 모노 하이드레이트, 300g, 1개",
+          "price": "10,740원",
+          "discount_rate": 38,
+          "priceAt": "12.23 15:46",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/83857570997333-582a3e0f-2ab8-4f43-921b-75c286e62624.jpg",
+          "url": "https://link.coupang.com/a/jH7xhD0StM",
+          "_ts": 1798008374.379532
+        },
+        {
           "name": "장가네제과 수제 화이트 케이크시트 1호 (냉동), 170g, 1개",
           "price": "4,660원",
           "discount_rate": 30,
@@ -1140,15 +1149,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/260195440875133-53b32277-bed6-49f3-80f8-d37bd89a5e9b.jpg",
           "url": "https://link.coupang.com/a/jzPzMAmwsm",
           "_ts": 1797576842.535316
-        },
-        {
-          "name": "포카칩 어니언맛, 66g, 4개",
-          "price": "3,560원",
-          "discount_rate": 31,
-          "priceAt": "12.18 15:24",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/496612992731730-fa46e697-3b27-4b3e-8c15-33f10b320b50.jpg",
-          "url": "https://link.coupang.com/a/jzNrG8JAQe",
-          "_ts": 1797575054.3564632
         }
       ]
     },
@@ -1798,15 +1798,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-02-10/d450615c-f706-462f-b4ba-a6a70aa9a84d.png",
           "url": "https://toss.shopping/_m/J4zxuJB4",
           "_ts": 1797579969.556108
-        },
-        {
-          "name": "농심 안성탕면, 125g, 20개",
-          "price": "16,500원",
-          "discount_rate": 33,
-          "priceAt": "12.18 15:16",
-          "image": "https://shopping.toss.im/live/product/1922941/5c1baf60-f274-4ba6-b3ba-a6e800cf6778.jpeg",
-          "url": "https://toss.shopping/_m/htKLWywk",
-          "_ts": 1797574565.505329
         }
       ]
     }
