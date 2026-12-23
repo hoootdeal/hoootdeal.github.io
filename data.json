@@ -1158,6 +1158,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "비기온 맛밤, 30g, 15개",
+          "price": "11,600원",
+          "discount_rate": 47,
+          "priceAt": "12.23 16:57",
+          "image": "https://shopping.toss.im/live/temp/2026-03-30/28a25391-9cef-48f3-a66c-183e6f21c6e4.png",
+          "url": "https://toss.shopping/_m/FU5fzvf9",
+          "_ts": 1798012621.480787
+        },
+        {
           "name": "찬예찬 백명란젓 파치, 1kg, 1개",
           "price": "14,950원",
           "discount_rate": 40,
