@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "첫맛 만능 비빔 무침 양념, 1.1kg, 1개",
+          "price": "5,750원",
+          "discount_rate": 30,
+          "priceAt": "12.23 11:47",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/90323039944145-b5640a9b-739c-4531-8a37-d4829b1078a7.jpg",
+          "url": "https://link.coupang.com/a/jHQvanniMe",
+          "_ts": 1797994068.768739
+        },
+        {
           "name": "펩시 콜라, 210ml, 30개",
           "price": "9,890원",
           "discount_rate": 32,
