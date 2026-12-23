@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "카레여왕 구운마늘 앤 양파 진한 맛, 108g, 2개",
+          "price": "4,940원",
+          "discount_rate": 36,
+          "priceAt": "12.23 09:48",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/936267633547672-18f48ab2-ed63-4875-bb34-e67d1be6b553.jpg",
+          "url": "https://link.coupang.com/a/jHHZ4bjFE4",
+          "_ts": 1797986934.727468
+        },
+        {
           "name": "오가니스트 히말라야 핑크솔트 풍성한 거품 산뜻한 바디워시 로즈향, 900g, 2개",
           "price": "8,530원",
           "discount_rate": 40,
@@ -1140,15 +1149,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/33cc/dfb1044dcdbc5ae462dc2254d9f257e5a68a4e12e5ad6c9999060388f791.png",
           "url": "https://link.coupang.com/a/jzpH4qwoSq",
           "_ts": 1797555123.32184
-        },
-        {
-          "name": "몽크슈 액상 with 알룰로스, 530g, 1개",
-          "price": "4,450원",
-          "discount_rate": 36,
-          "priceAt": "12.18 09:30",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/2945/c8871ff4f064e9146caca42a108cffd72b5982158c0fc2d66ba7ea8b4170.jpg",
-          "url": "https://link.coupang.com/a/jzob6RNxDM",
-          "_ts": 1797553851.685848
         }
       ]
     },
