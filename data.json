@@ -1122,6 +1122,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "웅진식품 하늘보리 무라벨 에코, 500ml, 20개",
+          "price": "11,900원",
+          "discount_rate": 37,
+          "priceAt": "12.24 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/ZDM0MTFl/QUxvNWxxVFBScnNNMkR5UmZVc0hMako5UHRkdTZ1WFFxTFY3K3ZWNjhIeVM.png",
+          "url": "https://toss.shopping/_m/vvweKCE8",
+          "_ts": 1798066890.34902,
+          "_flash": true
+        },
+        {
+          "name": "BNL 알부민 60000, 120정, 2개",
+          "price": "15,900원",
+          "discount_rate": 73,
+          "priceAt": "12.24 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/ZTRiMGI3/QU03WjVpUnVXekVtTXpONXM3VGtadlBZWk9UYjJhU1kyZVcwMGttMG1DMm0.png",
+          "url": "https://toss.shopping/_m/XGzcg1v5",
+          "_ts": 1798066890.34899,
+          "_flash": true
+        },
+        {
+          "name": "청년떡방 쑥설기, 2kg, 1개",
+          "price": "15,900원",
+          "discount_rate": 46,
+          "priceAt": "12.24 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-11-23/5cf80c81-4d23-4f8a-b7f6-cb26641ec9c0.jpeg",
+          "url": "https://toss.shopping/_m/je0NlY7e",
+          "_ts": 1798066890.348952,
+          "_flash": true
+        },
+        {
           "name": "손질 통오징어, 260g, 2미, 1개",
           "price": "5,750원",
           "discount_rate": 42,
@@ -1731,36 +1761,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-12-09/8c98f1a1-1a85-4c8b-828e-b8809a375862.jpeg",
           "url": "https://toss.shopping/_m/ji3gbRuj",
           "_ts": 1797634910.248309,
-          "_flash": true
-        },
-        {
-          "name": "바로담은 배추겉절이, 2kg, 2개",
-          "price": "19,900원",
-          "discount_rate": 42,
-          "priceAt": "12.19 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-08-04/2fb350b1-1faa-4fd2-a059-a838200cefa7.jpeg",
-          "url": "https://toss.shopping/_m/v39oFBjv",
-          "_ts": 1797634881.000101,
-          "_flash": true
-        },
-        {
-          "name": "예지미인 데일리코튼 팬티라이너 롱, 17.5cm, 81개입, 3팩",
-          "price": "13,900원",
-          "discount_rate": 84,
-          "priceAt": "12.19 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-04-09/aebec40e-4258-4e4b-a179-97ae1d956b39.jpeg",
-          "url": "https://toss.shopping/_m/H4q2lmmk",
-          "_ts": 1797634881.0000691,
-          "_flash": true
-        },
-        {
-          "name": "돈젤라 족발편육, 240g, 1개 + 새요미 새우젓, 15g, 1개, 4세트",
-          "price": "21,755원",
-          "discount_rate": 52,
-          "priceAt": "12.19 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-09-21/56371320-a2ce-4de9-87e4-1228bf65d6e3.jpeg",
-          "url": "https://toss.shopping/_m/DuxeCE8a",
-          "_ts": 1797634881.00004,
           "_flash": true
         }
       ]
