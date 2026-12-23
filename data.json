@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "델몬트 골드파인, 545g, 2개",
+          "price": "11,340원",
+          "discount_rate": 30,
+          "priceAt": "12.23 21:12",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/f62cf6c6-c694-4a86-bbe3-9d327ff090c7161515187058693087.png",
+          "url": "https://link.coupang.com/a/jIuQ7YjSIC",
+          "_ts": 1798027952.373931
+        },
+        {
           "name": "꽁쏘 국내산 밥알 안붙는 스탠딩 주걱, 화이트, 1개",
           "price": "4,620원",
           "discount_rate": 34,
@@ -1113,15 +1122,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/8615797182915-b9959bc2-9a93-46de-892a-d26b56c026b3.jpg",
           "url": "https://link.coupang.com/a/jAdEGBCBpI",
           "_ts": 1797597059.797091
-        },
-        {
-          "name": "3M 코팅장갑 슈퍼그립200 스몰, 그레이, 6개",
-          "price": "7,000원",
-          "discount_rate": 43,
-          "priceAt": "12.18 21:10",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/d4edf775-a3a9-4a78-8283-8218f273074c367571121649169274.png",
-          "url": "https://link.coupang.com/a/jAcarMJY6e",
-          "_ts": 1797595809.251586
         }
       ]
     },
