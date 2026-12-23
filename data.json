@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "아이얌 유아용 일동후디스 아이얌 눈꽃팡, 6개, 25g, 우유맛",
+          "price": "7,990원",
+          "discount_rate": 55,
+          "priceAt": "12.23 16:20",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3a0c5578-3cab-4cb7-b89b-aaa4abd537b82358689817347558085.png",
+          "url": "https://link.coupang.com/a/jH906WOmpU",
+          "_ts": 1798010456.348446
+        },
+        {
           "name": "삼대오백 크레아틴 모노 하이드레이트, 300g, 1개",
           "price": "10,740원",
           "discount_rate": 38,
@@ -1140,15 +1149,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/12484755838065-62df288f-2f4a-4a39-a417-7c08525cf6bb.jpg",
           "url": "https://link.coupang.com/a/jzSgoRORaK",
           "_ts": 1797579099.444572
-        },
-        {
-          "name": "청정원 요리 올리고당, 700g, 2개",
-          "price": "4,640원",
-          "discount_rate": 33,
-          "priceAt": "12.18 15:54",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/260195440875133-53b32277-bed6-49f3-80f8-d37bd89a5e9b.jpg",
-          "url": "https://link.coupang.com/a/jzPzMAmwsm",
-          "_ts": 1797576842.535316
         }
       ]
     },
