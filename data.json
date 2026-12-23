@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "보노하우스 국내 제조 로코스 정리함 수납 바스켓, 아이보리, 4개",
+          "price": "7,680원",
+          "discount_rate": 34,
+          "priceAt": "12.23 21:47",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/900740630293144-54f714aa-7246-4468-87b1-d632c229f78d.jpg",
+          "url": "https://link.coupang.com/a/jIxnpw0B1E",
+          "_ts": 1798030066.4926589
+        },
+        {
           "name": "델몬트 골드파인, 545g, 2개",
           "price": "11,340원",
           "discount_rate": 30,
@@ -1113,15 +1122,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2725944584854785-ce6ab25a-6a52-420b-8cd2-66d75d4d3e42.jpg",
           "url": "https://link.coupang.com/a/jAfgtpv5a0",
           "_ts": 1797598412.443808
-        },
-        {
-          "name": "롯데제과 카스타드 리얼 크림, 138g, 2개",
-          "price": "3,600원",
-          "discount_rate": 28,
-          "priceAt": "12.18 21:30",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/8615797182915-b9959bc2-9a93-46de-892a-d26b56c026b3.jpg",
-          "url": "https://link.coupang.com/a/jAdEGBCBpI",
-          "_ts": 1797597059.797091
         }
       ]
     },
@@ -1771,15 +1771,6 @@
           "url": "https://toss.shopping/_m/DuxeCE8a",
           "_ts": 1797634881.00004,
           "_flash": true
-        },
-        {
-          "name": "건국유업 멸균우유, 200ml, 24팩",
-          "price": "11,664원",
-          "discount_rate": 51,
-          "priceAt": "12.18 21:46",
-          "image": "https://shopping.toss.im/live/temp/2025-05-14/90dc71c9-2be9-4dbb-bbd5-f5926a9035d2.jpeg",
-          "url": "https://toss.shopping/_m/pSECHMBB",
-          "_ts": 1797598019.3080971
         }
       ]
     }
