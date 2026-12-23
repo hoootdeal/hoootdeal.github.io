@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "가뿐한끼 닭가슴살 짜장 130G, 130g, 3개",
+          "price": "2,850원",
+          "discount_rate": 44,
+          "priceAt": "12.23 12:16",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9097779844332-e9eb440a-5a01-4662-84ea-249d00a615bc.jpg",
+          "url": "https://link.coupang.com/a/jHSypYMfGC",
+          "_ts": 1797995793.313605
+        },
+        {
           "name": "첫맛 만능 비빔 무침 양념, 1.1kg, 1개",
           "price": "5,750원",
           "discount_rate": 30,
@@ -1140,15 +1149,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/75b64314-b9f1-43ba-a520-50d3b37370eb1643689640418279748.png",
           "url": "https://link.coupang.com/a/jzAziFsriS",
           "_ts": 1797564242.961322
-        },
-        {
-          "name": "부리나 포켓형 손난로 일반형 90g, 30개",
-          "price": "5,500원",
-          "discount_rate": 59,
-          "priceAt": "12.18 11:52",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/8230/96e5923edb649e85b77ca4e001387678d86abd9707f9758e66571efaad0d.jpg",
-          "url": "https://link.coupang.com/a/jzyjjulp0K",
-          "_ts": 1797562343.1710641
         }
       ]
     },
