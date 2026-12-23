@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "마가렛트 구운모카, 352g, 1개",
+          "price": "3,450원",
+          "discount_rate": 29,
+          "priceAt": "12.24 08:46",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/22a2/0e640a98e0d455be9248626c9dee5c4b41fdd62974a67d7f36414b6a82ef.jpg",
+          "url": "https://link.coupang.com/a/jJipZvmCIe",
+          "_ts": 1798069566.371391
+        },
+        {
           "name": "꿀이구마 말랑 플레인 오란다, 420g, 1개",
           "price": "6,780원",
           "discount_rate": 38,
@@ -1113,15 +1122,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/x5l2wiea/644d09be2bda413794caaab29f93651a.jpg",
           "url": "https://link.coupang.com/a/jA1DKQOuPI",
           "_ts": 1797639026.542201
-        },
-        {
-          "name": "에뛰드 마이 쁘띠 팔레트 6.9g, 02 코랄학계에 루..., 1개, 02 코랄학계에 루시퍼의 등장이라",
-          "price": "8,740원",
-          "discount_rate": 44,
-          "priceAt": "12.19 08:29",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/01/28/17/9/41e2cdf1-734f-4050-987e-d8b4b31fdef4.jpg",
-          "url": "https://link.coupang.com/a/jAYGJydx4m",
-          "_ts": 1797636545.511162
         }
       ]
     },
