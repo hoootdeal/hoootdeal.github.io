@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "G7 3 in 1 커피믹스, 16g, 50개입, 2개",
+          "price": "17,980원",
+          "discount_rate": 48,
+          "priceAt": "12.23 10:26",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/352000602889460-7e579aa7-cd97-4d46-8ba1-e1bc3c9304f3.png",
+          "url": "https://link.coupang.com/a/jHKIWNcPJc",
+          "_ts": 1797989217.0647502
+        },
+        {
           "name": "카레여왕 구운마늘 앤 양파 진한 맛, 108g, 2개",
           "price": "4,940원",
           "discount_rate": 36,
@@ -1140,15 +1149,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/50982378659669-0444566e-e1a7-4933-b2de-9fae849aee33.jpg",
           "url": "https://link.coupang.com/a/jzspnrPKZU",
           "_ts": 1797557390.730618
-        },
-        {
-          "name": "아임힐링 오르조 유기농 보리차 식약청 인증 한잔용 보리차, 700mg, 30개입, 1개",
-          "price": "8,900원",
-          "discount_rate": 25,
-          "priceAt": "12.18 09:52",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/33cc/dfb1044dcdbc5ae462dc2254d9f257e5a68a4e12e5ad6c9999060388f791.png",
-          "url": "https://link.coupang.com/a/jzpH4qwoSq",
-          "_ts": 1797555123.32184
         }
       ]
     },
