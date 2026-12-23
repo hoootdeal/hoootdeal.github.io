@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "고맙당 저당 쌈장, 385g, 1개",
+          "price": "10,790원",
+          "discount_rate": 42,
+          "priceAt": "12.23 11:03",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/53098889613680-b0149abb-40d4-4c2c-b6e1-5e45892f4bd9.jpg",
+          "url": "https://link.coupang.com/a/jHNiNr2Hkq",
+          "_ts": 1797991382.49782
+        },
+        {
           "name": "G7 3 in 1 커피믹스, 16g, 50개입, 2개",
           "price": "17,980원",
           "discount_rate": 48,
@@ -1131,24 +1140,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/121436701105731-fc7abe49-94f4-402e-9bbc-44338b4cf806.jpg",
           "url": "https://link.coupang.com/a/jzvN2GQYTI",
           "_ts": 1797560241.529324
-        },
-        {
-          "name": "하림 용가리치킨 (냉동), 850g, 3개",
-          "price": "21,370원",
-          "discount_rate": 31,
-          "priceAt": "12.18 10:46",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/82252606968034-bc26551b-d3c5-4698-9239-a334a79baebc.jpg",
-          "url": "https://link.coupang.com/a/jztABHYvNA",
-          "_ts": 1797558381.916675
-        },
-        {
-          "name": "바프 군옥수수맛 아몬드, 120g, 5개",
-          "price": "10,350원",
-          "discount_rate": 26,
-          "priceAt": "12.18 10:29",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/50982378659669-0444566e-e1a7-4933-b2de-9fae849aee33.jpg",
-          "url": "https://link.coupang.com/a/jzspnrPKZU",
-          "_ts": 1797557390.730618
         }
       ]
     },
