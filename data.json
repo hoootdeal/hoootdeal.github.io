@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "곰곰 두유원액 99.9%로 만든 두유 99.9, 190ml, 24개",
+          "price": "5,770원",
+          "discount_rate": 47,
+          "priceAt": "12.23 12:55",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/10048200929509-17c55318-4ea0-4111-b331-2d6f8c66d82e.jpg",
+          "url": "https://link.coupang.com/a/jHVlwqC9IW",
+          "_ts": 1797998138.0795038
+        },
+        {
           "name": "가뿐한끼 닭가슴살 짜장 130G, 130g, 3개",
           "price": "2,850원",
           "discount_rate": 44,
@@ -1140,15 +1149,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/07/18/18/9/901f25cf-0c7a-40d0-9697-56459cad55d1.jpg",
           "url": "https://link.coupang.com/a/jzDhfiRhLM",
           "_ts": 1797566515.294008
-        },
-        {
-          "name": "이멕스무역 코코넛 크래커, 450g, 3개",
-          "price": "14,500원",
-          "discount_rate": 33,
-          "priceAt": "12.18 12:24",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/75b64314-b9f1-43ba-a520-50d3b37370eb1643689640418279748.png",
-          "url": "https://link.coupang.com/a/jzAziFsriS",
-          "_ts": 1797564242.961322
         }
       ]
     },
@@ -1789,15 +1789,6 @@
           "image": "https://shopping.toss.im/live/product/1922941/5c1baf60-f274-4ba6-b3ba-a6e800cf6778.jpeg",
           "url": "https://toss.shopping/_m/htKLWywk",
           "_ts": 1797574565.505329
-        },
-        {
-          "name": "숨 시그니처 물티슈, 63gsm, 70매, 10팩",
-          "price": "8,490원",
-          "discount_rate": 43,
-          "priceAt": "12.18 12:50",
-          "image": "https://shopping.toss.im/live/taca/ai/ZGFhZTVh/QVB1QlhwdlZ0VmpuUzd3YTV2ODBheFpBcGJsR3EzUXladmY4cTFxb1FkYTU.png",
-          "url": "https://toss.shopping/_m/52g6RlM",
-          "_ts": 1797565853.968492
         }
       ]
     }
