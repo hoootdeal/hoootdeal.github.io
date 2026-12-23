@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오뚜기 꼬리까지 가득찬 피자붕어빵 (냉동), 520g, 1개, 1개입",
+          "price": "6,980원",
+          "discount_rate": 25,
+          "priceAt": "12.23 16:56",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/gyxw9pmx/b21ef08d9f0643fcbd4592658c1a5ccc.jpg",
+          "url": "https://link.coupang.com/a/jIcyxvIcxg",
+          "_ts": 1798012586.89486
+        },
+        {
           "name": "아이얌 유아용 일동후디스 아이얌 눈꽃팡, 6개, 25g, 우유맛",
           "price": "7,990원",
           "discount_rate": 55,
@@ -1140,15 +1149,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/ngsaoykr/361ba28c82d149f8a67ea77480db5978.jpg",
           "url": "https://link.coupang.com/a/jzVtksr4Jo",
           "_ts": 1797581791.2188108
-        },
-        {
-          "name": "유기농마루 정품 맛있는 진짜 국내산 CCA 주스, 2L, 2박스",
-          "price": "30,850원",
-          "discount_rate": 34,
-          "priceAt": "12.18 16:31",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/12484755838065-62df288f-2f4a-4a39-a417-7c08525cf6bb.jpg",
-          "url": "https://link.coupang.com/a/jzSgoRORaK",
-          "_ts": 1797579099.444572
         }
       ]
     },
@@ -1789,15 +1789,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-03-07/24519ddb-8968-4c30-a060-82f45f764398.jpeg",
           "url": "https://toss.shopping/_m/NwHjwqct",
           "_ts": 1797584563.6691682
-        },
-        {
-          "name": "이스트밸리 트리플 슈레드 치즈, 1kg, 2개",
-          "price": "23,400원",
-          "discount_rate": 53,
-          "priceAt": "12.18 16:46",
-          "image": "https://shopping.toss.im/live/temp/2026-02-10/d450615c-f706-462f-b4ba-a6a70aa9a84d.png",
-          "url": "https://toss.shopping/_m/J4zxuJB4",
-          "_ts": 1797579969.556108
         }
       ]
     }
