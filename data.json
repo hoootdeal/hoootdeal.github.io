@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "꽁쏘 국내산 밥알 안붙는 스탠딩 주걱, 화이트, 1개",
+          "price": "4,620원",
+          "discount_rate": 34,
+          "priceAt": "12.23 20:38",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/07/02/15/8/2aac0058-024b-4c2f-8fd9-b3a5f996891a.png",
+          "url": "https://link.coupang.com/a/jIsp1Q2Sbc",
+          "_ts": 1798025905.882097
+        },
+        {
           "name": "고르고 바른 마스크 대형 성인용, 50매입, 2개, 블랙",
           "price": "7,400원",
           "discount_rate": 50,
@@ -1113,15 +1122,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/d4edf775-a3a9-4a78-8283-8218f273074c367571121649169274.png",
           "url": "https://link.coupang.com/a/jAcarMJY6e",
           "_ts": 1797595809.251586
-        },
-        {
-          "name": "청우식품 초코파이찰떡 10p, 215g, 3개",
-          "price": "7,440원",
-          "discount_rate": 27,
-          "priceAt": "12.18 20:19",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/46934257471097-fe6f041d-1195-460b-8f12-d97233e924ee.jpg",
-          "url": "https://link.coupang.com/a/jz8wFiTyTc",
-          "_ts": 1797592752.48448
         }
       ]
     },
