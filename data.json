@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "죠리퐁, 74g, 32개",
+          "price": "15,810원",
+          "discount_rate": 42,
+          "priceAt": "12.23 14:02",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/73532480375126-05c6f027-8067-4bbf-9624-37e5b759a75a.jpg",
+          "url": "https://link.coupang.com/a/jHZ55wqNum",
+          "_ts": 1798002128.5056589
+        },
+        {
           "name": "다시다 조개, 1kg, 1개",
           "price": "8,250원",
           "discount_rate": 36,
@@ -1140,15 +1149,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/422914672871994-816b3f8f-ce89-40eb-9030-ce8da6421030.png",
           "url": "https://link.coupang.com/a/jzIdX1cXQW",
           "_ts": 1797570669.12127
-        },
-        {
-          "name": "이클립스 쿨링 소프트 캔디 믹스드 청포도향 + 레몬민트향, 585g, 2개",
-          "price": "16,990원",
-          "discount_rate": 35,
-          "priceAt": "12.18 13:38",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/589391034525962-cb62d67e-95ed-487b-aa4b-e9e22bd2117c.jpg",
-          "url": "https://link.coupang.com/a/jzFTlAirPo",
-          "_ts": 1797568710.629982
         }
       ]
     },
