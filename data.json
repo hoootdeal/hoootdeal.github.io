@@ -1149,6 +1149,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "농부의정육점 국내산 갈비, 1kg, 2개",
+          "price": "22,600원",
+          "discount_rate": 27,
+          "priceAt": "12.23 11:44",
+          "image": "https://shopping.toss.im/live/temp/2026-07-31/ebda5a99-1e74-4e93-9eba-5f3dd821646f.jpeg",
+          "url": "https://toss.shopping/_m/9Us4HRUA",
+          "_ts": 1797993873.625422
+        },
+        {
           "name": "삼백초 추출물, 180정, 1개",
           "price": "12,600원",
           "discount_rate": 34,
