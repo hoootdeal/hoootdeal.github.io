@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "바프 허니버터 아몬드, 40g, 6개",
+          "price": "5,940원",
+          "discount_rate": 38,
+          "priceAt": "12.24 07:39",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/c165/c95efaf39342b85d9eeb061583eeefedf62b1655afb8100057054d9cec18.jpg",
+          "url": "https://link.coupang.com/a/jJdGNIhIXs",
+          "_ts": 1798065598.1879559
+        },
+        {
           "name": "보노하우스 국내 제조 로코스 정리함 수납 바스켓, 아이보리, 4개",
           "price": "7,680원",
           "discount_rate": 34,
@@ -1095,24 +1104,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/01/28/17/9/41e2cdf1-734f-4050-987e-d8b4b31fdef4.jpg",
           "url": "https://link.coupang.com/a/jAYGJydx4m",
           "_ts": 1797636545.511162
-        },
-        {
-          "name": "이디야커피연구소 아이스 아메리카노, 1L, 6개",
-          "price": "11,940원",
-          "discount_rate": 32,
-          "priceAt": "12.19 07:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/64977849450463-d60cfa5f-2296-4c40-95aa-2c57ab40d6bd.jpg",
-          "url": "https://link.coupang.com/a/jAVapRdgFU",
-          "_ts": 1797633592.117585
-        },
-        {
-          "name": "카리노재팬 소스야끼소바 생면 2인분 320g, 2개",
-          "price": "3,670원",
-          "discount_rate": 45,
-          "priceAt": "12.19 07:03",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/9867/9454a17d81bded5e2043d705093f7d824daf7a41a64a853b7ca0b6829ae7.jpg",
-          "url": "https://link.coupang.com/a/jASxNvjOsC",
-          "_ts": 1797631389.177357
         }
       ]
     },
