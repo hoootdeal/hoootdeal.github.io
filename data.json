@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "장가네제과 수제 화이트 케이크시트 1호 (냉동), 170g, 1개",
+          "price": "4,660원",
+          "discount_rate": 30,
+          "priceAt": "12.23 15:11",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/195797593318601-54073487-1848-4b0c-81cc-1949dc32973b.jpg",
+          "url": "https://link.coupang.com/a/jH44DQdrpY",
+          "_ts": 1798006304.075883
+        },
+        {
           "name": "모리나가 소금카라멜 시오카라멜 83g X 3개, 83g, 3개",
           "price": "5,100원",
           "discount_rate": 42,
@@ -1140,15 +1149,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/496612992731730-fa46e697-3b27-4b3e-8c15-33f10b320b50.jpg",
           "url": "https://link.coupang.com/a/jzNrG8JAQe",
           "_ts": 1797575054.3564632
-        },
-        {
-          "name": "오리온 포카칩 어니언맛, 66g, 4개",
-          "price": "3,560원",
-          "discount_rate": 30,
-          "priceAt": "12.18 14:41",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/496612992731730-fa46e697-3b27-4b3e-8c15-33f10b320b50.jpg",
-          "url": "https://link.coupang.com/a/jzKmMn5zUW",
-          "_ts": 1797572466.8964312
         }
       ]
     },
