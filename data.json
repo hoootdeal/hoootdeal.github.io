@@ -1122,6 +1122,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "센텔리안24 마데카 크림 파워 부스팅 포뮬러 AD, 50ml 2개 + 15ml 1개 + 1ml 10매, 1세트",
+          "price": "19,800원",
+          "discount_rate": 76,
+          "priceAt": "12.24 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-02-04/73d1064d-3699-45ba-980e-bc10dcac6eca.jpeg",
+          "url": "https://toss.shopping/_m/nCBou9mc",
+          "_ts": 1798066918.531816,
+          "_flash": true
+        },
+        {
+          "name": "먼프리 핸드크림, 히노키, 59ml, 2개 + 진저릴리, 59ml, 2개",
+          "price": "11,900원",
+          "discount_rate": 80,
+          "priceAt": "12.24 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-01-29/5d50cd9e-efad-4bdd-a1ed-5c0dd71a71d0.jpeg",
+          "url": "https://toss.shopping/_m/p1yTSMdo",
+          "_ts": 1798066918.5317938,
+          "_flash": true
+        },
+        {
+          "name": "사무실 인기 과자 세트, 5종, 1세트",
+          "price": "15,900원",
+          "discount_rate": 34,
+          "priceAt": "12.24 08:01",
+          "image": "https://shopping.toss.im/live/temp/2024-10-02/77e57a54-1837-4765-b928-ec6c035e4479.jpeg",
+          "url": "https://toss.shopping/_m/DnelkKFA",
+          "_ts": 1798066918.531764,
+          "_flash": true
+        },
+        {
           "name": "웅진식품 하늘보리 무라벨 에코, 500ml, 20개",
           "price": "11,900원",
           "discount_rate": 37,
@@ -1732,36 +1762,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-06-08/04466375-e150-44ed-932f-0024c7d7dc26.jpeg",
           "url": "https://toss.shopping/_m/zOff7Odn",
           "_ts": 1797642806.0468748
-        },
-        {
-          "name": "고기중독 통삼겹살, 2kg, 1개",
-          "price": "16,900원",
-          "discount_rate": 66,
-          "priceAt": "12.19 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/ZTI0ZDUx/YWFWL0Z1YkRUVHpKSnNXVHVUeVRiTWVHZVR6Q2NRK0diUzJscnBhVTBsaz0.png",
-          "url": "https://toss.shopping/_m/BWLzhqkr",
-          "_ts": 1797634910.2483609,
-          "_flash": true
-        },
-        {
-          "name": "양계장청년 난각1번 자연방사 상황버섯 먹여 키운 무항생제 유정란, 60구, 1박스",
-          "price": "31,500원",
-          "discount_rate": 36,
-          "priceAt": "12.19 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/ZThhMTYy/SVRad25ld3lFVXdHN1dOenROZms3RXNwSE9RU3hCc0hFcDIyOGExakcyWT0.png",
-          "url": "https://toss.shopping/_m/LJ31bWmn",
-          "_ts": 1797634910.248339,
-          "_flash": true
-        },
-        {
-          "name": "오프라이스 한촌 사골 양지고기 설렁탕, 500g, 5개",
-          "price": "14,900원",
-          "discount_rate": 40,
-          "priceAt": "12.19 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-12-09/8c98f1a1-1a85-4c8b-828e-b8809a375862.jpeg",
-          "url": "https://toss.shopping/_m/ji3gbRuj",
-          "_ts": 1797634910.248309,
-          "_flash": true
         }
       ]
     }
