@@ -1131,6 +1131,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "손질 통오징어, 260g, 2미, 1개",
+          "price": "5,750원",
+          "discount_rate": 42,
+          "priceAt": "12.23 20:56",
+          "image": "https://shopping.toss.im/live/temp/2026-09-09/a07f5d86-4631-4272-ac38-3b433c676205.jpg",
+          "url": "https://toss.shopping/_m/vvqr55MB",
+          "_ts": 1798027009.975426
+        },
+        {
           "name": "설수련 진 한방 스킨케어 3종, 본품, 3개 + 휴대용, 2개, 1세트",
           "price": "14,800원",
           "discount_rate": 85,
