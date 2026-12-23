@@ -1140,15 +1140,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/589391034525962-cb62d67e-95ed-487b-aa4b-e9e22bd2117c.jpg",
           "url": "https://link.coupang.com/a/jzFTlAirPo",
           "_ts": 1797568710.629982
-        },
-        {
-          "name": "네이처리퍼블릭 허니 멜팅 립, 06 고소한코코넛, 1개",
-          "price": "4,900원",
-          "discount_rate": 65,
-          "priceAt": "12.18 13:01",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/07/18/18/9/901f25cf-0c7a-40d0-9697-56459cad55d1.jpg",
-          "url": "https://link.coupang.com/a/jzDhfiRhLM",
-          "_ts": 1797566515.294008
         }
       ]
     },
@@ -1157,6 +1148,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "베베앙 로얄 물티슈, 70매, 10팩",
+          "price": "10,400원",
+          "discount_rate": 58,
+          "priceAt": "12.23 13:28",
+          "image": "https://shopping.toss.im/live/taca/ai/MGRmNTA2/QU5UbGIyK2RyZTVjMnpCNlcvNmsydFA2eFArWUFIOFFzMjF6dFNlVXpKU2s.png",
+          "url": "https://toss.shopping/_m/rxvzlFSC",
+          "_ts": 1798000119.4394848
+        },
         {
           "name": "농부의정육점 국내산 갈비, 1kg, 2개",
           "price": "22,600원",
