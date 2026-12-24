@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "바릴라 르네상스 링귀니, 500g, 2개",
+          "price": "5,460원",
+          "discount_rate": 45,
+          "priceAt": "12.24 09:58",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/78f548da-6e61-4a52-bdf5-a7c72316058f7830634112699909903.png",
+          "url": "https://link.coupang.com/a/jJnCAfHra0",
+          "_ts": 1798073933.468367
+        },
+        {
           "name": "빼빼로 아몬드, 132g, 1개",
           "price": "3,770원",
           "discount_rate": 25,
@@ -1140,15 +1149,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/73797976809514-74f5f6fe-4487-46d4-8163-48a1437dcfc2.jpg",
           "url": "https://link.coupang.com/a/jA70VFIIuG",
           "_ts": 1797644378.682716
-        },
-        {
-          "name": "석관동떡볶이 오리지날맛 (밀떡) (냉동), 520g, 4개",
-          "price": "14,110원",
-          "discount_rate": 29,
-          "priceAt": "12.19 09:57",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8621575636807-ba614ffc-7e54-45ce-80f5-3a31cb77b865.jpg",
-          "url": "https://link.coupang.com/a/jA41DhhVEO",
-          "_ts": 1797641868.424054
         }
       ]
     },
