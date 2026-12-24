@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "햇살담은 국간장, 1.7L, 1개",
+          "price": "3,110원",
+          "discount_rate": 60,
+          "priceAt": "12.24 14:38",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/240281534415449-c81c4e37-3d3c-44d7-a1fd-3786403937df.jpg",
+          "url": "https://link.coupang.com/a/jJHyKqZSdU",
+          "_ts": 1798090684.012762
+        },
+        {
           "name": "오뚜기 오즈키친 참치마요 주먹밥 (냉동), 500g, 2개",
           "price": "9,980원",
           "discount_rate": 25,
@@ -1158,15 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/98b8c777-d21b-4325-84e2-24d0cf941bdf4807935572726470937.png",
           "url": "https://link.coupang.com/a/jBrhZXlnMa",
           "_ts": 1797660561.885665
-        },
-        {
-          "name": "YALE THINK PACK 백팩 37L, Beige, 가로 33cm x 폭 20cm x 높이 51cm",
-          "price": "32,810원",
-          "discount_rate": 43,
-          "priceAt": "12.19 14:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/07/15/14/4/70af412f-d9ad-430f-901f-6f0eb86d8b41.jpg",
-          "url": "https://link.coupang.com/a/jBoN452IdE",
-          "_ts": 1797658477.9521909
         }
       ]
     },
@@ -1825,15 +1825,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/ZTYzMmEz/QU5jL3h0azBtVDQ1emsyMmNYc1dTYVBCNHllT2JnYTJXZkxZMjNHSllXV08.png",
           "url": "https://toss.shopping/_m/7hnqDRSp",
           "_ts": 1797660222.264605
-        },
-        {
-          "name": "센티베르 블랙시드 탈모증상완화 대용량 샴푸, 1L, 2개",
-          "price": "13,870원",
-          "discount_rate": 65,
-          "priceAt": "12.19 14:36",
-          "image": "https://shopping.toss.im/live/temp/2026-03-11/28eaa133-b403-4fd9-bbd4-69917d40b3e9.jpeg",
-          "url": "https://toss.shopping/_m/BQ8Te5Kq",
-          "_ts": 1797658604.41944
         }
       ]
     }
