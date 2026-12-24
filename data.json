@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "실리콘스토리 국내제조 실리콘 데일리 양면 항균 도마, 바이올렛, 1개",
+          "price": "10,650원",
+          "discount_rate": 39,
+          "priceAt": "12.25 08:14",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2024/11/12/15/6/53c69a04-6e57-473b-ac07-3f8e898cd8d1.jpg",
+          "url": "https://link.coupang.com/a/jKU3jsWfN6",
+          "_ts": 1798154058.617554
+        },
+        {
           "name": "담터 메밀차, 1.5g, 50개입, 25개",
           "price": "13,830원",
           "discount_rate": 84,
@@ -1167,15 +1176,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/885238524267959-ca2c5396-4f68-4e91-8c34-059ebde23303.jpg",
           "url": "https://link.coupang.com/a/jCFdEzVt6q",
           "_ts": 1797724314.495727
-        },
-        {
-          "name": "켈로그 프로틴 그래놀라 시리얼 다크초코볼, 450g, 1개",
-          "price": "4,800원",
-          "discount_rate": 37,
-          "priceAt": "12.20 08:06",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/58848851674696-b96b51cb-ce89-4715-918d-a4244caa5862.jpg",
-          "url": "https://link.coupang.com/a/jCBZelw5wi",
-          "_ts": 1797721600.418519
         }
       ]
     },
