@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "담터 메밀차, 1.5g, 50개입, 25개",
+          "price": "13,830원",
+          "discount_rate": 84,
+          "priceAt": "12.25 07:34",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/f5370f5d-173f-49fe-b77c-ad94de83fc505572189923929830069.png",
+          "url": "https://link.coupang.com/a/jKSd4uSP80",
+          "_ts": 1798151688.1088378
+        },
+        {
           "name": "루미아코어 애플워치 무선 충전기 C타입 20W c타입 고속 충전기 8핀 3ni1고속충전케이블, 1세트, 분홍색",
           "price": "4,800원",
           "discount_rate": 64,
@@ -1167,15 +1176,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/58848851674696-b96b51cb-ce89-4715-918d-a4244caa5862.jpg",
           "url": "https://link.coupang.com/a/jCBZelw5wi",
           "_ts": 1797721600.418519
-        },
-        {
-          "name": "하코야 파인세라 나이프 A685, 2개, 롱(15cm), 레드",
-          "price": "15,450원",
-          "discount_rate": 31,
-          "priceAt": "12.20 07:24",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/6eea8fa6-d42d-4bbd-85ef-8cf7855e6f0910481088638324193857.png",
-          "url": "https://link.coupang.com/a/jCyY5WXFlc",
-          "_ts": 1797719079.613975
         }
       ]
     },
