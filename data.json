@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "클룹 제로소다 레몬, 250ml, 24개",
+          "price": "9,900원",
+          "discount_rate": 34,
+          "priceAt": "12.24 20:19",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/73935408110729-13e7fbdb-7e50-48bc-a204-3cc62cb99fdd.jpg",
+          "url": "https://link.coupang.com/a/jJ50etJBJc",
+          "_ts": 1798111194.0148742
+        },
+        {
           "name": "웅진빅토리아 레몬 탄산 무라벨, 500ml, 20개",
           "price": "8,010원",
           "discount_rate": 27,
@@ -1158,15 +1167,6 @@
           "image": "https://static.coupangcdn.com/image/retail/images/8087eb86-5cd0-4452-98e4-c8b99d5b7b4517709245150058433364.png",
           "url": "https://link.coupang.com/a/jBSLSQ9kU8",
           "_ts": 1797683634.544731
-        },
-        {
-          "name": "다담 된장찌개양념, 840g, 2개",
-          "price": "10,490원",
-          "discount_rate": 36,
-          "priceAt": "12.19 20:18",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/bc2caf8a-6725-42d9-bc2c-55ca6028c2cf1412913093151979630.png",
-          "url": "https://link.coupang.com/a/jBNm16Gx6y",
-          "_ts": 1797679102.463114
         }
       ]
     },
