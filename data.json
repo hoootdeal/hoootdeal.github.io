@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "웅진빅토리아 레몬 탄산 무라벨, 500ml, 20개",
+          "price": "8,010원",
+          "discount_rate": 27,
+          "priceAt": "12.24 19:48",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/04/07/15/7/96e94483-ee76-4162-b05d-4d8ade29b061.jpg",
+          "url": "https://link.coupang.com/a/jJ3KsePkWa",
+          "_ts": 1798109304.989501
+        },
+        {
           "name": "자유시간 미니 쿠키앤크림, 272g, 1개",
           "price": "4,980원",
           "discount_rate": 45,
@@ -1158,15 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/bc2caf8a-6725-42d9-bc2c-55ca6028c2cf1412913093151979630.png",
           "url": "https://link.coupang.com/a/jBNm16Gx6y",
           "_ts": 1797679102.463114
-        },
-        {
-          "name": "한끼통살 후식주먹밥 참기름김치치즈맛 (냉동), 100g, 10개",
-          "price": "9,400원",
-          "discount_rate": 38,
-          "priceAt": "12.19 19:43",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/681739302718027-67fe69cd-2713-4e7f-9a0d-a7dffbccf511.jpg",
-          "url": "https://link.coupang.com/a/jBKUq3CGbY",
-          "_ts": 1797677036.070322
         }
       ]
     },
