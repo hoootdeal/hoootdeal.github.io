@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "샌마르코스 엑스트라버진 올리브오일, 1개, 1L",
+          "price": "11,900원",
+          "discount_rate": 24,
+          "priceAt": "12.24 17:45",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/11/10/12/1/682a6711-272d-4a84-895c-252e590dbdac.png",
+          "url": "https://link.coupang.com/a/jJUV2UrdBs",
+          "_ts": 1798101906.659254
+        },
+        {
           "name": "스파오키즈 아동용 절개 와이드 스웨트팬츠 C",
           "price": "14,900원",
           "discount_rate": 32,
@@ -1158,15 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/11/27/14/1/b304fff1-02b8-451c-9011-4325d5b1c1f8.jpg",
           "url": "https://link.coupang.com/a/jBCqux8bK0",
           "_ts": 1797669913.810112
-        },
-        {
-          "name": "롯데웰푸드 빈츠 프리미어 황치즈 치플레, 204g, 1개",
-          "price": "3,600원",
-          "discount_rate": 31,
-          "priceAt": "12.19 17:24",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/11/09/12/9/6b6e0456-1522-4aba-87b4-4ba2886186aa.jpg",
-          "url": "https://link.coupang.com/a/jBAWfrouxE",
-          "_ts": 1797668664.938758
         }
       ]
     },
