@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "자유시간 미니 쿠키앤크림, 272g, 1개",
+          "price": "4,980원",
+          "discount_rate": 45,
+          "priceAt": "12.24 19:10",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/133b/63e469d525db775a669b5a468ac14001f5712b0c2dceb26fafa243b0f711.jpg",
+          "url": "https://link.coupang.com/a/jJ00jPgxoa",
+          "_ts": 1798107000.745195
+        },
+        {
           "name": "투에이엔 베러 미 아이 팔레트 4.5g, 11 드리밍, 1개",
           "price": "11,400원",
           "discount_rate": 37,
@@ -1158,15 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/681739302718027-67fe69cd-2713-4e7f-9a0d-a7dffbccf511.jpg",
           "url": "https://link.coupang.com/a/jBKUq3CGbY",
           "_ts": 1797677036.070322
-        },
-        {
-          "name": "이클립스 인텐스민트 캔디, 34g, 8개",
-          "price": "10,550원",
-          "discount_rate": 26,
-          "priceAt": "12.19 19:06",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/333106189154036-d17863f7-450c-44a9-8135-3acbbe034e76.jpg",
-          "url": "https://link.coupang.com/a/jBIdmDu4Si",
-          "_ts": 1797674773.9147909
         }
       ]
     },
