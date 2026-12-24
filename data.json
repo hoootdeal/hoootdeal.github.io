@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "연세우유 전용목장 흰우유, 900ml, 2개",
+          "price": "2,220원",
+          "discount_rate": 55,
+          "priceAt": "12.24 11:47",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/4192059531494178-f47b9145-1d8d-41f9-a630-d5183ae7753a.png",
+          "url": "https://link.coupang.com/a/jJvmMiz8o0",
+          "_ts": 1798080434.893495
+        },
+        {
           "name": "유한락스 삶은듯 깨끗한 주방, 500ml, 2개",
           "price": "5,940원",
           "discount_rate": 36,
@@ -1158,15 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/45389051810172-f0aaa6c2-02c5-4519-86b9-acf2ec355534.jpg",
           "url": "https://link.coupang.com/a/jBefuuww3g",
           "_ts": 1797649611.3598342
-        },
-        {
-          "name": "연세우유 전용목장 흰우유, 900ml, 4개",
-          "price": "6,120원",
-          "discount_rate": 38,
-          "priceAt": "12.19 11:24",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8163329000317127-c656851d-227a-424b-b7a4-08f30a940fbf.png",
-          "url": "https://link.coupang.com/a/jBbesjoBMa",
-          "_ts": 1797647080.405886
         }
       ]
     },
