@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "아이시스 생수 무라벨, 1.5L, 18개",
+          "price": "8,910원",
+          "discount_rate": 28,
+          "priceAt": "12.24 18:19",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/74437119179080-e4c6c04d-a136-4c77-b51f-abca42729c20.jpg",
+          "url": "https://link.coupang.com/a/jJXpmKxsbY",
+          "_ts": 1798103982.485516
+        },
+        {
           "name": "샌마르코스 엑스트라버진 올리브오일, 1개, 1L",
           "price": "11,900원",
           "discount_rate": 24,
@@ -1158,15 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1659251017311430-2cca1378-fec2-4ac9-baf6-f69886b76659.jpg",
           "url": "https://link.coupang.com/a/jBFokT30fI",
           "_ts": 1797672400.4760692
-        },
-        {
-          "name": "멕리듬 스팀 아이마스크 라벤더향, 12매입, 1개",
-          "price": "7,190원",
-          "discount_rate": 30,
-          "priceAt": "12.19 17:45",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/11/27/14/1/b304fff1-02b8-451c-9011-4325d5b1c1f8.jpg",
-          "url": "https://link.coupang.com/a/jBCqux8bK0",
-          "_ts": 1797669913.810112
         }
       ]
     },
@@ -1825,15 +1825,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-03-06/4d9c7749-b71a-4815-9622-50747aeb997a.jpeg",
           "url": "https://toss.shopping/_m/XZKGyj0A",
           "_ts": 1797674250.2205591
-        },
-        {
-          "name": "봄내푸드 춘천닭갈비, 500g, 2개",
-          "price": "9,800원",
-          "discount_rate": 55,
-          "priceAt": "12.19 17:56",
-          "image": "https://shopping.toss.im/live/taca/ai/NzM2OTYy/VStBcDlGdUk5Uk5xak1kQXJhZ2Z5YnlKZmNyMDlkTmpVcVFpNzZvV0NCMD0.png",
-          "url": "https://toss.shopping/_m/jeaCpdpr",
-          "_ts": 1797670612.1145039
         }
       ]
     }
