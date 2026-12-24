@@ -1176,6 +1176,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "클리오 덴티메이트 오리지널 초극세모, 10개입, 3개",
+          "price": "9,100원",
+          "discount_rate": 38,
+          "priceAt": "12.24 17:21",
+          "image": "https://shopping.toss.im/live/taca/ai/ZTlkNTg1/Y1F2bllTMGNoR1B5RFNabmQreWNMN09oNWhYQTVMbStVUk5lRkVIV00vbz0.png",
+          "url": "https://toss.shopping/_m/pMT83Tdr",
+          "_ts": 1798100492.3081012
+        },
+        {
           "name": "애슐리 2인 홈파티세트, 바베큐 폭립, 500g, 1개 + 투움바 빠네 파스타, 600g, 1개, 1세트",
           "price": "18,400원",
           "discount_rate": 40,
