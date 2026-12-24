@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "스파오키즈 아동용 절개 와이드 스웨트팬츠 C",
+          "price": "14,900원",
+          "discount_rate": 32,
+          "priceAt": "12.24 17:12",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/06/29/15/1/08774763-f202-4641-9db4-7404c9cfbbb4.jpg",
+          "url": "https://link.coupang.com/a/jJSCOclWge",
+          "_ts": 1798099969.856579
+        },
+        {
           "name": "필라델피아 크림치즈, 16.67g, 6개입, 4개",
           "price": "9,970원",
           "discount_rate": 28,
@@ -1158,15 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/11/09/12/9/6b6e0456-1522-4aba-87b4-4ba2886186aa.jpg",
           "url": "https://link.coupang.com/a/jBAWfrouxE",
           "_ts": 1797668664.938758
-        },
-        {
-          "name": "뉴트키즈 칼슘마그네슘비타민D 30p, 60g, 1개",
-          "price": "12,510원",
-          "discount_rate": 35,
-          "priceAt": "12.19 16:45",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/06/21/17/6/28a4bf2c-a2f5-4c61-89eb-3d5413ee2ce7.jpg",
-          "url": "https://link.coupang.com/a/jBx7HVe1fg",
-          "_ts": 1797666301.825979
         }
       ]
     },
