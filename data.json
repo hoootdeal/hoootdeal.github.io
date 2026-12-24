@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "유한락스 삶은듯 깨끗한 주방, 500ml, 2개",
+          "price": "5,940원",
+          "discount_rate": 36,
+          "priceAt": "12.24 11:12",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2872662175667-6b3f012c-cd7d-488f-b60b-57ed640adbd4.jpg",
+          "url": "https://link.coupang.com/a/jJsRICeCET",
+          "_ts": 1798078334.555587
+        },
+        {
           "name": "오리온 포카칩 어니언맛, 66g, 4개",
           "price": "3,560원",
           "discount_rate": 28,
