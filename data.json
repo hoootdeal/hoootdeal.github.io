@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "차오차이 시추안 마라탕, 500g, 2개",
+          "price": "6,960원",
+          "discount_rate": 27,
+          "priceAt": "12.24 10:33",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/24358787931093-574a9efe-6919-4c08-bc36-b73e0d790af0.jpg",
+          "url": "https://link.coupang.com/a/jJp30WTnoq",
+          "_ts": 1798075982.6936479
+        },
+        {
           "name": "바릴라 르네상스 링귀니, 500g, 2개",
           "price": "5,460원",
           "discount_rate": 45,
@@ -1789,15 +1798,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-03-11/28eaa133-b403-4fd9-bbd4-69917d40b3e9.jpeg",
           "url": "https://toss.shopping/_m/BQ8Te5Kq",
           "_ts": 1797658604.41944
-        },
-        {
-          "name": "가락시장521 전기구이 몸통 오징어, 200g, 1개",
-          "price": "9,990원",
-          "discount_rate": 50,
-          "priceAt": "12.19 10:13",
-          "image": "https://shopping.toss.im/live/temp/2026-06-08/04466375-e150-44ed-932f-0024c7d7dc26.jpeg",
-          "url": "https://toss.shopping/_m/zOff7Odn",
-          "_ts": 1797642806.0468748
         }
       ]
     }
