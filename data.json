@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "필라델피아 크림치즈, 16.67g, 6개입, 4개",
+          "price": "9,970원",
+          "discount_rate": 28,
+          "priceAt": "12.24 16:31",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/441157845275010-42562f20-31fd-45a4-9ffc-b659f7c465b8.jpg",
+          "url": "https://link.coupang.com/a/jJPD5B6VGe",
+          "_ts": 1798097462.590875
+        },
+        {
           "name": "양지다이어리 금전출납부 Tw 25 랜덤발송, 1개입, 2개",
           "price": "1,100원",
           "discount_rate": 80,
@@ -1158,15 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/06/21/17/6/28a4bf2c-a2f5-4c61-89eb-3d5413ee2ce7.jpg",
           "url": "https://link.coupang.com/a/jBx7HVe1fg",
           "_ts": 1797666301.825979
-        },
-        {
-          "name": "필라델피아 크림치즈, 16.67g, 6개입, 4개",
-          "price": "9,970원",
-          "discount_rate": 29,
-          "priceAt": "12.19 16:10",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/441157845275010-42562f20-31fd-45a4-9ffc-b659f7c465b8.jpg",
-          "url": "https://link.coupang.com/a/jBvGwCxuh2",
-          "_ts": 1797664251.831289
         }
       ]
     },
