@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "크린랲 크린 이중지퍼백 대형, 대(L), 20개입, 3개",
+          "price": "6,090원",
+          "discount_rate": 41,
+          "priceAt": "12.24 13:38",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2707024530054561-70676bf7-9718-4f02-93a9-b4bb564b3d64.jpg",
+          "url": "https://link.coupang.com/a/jJDkR8LroG",
+          "_ts": 1798087125.1440132
+        },
+        {
           "name": "남성 패딩 베이직 빵빵한 보온 방풍 스탠드칼라 겨울 아우터 베이잉",
           "price": "9,990원",
           "discount_rate": 41,
@@ -1158,15 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/5627987906710976-8b577f61-b282-434a-8f80-5aa3295a48be.jpg",
           "url": "https://link.coupang.com/a/jBlyJZjtWm",
           "_ts": 1797655750.746849
-        },
-        {
-          "name": "피지 모락셀라 세탁조 클리너 일반드럼 겸용 2p, 200g, 1개",
-          "price": "6,370원",
-          "discount_rate": 35,
-          "priceAt": "12.19 13:21",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/03/13/20/0/643d6b3d-1604-4c40-b6f2-07a575c837c6.jpg",
-          "url": "https://link.coupang.com/a/jBjyi8bhBI",
-          "_ts": 1797654067.745771
         }
       ]
     },
