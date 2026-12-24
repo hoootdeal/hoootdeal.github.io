@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "고메 딤섬 샤오롱바오 (냉동), 141g, 2개",
+          "price": "4,190원",
+          "discount_rate": 39,
+          "priceAt": "12.24 20:55",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/372866798039711-582b20f0-44dd-4c89-b88f-c020e01043a4.jpg",
+          "url": "https://link.coupang.com/a/jJ8vNkSW0i",
+          "_ts": 1798113303.039716
+        },
+        {
           "name": "클룹 제로소다 레몬, 250ml, 24개",
           "price": "9,900원",
           "discount_rate": 34,
