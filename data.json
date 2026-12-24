@@ -1185,6 +1185,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "쉼표365 매일 상쾌한 구취케어 플러스 치약, 250g, 4개",
+          "price": "9,880원",
+          "discount_rate": 50,
+          "priceAt": "12.25 08:02",
+          "image": "https://shopping.toss.im/live/temp/2025-06-04/05b6d314-2b70-4b30-8d2a-8799a6d6826e.jpeg",
+          "url": "https://toss.shopping/_m/7GupSv91",
+          "_ts": 1798153321.1673532,
+          "_flash": true
+        },
+        {
+          "name": "멘소래담 립아이스 립밤, 매직컬러 스트로베리 1개 + 틴티드 컬러 스칼렛 1개 + 틴티드 컬러 레드 1개",
+          "price": "10,500원",
+          "discount_rate": 40,
+          "priceAt": "12.25 08:02",
+          "image": "https://shopping.toss.im/live/taca/ai/MzQ1NDc3/R2RKdTFpZWV0YzZjNUVaeGMybFpMR21tak5mR1RPY3NaYVM2MFgxd21acz0.png",
+          "url": "https://toss.shopping/_m/nO66btrf",
+          "_ts": 1798153321.1673431,
+          "_flash": true
+        },
+        {
+          "name": "마더스홈 매일 빨아쓰는 피그먼트 순면 베개커버, 밴드형, 그레이, 40x60cm, 2개",
+          "price": "9,700원",
+          "discount_rate": 53,
+          "priceAt": "12.25 08:02",
+          "image": "https://shopping.toss.im/live/temp/2026-03-30/9724dd6e-89a2-4d5b-a08e-0c8a2cb9e50f.jpeg",
+          "url": "https://toss.shopping/_m/rrfHkVAa",
+          "_ts": 1798153321.167331,
+          "_flash": true
+        },
+        {
           "name": "삼성제약 미국 특허 질유산균 이너와이밸런스, 400mg*30c, 2개",
           "price": "16,000원",
           "discount_rate": 88,
@@ -1795,36 +1825,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/NWExODcz/QU1xTWNqUGxwLzFzSy9tTGpOTnIvQTN5TVBKbHgwSU1ad3pwRGhzaHZmdng.png",
           "url": "https://toss.shopping/_m/rE4bUry6",
           "_ts": 1797732071.216266
-        },
-        {
-          "name": "김삼두장인 두부야채어묵바, 150g, 5봉",
-          "price": "9,400원",
-          "discount_rate": 44,
-          "priceAt": "12.20 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-06-05/04ca20ba-b4fb-4b0a-b6bb-1306650cd638.jpeg",
-          "url": "https://toss.shopping/_m/dvDy7zKz",
-          "_ts": 1797721302.1431549,
-          "_flash": true
-        },
-        {
-          "name": "지민푸드 통통왕족발, 800, 2팩",
-          "price": "16,800원",
-          "discount_rate": 44,
-          "priceAt": "12.20 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/MGI0ZjQw/QU9OTTJ1eWNZSTVKbWF4T1VCTE15MGFzbmJKcjViV0l4cGh6WWVTVjFBRWY.png",
-          "url": "https://toss.shopping/_m/PwlSgwph",
-          "_ts": 1797721302.143127,
-          "_flash": true
-        },
-        {
-          "name": "메르헨트 딥 모이스춰 바세린 바디로션, 1L, 2개",
-          "price": "11,860원",
-          "discount_rate": 70,
-          "priceAt": "12.20 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-03-11/37457952-7663-483c-8a4d-de281c018829.jpeg",
-          "url": "https://toss.shopping/_m/xBlFbXDe",
-          "_ts": 1797721302.14309,
-          "_flash": true
         }
       ]
     }
