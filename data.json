@@ -1158,15 +1158,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8163329000317127-c656851d-227a-424b-b7a4-08f30a940fbf.png",
           "url": "https://link.coupang.com/a/jBbesjoBMa",
           "_ts": 1797647080.405886
-        },
-        {
-          "name": "티젠 카페 오르조, 2.5g, 1개, 40개입",
-          "price": "6,660원",
-          "discount_rate": 26,
-          "priceAt": "12.19 10:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/73797976809514-74f5f6fe-4487-46d4-8163-48a1437dcfc2.jpg",
-          "url": "https://link.coupang.com/a/jA70VFIIuG",
-          "_ts": 1797644378.682716
         }
       ]
     },
@@ -1175,6 +1166,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "든든한 실속 포기김치, 10kg, 1개",
+          "price": "13,000원",
+          "discount_rate": 35,
+          "priceAt": "12.24 10:59",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/ZDNmNWRi/QUpqTUJJeWFiRERZU2NZekRNTW40d09GSisxam43QUhKM3g0V09ZeCtuRG0.png",
+          "url": "https://toss.shopping/_m/LcMrJ1rA",
+          "_ts": 1798077570.959163
+        },
         {
           "name": "센텔리안24 마데카 크림 파워 부스팅 포뮬러 AD, 50ml 2개 + 15ml 1개 + 1ml 10매, 1세트",
           "price": "19,800원",
