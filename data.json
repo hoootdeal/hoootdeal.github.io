@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "양지다이어리 금전출납부 Tw 25 랜덤발송, 1개입, 2개",
+          "price": "1,100원",
+          "discount_rate": 80,
+          "priceAt": "12.24 15:55",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/c5b648a1-ae35-4740-a7f8-14c9b1fdd07b7200679079058192048.png",
+          "url": "https://link.coupang.com/a/jJM47rncg8",
+          "_ts": 1798095309.416857
+        },
+        {
           "name": "푸마바디웨어 여성용 캐주얼 브라렛 + 팬티 세트",
           "price": "12,880원",
           "discount_rate": 35,
@@ -1158,15 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/441157845275010-42562f20-31fd-45a4-9ffc-b659f7c465b8.jpg",
           "url": "https://link.coupang.com/a/jBvGwCxuh2",
           "_ts": 1797664251.831289
-        },
-        {
-          "name": "나이키 남성용 레볼루션 8 이지온 런닝화 HQ2414, 250, 앤트러사이트 + 블랙 + 앤트러사이트",
-          "price": "39,990원",
-          "discount_rate": 41,
-          "priceAt": "12.19 15:32",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/d758/a666b080d4802a6b2717ecf06e569091bdafcb22e60955868e415977001c.jpg",
-          "url": "https://link.coupang.com/a/jBsVjHAv9g",
-          "_ts": 1797661933.901633
         }
       ]
     },
