@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "투에이엔 베러 미 아이 팔레트 4.5g, 11 드리밍, 1개",
+          "price": "11,400원",
+          "discount_rate": 37,
+          "priceAt": "12.24 19:04",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/02/06/14/0/a467727c-e81c-4b81-9020-ca45d2cb4a33.png",
+          "url": "https://link.coupang.com/a/jJ0z2z43Gu",
+          "_ts": 1798106643.7464619
+        },
+        {
           "name": "아이시스 생수 무라벨, 1.5L, 18개",
           "price": "8,910원",
           "discount_rate": 28,
@@ -1158,15 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/333106189154036-d17863f7-450c-44a9-8135-3acbbe034e76.jpg",
           "url": "https://link.coupang.com/a/jBIdmDu4Si",
           "_ts": 1797674773.9147909
-        },
-        {
-          "name": "네츄라바이오푸즈 엑스트라버진 아보카도 오일, 510ml, 1개",
-          "price": "13,200원",
-          "discount_rate": 33,
-          "priceAt": "12.19 18:26",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1659251017311430-2cca1378-fec2-4ac9-baf6-f69886b76659.jpg",
-          "url": "https://link.coupang.com/a/jBFokT30fI",
-          "_ts": 1797672400.4760692
         }
       ]
     },
@@ -1816,15 +1816,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/Mjk1YWQx/QUpscHNldklVMDhNTjZuRDR5Y3R5cUZLdGZLRHd2RHlsK1pVdDM3dFZDZmU.png",
           "url": "https://toss.shopping/_m/PcEAdu44",
           "_ts": 1797681547.6648982
-        },
-        {
-          "name": "맥스 앤 맥스 전자레인지 라면 용기, 아이보리 1L 1개 + 올리브그린 1L 1개 + 뚜껑, 2개",
-          "price": "5,900원",
-          "discount_rate": 68,
-          "priceAt": "12.19 18:57",
-          "image": "https://shopping.toss.im/live/temp/2026-03-06/4d9c7749-b71a-4815-9622-50747aeb997a.jpeg",
-          "url": "https://toss.shopping/_m/XZKGyj0A",
-          "_ts": 1797674250.2205591
         }
       ]
     }
