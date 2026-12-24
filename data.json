@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "푸마바디웨어 여성용 캐주얼 브라렛 + 팬티 세트",
+          "price": "12,880원",
+          "discount_rate": 35,
+          "priceAt": "12.24 15:21",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/mtqrb6or/6b4d203203fc457ab0ae4b0eda57e9ed.jpg",
+          "url": "https://link.coupang.com/a/jJKEa8EpVs",
+          "_ts": 1798093266.984375
+        },
+        {
           "name": "햇살담은 국간장, 1.7L, 1개",
           "price": "3,110원",
           "discount_rate": 60,
@@ -1158,15 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/d758/a666b080d4802a6b2717ecf06e569091bdafcb22e60955868e415977001c.jpg",
           "url": "https://link.coupang.com/a/jBsVjHAv9g",
           "_ts": 1797661933.901633
-        },
-        {
-          "name": "주부구단 목우촌 살코기햄, 840g, 2개",
-          "price": "14,750원",
-          "discount_rate": 32,
-          "priceAt": "12.19 15:09",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/98b8c777-d21b-4325-84e2-24d0cf941bdf4807935572726470937.png",
-          "url": "https://link.coupang.com/a/jBrhZXlnMa",
-          "_ts": 1797660561.885665
         }
       ]
     },
@@ -1816,15 +1816,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/NzM2OTYy/VStBcDlGdUk5Uk5xak1kQXJhZ2Z5YnlKZmNyMDlkTmpVcVFpNzZvV0NCMD0.png",
           "url": "https://toss.shopping/_m/jeaCpdpr",
           "_ts": 1797670612.1145039
-        },
-        {
-          "name": "풀무원 매일아침 순생나또, 49.5g, 30개",
-          "price": "18,900원",
-          "discount_rate": 40,
-          "priceAt": "12.19 15:03",
-          "image": "https://shopping.toss.im/live/taca/ai/ZTYzMmEz/QU5jL3h0azBtVDQ1emsyMmNYc1dTYVBCNHllT2JnYTJXZkxZMjNHSllXV08.png",
-          "url": "https://toss.shopping/_m/7hnqDRSp",
-          "_ts": 1797660222.264605
         }
       ]
     }
