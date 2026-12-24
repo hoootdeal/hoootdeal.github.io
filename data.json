@@ -1176,6 +1176,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "애슐리 2인 홈파티세트, 바베큐 폭립, 500g, 1개 + 투움바 빠네 파스타, 600g, 1개, 1세트",
+          "price": "18,400원",
+          "discount_rate": 40,
+          "priceAt": "12.24 16:39",
+          "image": "https://shopping.toss.im/live/temp/2026-09-02/dc9688e6-46bb-43fd-86ae-233f78d24087.jpeg",
+          "url": "https://toss.shopping/_m/nd79JsDD",
+          "_ts": 1798097996.5406148
+        },
+        {
           "name": "햇감자, 중, 5kg, 1박스",
           "price": "7,800원",
           "discount_rate": 50,
