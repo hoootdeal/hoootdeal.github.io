@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오뚜기 오즈키친 참치마요 주먹밥 (냉동), 500g, 2개",
+          "price": "9,980원",
+          "discount_rate": 25,
+          "priceAt": "12.24 14:16",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/21319371343900-a35f7b50-fd0f-4630-93f0-d5533141b97f.jpg",
+          "url": "https://link.coupang.com/a/jJF0OZaYZU",
+          "_ts": 1798089381.957736
+        },
+        {
           "name": "크린랲 크린 이중지퍼백 대형, 대(L), 20개입, 3개",
           "price": "6,090원",
           "discount_rate": 41,
@@ -1158,15 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/07/15/14/4/70af412f-d9ad-430f-901f-6f0eb86d8b41.jpg",
           "url": "https://link.coupang.com/a/jBoN452IdE",
           "_ts": 1797658477.9521909
-        },
-        {
-          "name": "도리토스 나쵸치즈맛 과자, 172g, 6개",
-          "price": "9,280원",
-          "discount_rate": 26,
-          "priceAt": "12.19 13:49",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/5627987906710976-8b577f61-b282-434a-8f80-5aa3295a48be.jpg",
-          "url": "https://link.coupang.com/a/jBlyJZjtWm",
-          "_ts": 1797655750.746849
         }
       ]
     },
