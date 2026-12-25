@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "석관동떡볶이 국물 떡볶이 (밀떡) (냉동), 4개, 490g",
+          "price": "12,110원",
+          "discount_rate": 52,
+          "priceAt": "12.25 13:05",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/4725739331818-e7fdf150-8743-433f-a788-bcdb9d8770dc.jpg",
+          "url": "https://link.coupang.com/a/jLfTiyKTvw",
+          "_ts": 1798171557.222525
+        },
+        {
           "name": "프레시지 중식대가 여경래의 짬뽕 2인분 (냉동), 1.46kg, 3개",
           "price": "18,700원",
           "discount_rate": 30,
@@ -1176,15 +1185,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/09/10/16/9/b667ebd1-d798-40ab-baa8-5b38c34558d4.jpg",
           "url": "https://link.coupang.com/a/jCZsnoGaKj",
           "_ts": 1797741307.7314959
-        },
-        {
-          "name": "QCY HT10 골드라벨 에일리 버즈 프로 플러스 세미 인이어 ANC 블루투스 이어폰, 단일상품, 퍼플",
-          "price": "15,250원",
-          "discount_rate": 58,
-          "priceAt": "12.20 12:54",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/e73f/c5184ce04584b8acce607fd2a5d5183590c0b2b178e23d6b092824efdd39.png",
-          "url": "https://link.coupang.com/a/jCWxRUyQdE",
-          "_ts": 1797738859.3537989
         }
       ]
     },
@@ -1834,15 +1834,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/v2/OWMwNDcy/QVBIUDhhOFBFd096T0h5K1hNZURRNnM0Zkx3MDlZSExTVkorTmJhdEVNNTU.png",
           "url": "https://toss.shopping/_m/TaLlqz4A",
           "_ts": 1797742289.508184
-        },
-        {
-          "name": "슈틸루스터 휴대용 무선 칫솔살균기 ST-TBS100, 화이트, 1개",
-          "price": "12,255원",
-          "discount_rate": 57,
-          "priceAt": "12.20 13:00",
-          "image": "https://shopping.toss.im/live/taca/ai/OWQwMTlk/QUo5c002eHB6c2lTbGpNbG15bnVadWJhVE5iWjJUTTNTaTIyYld6clVETFY.png",
-          "url": "https://toss.shopping/_m/7939Jjct",
-          "_ts": 1797739247.845005
         }
       ]
     }
