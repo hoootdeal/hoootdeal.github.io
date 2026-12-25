@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "치토스 매콤달콤한맛, 82g, 16개",
+          "price": "12,140원",
+          "discount_rate": 24,
+          "priceAt": "12.25 12:08",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/57109001043090-7abe6b98-6ad9-4118-9899-0faafd90daa3.jpg",
+          "url": "https://link.coupang.com/a/jLbLyE6ydw",
+          "_ts": 1798168091.359037
+        },
+        {
           "name": "산코세이카 치즈아몬드 쌀과자 15개입, 65g, 5개",
           "price": "10,510원",
           "discount_rate": 51,
