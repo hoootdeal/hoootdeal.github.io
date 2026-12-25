@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "로랜텍 L자형 100W 5A C to C PD 초고속충전 케이블, 0.5m, 2개",
+          "price": "4,430원",
+          "discount_rate": 74,
+          "priceAt": "12.25 17:46",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/12d2/c961ae9685642a9cadbd2d6db63ab63d78412212cb5262581c6868000155.jpg",
+          "url": "https://link.coupang.com/a/jLzX1ltYab",
+          "_ts": 1798188412.0447512
+        },
+        {
           "name": "JMW BLDC 항공모터 헤어 드라이기 1500W, MG1700, 블랙",
           "price": "45,350원",
           "discount_rate": 61,
@@ -1194,15 +1203,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/13c5/ad0b7742360ce1f729af1f823227b2704ce3eda2fd1a9d754747d539b50f.jpg",
           "url": "https://link.coupang.com/a/jDjbLVqZgW",
           "_ts": 1797757874.0538769
-        },
-        {
-          "name": "몽쉘 생크림케이크 카카오, 204g, 2개",
-          "price": "3,600원",
-          "discount_rate": 24,
-          "priceAt": "12.20 17:32",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/607125559814194-96f7e399-2f8b-4031-897d-639e65d3d06d.jpg",
-          "url": "https://link.coupang.com/a/jDgqlX0Dca",
-          "_ts": 1797755547.0502222
         }
       ]
     },
