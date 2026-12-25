@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "스파게티스토리 치즈듬뿍 스파게티 미트토마토 (냉동), 330g, 1개",
+          "price": "2,980원",
+          "discount_rate": 51,
+          "priceAt": "12.25 09:25",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/5wecytzg/9c86bb064c024e7293209e3b5a4b94bb.jpg",
+          "url": "https://link.coupang.com/a/jK0assU7k4",
+          "_ts": 1798158354.488998
+        },
+        {
           "name": "소화가잘되는우유 초콜릿, 190ml, 24개",
           "price": "14,000원",
           "discount_rate": 24,
@@ -1176,15 +1185,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/188844538974558-8454c26c-e700-4f39-a6a6-4d8126c437f5.png",
           "url": "https://link.coupang.com/a/jCH44g8H3R",
           "_ts": 1797726716.905405
-        },
-        {
-          "name": "청정원 순창 우리쌀로 만든 100% 국산 고추장, 1kg, 3개",
-          "price": "29,280원",
-          "discount_rate": 30,
-          "priceAt": "12.20 08:51",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/885238524267959-ca2c5396-4f68-4e91-8c34-059ebde23303.jpg",
-          "url": "https://link.coupang.com/a/jCFdEzVt6q",
-          "_ts": 1797724314.495727
         }
       ]
     },
