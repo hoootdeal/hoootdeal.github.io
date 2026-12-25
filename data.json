@@ -1176,24 +1176,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/514812914995714-f8a9e0b1-3eac-42b4-98da-21552a8d60d3.png",
           "url": "https://link.coupang.com/a/jEhwUW2PtY",
           "_ts": 1797808533.952918
-        },
-        {
-          "name": "캐치티니핑 프린세스 카, 혼합색상, 1개",
-          "price": "29,800원",
-          "discount_rate": 40,
-          "priceAt": "12.21 07:57",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/10/22/15/0/b3da985c-df8a-4358-8bda-a76ffbdb4ebe.jpg",
-          "url": "https://link.coupang.com/a/jEgeHqGRb2",
-          "_ts": 1797807459.231236
-        },
-        {
-          "name": "G7 블랙 커피, 2g, 100개입, 1개",
-          "price": "10,390원",
-          "discount_rate": 42,
-          "priceAt": "12.21 07:57",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/45f3/84a6e0d08095caa8b16258a7fedf4128831fc4666d15e43fe7c789ae0a77.jpg",
-          "url": "https://link.coupang.com/a/jEgdzE3D0S",
-          "_ts": 1797807439.6207218
         }
       ]
     },
@@ -1202,6 +1184,36 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "이선별 밀크카스테라, 1kg, 1박스",
+          "price": "12,900원",
+          "discount_rate": 59,
+          "priceAt": "12.26 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-05-28/6c7ab71a-3621-4595-8650-ab95f3dc4796.jpeg",
+          "url": "https://toss.shopping/_m/jTzJP1od",
+          "_ts": 1798239688.977948,
+          "_flash": true
+        },
+        {
+          "name": "나이키 에브리데이 쿠션 크루삭스, SX7664-100, 블랙, L, 3개 + 화이트, L, 3개",
+          "price": "16,900원",
+          "discount_rate": 57,
+          "priceAt": "12.26 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/MTlhZGY3/UmFlYlVqVHBTMU5WcEs1YmRxbEpSaHEwcGN0SlVsS252RmkxcTB1V0xuUT0.png",
+          "url": "https://toss.shopping/_m/FYqCSaFw",
+          "_ts": 1798239688.977924,
+          "_flash": true
+        },
+        {
+          "name": "우리쌀 달빛누룽지, 3kg, 1개",
+          "price": "13,100원",
+          "discount_rate": 34,
+          "priceAt": "12.26 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-07-01/34ddb144-7da7-428f-ab20-7605f2dda4a2.jpeg",
+          "url": "https://toss.shopping/_m/H0LDttWe",
+          "_ts": 1798239688.977893,
+          "_flash": true
+        },
         {
           "name": "대한다업 보성에서 자란 블랙보리차, 1.5g, 60개입, 1개",
           "price": "6,000원",
@@ -1794,36 +1806,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-09-28/24f3a059-d302-4026-a43b-817ff2342ca0.jpeg",
           "url": "https://toss.shopping/_m/DDEz5CSp",
           "_ts": 1797807711.1402,
-          "_flash": true
-        },
-        {
-          "name": "양주골호랑떡 우리쌀 현미 떡국떡, 1kg, 2봉",
-          "price": "14,300원",
-          "discount_rate": 24,
-          "priceAt": "12.21 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/YWRjMDU2/QUpacHA1S3QxaVRNSmF2V003TFREZGdVcDRrN0pFdDB5M0hpWWVURGoyc0g.png",
-          "url": "https://toss.shopping/_m/ZEL8W2ho",
-          "_ts": 1797807680.7835221,
-          "_flash": true
-        },
-        {
-          "name": "애슐리 파스타 3종 세트(봉골레크림빠네 + 투움바빠네 + 갈릭 감바스), 1741g, 1개",
-          "price": "24,990원",
-          "discount_rate": 40,
-          "priceAt": "12.21 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-11-26/730a15ab-4c6f-4589-a44e-af7fdb91f6e1.jpeg",
-          "url": "https://toss.shopping/_m/niiulUOq",
-          "_ts": 1797807680.783499,
-          "_flash": true
-        },
-        {
-          "name": "눈누 계란 2단 찜기 DSSM-01Y, 민트, 1개",
-          "price": "8,300원",
-          "discount_rate": 40,
-          "priceAt": "12.21 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-05-14/8cc33aab-fd63-47db-8eae-82eb24ec9ff0.jpeg",
-          "url": "https://toss.shopping/_m/rwJCKqLA",
-          "_ts": 1797807680.783467,
           "_flash": true
         }
       ]
