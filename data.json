@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "고바야시 브레스 펄팜 터지는 캡슐 캔디 30개입 프레셔스 플로럴 향, 6개",
+          "price": "11,910원",
+          "discount_rate": 26,
+          "priceAt": "12.25 14:33",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/b122/2ad95b730eea05ebce27206f8a1408337edff656b9310e73af1dfa5b952d.jpg",
+          "url": "https://link.coupang.com/a/jLmaj4Fo7w",
+          "_ts": 1798176825.3337758
+        },
+        {
           "name": "콘칲 초당옥수수, 104g, 5개",
           "price": "6,130원",
           "discount_rate": 51,
@@ -1185,15 +1194,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1109817051178975-c6487c45-468e-47cc-8f17-68652612234d.jpg",
           "url": "https://link.coupang.com/a/jC5rCyrG20",
           "_ts": 1797746335.691587
-        },
-        {
-          "name": "NUNUHANA여성 볼륨감 데일리 패딩 점퍼 빅사이즈 숏 퀼팅점퍼",
-          "price": "9,800원",
-          "discount_rate": 63,
-          "priceAt": "12.20 14:26",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/84e9/91c1293056e90114bc840833925b63d95f9a99da94abacde4161822d7a3d.png",
-          "url": "https://link.coupang.com/a/jC26ndpK9s",
-          "_ts": 1797744367.543454
         }
       ]
     },
