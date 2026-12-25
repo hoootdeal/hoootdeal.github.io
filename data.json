@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "산토리 교토 이에몬 녹차, 600ml, 24개",
+          "price": "20,720원",
+          "discount_rate": 51,
+          "priceAt": "12.25 18:53",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/1722/f957d9db5661f7477ce81228a716477c07c14cb4e42d35c23ed3b77a2bc9.jpg",
+          "url": "https://link.coupang.com/a/jLEHAqYVGu",
+          "_ts": 1798192388.335165
+        },
+        {
           "name": "카루비 캇파에비센 26g x 24봉지, 1개",
           "price": "5,900원",
           "discount_rate": 41,
@@ -1194,15 +1203,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/df7e/bdeadb07ecd78abc8cd5305d53bde5de46e4e10f807bb06f6110f8dff12b.jpg",
           "url": "https://link.coupang.com/a/jDolHgJKsS",
           "_ts": 1797762209.501765
-        },
-        {
-          "name": "코코팜 피치핑크 복숭아, 240ml, 30개",
-          "price": "12,900원",
-          "discount_rate": 35,
-          "priceAt": "12.20 18:46",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/60675041199487-d868b7a4-2fd5-4fb7-a93b-0232c7886c8a.png",
-          "url": "https://link.coupang.com/a/jDlIP9Cnee",
-          "_ts": 1797759999.4269
         }
       ]
     },
