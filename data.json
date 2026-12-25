@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "데니그리스 유기농 사과식초, 500ml, 2개",
+          "price": "6,700원",
+          "discount_rate": 36,
+          "priceAt": "12.25 11:31",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/20658933426965-9c6a2737-fde8-4987-873d-f10f62e9e0cd.jpg",
+          "url": "https://link.coupang.com/a/jK899MfAKi",
+          "_ts": 1798165906.856363
+        },
+        {
           "name": "카누 다크 로스트 아메리카노 원두커피스틱, 1.6g, 60개입, 1개",
           "price": "11,400원",
           "discount_rate": 39,
@@ -1158,24 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/265200381119219-2e65c9c4-f923-4e6c-a311-bc8c1daa83d9.jpg",
           "url": "https://link.coupang.com/a/jCRF3bIU9I",
           "_ts": 1797734775.470232
-        },
-        {
-          "name": "퀸센스 데일리 사각 후라이팬, 1세트, 그레이, 27cm",
-          "price": "9,900원",
-          "discount_rate": 50,
-          "priceAt": "12.20 11:01",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2024/07/24/11/5/58ea7516-d456-4c59-ad94-6d1ce2b7bd87.jpg",
-          "url": "https://link.coupang.com/a/jCOt84d1sO",
-          "_ts": 1797732096.977622
-        },
-        {
-          "name": "바닐라코 에센스 스킨 톤업 BB 틴티드 모이스처라이저 크림 SPF50+ PA++++, 01 로지, 35ml, 2개",
-          "price": "13,620원",
-          "discount_rate": 53,
-          "priceAt": "12.20 10:53",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1069072268853620-76f8d81f-078f-435d-a2ee-5c7646cc4a45.jpg",
-          "url": "https://link.coupang.com/a/jCNT2jsxxs",
-          "_ts": 1797731607.010945
         }
       ]
     },
@@ -1825,15 +1816,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/OWQwMTlk/QUo5c002eHB6c2lTbGpNbG15bnVadWJhVE5iWjJUTTNTaTIyYld6clVETFY.png",
           "url": "https://toss.shopping/_m/7939Jjct",
           "_ts": 1797739247.845005
-        },
-        {
-          "name": "국내산 1등급 발골 통 돼지머리, 2.8kg 이상, 1개",
-          "price": "31,200원",
-          "discount_rate": 44,
-          "priceAt": "12.20 11:01",
-          "image": "https://shopping.toss.im/live/taca/ai/NWExODcz/QU1xTWNqUGxwLzFzSy9tTGpOTnIvQTN5TVBKbHgwSU1ad3pwRGhzaHZmdng.png",
-          "url": "https://toss.shopping/_m/rE4bUry6",
-          "_ts": 1797732071.216266
         }
       ]
     }
