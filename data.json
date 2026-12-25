@@ -1212,6 +1212,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "대한다업 보성에서 자란 블랙보리차, 1.5g, 60개입, 1개",
+          "price": "6,000원",
+          "discount_rate": 30,
+          "priceAt": "12.25 20:18",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/YTc1YTIy/QUttWVlPbmdkT2k4N1dSQzhiR2N1VTVXSmlEV09aNVVOdUJ6Q2ZJYjhyNEo.png",
+          "url": "https://toss.shopping/_m/9opr7Tx7",
+          "_ts": 1798197523.3757749
+        },
+        {
           "name": "산과들에 원데이발란스 그린라벨, 20g, 50봉",
           "price": "16,370원",
           "discount_rate": 31,
