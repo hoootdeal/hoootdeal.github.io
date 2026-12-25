@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "마루짱 거친 한창 때기쓰네 우동108g× 12개",
+          "price": "14,430원",
+          "discount_rate": 29,
+          "priceAt": "12.25 19:36",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/0860/7b3e0aed264f44121a81e70211796154bd2a6e503b77fc9ee580f2e85cd5.jpg",
+          "url": "https://link.coupang.com/a/jLHLFsWuaW",
+          "_ts": 1798194962.976704
+        },
+        {
           "name": "산토리 교토 이에몬 녹차, 600ml, 24개",
           "price": "20,720원",
           "discount_rate": 51,
@@ -1843,15 +1852,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/ZjFmM2I2/ZVV6MHlmWTBQYW1VdHNGcmtyUld3OUhtQVBGeDR1ZkRpc0xKa1NLN2VpOD0.png",
           "url": "https://toss.shopping/_m/7BYlkIx7",
           "_ts": 1797764331.613481
-        },
-        {
-          "name": "루카스나인 시그니처 더블샷라떼 제로슈거, 13.5g, 30개, 1개",
-          "price": "9,900원",
-          "discount_rate": 31,
-          "priceAt": "12.20 19:35",
-          "image": "https://shopping.toss.im/live/temp/2026-08-27/c471dafc-37d1-4d5b-8869-fa5edaca2397.jpeg",
-          "url": "https://toss.shopping/_m/nlLnH3zq",
-          "_ts": 1797762956.473247
         }
       ]
     }
