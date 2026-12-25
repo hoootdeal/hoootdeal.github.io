@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "프레시지 중식대가 여경래의 짬뽕 2인분 (냉동), 1.46kg, 3개",
+          "price": "18,700원",
+          "discount_rate": 30,
+          "priceAt": "12.25 12:34",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/565074471023772-90e1e454-8a2a-4dcd-a97a-9cc01d4b6578.jpg",
+          "url": "https://link.coupang.com/a/jLdFvdi9gi",
+          "_ts": 1798169689.29541
+        },
+        {
           "name": "치토스 매콤달콤한맛, 82g, 16개",
           "price": "12,140원",
           "discount_rate": 24,
