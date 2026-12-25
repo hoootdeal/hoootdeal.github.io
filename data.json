@@ -1176,15 +1176,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1069072268853620-76f8d81f-078f-435d-a2ee-5c7646cc4a45.jpg",
           "url": "https://link.coupang.com/a/jCNT2jsxxs",
           "_ts": 1797731607.010945
-        },
-        {
-          "name": "다향 훈제오리 슬라이스, 400g, 1개",
-          "price": "6,650원",
-          "discount_rate": 27,
-          "priceAt": "12.20 10:09",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/423454296051743-bbf59560-0dc5-4637-915f-f58174acafd7.jpg",
-          "url": "https://link.coupang.com/a/jCKMxWWTaS",
-          "_ts": 1797728984.822856
         }
       ]
     },
@@ -1193,6 +1184,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "생칼국수면, 6인분, 멸치스프 6봉, 1개",
+          "price": "6,990원",
+          "discount_rate": 48,
+          "priceAt": "12.25 10:13",
+          "image": "https://shopping.toss.im/live/taca/ai/OTk2MjAx/TS9MSTJHaHFtQVBvQzJFNE9laFBBbkZ2QmcrVnJjL29QNkQydlp3ZFdsQT0.png",
+          "url": "https://toss.shopping/_m/tJ1Oupek",
+          "_ts": 1798161202.154559
+        },
         {
           "name": "쉼표365 매일 상쾌한 구취케어 플러스 치약, 250g, 4개",
           "price": "9,880원",
