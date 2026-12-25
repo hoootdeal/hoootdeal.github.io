@@ -1203,6 +1203,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "셰프초이스 한입 너비아니, 750g, 1개",
+          "price": "7,900원",
+          "discount_rate": 46,
+          "priceAt": "12.25 14:05",
+          "image": "https://shopping.toss.im/live/temp/2026-07-01/2b36eac4-436d-472b-b21f-661ed0ccc36e.png",
+          "url": "https://toss.shopping/_m/NOvpLVKB",
+          "_ts": 1798175155.527592
+        },
+        {
           "name": "잇츠미 퓨어 생리대, 중형, 12매입, 8팩",
           "price": "9,900원",
           "discount_rate": 63,
