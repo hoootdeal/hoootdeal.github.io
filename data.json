@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "카루비 캇파에비센 26g x 24봉지, 1개",
+          "price": "5,900원",
+          "discount_rate": 41,
+          "priceAt": "12.25 18:16",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/fb16/839b9778819628020d774a94d3bc866c12dbe4df69b7e9e7d5173eb9f192.jpg",
+          "url": "https://link.coupang.com/a/jLB5NRT65I",
+          "_ts": 1798190195.377295
+        },
+        {
           "name": "로랜텍 L자형 100W 5A C to C PD 초고속충전 케이블, 0.5m, 2개",
           "price": "4,430원",
           "discount_rate": 74,
@@ -1194,15 +1203,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/60675041199487-d868b7a4-2fd5-4fb7-a93b-0232c7886c8a.png",
           "url": "https://link.coupang.com/a/jDlIP9Cnee",
           "_ts": 1797759999.4269
-        },
-        {
-          "name": "맥널티커피 스테비아 제로슈가 핫초코 라떼, 15g, 30개입, 1개",
-          "price": "8,400원",
-          "discount_rate": 25,
-          "priceAt": "12.20 18:11",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/13c5/ad0b7742360ce1f729af1f823227b2704ce3eda2fd1a9d754747d539b50f.jpg",
-          "url": "https://link.coupang.com/a/jDjbLVqZgW",
-          "_ts": 1797757874.0538769
         }
       ]
     },
@@ -1852,15 +1852,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-08-27/c471dafc-37d1-4d5b-8869-fa5edaca2397.jpeg",
           "url": "https://toss.shopping/_m/nlLnH3zq",
           "_ts": 1797762956.473247
-        },
-        {
-          "name": "빌리스홈 퍼팩트 클린 실내건조 캡슐세제, 라벤더, 8g, 200개입, 1팩",
-          "price": "8,000원",
-          "discount_rate": 60,
-          "priceAt": "12.20 18:09",
-          "image": "https://shopping.toss.im/live/temp/2026-07-23/055ff865-d00c-483d-8621-71cf4028d910.jpeg",
-          "url": "https://toss.shopping/_m/Z35QHPu3",
-          "_ts": 1797757752.9986079
         }
       ]
     }
