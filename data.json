@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "JMW BLDC 항공모터 헤어 드라이기 1500W, MG1700, 블랙",
+          "price": "45,350원",
+          "discount_rate": 61,
+          "priceAt": "12.25 17:09",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/bbb9/0f4f409a7315310a860b57d87f0c233d5a24649ba2ceb0af49ef2c3d3b2b.jpg",
+          "url": "https://link.coupang.com/a/jLxh4hlP1U",
+          "_ts": 1798186165.1899111
+        },
+        {
           "name": "유니레버 썬 식기세척기용 타블렛 세제 베이킹소다 앤 소금 50개입, 500g, 2개",
           "price": "12,500원",
           "discount_rate": 33,
@@ -1194,15 +1203,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/607125559814194-96f7e399-2f8b-4031-897d-639e65d3d06d.jpg",
           "url": "https://link.coupang.com/a/jDgqlX0Dca",
           "_ts": 1797755547.0502222
-        },
-        {
-          "name": "롬앤 베러 댄 팔레트, 09드리미라일락가든, 1개",
-          "price": "14,600원",
-          "discount_rate": 38,
-          "priceAt": "12.20 16:55",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/116652212814260-e99c814a-6833-4f75-a0ce-76c108d4918f.jpg",
-          "url": "https://link.coupang.com/a/jDdM2yGd6O",
-          "_ts": 1797753338.80849
         }
       ]
     },
@@ -1852,15 +1852,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-07-23/055ff865-d00c-483d-8621-71cf4028d910.jpeg",
           "url": "https://toss.shopping/_m/Z35QHPu3",
           "_ts": 1797757752.9986079
-        },
-        {
-          "name": "트루나 군고구마빠, 50g, 10팩",
-          "price": "11,490원",
-          "discount_rate": 42,
-          "priceAt": "12.20 16:50",
-          "image": "https://shopping.toss.im/live/temp/2026-11-13/749db5e5-9a39-4966-b4ef-3a5a037e0392.jpeg",
-          "url": "https://toss.shopping/_m/9bD4AaKx",
-          "_ts": 1797753050.902517
         }
       ]
     }
