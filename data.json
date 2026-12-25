@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "일본 Nissin Yakisoba 닛신 UFO 야키소바 라멘 컵라면 도시락 대용량 167g, 12개",
+          "price": "21,240원",
+          "discount_rate": 53,
+          "priceAt": "12.25 20:16",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/121e/342a632963bb8e6dc8491734f2c8dc5caeead27967db083df7b57ea0e3db.jpg",
+          "url": "https://link.coupang.com/a/jLKGSpB6ZM",
+          "_ts": 1798197416.047495
+        },
+        {
           "name": "마루짱 거친 한창 때기쓰네 우동108g× 12개",
           "price": "14,430원",
           "discount_rate": 29,
@@ -1194,15 +1203,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/283177914078179-bb3156a2-26bb-46a4-909a-e3ecaa98f1cb.jpg",
           "url": "https://link.coupang.com/a/jDsJfJESPc",
           "_ts": 1797765882.997185
-        },
-        {
-          "name": "코코씸 코코넛 밀크 무설탕 무첨가, 1L, 1개",
-          "price": "8,480원",
-          "discount_rate": 23,
-          "priceAt": "12.20 20:05",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/c527/0d8cccffc34fac5610c6ae1dafd12eefacd530d24daff9ff3242d8b4fccb.png",
-          "url": "https://link.coupang.com/a/jDrkNjXsVU",
-          "_ts": 1797764712.112331
         }
       ]
     },
@@ -1843,15 +1843,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-08-19/ea6c4e7b-c15a-4c97-8630-d96f9bb57724.jpeg",
           "url": "https://toss.shopping/_m/7pIA0Ydx",
           "_ts": 1797766072.1305852
-        },
-        {
-          "name": "야채피아 유럽피안 샐러드 모듬 쌈채소, 1kg, 1개",
-          "price": "8,900원",
-          "discount_rate": 55,
-          "priceAt": "12.20 19:58",
-          "image": "https://shopping.toss.im/live/taca/ai/ZjFmM2I2/ZVV6MHlmWTBQYW1VdHNGcmtyUld3OUhtQVBGeDR1ZkRpc0xKa1NLN2VpOD0.png",
-          "url": "https://toss.shopping/_m/7BYlkIx7",
-          "_ts": 1797764331.613481
         }
       ]
     }
