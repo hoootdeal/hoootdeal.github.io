@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "프레샤인 못난이사과, 3kg, 1개",
+          "price": "11,320원",
+          "discount_rate": 27,
+          "priceAt": "12.25 13:46",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/548721561247931-060cd3ee-a574-4dc6-81a1-dbb08c2031fe.jpg",
+          "url": "https://link.coupang.com/a/jLiL916cyi",
+          "_ts": 1798173978.693822
+        },
+        {
           "name": "석관동떡볶이 국물 떡볶이 (밀떡) (냉동), 4개, 490g",
           "price": "12,110원",
           "discount_rate": 52,
@@ -1176,15 +1185,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/84e9/91c1293056e90114bc840833925b63d95f9a99da94abacde4161822d7a3d.png",
           "url": "https://link.coupang.com/a/jC26ndpK9s",
           "_ts": 1797744367.543454
-        },
-        {
-          "name": "Apple 정품 애플워치 스포츠 밴드, 네이비 블루, 46mm, M/L, 1개",
-          "price": "47,500원",
-          "discount_rate": 37,
-          "priceAt": "12.20 13:35",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/09/10/16/9/b667ebd1-d798-40ab-baa8-5b38c34558d4.jpg",
-          "url": "https://link.coupang.com/a/jCZsnoGaKj",
-          "_ts": 1797741307.7314959
         }
       ]
     },
