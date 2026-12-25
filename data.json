@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "유니레버 썬 식기세척기용 타블렛 세제 베이킹소다 앤 소금 50개입, 500g, 2개",
+          "price": "12,500원",
+          "discount_rate": 33,
+          "priceAt": "12.25 16:31",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/415626065407355-d0563bdf-b7fe-4df5-a5ba-0669ac0d5378.png",
+          "url": "https://link.coupang.com/a/jLuw77Ph7s",
+          "_ts": 1798183864.125916
+        },
+        {
           "name": "강고집 육수한포, 2개, 80g",
           "price": "7,450원",
           "discount_rate": 42,
@@ -1194,15 +1203,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/116652212814260-e99c814a-6833-4f75-a0ce-76c108d4918f.jpg",
           "url": "https://link.coupang.com/a/jDdM2yGd6O",
           "_ts": 1797753338.80849
-        },
-        {
-          "name": "코멧 홈 누빔 매트리스 패드, 네이비, 슈퍼싱글",
-          "price": "7,890원",
-          "discount_rate": 34,
-          "priceAt": "12.20 16:14",
-          "image": "https://img5a.coupangcdn.com/image/retail/images/393669645735-ed0ec7f1-2d9e-4796-a1eb-68c49f1d49e2.jpg",
-          "url": "https://link.coupang.com/a/jDaOYwgz8K",
-          "_ts": 1797750849.158918
         }
       ]
     },
