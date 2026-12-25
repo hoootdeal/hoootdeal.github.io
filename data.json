@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "산코세이카 치즈아몬드 쌀과자 15개입, 65g, 5개",
+          "price": "10,510원",
+          "discount_rate": 51,
+          "priceAt": "12.25 12:07",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/eb81/e391e5c08fc44801e23b94f1686c45b41e9ac8573bb2eb4d7a238ba4f19d.jpg",
+          "url": "https://link.coupang.com/a/jLbG9JoMSG",
+          "_ts": 1798168034.346795
+        },
+        {
           "name": "데니그리스 유기농 사과식초, 500ml, 2개",
           "price": "6,700원",
           "discount_rate": 36,
@@ -1158,15 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/e73f/c5184ce04584b8acce607fd2a5d5183590c0b2b178e23d6b092824efdd39.png",
           "url": "https://link.coupang.com/a/jCWxRUyQdE",
           "_ts": 1797738859.3537989
-        },
-        {
-          "name": "피죤 건조기용 오리지널 드라이시트 섬유유연제 핑크로즈 본품, 80매, 2개",
-          "price": "8,760원",
-          "discount_rate": 35,
-          "priceAt": "12.20 11:46",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/265200381119219-2e65c9c4-f923-4e6c-a311-bc8c1daa83d9.jpg",
-          "url": "https://link.coupang.com/a/jCRF3bIU9I",
-          "_ts": 1797734775.470232
         }
       ]
     },
