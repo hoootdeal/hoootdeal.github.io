@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "요시미 YOSHIMI 삿포로 Oh! 토우키비 구운 옥수수 과자 18g x10봉지, 1개, 180g",
+          "price": "7,810원",
+          "discount_rate": 52,
+          "priceAt": "12.26 07:45",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/d11d/bc14b6d33b60ba8d452f02840b3f28c961f620b249f022b8eddfed64a89d.jpg",
+          "url": "https://link.coupang.com/a/jMxSSyjSeG",
+          "_ts": 1798238720.9130082
+        },
+        {
           "name": "쉬바 멜티 고양이 파우치 20p, 혼합맛(가다랑어/가다랑어와연어), 240g, 1개",
           "price": "4,710원",
           "discount_rate": 36,
@@ -1185,15 +1194,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/45f3/84a6e0d08095caa8b16258a7fedf4128831fc4666d15e43fe7c789ae0a77.jpg",
           "url": "https://link.coupang.com/a/jEgdzE3D0S",
           "_ts": 1797807439.6207218
-        },
-        {
-          "name": "모리나가 하이츄 사우어 레몬맛, 57g, 12개",
-          "price": "7,050원",
-          "discount_rate": 40,
-          "priceAt": "12.21 07:14",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/91ba/21a6cd30c61856bc3902483d5a36699592a13957eab48f0a2fddf4296049.jpg",
-          "url": "https://link.coupang.com/a/jEc78yJ2No",
-          "_ts": 1797804841.872063
         }
       ]
     },
