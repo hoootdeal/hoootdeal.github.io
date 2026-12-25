@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "콘칲 초당옥수수, 104g, 5개",
+          "price": "6,130원",
+          "discount_rate": 51,
+          "priceAt": "12.25 13:54",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/f5cd1e70-2475-4e7a-8753-f1cc346ae81d14464856623427092160.png",
+          "url": "https://link.coupang.com/a/jLjmG8Ylvo",
+          "_ts": 1798174472.384485
+        },
+        {
           "name": "프레샤인 못난이사과, 3kg, 1개",
           "price": "11,320원",
           "discount_rate": 27,
@@ -1825,15 +1834,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-11-13/749db5e5-9a39-4966-b4ef-3a5a037e0392.jpeg",
           "url": "https://toss.shopping/_m/9bD4AaKx",
           "_ts": 1797753050.902517
-        },
-        {
-          "name": "할리스 블랙아리아 아메리카노, 550ml, 24개",
-          "price": "21,700원",
-          "discount_rate": 71,
-          "priceAt": "12.20 13:51",
-          "image": "https://shopping.toss.im/live/taca/ai/v2/OWMwNDcy/QVBIUDhhOFBFd096T0h5K1hNZURRNnM0Zkx3MDlZSExTVkorTmJhdEVNNTU.png",
-          "url": "https://toss.shopping/_m/TaLlqz4A",
-          "_ts": 1797742289.508184
         }
       ]
     }
