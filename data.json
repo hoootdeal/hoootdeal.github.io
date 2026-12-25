@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "강고집 육수한포, 2개, 80g",
+          "price": "7,450원",
+          "discount_rate": 42,
+          "priceAt": "12.25 15:13",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1060257672761382-c556b2ca-bee1-44b6-b698-03d2813d47d7.jpg",
+          "url": "https://link.coupang.com/a/jLo0PE4Hca",
+          "_ts": 1798179215.6850529
+        },
+        {
           "name": "모던하우스 포르타 컴팩트 책상 정리함, 아이보리, 1개",
           "price": "5,000원",
           "discount_rate": 32,
@@ -1194,15 +1203,6 @@
           "image": "https://img5a.coupangcdn.com/image/retail/images/393669645735-ed0ec7f1-2d9e-4796-a1eb-68c49f1d49e2.jpg",
           "url": "https://link.coupang.com/a/jDaOYwgz8K",
           "_ts": 1797750849.158918
-        },
-        {
-          "name": "장가네제과 수제 화이트 케이크시트 2호 (냉동), 270g, 1개",
-          "price": "5,660원",
-          "discount_rate": 24,
-          "priceAt": "12.20 14:58",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1109817051178975-c6487c45-468e-47cc-8f17-68652612234d.jpg",
-          "url": "https://link.coupang.com/a/jC5rCyrG20",
-          "_ts": 1797746335.691587
         }
       ]
     },
