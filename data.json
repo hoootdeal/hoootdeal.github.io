@@ -1185,6 +1185,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "쏘울너츠 100프로 땅콩버터, 슈퍼 크런치 + 스무스, 1kg, 1세트",
+          "price": "8,800원",
+          "discount_rate": 64,
+          "priceAt": "12.26 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-08-18/ee5c1c02-9eff-448b-9050-c6f463d5ee44.jpeg",
+          "url": "https://toss.shopping/_m/3bsfdYE7",
+          "_ts": 1798239716.500528,
+          "_flash": true
+        },
+        {
+          "name": "밀레의공방 주먹 쑥송편, 녹두, 2kg, 1개",
+          "price": "24,600원",
+          "discount_rate": 33,
+          "priceAt": "12.26 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-09-01/072ae27a-41e3-4e70-9b32-d8940acfaea2.png",
+          "url": "https://toss.shopping/_m/vuCYaeQC",
+          "_ts": 1798239716.5005062,
+          "_flash": true
+        },
+        {
+          "name": "빌트루 진한 보리차 진액 원액, 1kg, 1개",
+          "price": "12,930원",
+          "discount_rate": 63,
+          "priceAt": "12.26 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/Y2VkY2Y4/SFV3RlhjbzdQOE0zL3RFODZ1UDlITGU4Y3NPTUhJcjBjVWtLSjFFSjlkZz0.png",
+          "url": "https://toss.shopping/_m/VJ0ZrrY8",
+          "_ts": 1798239716.5004768,
+          "_flash": true
+        },
+        {
           "name": "이선별 밀크카스테라, 1kg, 1박스",
           "price": "12,900원",
           "discount_rate": 59,
@@ -1777,36 +1807,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/v2/YTkxZTdi/ZFl5VDhXNGJHczd6OGN3eFoweXhCaWt4WGl6Mk1jRzhHd1UrRnRoMHQ4az0.png",
           "url": "https://toss.shopping/_m/D7rpsGVl",
           "_ts": 1797821537.171556
-        },
-        {
-          "name": "헬로바이오 올리브오일 100% 엑스트라버진 식물성 캡슐, 30캡슐, 3박스",
-          "price": "10,900원",
-          "discount_rate": 81,
-          "priceAt": "12.21 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-08-14/0a20959e-105f-4864-acd2-ad8bc7bde2fc.jpeg",
-          "url": "https://toss.shopping/_m/Vw8TyhJu",
-          "_ts": 1797807711.1402571,
-          "_flash": true
-        },
-        {
-          "name": "아스파시아 모이스트 업 페이스 미스트 알로에, 150ml, 2개",
-          "price": "6,900원",
-          "discount_rate": 65,
-          "priceAt": "12.21 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-05-08/59a26a03-9718-4476-b36a-d7c975777b01.png",
-          "url": "https://toss.shopping/_m/hbVN5gks",
-          "_ts": 1797807711.140231,
-          "_flash": true
-        },
-        {
-          "name": "하루견과 The오리지널, 20g, 20봉",
-          "price": "12,300원",
-          "discount_rate": 38,
-          "priceAt": "12.21 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-09-28/24f3a059-d302-4026-a43b-817ff2342ca0.jpeg",
-          "url": "https://toss.shopping/_m/DDEz5CSp",
-          "_ts": 1797807711.1402,
-          "_flash": true
         }
       ]
     }
