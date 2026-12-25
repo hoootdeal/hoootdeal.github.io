@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "미샤 레이어링 핏 쿠션 세미 글로우 15g, 21 바닐라, 1개",
+          "price": "6,910원",
+          "discount_rate": 43,
+          "priceAt": "12.26 08:25",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/05/16/17/5/402722c3-c9c5-4527-9a60-c7a94d604e25.jpg",
+          "url": "https://link.coupang.com/a/jMAKQN7btk",
+          "_ts": 1798241129.134447
+        },
+        {
           "name": "요시미 YOSHIMI 삿포로 Oh! 토우키비 구운 옥수수 과자 18g x10봉지, 1개, 180g",
           "price": "7,810원",
           "discount_rate": 52,
@@ -1158,24 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/99782d24-9a12-4389-9526-5ab9177f99a514278881566825721050.png",
           "url": "https://link.coupang.com/a/jEnI23jaRU",
           "_ts": 1797813739.29422
-        },
-        {
-          "name": "꼬북칩 카라멜팝콘맛, 108g, 3개",
-          "price": "4,150원",
-          "discount_rate": 27,
-          "priceAt": "12.21 08:19",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/295053405494024-680ca66b-abf8-44a9-9ad5-f989fa914dba.jpg",
-          "url": "https://link.coupang.com/a/jEhP2uraIm",
-          "_ts": 1797808795.969297
-        },
-        {
-          "name": "오리온 왕꿈틀이 젤리, 67g, 10개",
-          "price": "5,470원",
-          "discount_rate": 25,
-          "priceAt": "12.21 08:15",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/514812914995714-f8a9e0b1-3eac-42b4-98da-21552a8d60d3.png",
-          "url": "https://link.coupang.com/a/jEhwUW2PtY",
-          "_ts": 1797808533.952918
         }
       ]
     },
