@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "NUNUHANA여성 볼륨감 데일리 패딩 점퍼 빅사이즈 숏 퀼팅점퍼",
+          "price": "8,820원",
+          "discount_rate": 67,
+          "priceAt": "12.26 15:12",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/84e9/91c1293056e90114bc840833925b63d95f9a99da94abacde4161822d7a3d.png",
+          "url": "https://link.coupang.com/a/jM3OhZiZgW",
+          "_ts": 1798265526.53608
+        },
+        {
           "name": "오앤오 여성용 데일리 슬림 벨트 2종 세트",
           "price": "3,900원",
           "discount_rate": 34,
@@ -1176,24 +1185,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/81923638440724-208c40ad-f14f-48e0-9eb3-c0f37a5c682b.jpg",
           "url": "https://link.coupang.com/a/jEPcZQX7IG",
           "_ts": 1797836816.045037
-        },
-        {
-          "name": "오뚜기 진라면 순한맛 120g, 15개",
-          "price": "6,930원",
-          "discount_rate": 31,
-          "priceAt": "12.21 14:48",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/167889026956268-a9c8c3d1-71c1-40e7-b136-5dedf5d51072.png",
-          "url": "https://link.coupang.com/a/jEJDE2lj9o",
-          "_ts": 1797832137.137863
-        },
-        {
-          "name": "팔도 아리 모던누들 후추라볶이 컵 130g, 3개",
-          "price": "1,860원",
-          "discount_rate": 47,
-          "priceAt": "12.21 14:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/a1268c6b-ccc4-495a-ae1a-55d02ad5abfc17134576578372957317.png",
-          "url": "https://link.coupang.com/a/jEICrUDNNA",
-          "_ts": 1797831283.022437
         }
       ]
     },
@@ -1825,15 +1816,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-08-25/2f72eb9e-beb9-440e-b752-44ee3fb0ea19.jpeg",
           "url": "https://toss.shopping/_m/LlKySMWg",
           "_ts": 1797837071.1178539
-        },
-        {
-          "name": "성분에디터 실크 펩타이드 인텐시브 리프팅앰플, 60ml, 1개",
-          "price": "15,500원",
-          "discount_rate": 79,
-          "priceAt": "12.21 14:35",
-          "image": "https://shopping.toss.im/live/temp/2026-06-08/b7ae3ad7-2bb8-40b1-9e4e-671c2598d040.jpeg",
-          "url": "https://toss.shopping/_m/hFYSd7fk",
-          "_ts": 1797831300.106318
         }
       ]
     }
