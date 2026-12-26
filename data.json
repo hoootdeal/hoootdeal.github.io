@@ -1158,6 +1158,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "GAP 실속 사과(부사), 1.3kg, 1개",
+          "price": "6,000원",
+          "discount_rate": 60,
+          "priceAt": "12.26 20:09",
+          "image": "https://shopping.toss.im/live/temp/2026-12-18/70866924-3eb0-40bb-9352-539b00c794b6.jpg",
+          "url": "https://toss.shopping/_m/lOP9Pkng",
+          "_ts": 1798283343.504277
+        },
+        {
           "name": "코주부 밀가루 없는 3분 어묵탕, 210g, 4팩",
           "price": "11,800원",
           "discount_rate": 40,
