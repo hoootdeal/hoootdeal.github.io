@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "모나미 굵은글씨용 네임펜 M, 청색, 12개",
+          "price": "5,600원",
+          "discount_rate": 34,
+          "priceAt": "12.26 20:23",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/68485203742116-9f52f8a1-a8b1-4153-906e-295c0541614a.bin",
+          "url": "https://link.coupang.com/a/jNp5WhoqHc",
+          "_ts": 1798284235.83191
+        },
+        {
           "name": "다시다 명품골드 조개, 300g, 2개",
           "price": "8,700원",
           "discount_rate": 38,
@@ -1140,15 +1149,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/276431119033486-6b657132-2577-47ed-ab81-e0103864f31b.jpg",
           "url": "https://link.coupang.com/a/jE9Sk5ZUTQ",
           "_ts": 1797854168.396564
-        },
-        {
-          "name": "하림 무항생제 인증 마늘 듬뿍 닭볶음탕 밀키트, 1.085kg, 1개",
-          "price": "7,230원",
-          "discount_rate": 46,
-          "priceAt": "12.21 20:18",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/71331662173160-47a3c7b0-0822-4ba0-97f6-2fbe6437260a.jpg",
-          "url": "https://link.coupang.com/a/jE7aXokFoW",
-          "_ts": 1797851902.412502
         }
       ]
     },
@@ -1789,15 +1789,6 @@
           "url": "https://toss.shopping/_m/tjYAEZyw",
           "_ts": 1797894079.4877849,
           "_flash": true
-        },
-        {
-          "name": "고깃집왕건 고추장 제육볶음, 1kg, 1개",
-          "price": "10,800원",
-          "discount_rate": 35,
-          "priceAt": "12.21 20:23",
-          "image": "https://shopping.toss.im/live/temp/2026-08-19/9c712c76-a897-4ea2-b0fa-65745c84abb8.jpeg",
-          "url": "https://toss.shopping/_m/jN9Oilad",
-          "_ts": 1797852225.016924
         }
       ]
     }
