@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "다시다 명품골드 조개, 300g, 2개",
+          "price": "8,700원",
+          "discount_rate": 38,
+          "priceAt": "12.26 19:46",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1160713312155446-88ffd5d0-33cf-40de-86e8-fb2534f48766.jpg",
+          "url": "https://link.coupang.com/a/jNnoyHEAE0",
+          "_ts": 1798281969.545755
+        },
+        {
           "name": "기본에 이런 2겹 식빵수세미, 6개입, 1개",
           "price": "5,950원",
           "discount_rate": 38,
@@ -1140,15 +1149,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/71331662173160-47a3c7b0-0822-4ba0-97f6-2fbe6437260a.jpg",
           "url": "https://link.coupang.com/a/jE7aXokFoW",
           "_ts": 1797851902.412502
-        },
-        {
-          "name": "우주인피자 허니갈릭 페퍼로니 (냉동), 386g, 1개입, 1개",
-          "price": "6,230원",
-          "discount_rate": 30,
-          "priceAt": "12.21 19:40",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/379839483877216-882cdee0-fe98-4978-a79b-45cf714e1fda.jpg",
-          "url": "https://link.coupang.com/a/jE4uKxsgA8",
-          "_ts": 1797849650.219129
         }
       ]
     },
