@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "아이존 안녕오리 책상 지우개 진공청소기, 옐로우, 1개",
+          "price": "7,200원",
+          "discount_rate": 46,
+          "priceAt": "12.26 11:48",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/06/16/11/8/44b47e4a-3f61-4b13-8ee4-12d3f894b411.jpg",
+          "url": "https://link.coupang.com/a/jMPimngICq",
+          "_ts": 1798253338.663765
+        },
+        {
           "name": "이치란 라멘 치지레면 특제 빨간 비법 가루 포함 133g, 5개",
           "price": "14,810원",
           "discount_rate": 25,
@@ -1176,15 +1185,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/337381849177617-76dad82d-6a79-4f5e-9cff-b38234427429.jpg",
           "url": "https://link.coupang.com/a/jEy6Hx9PVs",
           "_ts": 1797823296.2716742
-        },
-        {
-          "name": "가시제거연구소 가자미 생선까스 5개입 (냉동), 550g, 1개",
-          "price": "10,080원",
-          "discount_rate": 27,
-          "priceAt": "12.21 11:40",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/414045395895591-d3127579-da52-4aad-864f-c23301ac9852.jpg",
-          "url": "https://link.coupang.com/a/jEwaYXGySO",
-          "_ts": 1797820835.293947
         }
       ]
     },
