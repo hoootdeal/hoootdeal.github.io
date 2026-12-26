@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "기본에 이런 2겹 식빵수세미, 6개입, 1개",
+          "price": "5,950원",
+          "discount_rate": 38,
+          "priceAt": "12.26 19:25",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/tvr44k1o/a6d304e451764183a89494d0e01f8680.png",
+          "url": "https://link.coupang.com/a/jNlVxdBOSa",
+          "_ts": 1798280736.214529
+        },
+        {
           "name": "홈럭스 때타올 TPU 샤워장갑 목욕 때밀이 각질관리 고탄성 샤워글러브, 1개, 1개입, 민트 그린",
           "price": "11,900원",
           "discount_rate": 47,
@@ -1140,15 +1149,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/379839483877216-882cdee0-fe98-4978-a79b-45cf714e1fda.jpg",
           "url": "https://link.coupang.com/a/jE4uKxsgA8",
           "_ts": 1797849650.219129
-        },
-        {
-          "name": "피그인더가든 그린믹스 샐러드 키트 5개입, 1개, 400g",
-          "price": "3,770원",
-          "discount_rate": 30,
-          "priceAt": "12.21 19:05",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/336993725464555-66ec9c7f-ae78-4e35-a2ad-f3ffc541d5ea.jpg",
-          "url": "https://link.coupang.com/a/jE1Zq9R37I",
-          "_ts": 1797847546.3182101
         }
       ]
     },
@@ -1789,15 +1789,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-08-19/9c712c76-a897-4ea2-b0fa-65745c84abb8.jpeg",
           "url": "https://toss.shopping/_m/jN9Oilad",
           "_ts": 1797852225.016924
-        },
-        {
-          "name": "본죽 동지팥죽, 330g, 3개",
-          "price": "10,800원",
-          "discount_rate": 35,
-          "priceAt": "12.21 19:09",
-          "image": "https://shopping.toss.im/live/temp/2026-05-22/8cfd0c8b-2927-4d33-9c1f-eaba4e9e3a91.png",
-          "url": "https://toss.shopping/_m/7pEqtlzB",
-          "_ts": 1797847758.117877
         }
       ]
     }
