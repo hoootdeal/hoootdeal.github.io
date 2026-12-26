@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "예일키즈 아동용 오버핏 세리프 맨투맨 +조거팬츠 세트",
+          "price": "28,700원",
+          "discount_rate": 33,
+          "priceAt": "12.26 21:38",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2024/09/06/20/0/5b481e10-3e95-42ad-9348-fda0e297ec78.jpg",
+          "url": "https://link.coupang.com/a/jNvsDu9qPA",
+          "_ts": 1798288739.6486819
+        },
+        {
           "name": "모나미 굵은글씨용 네임펜 M, 청색, 12개",
           "price": "5,600원",
           "discount_rate": 34,
@@ -1131,15 +1140,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/211009997578691-4d54ecc0-5406-4699-ace4-ce606d8d3fc7.jpg",
           "url": "https://link.coupang.com/a/jFeWEo2dA4",
           "_ts": 1797858425.0731268
-        },
-        {
-          "name": "데체코 바질 페스토, 190g, 1개",
-          "price": "4,210원",
-          "discount_rate": 28,
-          "priceAt": "12.21 21:31",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/7d69/8a2f69679c9add173d40bfa6d03693dcd73ea1fe201a1c8419de34102e3c.jpg",
-          "url": "https://link.coupang.com/a/jFcnhb50Fg",
-          "_ts": 1797856265.192254
         }
       ]
     },
