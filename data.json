@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "스타벅스 커피 크래프트 리치 블랙, 2개, 1개입, 260ml",
+          "price": "6,510원",
+          "discount_rate": 32,
+          "priceAt": "12.26 16:26",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/bdedf6ac-85ac-40c7-a80d-059af17ef9a917264213666665607252.png",
+          "url": "https://link.coupang.com/a/jM89pEiHE4",
+          "_ts": 1798270010.164555
+        },
+        {
           "name": "NUNUHANA여성 볼륨감 데일리 패딩 점퍼 빅사이즈 숏 퀼팅점퍼",
           "price": "8,820원",
           "discount_rate": 67,
@@ -1176,15 +1185,6 @@
           "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/67259350191769-f5276818-c54b-441f-bfd5-ac813c1a4e8f.jpg",
           "url": "https://link.coupang.com/a/jEQGJNpHl6",
           "_ts": 1797838056.852287
-        },
-        {
-          "name": "홀리카홀리카 멜로우 글라이딩 펜슬 라이너 0.3g, 05 퓨어 멜로우, 1개",
-          "price": "2,700원",
-          "discount_rate": 55,
-          "priceAt": "12.21 16:06",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/81923638440724-208c40ad-f14f-48e0-9eb3-c0f37a5c682b.jpg",
-          "url": "https://link.coupang.com/a/jEPcZQX7IG",
-          "_ts": 1797836816.045037
         }
       ]
     },
@@ -1816,15 +1816,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/YWEzYzA2/QUpadDNrN25OazdKNWpPNThSak9aSTl5Vzk4czd6UnllOGZRc3JhUDFFdlI.png",
           "url": "https://toss.shopping/_m/9AUNngps",
           "_ts": 1797842292.552497
-        },
-        {
-          "name": "셰프애찬 청양 맵짤이, 225g, 2개",
-          "price": "11,400원",
-          "discount_rate": 62,
-          "priceAt": "12.21 16:11",
-          "image": "https://shopping.toss.im/live/temp/2026-08-25/2f72eb9e-beb9-440e-b752-44ee3fb0ea19.jpeg",
-          "url": "https://toss.shopping/_m/LlKySMWg",
-          "_ts": 1797837071.1178539
         }
       ]
     }
