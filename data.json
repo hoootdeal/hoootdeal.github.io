@@ -1176,15 +1176,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/image_audit/prod/494031f7-4fe5-4059-93a6-832a64bc5388_fixing_v2.png",
           "url": "https://link.coupang.com/a/jETnPGRAbs",
           "_ts": 1797840320.925357
-        },
-        {
-          "name": "얼라이브 멀티 비타 구미, 60정, 2개",
-          "price": "23,620원",
-          "discount_rate": 31,
-          "priceAt": "12.21 16:27",
-          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/67259350191769-f5276818-c54b-441f-bfd5-ac813c1a4e8f.jpg",
-          "url": "https://link.coupang.com/a/jEQGJNpHl6",
-          "_ts": 1797838056.852287
         }
       ]
     },
@@ -1193,6 +1184,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "미미네 오리지널 국물떡볶이, 570g, 4봉",
+          "price": "15,900원",
+          "discount_rate": 31,
+          "priceAt": "12.26 16:46",
+          "image": "https://shopping.toss.im/live/temp/2025-06-16/175dd140-c026-4092-b0fe-83912e77fb2b.png",
+          "url": "https://toss.shopping/_m/HHO7iX4b",
+          "_ts": 1798271199.761578
+        },
         {
           "name": "맛팜 옛고을 찰순대, 400g, 1개 + 푸짐한 내장 모둠, 500g, 1개",
           "price": "7,565원",
