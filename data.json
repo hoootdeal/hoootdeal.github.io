@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "이치란 라멘 치지레면 특제 빨간 비법 가루 포함 133g, 5개",
+          "price": "14,810원",
+          "discount_rate": 25,
+          "priceAt": "12.26 11:26",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/d177/2d10b655eb85c64eb4afe5fe25e3097d34b8785759f8754a0a7b47ff3d68.jpg",
+          "url": "https://link.coupang.com/a/jMNEMDUajY",
+          "_ts": 1798251964.091563
+        },
+        {
           "name": "마이노멀 저당 딸기잼, 320g, 1개",
           "price": "7,200원",
           "discount_rate": 30,
@@ -1176,24 +1185,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/414045395895591-d3127579-da52-4aad-864f-c23301ac9852.jpg",
           "url": "https://link.coupang.com/a/jEwaYXGySO",
           "_ts": 1797820835.293947
-        },
-        {
-          "name": "초정탄산수, 190ml, 30개",
-          "price": "7,630원",
-          "discount_rate": 25,
-          "priceAt": "12.21 11:05",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/84a7/0943035247310d127c1ca4b57300c5c8cbfb3a3b31863fa39e38e268e450.jpg",
-          "url": "https://link.coupang.com/a/jEtGdhjReu",
-          "_ts": 1797818738.170633
-        },
-        {
-          "name": "포카칩 오리온 황치즈, 60g, 3개",
-          "price": "3,220원",
-          "discount_rate": 30,
-          "priceAt": "12.21 10:42",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/5916328943368-a24cb6cd-2050-4483-a0ae-291ff757c8e4.jpg",
-          "url": "https://link.coupang.com/a/jEr2D7NUZw",
-          "_ts": 1797817364.1003861
         }
       ]
     },
