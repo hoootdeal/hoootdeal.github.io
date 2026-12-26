@@ -1176,15 +1176,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/image_audit/stage/manual/3cf7f2cfd916280e66f6459f9a08c2f0b1128f0cad1bede71fdf4a48094c_1792997871080.png",
           "url": "https://link.coupang.com/a/jEF2o1X3LM",
           "_ts": 1797829115.577445
-        },
-        {
-          "name": "복음자리 딸기잼, 500g, 2개",
-          "price": "10,330원",
-          "discount_rate": 25,
-          "priceAt": "12.21 13:17",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/889093156628822-ed7522ed-1897-42a8-a4dc-e10aa1e71c39.jpg",
-          "url": "https://link.coupang.com/a/jEC4w9Yp2W",
-          "_ts": 1797826626.246043
         }
       ]
     },
@@ -1193,6 +1184,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "바이빠세 하이드레이팅 립밤, 무향, 4.8g, 2개입, 2팩",
+          "price": "7,500원",
+          "discount_rate": 45,
+          "priceAt": "12.26 13:32",
+          "image": "https://shopping.toss.im/live/temp/2026-09-17/3848728e-0680-4143-99be-dd29157f3b66.jpeg",
+          "url": "https://toss.shopping/_m/pDm5bdSs",
+          "_ts": 1798259545.1149068
+        },
         {
           "name": "쵱선생 국내산 돼지 내장 부속, 허파 염통 울대, 1kg, 1팩",
           "price": "9,200원",
