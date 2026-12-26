@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "홈럭스 때타올 TPU 샤워장갑 목욕 때밀이 각질관리 고탄성 샤워글러브, 1개, 1개입, 민트 그린",
+          "price": "11,900원",
+          "discount_rate": 47,
+          "priceAt": "12.26 17:39",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/960e/54e70acd387da2b0bd20ddcb0e777ad97615522df7e15a067e23011e9dfe.png",
+          "url": "https://link.coupang.com/a/jNekJ7gtHw",
+          "_ts": 1798274361.572535
+        },
+        {
           "name": "스타벅스 커피 크래프트 리치 블랙, 2개, 1개입, 260ml",
           "price": "6,510원",
           "discount_rate": 32,
@@ -1167,15 +1176,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1676112152840293-d92a14c4-02ce-45d8-af07-109c597e1d03.jpg",
           "url": "https://link.coupang.com/a/jEV89uB3ue",
           "_ts": 1797842642.086267
-        },
-        {
-          "name": "그래놀라하우스 오리지널 리필용, 500g, 1개",
-          "price": "7,840원",
-          "discount_rate": 55,
-          "priceAt": "12.21 17:05",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/image_audit/prod/494031f7-4fe5-4059-93a6-832a64bc5388_fixing_v2.png",
-          "url": "https://link.coupang.com/a/jETnPGRAbs",
-          "_ts": 1797840320.925357
         }
       ]
     },
@@ -1807,15 +1807,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-05-22/8cfd0c8b-2927-4d33-9c1f-eaba4e9e3a91.png",
           "url": "https://toss.shopping/_m/7pEqtlzB",
           "_ts": 1797847758.117877
-        },
-        {
-          "name": "광천파도김 들기름으로 구워 더욱 고소한 광천김, 4g, 32개",
-          "price": "8,750원",
-          "discount_rate": 41,
-          "priceAt": "12.21 17:38",
-          "image": "https://shopping.toss.im/live/taca/ai/YWEzYzA2/QUpadDNrN25OazdKNWpPNThSak9aSTl5Vzk4czd6UnllOGZRc3JhUDFFdlI.png",
-          "url": "https://toss.shopping/_m/9AUNngps",
-          "_ts": 1797842292.552497
         }
       ]
     }
