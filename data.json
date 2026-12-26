@@ -1158,24 +1158,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1178043303785045-38b9c4e0-fe11-49ca-90ab-c952040ec557.jpg",
           "url": "https://link.coupang.com/a/jEZcPbJr9E",
           "_ts": 1797845210.4682481
-        },
-        {
-          "name": "피터래빗 웨이퍼, 초코 + 카푸치노향 + 쿠키앤크림 + 바닐라향, 1개",
-          "price": "7,330원",
-          "discount_rate": 30,
-          "priceAt": "12.21 17:54",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1842024383418033-30f962b5-0d7f-414b-a429-300e94a8263a.jpg",
-          "url": "https://link.coupang.com/a/jEWVNNkZno",
-          "_ts": 1797843298.664714
-        },
-        {
-          "name": "야미얼스 유기농 후르츠 스낵 젤리, 혼합맛(바나나/체리/복숭아/딸기), 178.2g, 1개",
-          "price": "6,830원",
-          "discount_rate": 41,
-          "priceAt": "12.21 17:44",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1676112152840293-d92a14c4-02ce-45d8-af07-109c597e1d03.jpg",
-          "url": "https://link.coupang.com/a/jEV89uB3ue",
-          "_ts": 1797842642.086267
         }
       ]
     },
@@ -1184,6 +1166,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "아리얼 스트레스 릴리빙 퓨어풀 클렌징 티슈, 80매, 3개",
+          "price": "8,320원",
+          "discount_rate": 68,
+          "priceAt": "12.26 18:19",
+          "image": "https://shopping.toss.im/live/temp/2026-04-09/6b154148-aaef-4741-9e15-ee87766cbb12.jpeg",
+          "url": "https://toss.shopping/_m/XskYwoxi",
+          "_ts": 1798276784.0486772
+        },
         {
           "name": "미미네 오리지널 국물떡볶이, 570g, 4봉",
           "price": "15,900원",
