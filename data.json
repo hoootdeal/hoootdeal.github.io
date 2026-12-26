@@ -1194,6 +1194,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "맛팜 옛고을 찰순대, 400g, 1개 + 푸짐한 내장 모둠, 500g, 1개",
+          "price": "7,565원",
+          "discount_rate": 61,
+          "priceAt": "12.26 15:32",
+          "image": "https://shopping.toss.im/live/taca/ai/OWYwY2Jk/TWVZNkVpblkySkRGcE9CaWZEQlU5bDhFeDQ3ME05d00ra00wTEdJSElmcz0.png",
+          "url": "https://toss.shopping/_m/bxf89B57",
+          "_ts": 1798266720.262249
+        },
+        {
           "name": "바이빠세 하이드레이팅 립밤, 무향, 4.8g, 2개입, 2팩",
           "price": "7,500원",
           "discount_rate": 45,
