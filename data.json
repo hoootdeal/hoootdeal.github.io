@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "휠라 방한 귀마개, 화이트, 1개",
+          "price": "4,990원",
+          "discount_rate": 48,
+          "priceAt": "12.26 09:52",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/259571698591006-46843dd5-4d2e-4704-b88b-4cda327f5e62.jpg",
+          "url": "https://link.coupang.com/a/jMGZVG1u3M",
+          "_ts": 1798246373.418389
+        },
+        {
           "name": "미샤 레이어링 핏 쿠션 세미 글로우 15g, 21 바닐라, 1개",
           "price": "6,910원",
           "discount_rate": 43,
@@ -1158,15 +1167,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/5916328943368-a24cb6cd-2050-4483-a0ae-291ff757c8e4.jpg",
           "url": "https://link.coupang.com/a/jEr2D7NUZw",
           "_ts": 1797817364.1003861
-        },
-        {
-          "name": "경자국밥 돼지국밥 (냉동), 700g, 3개",
-          "price": "16,000원",
-          "discount_rate": 29,
-          "priceAt": "12.21 09:42",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/99782d24-9a12-4389-9526-5ab9177f99a514278881566825721050.png",
-          "url": "https://link.coupang.com/a/jEnI23jaRU",
-          "_ts": 1797813739.29422
         }
       ]
     },
