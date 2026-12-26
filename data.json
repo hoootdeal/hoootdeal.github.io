@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오앤오 여성용 데일리 슬림 벨트 2종 세트",
+          "price": "3,900원",
+          "discount_rate": 34,
+          "priceAt": "12.26 14:33",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/myn8xs0a/284cf41882734936b51d11fba2aecc1f.jpg",
+          "url": "https://link.coupang.com/a/jM05hG4R8S",
+          "_ts": 1798263237.4475892
+        },
+        {
           "name": "농심 메밀소바, 20개",
           "price": "11,750원",
           "discount_rate": 26,
