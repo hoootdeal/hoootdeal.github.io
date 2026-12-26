@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "농심 메밀소바, 20개",
+          "price": "11,750원",
+          "discount_rate": 26,
+          "priceAt": "12.26 14:22",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/396284755550174-afbe97e9-1600-4371-92e9-2a1bf80529bc.jpg",
+          "url": "https://link.coupang.com/a/jM0flQRBka",
+          "_ts": 1798262536.057377
+        },
+        {
           "name": "서울우유 치즈 치즈큐빅 플레인, 5.8g, 2개, 15개입",
           "price": "5,380원",
           "discount_rate": 34,
@@ -1176,15 +1185,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/a1268c6b-ccc4-495a-ae1a-55d02ad5abfc17134576578372957317.png",
           "url": "https://link.coupang.com/a/jEICrUDNNA",
           "_ts": 1797831283.022437
-        },
-        {
-          "name": "키즈프렌드 아동 경량 와플 패딩 조끼",
-          "price": "7,040원",
-          "discount_rate": 45,
-          "priceAt": "12.21 13:58",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/image_audit/stage/manual/3cf7f2cfd916280e66f6459f9a08c2f0b1128f0cad1bede71fdf4a48094c_1792997871080.png",
-          "url": "https://link.coupang.com/a/jEF2o1X3LM",
-          "_ts": 1797829115.577445
         }
       ]
     },
