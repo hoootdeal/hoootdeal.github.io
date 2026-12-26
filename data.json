@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "롯데웰푸드 빅 크런키, 82g, 8개",
+          "price": "13,600원",
+          "discount_rate": 26,
+          "priceAt": "12.26 10:05",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/product/image/vendoritem/2018/10/26/3077880219/6a04248e-84ed-4f81-8498-959b359f788f.jpg",
+          "url": "https://link.coupang.com/a/jMHUvbYiTA",
+          "_ts": 1798247138.929193
+        },
+        {
           "name": "휠라 방한 귀마개, 화이트, 1개",
           "price": "4,990원",
           "discount_rate": 48,
