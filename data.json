@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "까페리얼 아메리카노 스위트, 2개, 1.5L",
+          "price": "5,100원",
+          "discount_rate": 33,
+          "priceAt": "12.26 22:34",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/32c1548a-6d17-48d9-a35a-8dae9c26ccad12165274962258949021.png",
+          "url": "https://link.coupang.com/a/jNzr43B2pU",
+          "_ts": 1798292090.202789
+        },
+        {
           "name": "예일키즈 아동용 오버핏 세리프 맨투맨 +조거팬츠 세트",
           "price": "28,700원",
           "discount_rate": 33,
@@ -1122,24 +1131,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/7465151916680487-073a74ce-d3ad-436a-89a5-b8c362944034.jpg",
           "url": "https://link.coupang.com/a/jFRJAwLHYO",
           "_ts": 1797891099.8084412
-        },
-        {
-          "name": "셰프초이스 케이프라이드 동그랑땡(냉장), 1kg, 1개",
-          "price": "6,770원",
-          "discount_rate": 30,
-          "priceAt": "12.21 22:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1860455587084475-171bd368-708e-4c54-a5b4-9237f20d392e.jpg",
-          "url": "https://link.coupang.com/a/jFgSjJtdJc",
-          "_ts": 1797860044.518452
-        },
-        {
-          "name": "완전두유 검은콩 검은참깨 고칼슘, 190ml, 16개",
-          "price": "4,830원",
-          "discount_rate": 30,
-          "priceAt": "12.21 22:07",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/211009997578691-4d54ecc0-5406-4699-ace4-ce606d8d3fc7.jpg",
-          "url": "https://link.coupang.com/a/jFeWEo2dA4",
-          "_ts": 1797858425.0731268
         }
       ]
     },
