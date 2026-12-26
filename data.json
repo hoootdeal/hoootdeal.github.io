@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "바렌 네일 & 큐티클 케어 에센스 오일 펜, 2ml, 2개",
+          "price": "5,900원",
+          "discount_rate": 39,
+          "priceAt": "12.26 12:26",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/407320169929729-45255ca7-4a1e-468a-9548-ed584310a549.jpg",
+          "url": "https://link.coupang.com/a/jMRZ9uO6Ng",
+          "_ts": 1798255612.996754
+        },
+        {
           "name": "아이존 안녕오리 책상 지우개 진공청소기, 옐로우, 1개",
           "price": "7,200원",
           "discount_rate": 46,
@@ -1176,15 +1185,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/08/31/16/1/8be4b0f7-f0c4-4e1d-bf2c-8bc4f6314d1e.jpg",
           "url": "https://link.coupang.com/a/jEAFiauG7w",
           "_ts": 1797824603.652318
-        },
-        {
-          "name": "탐사 바닐라시럽, 1L, 1개",
-          "price": "7,910원",
-          "discount_rate": 32,
-          "priceAt": "12.21 12:21",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/337381849177617-76dad82d-6a79-4f5e-9cff-b38234427429.jpg",
-          "url": "https://link.coupang.com/a/jEy6Hx9PVs",
-          "_ts": 1797823296.2716742
         }
       ]
     },
@@ -1816,15 +1816,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-06-08/b7ae3ad7-2bb8-40b1-9e4e-671c2598d040.jpeg",
           "url": "https://toss.shopping/_m/hFYSd7fk",
           "_ts": 1797831300.106318
-        },
-        {
-          "name": "봉평 메밀국수, 1kg, 3개",
-          "price": "17,000원",
-          "discount_rate": 52,
-          "priceAt": "12.21 11:52",
-          "image": "https://shopping.toss.im/live/taca/ai/v2/YTkxZTdi/ZFl5VDhXNGJHczd6OGN3eFoweXhCaWt4WGl6Mk1jRzhHd1UrRnRoMHQ4az0.png",
-          "url": "https://toss.shopping/_m/D7rpsGVl",
-          "_ts": 1797821537.171556
         }
       ]
     }
