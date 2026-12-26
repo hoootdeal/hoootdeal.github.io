@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "웅진 카무트 현미차, 500ml, 20개",
+          "price": "11,540원",
+          "discount_rate": 23,
+          "priceAt": "12.27 08:38",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2025/01/15/15/2/6383ce4e-fbc2-4f65-8d75-6e71c8f5caeb.jpg",
+          "url": "https://link.coupang.com/a/jOgvDuuUHk",
+          "_ts": 1798328316.3129559
+        },
+        {
           "name": "까페리얼 아메리카노 스위트, 2개, 1.5L",
           "price": "5,100원",
           "discount_rate": 33,
@@ -1113,24 +1122,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/08/07/15/3/22d2d686-d173-455d-8be0-ae0426fabe28.png",
           "url": "https://link.coupang.com/a/jFZb6r5M8y",
           "_ts": 1797897255.313697
-        },
-        {
-          "name": "투데이넛 너트한줌 프리미엄 견과 선물세트 30개입 600g, 2세트",
-          "price": "29,400원",
-          "discount_rate": 30,
-          "priceAt": "12.22 07:54",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/251114893847796-32f968eb-d41a-4c89-8fe7-2d2ae499ea36.jpg",
-          "url": "https://link.coupang.com/a/jFUVxYTTJ6",
-          "_ts": 1797893662.5198011
-        },
-        {
-          "name": "디에스도씨 남성용 냉감 네이쳐마 반팔 잠옷 상하의세트",
-          "price": "6,660원",
-          "discount_rate": 37,
-          "priceAt": "12.22 07:11",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/7465151916680487-073a74ce-d3ad-436a-89a5-b8c362944034.jpg",
-          "url": "https://link.coupang.com/a/jFRJAwLHYO",
-          "_ts": 1797891099.8084412
         }
       ]
     },
@@ -1729,66 +1720,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/ZjkzOTFj/QUtJa3lMSVBmVHQyai9YbkxEalRIeXl2aXZXaXZKNnEzbUI3ZUl5ZTVUQUs.png",
           "url": "https://toss.shopping/_m/hAPV8dC1",
           "_ts": 1797900071.7944791
-        },
-        {
-          "name": "센토 주니어 세이프 딥클린 초미세모 어린이 칫솔, STEP 3, 혼합구성, 12개입, 2세트",
-          "price": "13,900원",
-          "discount_rate": 65,
-          "priceAt": "12.22 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/YjRhYTZj/ZnhFM0xjdWM4ZVhhU1pucG0ybS9hZDU0OFdsenhadVVaOVJrdG5xVURoWT0.png",
-          "url": "https://toss.shopping/_m/HWpz5ulA",
-          "_ts": 1797894099.355862,
-          "_flash": true
-        },
-        {
-          "name": "팬택 25W 2포트 파스텔 충전기 + 45W 2m C to C 케이블 세트, 바이올렛, 1개",
-          "price": "8,800원",
-          "discount_rate": 55,
-          "priceAt": "12.22 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-03-27/2d6331ba-4e79-4a2e-a19b-28fcf15e88cc.jpeg",
-          "url": "https://toss.shopping/_m/RfApmLBs",
-          "_ts": 1797894099.35584,
-          "_flash": true
-        },
-        {
-          "name": "국내현미곤약들깨가래떡, 고소, 1kg, 1개",
-          "price": "10,900원",
-          "discount_rate": 52,
-          "priceAt": "12.22 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/YzA2ZDQ1/TzR5MXBIQ1dwVzE2OXYvaGR2TFdOZlJ5aWxIbVU5OGg5b0hISy9KYkxFST0.png",
-          "url": "https://toss.shopping/_m/JFetermg",
-          "_ts": 1797894099.355811,
-          "_flash": true
-        },
-        {
-          "name": "황매실 발효원액, 1L, 2개",
-          "price": "16,900원",
-          "discount_rate": 34,
-          "priceAt": "12.22 08:01",
-          "image": "https://shopping.toss.im/live/temp/2025-05-19/8ec6096f-e47c-42ff-b0a1-b34946f27eae.jpeg",
-          "url": "https://toss.shopping/_m/TPweuEw2",
-          "_ts": 1797894079.487836,
-          "_flash": true
-        },
-        {
-          "name": "그릭데이 그릭요거트 맛보기 패키지, 100g, 10개입, 1개",
-          "price": "26,800원",
-          "discount_rate": 35,
-          "priceAt": "12.22 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/v2/MmY4MmY4/QUt4ZUN2Yldpem1ST1hUT0RxODIxSy9Ea1RINVRFN09EbXN4dnd0emtURjA.png",
-          "url": "https://toss.shopping/_m/NKu8Tr8a",
-          "_ts": 1797894079.487814,
-          "_flash": true
-        },
-        {
-          "name": "경남제약 혈당 바나바 유산균 락토, 500mg, 3박스",
-          "price": "12,900원",
-          "discount_rate": 65,
-          "priceAt": "12.22 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/YzAxZmQ4/UFp1N2gzTnBzWm5POXM1anJSdGVadkhrcEhzem5CcVUyQnh5NUZya3Jacz0.png",
-          "url": "https://toss.shopping/_m/tjYAEZyw",
-          "_ts": 1797894079.4877849,
-          "_flash": true
         }
       ]
     }
