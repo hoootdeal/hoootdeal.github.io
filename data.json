@@ -1140,24 +1140,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/485813679167180-7d1e635f-85fe-47b8-b366-88c8a53b3b88.jpg",
           "url": "https://link.coupang.com/a/jGmWsbhlrE",
           "_ts": 1797917194.458836
-        },
-        {
-          "name": "오리온 나 치즈크림, 77g, 6개",
-          "price": "5,040원",
-          "discount_rate": 27,
-          "priceAt": "12.22 13:46",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/31896191397005-864a97ed-3c82-40b6-a74e-d887ac8b2263.png",
-          "url": "https://link.coupang.com/a/jGj3r60jhk",
-          "_ts": 1797914768.504884
-        },
-        {
-          "name": "무스텔라 너리싱 클렌징 젤 위드 콜드 크림 탑투토워시, 300ml, 2개",
-          "price": "19,890원",
-          "discount_rate": 33,
-          "priceAt": "12.22 13:44",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/62674960877332-d07f61c1-179b-4f62-94c0-78802c83348b.jpg",
-          "url": "https://link.coupang.com/a/jGjXbPrXNI",
-          "_ts": 1797914685.497171
         }
       ]
     },
@@ -1166,6 +1148,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "닥터방기원 랩 탈모샴푸, 1L, 2개",
+          "price": "16,900원",
+          "discount_rate": 57,
+          "priceAt": "12.27 13:48",
+          "image": "https://shopping.toss.im/live/temp/2026-12-23/ac96c732-9948-4e7d-8b45-d5778b834b91.png",
+          "url": "https://toss.shopping/_m/Jr8fWpHf",
+          "_ts": 1798346937.805346
+        },
         {
           "name": "삼육김 쌈싸먹는김 들기름 곱창김, 11g, 20봉",
           "price": "15,900원",
