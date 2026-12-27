@@ -1104,24 +1104,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/e572qs74/2662260c4f3b42978bf2ff31890c8fd2.jpg",
           "url": "https://link.coupang.com/a/jGT6kworLw",
           "_ts": 1797945036.95537
-        },
-        {
-          "name": "농심닭다리 핫숯불바베큐, 66g, 3개",
-          "price": "3,230원",
-          "discount_rate": 25,
-          "priceAt": "12.22 21:29",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/7475732438815-079e6c69-6a1e-457e-af9c-9e51adba812c.png",
-          "url": "https://link.coupang.com/a/jGQ8pT7wNE",
-          "_ts": 1797942544.743886
-        },
-        {
-          "name": "헤트라스 프리미엄 차량용 디퓨저 77ml 2p + 리본끈 선물세트, 허그솝향, 2세트",
-          "price": "11,880원",
-          "discount_rate": 32,
-          "priceAt": "12.22 21:20",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/248650279115996-4f919397-7c77-4f06-a738-1da4d501365b.png",
-          "url": "https://link.coupang.com/a/jGQuHGmr2O",
-          "_ts": 1797942005.7467752
         }
       ]
     },
@@ -1130,6 +1112,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "자연이란 동물복지유정란, 20구, 1개",
+          "price": "8,800원",
+          "discount_rate": 26,
+          "priceAt": "12.27 21:32",
+          "image": "https://shopping.toss.im/live/temp/2026-11-02/144dca74-2d4e-4d62-8198-80af8df2003a.jpeg",
+          "url": "https://toss.shopping/_m/jXVRhfwg",
+          "_ts": 1798374773.904265
+        },
         {
           "name": "하이뮨 프로틴 밸런스 액티브 제로, 밤티라미수, 250ml, 18개",
           "price": "19,900원",
