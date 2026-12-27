@@ -1122,24 +1122,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/8512363780646-b1b302eb-4c4f-41f9-9911-74239553dcf7.jpg",
           "url": "https://link.coupang.com/a/jGqqtsT3WS",
           "_ts": 1797920118.121813
-        },
-        {
-          "name": "롯데웰푸드 스카치캔디 세가지맛, 157g, 5개",
-          "price": "5,500원",
-          "discount_rate": 29,
-          "priceAt": "12.22 14:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/229216204785084-4406a4e3-5e69-496e-b594-5115eb07c59f.jpg",
-          "url": "https://link.coupang.com/a/jGnQQrFZIG",
-          "_ts": 1797917956.673148
-        },
-        {
-          "name": "빼빼로 오리지널, 185g, 1개",
-          "price": "2,970원",
-          "discount_rate": 38,
-          "priceAt": "12.22 14:26",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/485813679167180-7d1e635f-85fe-47b8-b366-88c8a53b3b88.jpg",
-          "url": "https://link.coupang.com/a/jGmWsbhlrE",
-          "_ts": 1797917194.458836
         }
       ]
     },
@@ -1148,6 +1130,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "초록매실 스파클링 제로, 350ml, 20개",
+          "price": "10,400원",
+          "discount_rate": 47,
+          "priceAt": "12.27 14:44",
+          "image": "https://shopping.toss.im/live/temp/2025-03-14/0d308d6d-f977-4091-befe-b0fdef7d011c.png",
+          "url": "https://toss.shopping/_m/jqH2Scld",
+          "_ts": 1798350298.261585
+        },
         {
           "name": "닥터방기원 랩 탈모샴푸, 1L, 2개",
           "price": "16,900원",
@@ -1729,15 +1720,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/ZmRmODhl/QUs1MnNzWmtyeVpHYWxnMms5YWNzTm1tazg1SkdKTEl5UzdiTm1TemE3a2U.png",
           "url": "https://toss.shopping/_m/blSAOPVf",
           "_ts": 1797921766.78598
-        },
-        {
-          "name": "맛꾼 구운란, 대란, 30구, 1개",
-          "price": "10,500원",
-          "discount_rate": 47,
-          "priceAt": "12.22 14:11",
-          "image": "https://shopping.toss.im/live/temp/2026-01-27/1bf55bed-c772-4d55-9035-2a657f24e3b3.jpeg",
-          "url": "https://toss.shopping/_m/p1cLXmI8",
-          "_ts": 1797916279.5376608
         }
       ]
     }
