@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "모윰 소프트 윙 쪽쪽이 + 케이스 세트, 2단계, 미드나잇 오렌지, 2세트",
+          "price": "19,110원",
+          "discount_rate": 55,
+          "priceAt": "12.27 09:57",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/45193b1d-71bb-4fe7-a99d-2638e4f6124713389933891859127429.png",
+          "url": "https://link.coupang.com/a/jOmeTAmY0a",
+          "_ts": 1798333054.768764
+        },
+        {
           "name": "머지 더 퍼스트 슬림 젤 아이라이너 0.05g, GS3브론즈오팔, 1개",
           "price": "3,840원",
           "discount_rate": 43,
@@ -1113,15 +1122,6 @@
           "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/406704272728755-4070a453-c329-4ea3-8fa0-e1140b67331a.png",
           "url": "https://link.coupang.com/a/jF8Vzx0kQ8",
           "_ts": 1797905424.8718562
-        },
-        {
-          "name": "샘표국시 현미소면, 400g, 5개",
-          "price": "11,800원",
-          "discount_rate": 47,
-          "priceAt": "12.22 09:31",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/829489381703570-eb2508f8-f4c5-45a9-b36f-dad2c487a80a.png",
-          "url": "https://link.coupang.com/a/jF1QJToWzY",
-          "_ts": 1797899487.424236
         }
       ]
     },
@@ -1711,15 +1711,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/OTMxNTFi/VUEvOWZLK3JMdFZWVlAyNjhIQnZyMWVMUjhldXY3bndWWEJHajFGUXVmQT0.png",
           "url": "https://toss.shopping/_m/LkUaV5eb",
           "_ts": 1797914344.512319
-        },
-        {
-          "name": "전라도식 알타리 총각김치, 1kg, 1박스",
-          "price": "8,180원",
-          "discount_rate": 41,
-          "priceAt": "12.22 09:41",
-          "image": "https://shopping.toss.im/live/taca/ai/ZjkzOTFj/QUtJa3lMSVBmVHQyai9YbkxEalRIeXl2aXZXaXZKNnEzbUI3ZUl5ZTVUQUs.png",
-          "url": "https://toss.shopping/_m/hAPV8dC1",
-          "_ts": 1797900071.7944791
         }
       ]
     }
