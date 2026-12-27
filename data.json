@@ -1122,15 +1122,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/311992805265722-2100b355-63b3-4e46-a40a-a692e108c00f.jpg",
           "url": "https://link.coupang.com/a/jGBfhk5Dye",
           "_ts": 1797929204.6051111
-        },
-        {
-          "name": "카파 남녀공용 로베 디 카파 벤치 롱패딩",
-          "price": "43,400원",
-          "discount_rate": 41,
-          "priceAt": "12.22 16:52",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/664239582351325-f30c9a4b-17c7-4e6c-b349-4aeb58dbb4bb.jpg",
-          "url": "https://link.coupang.com/a/jGxoY4f41Y",
-          "_ts": 1797925977.3529751
         }
       ]
     },
@@ -1139,6 +1130,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "란센 무선 전동식 발각질제거기, BPL-03, 1개",
+          "price": "8,900원",
+          "discount_rate": 81,
+          "priceAt": "12.27 17:15",
+          "image": "https://shopping.toss.im/live/temp/2026-09-10/c8124045-d20e-49c3-8aa8-3f301d24ef90.jpeg",
+          "url": "https://toss.shopping/_m/V7IWiNQC",
+          "_ts": 1798359358.386134
+        },
         {
           "name": "농심 신신너짜, 신라면, 10봉 + 너구리, 5봉 + 짜파게티, 5봉, 1세트",
           "price": "17,500원",
@@ -1720,15 +1720,6 @@
           "image": "https://shopping.toss.im/live/temp/2025-11-04/25d1d31a-e37f-43a0-8ce0-6931bc30b77b.jpeg",
           "url": "https://toss.shopping/_m/xbkJib19",
           "_ts": 1797930543.743284
-        },
-        {
-          "name": "클리어 대나무 3겹 키친타월, 100매, 9팩",
-          "price": "7,700원",
-          "discount_rate": 40,
-          "priceAt": "12.22 16:40",
-          "image": "https://shopping.toss.im/live/temp/2026-08-31/38428f50-d551-41c5-a496-ff8064f8278e.jpeg",
-          "url": "https://toss.shopping/_m/FqvzrVyf",
-          "_ts": 1797925230.979763
         }
       ]
     }
