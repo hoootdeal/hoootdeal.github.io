@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "한일 활성탄 자동차 에어컨필터, c179, 2개",
+          "price": "6,800원",
+          "discount_rate": 34,
+          "priceAt": "12.27 13:42",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/5a7a99f5-68e5-40b0-ba37-f2cb479824604271549227700018559.png",
+          "url": "https://link.coupang.com/a/jOCiprfrtA",
+          "_ts": 1798346536.084912
+        },
+        {
           "name": "천하장사 오리지날 간식 소시지, 990g, 2개",
           "price": "14,770원",
           "discount_rate": 26,
@@ -1738,15 +1747,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-01-27/1bf55bed-c772-4d55-9035-2a657f24e3b3.jpeg",
           "url": "https://toss.shopping/_m/p1cLXmI8",
           "_ts": 1797916279.5376608
-        },
-        {
-          "name": "김정문알로에 큐어 하이드라 수딩 토너, 130ml, 1개 + 에멀젼, 130ml, 1개",
-          "price": "15,290원",
-          "discount_rate": 82,
-          "priceAt": "12.22 13:39",
-          "image": "https://shopping.toss.im/live/taca/ai/OTMxNTFi/VUEvOWZLK3JMdFZWVlAyNjhIQnZyMWVMUjhldXY3bndWWEJHajFGUXVmQT0.png",
-          "url": "https://toss.shopping/_m/LkUaV5eb",
-          "_ts": 1797914344.512319
         }
       ]
     }
