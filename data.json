@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "리빙숲 뉴 스퀘어 리빙박스, 라벤더, 2개",
+          "price": "15,570원",
+          "discount_rate": 23,
+          "priceAt": "12.27 19:30",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2026/05/12/10/6/32366e06-800b-4d1a-b20e-464d13ea5715.jpg",
+          "url": "https://link.coupang.com/a/jO1cTZngOq",
+          "_ts": 1798367452.9105642
+        },
+        {
           "name": "해찬들 구수한 가정식 집된장, 3kg, 1개",
           "price": "9,040원",
           "discount_rate": 23,
@@ -1113,24 +1122,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/20752359881844-ea7e3f96-5abd-45ff-aa22-8ebda7c18e3e.jpg",
           "url": "https://link.coupang.com/a/jGJvUCo1uf",
           "_ts": 1797936145.7922509
-        },
-        {
-          "name": "치토스 US 오리진 치즈맛, 144g, 2개",
-          "price": "4,350원",
-          "discount_rate": 36,
-          "priceAt": "12.22 19:02",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/264276788455075-10f33388-881d-4836-ab71-d35f22f45517.png",
-          "url": "https://link.coupang.com/a/jGGDmiDBa8",
-          "_ts": 1797933728.299982
-        },
-        {
-          "name": "킨더 부에노 미니, 97g, 1개",
-          "price": "3,980원",
-          "discount_rate": 31,
-          "priceAt": "12.22 18:20",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/91207744516165-0c313223-c399-4ba2-abf7-8fb7e128b62d.jpg",
-          "url": "https://link.coupang.com/a/jGDE4QfEXY",
-          "_ts": 1797931235.845083
         }
       ]
     },
@@ -1711,24 +1702,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-10-30/b9bbe725-dbe7-4648-a8fe-0db9df6a284e.jpeg",
           "url": "https://toss.shopping/_m/L3OHCSPv",
           "_ts": 1797939239.391745
-        },
-        {
-          "name": "교동 소고기 미역국, 500g, 10개",
-          "price": "23,700원",
-          "discount_rate": 56,
-          "priceAt": "12.22 19:29",
-          "image": "https://shopping.toss.im/live/temp/2026-09-10/3c1be388-b167-46ca-a268-0321e362b07e.jpeg",
-          "url": "https://toss.shopping/_m/Lr1K7UOb",
-          "_ts": 1797935369.617304
-        },
-        {
-          "name": "코피코 커피맛 캔디 블리스터 팩, 384g, 2개",
-          "price": "12,130원",
-          "discount_rate": 51,
-          "priceAt": "12.22 19:07",
-          "image": "https://shopping.toss.im/live/taca/ai/NTViYjky/QU0yZk16bW1UTXpibVd3OXM1ODUyek5Nek15emt4a05tVms1Tm5sbk9kbU0.png",
-          "url": "https://toss.shopping/_m/PAXkgoFa",
-          "_ts": 1797934032.544587
         }
       ]
     }
