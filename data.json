@@ -1095,6 +1095,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "앞다리 통 미니족발, 3kg, 10팩",
+          "price": "28,500원",
+          "discount_rate": 25,
+          "priceAt": "12.28 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-10-19/c4fbcb1a-c1a8-4b7d-ada3-f8cf19b8f559.jpeg",
+          "url": "https://toss.shopping/_m/zbOepwlp",
+          "_ts": 1798412502.108238,
+          "_flash": true
+        },
+        {
+          "name": "한미사이언스 완전두유 더진한 국산콩 무가당, 190ml, 64팩",
+          "price": "26,100원",
+          "discount_rate": 59,
+          "priceAt": "12.28 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/MmY4ZTcw/SGpNT2VJWk1oTTU1enVtajVybG1MWjgyT2xJOGR0clc2Y1R0V05iVUZhVT0.png",
+          "url": "https://toss.shopping/_m/FhLK33lz",
+          "_ts": 1798412502.108212,
+          "_flash": true
+        },
+        {
+          "name": "올바른 파로 효소 골드, 3g, 30포, 3박스",
+          "price": "14,400원",
+          "discount_rate": 62,
+          "priceAt": "12.28 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/M2JmODRj/ZHA3YnRQcVdaYXZ6RG16THlXbUcxRXo1dW5SbmFmTkptY2w4cjNyVWhmST0.png",
+          "url": "https://toss.shopping/_m/52aLPxL1",
+          "_ts": 1798412502.108168,
+          "_flash": true
+        },
+        {
           "name": "Monomeal 추억의 자판기 우유맛 한잔 저당스틱, 우유맛, 15g, 10포, 3박스",
           "price": "13,500원",
           "discount_rate": 54,
@@ -1683,36 +1713,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/NjM4ZTE2/QU1zOHBOSkxiRHBUS1d3eTA2V20wdFBXdEV0YlhqU3RMUFNsMWEwcTBHbms.png",
           "url": "https://toss.shopping/_m/hhCxMBXs",
           "_ts": 1797980511.504444,
-          "_flash": true
-        },
-        {
-          "name": "코오롱제약 올인원 하루한알 멀티비타민, 60정, 2개",
-          "price": "9,400원",
-          "discount_rate": 66,
-          "priceAt": "12.23 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-08-10/b60d9a5c-9d9f-4124-bc14-d6244563f453.png",
-          "url": "https://toss.shopping/_m/JWx7KuYo",
-          "_ts": 1797980485.830147,
-          "_flash": true
-        },
-        {
-          "name": "수뜰리에 고농축 주방세제, 레몬버베너향, 2.5L, 4개",
-          "price": "10,900원",
-          "discount_rate": 72,
-          "priceAt": "12.23 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-09-13/c5515028-dee6-4397-98ee-41240dbd3a83.png",
-          "url": "https://toss.shopping/_m/vus72zBs",
-          "_ts": 1797980485.830123,
-          "_flash": true
-        },
-        {
-          "name": "통영 생굴, 1kg, 1팩",
-          "price": "13,900원",
-          "discount_rate": 62,
-          "priceAt": "12.23 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-10-08/b04563a7-3f1f-4102-a415-156426db236e.png",
-          "url": "https://toss.shopping/_m/bv08Jutr",
-          "_ts": 1797980485.8300931,
           "_flash": true
         }
       ]
