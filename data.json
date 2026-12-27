@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "신지모루 에어클로 휴대폰 케이스",
+          "price": "5,960원",
+          "discount_rate": 40,
+          "priceAt": "12.27 16:26",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/287056175069873-a7ed18f4-cdb7-48a9-a263-dd6e384c1751.jpg",
+          "url": "https://link.coupang.com/a/jON1IgEORg",
+          "_ts": 1798356386.169389
+        },
+        {
           "name": "파모빗 당근 착즙 주스 100%, 4개, 1L",
           "price": "19,900원",
           "discount_rate": 27,
@@ -1122,15 +1131,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/664239582351325-f30c9a4b-17c7-4e6c-b349-4aeb58dbb4bb.jpg",
           "url": "https://link.coupang.com/a/jGxoY4f41Y",
           "_ts": 1797925977.3529751
-        },
-        {
-          "name": "백미당 우유 모나카 아이스크림 (냉동), 140ml, 3개입, 2개",
-          "price": "11,900원",
-          "discount_rate": 33,
-          "priceAt": "12.22 15:59",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/3d9a5dfd-b761-4614-8ec0-4a90cbbb52e36957042459741665545.png",
-          "url": "https://link.coupang.com/a/jGtAMMLsnA",
-          "_ts": 1797922776.792137
         }
       ]
     },
