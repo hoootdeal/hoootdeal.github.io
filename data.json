@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "포카칩 오리온 황치즈, 60g, 10개",
+          "price": "10,260원",
+          "discount_rate": 49,
+          "priceAt": "12.28 08:07",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/5982287418683-353a13c3-e3a2-46bf-9b4a-7ef879e9eb7c.jpg",
+          "url": "https://link.coupang.com/a/jPTfwtq4ES",
+          "_ts": 1798412828.2759302
+        },
+        {
           "name": "레인보우샵 베이킹소다 베이직, 3kg, 1개",
           "price": "4,570원",
           "discount_rate": 31,
@@ -1684,36 +1693,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-07-31/ebda5a99-1e74-4e93-9eba-5f3dd821646f.jpeg",
           "url": "https://toss.shopping/_m/9Us4HRUA",
           "_ts": 1797993873.625422
-        },
-        {
-          "name": "삼백초 추출물, 180정, 1개",
-          "price": "12,600원",
-          "discount_rate": 34,
-          "priceAt": "12.23 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-09-22/b5dd064b-40f5-4995-aefe-e2858cf6f3c0.png",
-          "url": "https://toss.shopping/_m/FsFgHymb",
-          "_ts": 1797980511.504501,
-          "_flash": true
-        },
-        {
-          "name": "꼬기다 스틱 닭가슴살, 5종혼합, 100g, 20개",
-          "price": "27,900원",
-          "discount_rate": 57,
-          "priceAt": "12.23 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/NDIyODk1/QU94QnhTczZuREpoak53T1IxS0d5Rnd4T1NHODNpTXBpY1MrWGdNQnk4QjI.png",
-          "url": "https://toss.shopping/_m/zCXQhoAB",
-          "_ts": 1797980511.504477,
-          "_flash": true
-        },
-        {
-          "name": "리빙공식 아이앤오 실리콘 덮개, 32cm, 1개",
-          "price": "9,980원",
-          "discount_rate": 54,
-          "priceAt": "12.23 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/NjM4ZTE2/QU1zOHBOSkxiRHBUS1d3eTA2V20wdFBXdEV0YlhqU3RMUFNsMWEwcTBHbms.png",
-          "url": "https://toss.shopping/_m/hhCxMBXs",
-          "_ts": 1797980511.504444,
-          "_flash": true
         }
       ]
     }
