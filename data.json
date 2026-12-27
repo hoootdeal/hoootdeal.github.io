@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "해찬들 구수한 가정식 집된장, 3kg, 1개",
+          "price": "9,040원",
+          "discount_rate": 23,
+          "priceAt": "12.27 18:18",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/1e5b/2d3308ec031ea5e9c9dd0ee4c0bd43f5e08bc7e8425eb7e0f12e80310242.jpg",
+          "url": "https://link.coupang.com/a/jOV1wBskOi",
+          "_ts": 1798363100.095767
+        },
+        {
           "name": "쏘픽 일회용 마스크 대형, 50매입, 3개, 블랙",
           "price": "7,000원",
           "discount_rate": 38,
@@ -1720,15 +1729,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/NTViYjky/QU0yZk16bW1UTXpibVd3OXM1ODUyek5Nek15emt4a05tVms1Tm5sbk9kbU0.png",
           "url": "https://toss.shopping/_m/PAXkgoFa",
           "_ts": 1797934032.544587
-        },
-        {
-          "name": "농산물마루 국내산 봄동배추, 2kg, 1박스",
-          "price": "6,500원",
-          "discount_rate": 68,
-          "priceAt": "12.22 18:09",
-          "image": "https://shopping.toss.im/live/temp/2025-11-04/25d1d31a-e37f-43a0-8ce0-6931bc30b77b.jpeg",
-          "url": "https://toss.shopping/_m/xbkJib19",
-          "_ts": 1797930543.743284
         }
       ]
     }
