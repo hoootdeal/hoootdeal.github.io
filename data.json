@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "팔도 아리 모던누들 트러플불고기 130g, 4개",
+          "price": "2,600원",
+          "discount_rate": 50,
+          "priceAt": "12.27 11:19",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/06/01/9/7/16d9bae8-e6df-46bd-9252-e67d10e8b10a.png",
+          "url": "https://link.coupang.com/a/jOr7PSpZGm",
+          "_ts": 1798337996.9289641
+        },
+        {
           "name": "비앤비 순면 면봉, 200개입, 6개",
           "price": "8,500원",
           "discount_rate": 37,
@@ -1131,15 +1140,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/987193171918995-b351ba79-84c1-47ac-ad34-0ada42c71175.jpg",
           "url": "https://link.coupang.com/a/jGbwHIHu0G",
           "_ts": 1797907609.538008
-        },
-        {
-          "name": "이너시아 더 퍼펙션 생리대 날개형, 대형, 12개입, 2개",
-          "price": "10,070원",
-          "discount_rate": 47,
-          "priceAt": "12.22 11:10",
-          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/406704272728755-4070a453-c329-4ea3-8fa0-e1140b67331a.png",
-          "url": "https://link.coupang.com/a/jF8Vzx0kQ8",
-          "_ts": 1797905424.8718562
         }
       ]
     },
