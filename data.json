@@ -1131,6 +1131,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "농심 신신너짜, 신라면, 10봉 + 너구리, 5봉 + 짜파게티, 5봉, 1세트",
+          "price": "17,500원",
+          "discount_rate": 37,
+          "priceAt": "12.27 15:05",
+          "image": "https://shopping.toss.im/live/temp/2026-09-29/2d91e29f-a9fc-4963-b306-3fb4480a055f.png",
+          "url": "https://toss.shopping/_m/RLKl2KE2",
+          "_ts": 1798351531.982837
+        },
+        {
           "name": "초록매실 스파클링 제로, 350ml, 20개",
           "price": "10,400원",
           "discount_rate": 47,
