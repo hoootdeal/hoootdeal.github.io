@@ -1131,6 +1131,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "그릭오 플레인 요거트 오리지널, 1.8L, 1개",
+          "price": "6,900원",
+          "discount_rate": 30,
+          "priceAt": "12.27 19:34",
+          "image": "https://shopping.toss.im/live/temp/2026-09-09/8e517dce-bbe6-4b01-b03e-c6e2552583d5.jpg",
+          "url": "https://toss.shopping/_m/ztf2CvDc",
+          "_ts": 1798367693.840564
+        },
+        {
           "name": "베트남 Keo 그린망고, 2.5kg, 1개",
           "price": "18,900원",
           "discount_rate": 24,
