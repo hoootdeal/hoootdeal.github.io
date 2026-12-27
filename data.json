@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "파모빗 당근 착즙 주스 100%, 4개, 1L",
+          "price": "19,900원",
+          "discount_rate": 27,
+          "priceAt": "12.27 15:48",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/84108847891799-750097c2-6099-4730-bc89-7dc9eab2786b.png",
+          "url": "https://link.coupang.com/a/jOLhxl8os8",
+          "_ts": 1798354080.7932742
+        },
+        {
           "name": "아웃도어프로덕츠 플리스 방한 귀마개, 브라운, 1개",
           "price": "4,990원",
           "discount_rate": 53,
@@ -1122,15 +1131,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/3d9a5dfd-b761-4614-8ec0-4a90cbbb52e36957042459741665545.png",
           "url": "https://link.coupang.com/a/jGtAMMLsnA",
           "_ts": 1797922776.792137
-        },
-        {
-          "name": "서울우유 초콜릿, 300ml, 16개",
-          "price": "15,470원",
-          "discount_rate": 30,
-          "priceAt": "12.22 15:15",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/8512363780646-b1b302eb-4c4f-41f9-9911-74239553dcf7.jpg",
-          "url": "https://link.coupang.com/a/jGqqtsT3WS",
-          "_ts": 1797920118.121813
         }
       ]
     },
@@ -1729,15 +1729,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-08-31/38428f50-d551-41c5-a496-ff8064f8278e.jpeg",
           "url": "https://toss.shopping/_m/FqvzrVyf",
           "_ts": 1797925230.979763
-        },
-        {
-          "name": "대한우리 경주 황리단길 치즈 십원빵, 120g, 6개",
-          "price": "13,990원",
-          "discount_rate": 50,
-          "priceAt": "12.22 15:42",
-          "image": "https://shopping.toss.im/live/taca/ai/ZmRmODhl/QUs1MnNzWmtyeVpHYWxnMms5YWNzTm1tazg1SkdKTEl5UzdiTm1TemE3a2U.png",
-          "url": "https://toss.shopping/_m/blSAOPVf",
-          "_ts": 1797921766.78598
         }
       ]
     }
