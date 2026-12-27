@@ -1086,15 +1086,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/5ffdf427-4b08-4db4-8c52-7c4e32550e34733615974026640725.png",
           "url": "https://link.coupang.com/a/jHDAcLIKwC",
           "_ts": 1797983220.185334
-        },
-        {
-          "name": "하인즈 버거소스, 418g, 1개",
-          "price": "4,110원",
-          "discount_rate": 35,
-          "priceAt": "12.23 07:59",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/ltrtwo36/c4d053194ea44cfea719c0e89b993666.jpg",
-          "url": "https://link.coupang.com/a/jHAdz72NB6",
-          "_ts": 1797980394.150347
         }
       ]
     },
@@ -1103,6 +1094,36 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "Monomeal 추억의 자판기 우유맛 한잔 저당스틱, 우유맛, 15g, 10포, 3박스",
+          "price": "13,500원",
+          "discount_rate": 54,
+          "priceAt": "12.28 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/YzA1YTZl/VGpaOGxWREJrc2JnaURNU0xnSEpKSldObGFuTUxtUkpDSEkwZVVEZVM1WT0.png",
+          "url": "https://toss.shopping/_m/5IU2UL9z",
+          "_ts": 1798412473.205076,
+          "_flash": true
+        },
+        {
+          "name": "푸드앳홈 쌀떡국떡, 1kg, 3개",
+          "price": "9,900원",
+          "discount_rate": 33,
+          "priceAt": "12.28 08:01",
+          "image": "https://shopping.toss.im/live/product/54945/b59a3502-5d4a-4ea9-9fb3-9eb68e022c67.jpg",
+          "url": "https://toss.shopping/_m/7DPGWmas",
+          "_ts": 1798412473.205046,
+          "_flash": true
+        },
+        {
+          "name": "촉촉한 고구마, 50g, 20봉",
+          "price": "17,955원",
+          "discount_rate": 39,
+          "priceAt": "12.28 08:01",
+          "image": "https://shopping.toss.im/live/temp/2025-11-04/3c6bfaee-b83b-4f30-a213-501ffde208b9.jpeg",
+          "url": "https://toss.shopping/_m/JmngKU89",
+          "_ts": 1798412473.205017,
+          "_flash": true
+        },
         {
           "name": "자연이란 동물복지유정란, 20구, 1개",
           "price": "8,800원",
