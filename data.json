@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "카레여왕 망고 앤 바나나 달콤한맛, 108g, 4개",
+          "price": "8,200원",
+          "discount_rate": 56,
+          "priceAt": "12.29 08:13",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/935239739623459-d6593164-0876-4372-9586-6b3c0bd2a4d7.jpg",
+          "url": "https://link.coupang.com/a/jRyDTe1BQW",
+          "_ts": 1798499636.0138419
+        },
+        {
           "name": "도블레 칼집 강한 도마, 베이비 핑크, 1개",
           "price": "15,900원",
           "discount_rate": 31,
@@ -1675,36 +1684,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/v2/ZDNmNWRi/QUpqTUJJeWFiRERZU2NZekRNTW40d09GSisxam43QUhKM3g0V09ZeCtuRG0.png",
           "url": "https://toss.shopping/_m/LcMrJ1rA",
           "_ts": 1798077570.959163
-        },
-        {
-          "name": "센텔리안24 마데카 크림 파워 부스팅 포뮬러 AD, 50ml 2개 + 15ml 1개 + 1ml 10매, 1세트",
-          "price": "19,800원",
-          "discount_rate": 76,
-          "priceAt": "12.24 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-02-04/73d1064d-3699-45ba-980e-bc10dcac6eca.jpeg",
-          "url": "https://toss.shopping/_m/nCBou9mc",
-          "_ts": 1798066918.531816,
-          "_flash": true
-        },
-        {
-          "name": "먼프리 핸드크림, 히노키, 59ml, 2개 + 진저릴리, 59ml, 2개",
-          "price": "11,900원",
-          "discount_rate": 80,
-          "priceAt": "12.24 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-01-29/5d50cd9e-efad-4bdd-a1ed-5c0dd71a71d0.jpeg",
-          "url": "https://toss.shopping/_m/p1yTSMdo",
-          "_ts": 1798066918.5317938,
-          "_flash": true
-        },
-        {
-          "name": "사무실 인기 과자 세트, 5종, 1세트",
-          "price": "15,900원",
-          "discount_rate": 34,
-          "priceAt": "12.24 08:01",
-          "image": "https://shopping.toss.im/live/temp/2024-10-02/77e57a54-1837-4765-b928-ec6c035e4479.jpeg",
-          "url": "https://toss.shopping/_m/DnelkKFA",
-          "_ts": 1798066918.531764,
-          "_flash": true
         }
       ]
     }
