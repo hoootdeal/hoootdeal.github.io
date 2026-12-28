@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "노르디코 유모차걸이, 블랙, 2개",
+          "price": "4,450원",
+          "discount_rate": 36,
+          "priceAt": "12.28 18:36",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/787d/0f016192cf46a31ce747435c0a60d379fc73203de407b54a27b05c43ca63.jpg",
+          "url": "https://link.coupang.com/a/jQCcVR7BaC",
+          "_ts": 1798450575.756004
+        },
+        {
           "name": "SANYO 시후쿠 360도 귀이개 면봉 블랙, 4개, 100개입",
           "price": "9,520원",
           "discount_rate": 49,
@@ -1077,15 +1086,6 @@
           "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/219c/75b9455b71a02e8bd8b0cd1c0e329c9e2cd88553e124b75fa8d6d5aeb3fb.jpg",
           "url": "https://link.coupang.com/a/jIpgJQiGoC",
           "_ts": 1798023261.135139
-        },
-        {
-          "name": "프롬유 샤워핸들, 오리지널",
-          "price": "39,800원",
-          "discount_rate": 32,
-          "priceAt": "12.23 18:25",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2024/11/20/17/3/ab1854ff-33d7-4862-a81c-657f7d2a0e5e.jpg",
-          "url": "https://link.coupang.com/a/jIiU6siW6u",
-          "_ts": 1798017930.300521
         }
       ]
     },
