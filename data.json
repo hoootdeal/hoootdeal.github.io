@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "꼬깔콘 쌈장 삼겹살맛, 134g, 2개",
+          "price": "3,650원",
+          "discount_rate": 30,
+          "priceAt": "12.28 10:11",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/431de360-d2d8-48df-aee3-3e96d0370e0e16999259528269128538.png",
+          "url": "https://link.coupang.com/a/jP17tEuPzU",
+          "_ts": 1798420273.57785
+        },
+        {
           "name": "바겐슈타이거 연마제 없는 스텐 사각트레이세트 PC커버, 밧드 + 랙 + 트레이, 2세트",
           "price": "15,430원",
           "discount_rate": 60,
@@ -1086,15 +1095,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/352000602889460-7e579aa7-cd97-4d46-8ba1-e1bc3c9304f3.png",
           "url": "https://link.coupang.com/a/jHKIWNcPJc",
           "_ts": 1797989217.0647502
-        },
-        {
-          "name": "카레여왕 구운마늘 앤 양파 진한 맛, 108g, 2개",
-          "price": "4,940원",
-          "discount_rate": 36,
-          "priceAt": "12.23 09:48",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/936267633547672-18f48ab2-ed63-4875-bb34-e67d1be6b553.jpg",
-          "url": "https://link.coupang.com/a/jHHZ4bjFE4",
-          "_ts": 1797986934.727468
         }
       ]
     },
