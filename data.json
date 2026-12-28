@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "일본 기꼬만 진한 국물 혼쯔유 간장, 1L, 3개",
+          "price": "9,800원",
+          "discount_rate": 52,
+          "priceAt": "12.28 13:03",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/ac65/545014a7fcf2cc4ed8fdc7172fe5d9b5f932c8353251ef0ae10a98abac37.png",
+          "url": "https://link.coupang.com/a/jQerjuZJ0u",
+          "_ts": 1798430619.4917
+        },
+        {
           "name": "멘소래담 워터 립 무향 4.5g x3개, 단품, 3개",
           "price": "7,140원",
           "discount_rate": 57,
@@ -1068,15 +1077,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/edotfehf/3202c20bebc94b8bbdb91718b059f646.jpg",
           "url": "https://link.coupang.com/a/jHX92BWyI0",
           "_ts": 1798000501.2825248
-        },
-        {
-          "name": "곰곰 두유원액 99.9%로 만든 두유 99.9, 190ml, 24개",
-          "price": "5,770원",
-          "discount_rate": 47,
-          "priceAt": "12.23 12:55",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/10048200929509-17c55318-4ea0-4111-b331-2d6f8c66d82e.jpg",
-          "url": "https://link.coupang.com/a/jHVlwqC9IW",
-          "_ts": 1797998138.0795038
         }
       ]
     },
