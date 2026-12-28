@@ -1077,6 +1077,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "GC녹십자웰빙 알파CD 스파클링 제로, 레몬맛, 500ml, 24개",
+          "price": "20,900원",
+          "discount_rate": 70,
+          "priceAt": "12.29 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/NGY2MGM3/QUxwMjhiVkxMMHdCYldtdVZqTGFNLzRIclkvc3p3VDRGTmdVMkxtdlFDZmg.png",
+          "url": "https://toss.shopping/_m/PNuzYdy5",
+          "_ts": 1798498906.323293,
+          "_flash": true
+        },
+        {
+          "name": "매일유업 바리스타룰스 오르조 블랙, 350ml, 20개",
+          "price": "16,900원",
+          "discount_rate": 66,
+          "priceAt": "12.29 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-07-08/009fa791-d7fc-4650-a8de-961b960ee44f.jpeg",
+          "url": "https://toss.shopping/_m/d4h8cFxB",
+          "_ts": 1798498906.3232698,
+          "_flash": true
+        },
+        {
+          "name": "넛츠그린 무설탕 저당 다크 초콜릿, 117g, 22개입, 1개",
+          "price": "10,730원",
+          "discount_rate": 40,
+          "priceAt": "12.29 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-03-25/2b6c4e6a-a3ac-4b76-937c-31777aa880d9.jpeg",
+          "url": "https://toss.shopping/_m/jAujb7jg",
+          "_ts": 1798498906.3232388,
+          "_flash": true
+        },
+        {
           "name": "한끼루 깐새우장, 간장 350g 2개 + 양념 350g 1개, 3개",
           "price": "23,700원",
           "discount_rate": 47,
@@ -1674,36 +1704,6 @@
           "image": "https://shopping.toss.im/live/temp/2024-10-02/77e57a54-1837-4765-b928-ec6c035e4479.jpeg",
           "url": "https://toss.shopping/_m/DnelkKFA",
           "_ts": 1798066918.531764,
-          "_flash": true
-        },
-        {
-          "name": "웅진식품 하늘보리 무라벨 에코, 500ml, 20개",
-          "price": "11,900원",
-          "discount_rate": 37,
-          "priceAt": "12.24 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/ZDM0MTFl/QUxvNWxxVFBScnNNMkR5UmZVc0hMako5UHRkdTZ1WFFxTFY3K3ZWNjhIeVM.png",
-          "url": "https://toss.shopping/_m/vvweKCE8",
-          "_ts": 1798066890.34902,
-          "_flash": true
-        },
-        {
-          "name": "BNL 알부민 60000, 120정, 2개",
-          "price": "15,900원",
-          "discount_rate": 73,
-          "priceAt": "12.24 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/ZTRiMGI3/QU03WjVpUnVXekVtTXpONXM3VGtadlBZWk9UYjJhU1kyZVcwMGttMG1DMm0.png",
-          "url": "https://toss.shopping/_m/XGzcg1v5",
-          "_ts": 1798066890.34899,
-          "_flash": true
-        },
-        {
-          "name": "청년떡방 쑥설기, 2kg, 1개",
-          "price": "15,900원",
-          "discount_rate": 46,
-          "priceAt": "12.24 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-11-23/5cf80c81-4d23-4f8a-b7f6-cb26641ec9c0.jpeg",
-          "url": "https://toss.shopping/_m/je0NlY7e",
-          "_ts": 1798066890.348952,
           "_flash": true
         }
       ]
