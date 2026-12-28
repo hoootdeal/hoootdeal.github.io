@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "바겐슈타이거 인덕션 티프 스텐 곰솥냄비, 26cm, 1개",
+          "price": "20,720원",
+          "discount_rate": 38,
+          "priceAt": "12.29 08:51",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2023/12/28/18/5/4e28b275-2e38-4220-b632-0998e830cf86.jpg",
+          "url": "https://link.coupang.com/a/jRBkw01aYm",
+          "_ts": 1798501893.261825
+        },
+        {
           "name": "이디야 더 진한 스페셜 골드블렌드 커피믹스, 12g, 100개입, 1개",
           "price": "12,920원",
           "discount_rate": 30,
@@ -1059,24 +1068,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/93092816551447-4ca0b559-00a2-44da-9e07-ac17fecb69aa.jpg",
           "url": "https://link.coupang.com/a/jJk2dxG1Bs",
           "_ts": 1798071762.4001122
-        },
-        {
-          "name": "서울우유 오렌지나무 주스, 150ml, 48개",
-          "price": "10,800원",
-          "discount_rate": 29,
-          "priceAt": "12.24 08:47",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/298015934216050-06c63405-ad47-4545-90cd-8e349667edb2.png",
-          "url": "https://link.coupang.com/a/jJiuKbPCYS",
-          "_ts": 1798069630.2209642
-        },
-        {
-          "name": "마가렛트 구운모카, 352g, 1개",
-          "price": "3,450원",
-          "discount_rate": 29,
-          "priceAt": "12.24 08:46",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/22a2/0e640a98e0d455be9248626c9dee5c4b41fdd62974a67d7f36414b6a82ef.jpg",
-          "url": "https://link.coupang.com/a/jJipZvmCIe",
-          "_ts": 1798069566.371391
         }
       ]
     },
