@@ -1068,24 +1068,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/f5d4/9fac09b13e970fc9ad4b03db35d5910c214c5125076accafd5cdb6436cc2.jpg",
           "url": "https://link.coupang.com/a/jJgPNAiAdE",
           "_ts": 1798068234.40885
-        },
-        {
-          "name": "온더바디 코튼풋 발을씻자 풋샴푸 자몽민트향 리필, 1개입, 3개, 500ml",
-          "price": "13,000원",
-          "discount_rate": 64,
-          "priceAt": "12.24 07:45",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/519227958284514-e1f0bdf8-048f-4d9d-9e5a-2bbf0bea9660.jpg",
-          "url": "https://link.coupang.com/a/jJd4NjDis8",
-          "_ts": 1798065920.154054
-        },
-        {
-          "name": "바프 허니버터 아몬드, 40g, 6개",
-          "price": "5,940원",
-          "discount_rate": 38,
-          "priceAt": "12.24 07:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/c165/c95efaf39342b85d9eeb061583eeefedf62b1655afb8100057054d9cec18.jpg",
-          "url": "https://link.coupang.com/a/jJdGNIhIXs",
-          "_ts": 1798065598.1879559
         }
       ]
     },
@@ -1094,6 +1076,36 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "한끼루 깐새우장, 간장 350g 2개 + 양념 350g 1개, 3개",
+          "price": "23,700원",
+          "discount_rate": 47,
+          "priceAt": "12.29 08:01",
+          "image": "https://shopping.toss.im/live/temp/2025-12-11/cd8e28fd-c3bf-4cf8-b210-8e62ff51fe68.jpeg",
+          "url": "https://toss.shopping/_m/fsecAkN6",
+          "_ts": 1798498877.434874,
+          "_flash": true
+        },
+        {
+          "name": "던킨도너츠 미니도넛, 딸기 듬뿍 2봉 + 블루베리 듬뿍 1봉, 1세트",
+          "price": "15,900원",
+          "discount_rate": 40,
+          "priceAt": "12.29 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/YjFhYTNk/QVBlQm52Rk5lQS83ZzhIeHpCK3NZTjVBVjd0anVtMWVQQkl0bzBObFV0ek4.png",
+          "url": "https://toss.shopping/_m/dIk0YjOl",
+          "_ts": 1798498877.434845,
+          "_flash": true
+        },
+        {
+          "name": "대두식품 심쿵한 생초코찰떡, 40g, 8개입, 1박스",
+          "price": "9,200원",
+          "discount_rate": 28,
+          "priceAt": "12.29 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/NjU2OTBl/QU4yVDBlUHhsdEtXK0Y1VEFmNTVmeVBINFYrTkQ0d2VmQStFS3J5OWVLcHc.png",
+          "url": "https://toss.shopping/_m/JzpXBFwu",
+          "_ts": 1798498877.434813,
+          "_flash": true
+        },
         {
           "name": "GAP 제주 노지감귤, 중대과, 2.5kg, 1개",
           "price": "8,900원",
