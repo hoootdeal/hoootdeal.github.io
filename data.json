@@ -1086,15 +1086,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/53098889613680-b0149abb-40d4-4c2c-b6e1-5e45892f4bd9.jpg",
           "url": "https://link.coupang.com/a/jHNiNr2Hkq",
           "_ts": 1797991382.49782
-        },
-        {
-          "name": "G7 3 in 1 커피믹스, 16g, 50개입, 2개",
-          "price": "17,980원",
-          "discount_rate": 48,
-          "priceAt": "12.23 10:26",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/352000602889460-7e579aa7-cd97-4d46-8ba1-e1bc3c9304f3.png",
-          "url": "https://link.coupang.com/a/jHKIWNcPJc",
-          "_ts": 1797989217.0647502
         }
       ]
     },
@@ -1103,6 +1094,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "이씨네김치 이씨네 전라도 포기김치, 5kg, 1개",
+          "price": "18,890원",
+          "discount_rate": 58,
+          "priceAt": "12.28 10:37",
+          "image": "https://shopping.toss.im/live/taca/ai/YmViYTM0/TDJ4Q0JxeG1BRGUzUEM5eUJPMnA0Z0M5WjI3U3NjRnZINE51cFFjT1ZxVT0.png",
+          "url": "https://toss.shopping/_m/rvyPB33w",
+          "_ts": 1798421840.210635
+        },
         {
           "name": "앞다리 통 미니족발, 3kg, 10팩",
           "price": "28,500원",
