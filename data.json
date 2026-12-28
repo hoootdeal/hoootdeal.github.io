@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "서울우유 요구르트, 4개, 1개입, 1700ml",
+          "price": "9,810원",
+          "discount_rate": 35,
+          "priceAt": "12.28 20:43",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2f8276d3-62d5-4911-a46b-163f85e627721880587405854312161.png",
+          "url": "https://link.coupang.com/a/jQLjBFPkya",
+          "_ts": 1798458220.866601
+        },
+        {
           "name": "순돌이네 까망 숏다리, 300g, 2개",
           "price": "23,800원",
           "discount_rate": 40,
@@ -1086,15 +1095,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/f62cf6c6-c694-4a86-bbe3-9d327ff090c7161515187058693087.png",
           "url": "https://link.coupang.com/a/jIuQ7YjSIC",
           "_ts": 1798027952.373931
-        },
-        {
-          "name": "꽁쏘 국내산 밥알 안붙는 스탠딩 주걱, 화이트, 1개",
-          "price": "4,620원",
-          "discount_rate": 34,
-          "priceAt": "12.23 20:38",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/07/02/15/8/2aac0058-024b-4c2f-8fd9-b3a5f996891a.png",
-          "url": "https://link.coupang.com/a/jIsp1Q2Sbc",
-          "_ts": 1798025905.882097
         }
       ]
     },
