@@ -1086,15 +1086,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/900740630293144-54f714aa-7246-4468-87b1-d632c229f78d.jpg",
           "url": "https://link.coupang.com/a/jIxnpw0B1E",
           "_ts": 1798030066.4926589
-        },
-        {
-          "name": "델몬트 골드파인, 545g, 2개",
-          "price": "11,340원",
-          "discount_rate": 30,
-          "priceAt": "12.23 21:12",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/f62cf6c6-c694-4a86-bbe3-9d327ff090c7161515187058693087.png",
-          "url": "https://link.coupang.com/a/jIuQ7YjSIC",
-          "_ts": 1798027952.373931
         }
       ]
     },
@@ -1103,6 +1094,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "GAP 제주 노지감귤, 중대과, 2.5kg, 1개",
+          "price": "8,900원",
+          "discount_rate": 36,
+          "priceAt": "12.28 21:28",
+          "image": "https://shopping.toss.im/live/temp/2026-12-23/2f82e8fb-d30b-45ab-b175-661595d3016e.jpg",
+          "url": "https://toss.shopping/_m/LaVZn5va",
+          "_ts": 1798460927.1716669
+        },
         {
           "name": "오리온 초코파이 정, 39g, 48개입, 1박스",
           "price": "16,189원",
@@ -1693,15 +1693,6 @@
           "url": "https://toss.shopping/_m/je0NlY7e",
           "_ts": 1798066890.348952,
           "_flash": true
-        },
-        {
-          "name": "손질 통오징어, 260g, 2미, 1개",
-          "price": "5,750원",
-          "discount_rate": 42,
-          "priceAt": "12.23 20:56",
-          "image": "https://shopping.toss.im/live/temp/2026-09-09/a07f5d86-4631-4272-ac38-3b433c676205.jpg",
-          "url": "https://toss.shopping/_m/vvqr55MB",
-          "_ts": 1798027009.975426
         }
       ]
     }
