@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "[일본정품]칼디 시칠리안 레모네이드 베이스 캡슐 8개입 4515996943638, 128g, 2개, 2개, 128ml, 16g",
+          "price": "6,490원",
+          "discount_rate": 62,
+          "priceAt": "12.28 14:21",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/9017/2299678280ab1401083842e2a402c3867c49c9f1ca8e82620009a451bce9.jpg",
+          "url": "https://link.coupang.com/a/jQj1WJ7r0m",
+          "_ts": 1798435312.6335201
+        },
+        {
           "name": "비비드키친 저칼로리 머스타드 소스, 3개, 280g",
           "price": "5,910원",
           "discount_rate": 51,
@@ -1068,15 +1077,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2d69/92d27a9cba3f3dfa2ff0cf632d4eef542608d16dd13949d48f087c27608d.jpg",
           "url": "https://link.coupang.com/a/jH2tiqN1FJ",
           "_ts": 1798004119.413866
-        },
-        {
-          "name": "죠리퐁, 74g, 32개",
-          "price": "15,810원",
-          "discount_rate": 42,
-          "priceAt": "12.23 14:02",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/73532480375126-05c6f027-8067-4bbf-9624-37e5b759a75a.jpg",
-          "url": "https://link.coupang.com/a/jHZ55wqNum",
-          "_ts": 1798002128.5056589
         }
       ]
     },
@@ -1666,15 +1666,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-03-30/28a25391-9cef-48f3-a66c-183e6f21c6e4.png",
           "url": "https://toss.shopping/_m/FU5fzvf9",
           "_ts": 1798012621.480787
-        },
-        {
-          "name": "찬예찬 백명란젓 파치, 1kg, 1개",
-          "price": "14,950원",
-          "discount_rate": 40,
-          "priceAt": "12.23 14:11",
-          "image": "https://shopping.toss.im/live/temp/2026-11-04/b2d25652-7814-4997-ad68-de35504ec122.jpeg",
-          "url": "https://toss.shopping/_m/rOJUyD4y",
-          "_ts": 1798002698.831038
         }
       ]
     }
