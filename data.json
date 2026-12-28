@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "에스앤비 골든 카레 리치한 단 맛, 198g, 5개",
+          "price": "11,260원",
+          "discount_rate": 51,
+          "priceAt": "12.28 16:43",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/d291/57098922feb091466adeb5237983a8c939bd18a573150a74a1559260e210.jpg",
+          "url": "https://link.coupang.com/a/jQuaI1Ujnw",
+          "_ts": 1798443827.647818
+        },
+        {
           "name": "움트리 양념 초장, 1kg, 3개",
           "price": "9,500원",
           "discount_rate": 32,
@@ -1068,15 +1077,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/gyxw9pmx/b21ef08d9f0643fcbd4592658c1a5ccc.jpg",
           "url": "https://link.coupang.com/a/jIcyxvIcxg",
           "_ts": 1798012586.89486
-        },
-        {
-          "name": "아이얌 유아용 일동후디스 아이얌 눈꽃팡, 6개, 25g, 우유맛",
-          "price": "7,990원",
-          "discount_rate": 55,
-          "priceAt": "12.23 16:20",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3a0c5578-3cab-4cb7-b89b-aaa4abd537b82358689817347558085.png",
-          "url": "https://link.coupang.com/a/jH906WOmpU",
-          "_ts": 1798010456.348446
         }
       ]
     },
