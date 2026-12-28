@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "순돌이네 까망 숏다리, 300g, 2개",
+          "price": "23,800원",
+          "discount_rate": 40,
+          "priceAt": "12.28 19:59",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/196036248030830-5f33a5a2-3d53-4952-bc5a-26b8d64996cb.jpg",
+          "url": "https://link.coupang.com/a/jQIa09ElwG",
+          "_ts": 1798455588.5447402
+        },
+        {
           "name": "어반우즈 초경량 EVA 클로그 슬리퍼",
           "price": "3,800원",
           "discount_rate": 49,
@@ -1086,15 +1095,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/07/02/15/8/2aac0058-024b-4c2f-8fd9-b3a5f996891a.png",
           "url": "https://link.coupang.com/a/jIsp1Q2Sbc",
           "_ts": 1798025905.882097
-        },
-        {
-          "name": "고르고 바른 마스크 대형 성인용, 50매입, 2개, 블랙",
-          "price": "7,400원",
-          "discount_rate": 50,
-          "priceAt": "12.23 19:54",
-          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/219c/75b9455b71a02e8bd8b0cd1c0e329c9e2cd88553e124b75fa8d6d5aeb3fb.jpg",
-          "url": "https://link.coupang.com/a/jIpgJQiGoC",
-          "_ts": 1798023261.135139
         }
       ]
     },
@@ -1702,15 +1702,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-09-09/a07f5d86-4631-4272-ac38-3b433c676205.jpg",
           "url": "https://toss.shopping/_m/vvqr55MB",
           "_ts": 1798027009.975426
-        },
-        {
-          "name": "설수련 진 한방 스킨케어 3종, 본품, 3개 + 휴대용, 2개, 1세트",
-          "price": "14,800원",
-          "discount_rate": 85,
-          "priceAt": "12.23 19:35",
-          "image": "https://shopping.toss.im/live/temp/2025-04-24/c754060d-24ee-42a1-a3bc-e7fb5532b79d.jpeg",
-          "url": "https://toss.shopping/_m/jPPj8zSC",
-          "_ts": 1798022103.4746728
         }
       ]
     }
