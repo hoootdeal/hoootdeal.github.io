@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "비비드키친 저칼로리 머스타드 소스, 3개, 280g",
+          "price": "5,910원",
+          "discount_rate": 51,
+          "priceAt": "12.28 13:39",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/56843076628652-12cbcacb-4c46-41b1-b965-3fd17eecbfc3.jpg",
+          "url": "https://link.coupang.com/a/jQgY9yydY4",
+          "_ts": 1798432755.3099442
+        },
+        {
           "name": "일본 기꼬만 진한 국물 혼쯔유 간장, 1L, 3개",
           "price": "9,800원",
           "discount_rate": 52,
@@ -1068,15 +1077,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/73532480375126-05c6f027-8067-4bbf-9624-37e5b759a75a.jpg",
           "url": "https://link.coupang.com/a/jHZ55wqNum",
           "_ts": 1798002128.5056589
-        },
-        {
-          "name": "다시다 조개, 1kg, 1개",
-          "price": "8,250원",
-          "discount_rate": 36,
-          "priceAt": "12.23 13:35",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/edotfehf/3202c20bebc94b8bbdb91718b059f646.jpg",
-          "url": "https://link.coupang.com/a/jHX92BWyI0",
-          "_ts": 1798000501.2825248
         }
       ]
     },
@@ -1675,15 +1675,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-11-04/b2d25652-7814-4997-ad68-de35504ec122.jpeg",
           "url": "https://toss.shopping/_m/rOJUyD4y",
           "_ts": 1798002698.831038
-        },
-        {
-          "name": "베베앙 로얄 물티슈, 70매, 10팩",
-          "price": "10,400원",
-          "discount_rate": 58,
-          "priceAt": "12.23 13:28",
-          "image": "https://shopping.toss.im/live/taca/ai/MGRmNTA2/QU5UbGIyK2RyZTVjMnpCNlcvNmsydFA2eFArWUFIOFFzMjF6dFNlVXpKU2s.png",
-          "url": "https://toss.shopping/_m/rxvzlFSC",
-          "_ts": 1798000119.4394848
         }
       ]
     }
