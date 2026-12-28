@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "스토리빙 멀티탭 보관함, 1개, 화이트",
+          "price": "2,860원",
+          "discount_rate": 46,
+          "priceAt": "12.28 17:17",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/image_audit/advertiser/1753172074640/9b1985cb-61e1-4c35-8253-07bbad0a8fb5.jpg",
+          "url": "https://link.coupang.com/a/jQwB80Yxlk",
+          "_ts": 1798445878.896169
+        },
+        {
           "name": "에스앤비 골든 카레 리치한 단 맛, 198g, 5개",
           "price": "11,260원",
           "discount_rate": 51,
@@ -1068,15 +1077,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2024/11/20/17/3/ab1854ff-33d7-4862-a81c-657f7d2a0e5e.jpg",
           "url": "https://link.coupang.com/a/jIiU6siW6u",
           "_ts": 1798017930.300521
-        },
-        {
-          "name": "오뚜기 꼬리까지 가득찬 피자붕어빵 (냉동), 520g, 1개, 1개입",
-          "price": "6,980원",
-          "discount_rate": 25,
-          "priceAt": "12.23 16:56",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/gyxw9pmx/b21ef08d9f0643fcbd4592658c1a5ccc.jpg",
-          "url": "https://link.coupang.com/a/jIcyxvIcxg",
-          "_ts": 1798012586.89486
         }
       ]
     },
@@ -1684,15 +1684,6 @@
           "image": "https://shopping.toss.im/live/temp/2025-04-24/c754060d-24ee-42a1-a3bc-e7fb5532b79d.jpeg",
           "url": "https://toss.shopping/_m/jPPj8zSC",
           "_ts": 1798022103.4746728
-        },
-        {
-          "name": "비기온 맛밤, 30g, 15개",
-          "price": "11,600원",
-          "discount_rate": 47,
-          "priceAt": "12.23 16:57",
-          "image": "https://shopping.toss.im/live/temp/2026-03-30/28a25391-9cef-48f3-a66c-183e6f21c6e4.png",
-          "url": "https://toss.shopping/_m/FU5fzvf9",
-          "_ts": 1798012621.480787
         }
       ]
     }
