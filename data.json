@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "양키캔들 오리지널 자캔들 라지자, 라벤더바닐라, 623.7g, 1개",
+          "price": "19,900원",
+          "discount_rate": 33,
+          "priceAt": "12.28 11:35",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/21790575370264-a476b8e2-166e-41bd-8007-aef363d52a97.jpg",
+          "url": "https://link.coupang.com/a/jP79wtEmVV",
+          "_ts": 1798425343.1141691
+        },
+        {
           "name": "담다비닐 쓰레기 비닐봉투 투명 100p, 20L, 2개",
           "price": "8,440원",
           "discount_rate": 30,
@@ -1068,33 +1077,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/90323039944145-b5640a9b-739c-4531-8a37-d4829b1078a7.jpg",
           "url": "https://link.coupang.com/a/jHQvanniMe",
           "_ts": 1797994068.768739
-        },
-        {
-          "name": "펩시 콜라, 210ml, 30개",
-          "price": "9,890원",
-          "discount_rate": 32,
-          "priceAt": "12.23 11:31",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3471720381546095-e1cbc0cf-0698-42f5-a426-e0cf33efd160.png",
-          "url": "https://link.coupang.com/a/jHPmUajfRk",
-          "_ts": 1797993116.763778
-        },
-        {
-          "name": "벨킨 쉐어포스 맥세이프 마그네틱 보호 휴대폰 케이스 MSA023qcBR-DY, 스파이더맨, 아이폰 16 Pro",
-          "price": "12,250원",
-          "discount_rate": 79,
-          "priceAt": "12.23 11:27",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/02/14/16/2/acd21736-a1b1-491e-a012-538327bd676b.jpg",
-          "url": "https://link.coupang.com/a/jHO4Zy429c",
-          "_ts": 1797992873.250956
-        },
-        {
-          "name": "고맙당 저당 쌈장, 385g, 1개",
-          "price": "10,790원",
-          "discount_rate": 42,
-          "priceAt": "12.23 11:03",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/53098889613680-b0149abb-40d4-4c2c-b6e1-5e45892f4bd9.jpg",
-          "url": "https://link.coupang.com/a/jHNiNr2Hkq",
-          "_ts": 1797991382.49782
         }
       ]
     },
