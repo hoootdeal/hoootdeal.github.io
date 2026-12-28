@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "이디야 더 진한 스페셜 골드블렌드 커피믹스, 12g, 100개입, 1개",
+          "price": "12,920원",
+          "discount_rate": 30,
+          "priceAt": "12.29 08:34",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2026/06/24/11/3/b8488f0d-9ea2-4b22-a430-7cccd5da01e3.png",
+          "url": "https://link.coupang.com/a/jRz8m0PTwa",
+          "_ts": 1798500890.168916
+        },
+        {
           "name": "카레여왕 망고 앤 바나나 달콤한맛, 108g, 4개",
           "price": "8,200원",
           "discount_rate": 56,
@@ -1068,15 +1077,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/22a2/0e640a98e0d455be9248626c9dee5c4b41fdd62974a67d7f36414b6a82ef.jpg",
           "url": "https://link.coupang.com/a/jJipZvmCIe",
           "_ts": 1798069566.371391
-        },
-        {
-          "name": "꿀이구마 말랑 플레인 오란다, 420g, 1개",
-          "price": "6,780원",
-          "discount_rate": 38,
-          "priceAt": "12.24 08:23",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/f5d4/9fac09b13e970fc9ad4b03db35d5910c214c5125076accafd5cdb6436cc2.jpg",
-          "url": "https://link.coupang.com/a/jJgPNAiAdE",
-          "_ts": 1798068234.40885
         }
       ]
     },
