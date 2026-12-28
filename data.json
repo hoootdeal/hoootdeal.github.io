@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "움트리 양념 초장, 1kg, 3개",
+          "price": "9,500원",
+          "discount_rate": 32,
+          "priceAt": "12.28 16:06",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/197881251582981-e3ca5cd8-dac3-41bb-90fc-1efc44382e6b.jpg",
+          "url": "https://link.coupang.com/a/jQrwORs2uW",
+          "_ts": 1798441609.111419
+        },
+        {
           "name": "민지네 샤워기 헤드 고압 3단조절 360도 각도조절, 실버+화이트, 1개",
           "price": "3,900원",
           "discount_rate": 47,
@@ -1068,15 +1077,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3a0c5578-3cab-4cb7-b89b-aaa4abd537b82358689817347558085.png",
           "url": "https://link.coupang.com/a/jH906WOmpU",
           "_ts": 1798010456.348446
-        },
-        {
-          "name": "삼대오백 크레아틴 모노 하이드레이트, 300g, 1개",
-          "price": "10,740원",
-          "discount_rate": 38,
-          "priceAt": "12.23 15:46",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/83857570997333-582a3e0f-2ab8-4f43-921b-75c286e62624.jpg",
-          "url": "https://link.coupang.com/a/jH7xhD0StM",
-          "_ts": 1798008374.379532
         }
       ]
     },
