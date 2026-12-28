@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "바겐슈타이거 연마제 없는 스텐 사각트레이세트 PC커버, 밧드 + 랙 + 트레이, 2세트",
+          "price": "15,430원",
+          "discount_rate": 60,
+          "priceAt": "12.28 09:38",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/c24f/7ab2a7fdb1d13655cd80d22d4d720c947a3ecf586a5ce87bba39e80f1f6d.jpg",
+          "url": "https://link.coupang.com/a/jPZLEcBZCK",
+          "_ts": 1798418299.538881
+        },
+        {
           "name": "청우 참소라형 과자, 120g, 8개",
           "price": "5,400원",
           "discount_rate": 36,
@@ -1086,24 +1095,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/936267633547672-18f48ab2-ed63-4875-bb34-e67d1be6b553.jpg",
           "url": "https://link.coupang.com/a/jHHZ4bjFE4",
           "_ts": 1797986934.727468
-        },
-        {
-          "name": "오가니스트 히말라야 핑크솔트 풍성한 거품 산뜻한 바디워시 로즈향, 900g, 2개",
-          "price": "8,530원",
-          "discount_rate": 40,
-          "priceAt": "12.23 09:26",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/stage/manual/02168ed2-ec5d-4470-ab10-967eb50a50a3_1751001326543.jpeg",
-          "url": "https://link.coupang.com/a/jHGppPG14S",
-          "_ts": 1797985595.3357959
-        },
-        {
-          "name": "Allbarm 순수 시금치팡, 시금치맛, 50g, 6개",
-          "price": "10,100원",
-          "discount_rate": 34,
-          "priceAt": "12.23 08:47",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/5ffdf427-4b08-4db4-8c52-7c4e32550e34733615974026640725.png",
-          "url": "https://link.coupang.com/a/jHDAcLIKwC",
-          "_ts": 1797983220.185334
         }
       ]
     },
