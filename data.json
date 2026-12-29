@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "초록매실 페트, 500ml, 20개",
+          "price": "12,600원",
+          "discount_rate": 29,
+          "priceAt": "12.30 07:27",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/5446614869744898-5baf7170-7a77-4127-a386-8439379f453d.jpg",
+          "url": "https://link.coupang.com/a/jTaflJy6do",
+          "_ts": 1798583268.4953878
+        },
+        {
           "name": "페이퍼플레인키즈 아동용 패딩 방한화",
           "price": "15,750원",
           "discount_rate": 47,
