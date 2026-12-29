@@ -1023,6 +1023,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "소소락 오색 수라상 떡국떡, 600g, 3개",
+          "price": "9,500원",
+          "discount_rate": 54,
+          "priceAt": "12.30 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/N2ZlNzUz/UFljclMrM0pubVB6bE5qS0U0K2hiajhkUjhkc0hHSWV3SEdnSHJkdzJmZz0.png",
+          "url": "https://toss.shopping/_m/3k5Jf5r",
+          "_ts": 1798585317.4762938,
+          "_flash": true
+        },
+        {
+          "name": "계혁명 염지통닭, 600g, 4마리",
+          "price": "16,700원",
+          "discount_rate": 45,
+          "priceAt": "12.30 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/NTk4ZjMw/VGgvK2F5eFAzaEdMVnM5QU4xNWNiamViak9Dbk1CMkJCK3h3UWZRQzhEOD0.png",
+          "url": "https://toss.shopping/_m/9LwhkWEy",
+          "_ts": 1798585317.476258,
+          "_flash": true
+        },
+        {
+          "name": "지그비 빅헤드 초미세모 칫솔, 12개입, 2세트",
+          "price": "15,900원",
+          "discount_rate": 75,
+          "priceAt": "12.30 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-05-15/4d729607-3a5e-4d7f-86b7-8e73216683c4.jpeg",
+          "url": "https://toss.shopping/_m/drgJ3hep",
+          "_ts": 1798585317.476227,
+          "_flash": true
+        },
+        {
           "name": "연세우유 소화가 잘되는 우유 고칼슘, 180ml, 32팩",
           "price": "19,900원",
           "discount_rate": 50,
