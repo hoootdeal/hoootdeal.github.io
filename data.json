@@ -1014,15 +1014,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/21319371343900-a35f7b50-fd0f-4630-93f0-d5533141b97f.jpg",
           "url": "https://link.coupang.com/a/jJF0OZaYZU",
           "_ts": 1798089381.957736
-        },
-        {
-          "name": "크린랲 크린 이중지퍼백 대형, 대(L), 20개입, 3개",
-          "price": "6,090원",
-          "discount_rate": 41,
-          "priceAt": "12.24 13:38",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2707024530054561-70676bf7-9718-4f02-93a9-b4bb564b3d64.jpg",
-          "url": "https://link.coupang.com/a/jJDkR8LroG",
-          "_ts": 1798087125.1440132
         }
       ]
     },
@@ -1031,6 +1022,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "울트라캡숑 이염방지 무형광 세탁티슈, 100매, 2개",
+          "price": "7,700원",
+          "discount_rate": 46,
+          "priceAt": "12.29 13:55",
+          "image": "https://shopping.toss.im/live/temp/2026-12-23/885c1c01-b115-40ee-b78c-b962c62ddb43.jpeg",
+          "url": "https://toss.shopping/_m/d6waAlbv",
+          "_ts": 1798520147.5869188
+        },
         {
           "name": "법성포 영광굴비, 20cm 내외, 20마리",
           "price": "28,900원",
@@ -1621,15 +1621,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-09-02/dc9688e6-46bb-43fd-86ae-233f78d24087.jpeg",
           "url": "https://toss.shopping/_m/nd79JsDD",
           "_ts": 1798097996.5406148
-        },
-        {
-          "name": "햇감자, 중, 5kg, 1박스",
-          "price": "7,800원",
-          "discount_rate": 50,
-          "priceAt": "12.24 13:15",
-          "image": "https://shopping.toss.im/live/taca/ai/NDZjY2Vi/QU5Uc1lPdXRLRjZaSWhPZUF6Zk5VRDROb0NVNG5GdUh3Z2tiaGVVWThjRzE.png",
-          "url": "https://toss.shopping/_m/HHzgl6Dw",
-          "_ts": 1798085746.261836
         }
       ]
     }
