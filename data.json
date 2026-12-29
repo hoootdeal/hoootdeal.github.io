@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "퍼실 딥클린 초미세세탁 라벤더젤 겸용 액체세제 리필, 2L, 3개",
+          "price": "18,900원",
+          "discount_rate": 72,
+          "priceAt": "12.30 08:01",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/b71cf399-ef02-4046-9380-a00aaa452ed34596401809238930325.png",
+          "url": "https://link.coupang.com/a/jTcEw6ev7I",
+          "_ts": 1798585297.5644171
+        },
+        {
           "name": "초록매실 페트, 500ml, 20개",
           "price": "12,600원",
           "discount_rate": 29,
@@ -1629,36 +1638,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-03-30/9724dd6e-89a2-4d5b-a08e-0c8a2cb9e50f.jpeg",
           "url": "https://toss.shopping/_m/rrfHkVAa",
           "_ts": 1798153321.167331,
-          "_flash": true
-        },
-        {
-          "name": "삼성제약 미국 특허 질유산균 이너와이밸런스, 400mg*30c, 2개",
-          "price": "16,000원",
-          "discount_rate": 88,
-          "priceAt": "12.25 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/MTc3NzJh/QUtYV2E2bWJ6RDN5djF4UDZmWVcxRnlyY01mKzlGQmR6T013RGZ4Y0RMc0Q.png",
-          "url": "https://toss.shopping/_m/Tn3Hf563",
-          "_ts": 1798153289.622281,
-          "_flash": true
-        },
-        {
-          "name": "가쯔 실리콘 인덕션 보호 매트, 다크그레이, 2개",
-          "price": "5,600원",
-          "discount_rate": 77,
-          "priceAt": "12.25 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/YTdiZGU2/Wm5OeWZyTTBNNDlUQVFSVEluU3lKbk5MU3NmRFM0MTZoaVJ4cFdtVDJaMD0.png",
-          "url": "https://toss.shopping/_m/vlXJeqpA",
-          "_ts": 1798153289.622268,
-          "_flash": true
-        },
-        {
-          "name": "삼진어묵 7가지 모듬어묵, 냉동, 416g, 3개",
-          "price": "13,900원",
-          "discount_rate": 45,
-          "priceAt": "12.25 08:01",
-          "image": "https://shopping.toss.im/live/temp/2024-10-23/af0ccd09-8226-4b11-8c26-ff28e61f4ebd.jpeg",
-          "url": "https://toss.shopping/_m/lkNe30Wm",
-          "_ts": 1798153289.622252,
           "_flash": true
         }
       ]
