@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "게더 성묘용 프리에이커 레시피 건식사료, 닭, 3.63kg, 1개",
+          "price": "38,500원",
+          "discount_rate": 39,
+          "priceAt": "12.29 16:35",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/erw5c0lh/8c7bddef07ce4087952d8cb36b5fcc23.jpg",
+          "url": "https://link.coupang.com/a/jR8uECacXA",
+          "_ts": 1798529741.3550222
+        },
+        {
           "name": "올데이키친 싱크대 거름망, 500개입, 1개",
           "price": "3,400원",
           "discount_rate": 39,
@@ -1014,15 +1023,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/06/29/15/1/08774763-f202-4641-9db4-7404c9cfbbb4.jpg",
           "url": "https://link.coupang.com/a/jJSCOclWge",
           "_ts": 1798099969.856579
-        },
-        {
-          "name": "필라델피아 크림치즈, 16.67g, 6개입, 4개",
-          "price": "9,970원",
-          "discount_rate": 28,
-          "priceAt": "12.24 16:31",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/441157845275010-42562f20-31fd-45a4-9ffc-b659f7c465b8.jpg",
-          "url": "https://link.coupang.com/a/jJPD5B6VGe",
-          "_ts": 1798097462.590875
         }
       ]
     },
