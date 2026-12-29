@@ -1014,6 +1014,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "대박농수산 제주 햇 브로콜리, 특품, 2kg, 1박스",
+          "price": "12,150원",
+          "discount_rate": 51,
+          "priceAt": "12.29 20:06",
+          "image": "https://shopping.toss.im/live/taca/ai/MjhiN2U2/QU9BT3MyUVJYdmFJVXZGQkJOMnpmcldWQndoNktHL01XR1BjQUx0bGVQQU8.png",
+          "url": "https://toss.shopping/_m/VGjB26xx",
+          "_ts": 1798542386.8412778
+        },
+        {
           "name": "삼복호 깐 간장새우장, 30마리, 1kg, 1개",
           "price": "11,750원",
           "discount_rate": 37,
