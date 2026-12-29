@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "페이퍼플레인키즈 아동용 패딩 방한화",
+          "price": "15,750원",
+          "discount_rate": 47,
+          "priceAt": "12.29 22:20",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/171492575356227-0b7090d9-65da-45db-9726-22f5c02720a2.jpg",
+          "url": "https://link.coupang.com/a/jSw9at3TgG",
+          "_ts": 1798550439.158657
+        },
+        {
           "name": "스탠리 퀜처 H2.0 플로우스테이트 텀블러, 크림 2.0, 1.18L, 1개",
           "price": "29,550원",
           "discount_rate": 30,
@@ -1621,15 +1630,6 @@
           "url": "https://toss.shopping/_m/lkNe30Wm",
           "_ts": 1798153289.622252,
           "_flash": true
-        },
-        {
-          "name": "바베큐 양념 순살닭다리, 300g, 4개",
-          "price": "16,400원",
-          "discount_rate": 40,
-          "priceAt": "12.24 21:43",
-          "image": "https://shopping.toss.im/live/temp/2026-06-05/c4a1dfef-8de7-4a36-a293-efeee013b398.jpeg",
-          "url": "https://toss.shopping/_m/bxRpv0n2",
-          "_ts": 1798116201.086427
         }
       ]
     }
