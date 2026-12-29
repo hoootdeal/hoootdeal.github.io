@@ -1032,6 +1032,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "법성포 영광굴비, 20cm 내외, 20마리",
+          "price": "28,900원",
+          "discount_rate": 85,
+          "priceAt": "12.29 12:49",
+          "image": "https://shopping.toss.im/live/taca/ai/MWIxNWY5/QUp6QjVkb2YzTHNDZllkd0tNQUVOVjdBL3lvckVsVUtGaS83MVIvK29DSXQ.png",
+          "url": "https://toss.shopping/_m/hh5KdYDu",
+          "_ts": 1798516167.880661
+        },
+        {
           "name": "애슐리 볶음밥, 통새우 230g 4개 + 랍스터 230g 4개 + 버터와규 230g 4개, 12개",
           "price": "23,700원",
           "discount_rate": 33,
