@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "화이트 스테이쿨 생리대 날개형, 중형, 24개입, 1세트",
+          "price": "3,780원",
+          "discount_rate": 46,
+          "priceAt": "12.29 19:50",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/296653883418766-1216a3fc-2add-462c-83ad-b51bd11764ba.jpg",
+          "url": "https://link.coupang.com/a/jSmnIKC0lM",
+          "_ts": 1798541401.274256
+        },
+        {
           "name": "식자재왕 파스타 비노 링귀니, 500g, 2개",
           "price": "3,130원",
           "discount_rate": 39,
@@ -996,15 +1005,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/73935408110729-13e7fbdb-7e50-48bc-a204-3cc62cb99fdd.jpg",
           "url": "https://link.coupang.com/a/jJ50etJBJc",
           "_ts": 1798111194.0148742
-        },
-        {
-          "name": "웅진빅토리아 레몬 탄산 무라벨, 500ml, 20개",
-          "price": "8,010원",
-          "discount_rate": 27,
-          "priceAt": "12.24 19:48",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/04/07/15/7/96e94483-ee76-4162-b05d-4d8ade29b061.jpg",
-          "url": "https://link.coupang.com/a/jJ3KsePkWa",
-          "_ts": 1798109304.989501
         }
       ]
     },
@@ -1621,15 +1621,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-06-05/c4a1dfef-8de7-4a36-a293-efeee013b398.jpeg",
           "url": "https://toss.shopping/_m/bxRpv0n2",
           "_ts": 1798116201.086427
-        },
-        {
-          "name": "핫식스, 더킹 애플홀릭, 355ml, 24개",
-          "price": "17,000원",
-          "discount_rate": 42,
-          "priceAt": "12.24 19:42",
-          "image": "https://shopping.toss.im/live/taca/ai/OTZmMTE3/QU9jZW05aDR6R1VtbW5HUzIyV09qZlRhOFhZTHAzU0o5SFdMZGcrYWNJdjA.png",
-          "url": "https://toss.shopping/_m/RlfLVVti",
-          "_ts": 1798108978.850948
         }
       ]
     }
