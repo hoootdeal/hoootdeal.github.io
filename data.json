@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "스탠리 퀜처 H2.0 플로우스테이트 텀블러, 크림 2.0, 1.18L, 1개",
+          "price": "29,550원",
+          "discount_rate": 30,
+          "priceAt": "12.29 21:34",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/546431400333345-045c410e-d40c-491b-bf2c-8a11e3401ea1.jpg",
+          "url": "https://link.coupang.com/a/jStPFmyFpc",
+          "_ts": 1798547655.8425999
+        },
+        {
           "name": "넛츠피아 오후에 마카다미아 하루견과, 20g, 25개",
           "price": "10,300원",
           "discount_rate": 37,
@@ -987,15 +996,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/f5370f5d-173f-49fe-b77c-ad94de83fc505572189923929830069.png",
           "url": "https://link.coupang.com/a/jKSd4uSP80",
           "_ts": 1798151688.1088378
-        },
-        {
-          "name": "루미아코어 애플워치 무선 충전기 C타입 20W c타입 고속 충전기 8핀 3ni1고속충전케이블, 1세트, 분홍색",
-          "price": "4,800원",
-          "discount_rate": 64,
-          "priceAt": "12.24 21:32",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/f1f2/07024f7b49da5d92a6cda2d91b1c8f75f81c7e478e64cf76d9436140bd3b.jpg",
-          "url": "https://link.coupang.com/a/jKbbUxWk5A",
-          "_ts": 1798115551.815159
         }
       ]
     },
