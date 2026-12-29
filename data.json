@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "세브란스케어 구수한맛 미니 완전균형 영양식, 150ml, 24개",
+          "price": "19,750원",
+          "discount_rate": 30,
+          "priceAt": "12.29 10:48",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/21204668580410-d3220bec-0d1a-4793-a2db-11d2d8b7b9b7.jpg",
+          "url": "https://link.coupang.com/a/jRJHD6R1dk",
+          "_ts": 1798508923.976707
+        },
+        {
           "name": "마루 수제 통산자, 200g, 1개",
           "price": "3,130원",
           "discount_rate": 39,
