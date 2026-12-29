@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "마루 수제 통산자, 200g, 1개",
+          "price": "3,130원",
+          "discount_rate": 39,
+          "priceAt": "12.29 09:34",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/04/23/10/9/685e17dc-2c2c-4300-9ba1-77c040c63083.jpg",
+          "url": "https://link.coupang.com/a/jREnbbjs5c",
+          "_ts": 1798504449.83319
+        },
+        {
           "name": "바겐슈타이거 인덕션 티프 스텐 곰솥냄비, 26cm, 1개",
           "price": "20,720원",
           "discount_rate": 38,
@@ -1041,33 +1050,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/344467681487377-1a8f49cc-7029-4c54-9535-53ae261704b2.jpg",
           "url": "https://link.coupang.com/a/jJm1JVxbhY",
           "_ts": 1798073433.797079
-        },
-        {
-          "name": "비비고 더 고소한 참기름김, 54g, 4개",
-          "price": "14,580원",
-          "discount_rate": 27,
-          "priceAt": "12.24 09:31",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/411568919426866-705c449c-1f96-4f2f-b8e6-d2395be72f76.png",
-          "url": "https://link.coupang.com/a/jJlFyWB7BI",
-          "_ts": 1798072295.94959
-        },
-        {
-          "name": "롯데제과 카스타드 리얼 크림, 138g, 2개",
-          "price": "3,600원",
-          "discount_rate": 29,
-          "priceAt": "12.24 09:25",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/8615797182915-b9959bc2-9a93-46de-892a-d26b56c026b3.jpg",
-          "url": "https://link.coupang.com/a/jJlfVQFNue",
-          "_ts": 1798071949.092725
-        },
-        {
-          "name": "롯데웰푸드 빈츠, 204g, 1개",
-          "price": "3,290원",
-          "discount_rate": 29,
-          "priceAt": "12.24 09:22",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/93092816551447-4ca0b559-00a2-44da-9e07-ac17fecb69aa.jpg",
-          "url": "https://link.coupang.com/a/jJk2dxG1Bs",
-          "_ts": 1798071762.4001122
         }
       ]
     },
