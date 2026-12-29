@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "락앤락 인터락 밀폐용기 1L, 1개입, 8개",
+          "price": "11,900원",
+          "discount_rate": 40,
+          "priceAt": "12.29 17:14",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/353a/86d185f2d59bf04a42fe3de7d348fc8e088fdcb461514603a304088f71b5.jpg",
+          "url": "https://link.coupang.com/a/jSbiJ7dHKm",
+          "_ts": 1798532097.389007
+        },
+        {
           "name": "게더 성묘용 프리에이커 레시피 건식사료, 닭, 3.63kg, 1개",
           "price": "38,500원",
           "discount_rate": 39,
@@ -1014,15 +1023,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/11/10/12/1/682a6711-272d-4a84-895c-252e590dbdac.png",
           "url": "https://link.coupang.com/a/jJUV2UrdBs",
           "_ts": 1798101906.659254
-        },
-        {
-          "name": "스파오키즈 아동용 절개 와이드 스웨트팬츠 C",
-          "price": "14,900원",
-          "discount_rate": 32,
-          "priceAt": "12.24 17:12",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/06/29/15/1/08774763-f202-4641-9db4-7404c9cfbbb4.jpg",
-          "url": "https://link.coupang.com/a/jJSCOclWge",
-          "_ts": 1798099969.856579
         }
       ]
     },
