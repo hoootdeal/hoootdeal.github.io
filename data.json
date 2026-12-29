@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "식자재왕 파스타 비노 링귀니, 500g, 2개",
+          "price": "3,130원",
+          "discount_rate": 39,
+          "priceAt": "12.29 19:04",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/0247fccd-65a3-407e-a079-0ced1e8776136676352537430692526.png",
+          "url": "https://link.coupang.com/a/jSi7sz79KC",
+          "_ts": 1798538662.518701
+        },
+        {
           "name": "클레멘테 리오 유기농 엑스트라 버진 올리브유, 250ml, 1개",
           "price": "7,000원",
           "discount_rate": 29,
@@ -1005,15 +1014,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/133b/63e469d525db775a669b5a468ac14001f5712b0c2dceb26fafa243b0f711.jpg",
           "url": "https://link.coupang.com/a/jJ00jPgxoa",
           "_ts": 1798107000.745195
-        },
-        {
-          "name": "투에이엔 베러 미 아이 팔레트 4.5g, 11 드리밍, 1개",
-          "price": "11,400원",
-          "discount_rate": 37,
-          "priceAt": "12.24 19:04",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/02/06/14/0/a467727c-e81c-4b81-9020-ca45d2cb4a33.png",
-          "url": "https://link.coupang.com/a/jJ0z2z43Gu",
-          "_ts": 1798106643.7464619
         }
       ]
     },
