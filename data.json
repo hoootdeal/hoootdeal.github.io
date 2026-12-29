@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "믈레코비타 3.5% 멸균우유, 1L, 12개",
+          "price": "12,600원",
+          "discount_rate": 29,
+          "priceAt": "12.30 08:13",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/31460093780521-86d6c0d5-4bb7-4557-a164-ac42d2603e8f.jpg",
+          "url": "https://link.coupang.com/a/jTdt0Lm3b2",
+          "_ts": 1798585985.413523
+        },
+        {
           "name": "퍼실 딥클린 초미세세탁 라벤더젤 겸용 액체세제 리필, 2L, 3개",
           "price": "18,900원",
           "discount_rate": 72,
@@ -1639,36 +1648,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/OTk2MjAx/TS9MSTJHaHFtQVBvQzJFNE9laFBBbkZ2QmcrVnJjL29QNkQydlp3ZFdsQT0.png",
           "url": "https://toss.shopping/_m/tJ1Oupek",
           "_ts": 1798161202.154559
-        },
-        {
-          "name": "쉼표365 매일 상쾌한 구취케어 플러스 치약, 250g, 4개",
-          "price": "9,880원",
-          "discount_rate": 50,
-          "priceAt": "12.25 08:02",
-          "image": "https://shopping.toss.im/live/temp/2025-06-04/05b6d314-2b70-4b30-8d2a-8799a6d6826e.jpeg",
-          "url": "https://toss.shopping/_m/7GupSv91",
-          "_ts": 1798153321.1673532,
-          "_flash": true
-        },
-        {
-          "name": "멘소래담 립아이스 립밤, 매직컬러 스트로베리 1개 + 틴티드 컬러 스칼렛 1개 + 틴티드 컬러 레드 1개",
-          "price": "10,500원",
-          "discount_rate": 40,
-          "priceAt": "12.25 08:02",
-          "image": "https://shopping.toss.im/live/taca/ai/MzQ1NDc3/R2RKdTFpZWV0YzZjNUVaeGMybFpMR21tak5mR1RPY3NaYVM2MFgxd21acz0.png",
-          "url": "https://toss.shopping/_m/nO66btrf",
-          "_ts": 1798153321.1673431,
-          "_flash": true
-        },
-        {
-          "name": "마더스홈 매일 빨아쓰는 피그먼트 순면 베개커버, 밴드형, 그레이, 40x60cm, 2개",
-          "price": "9,700원",
-          "discount_rate": 53,
-          "priceAt": "12.25 08:02",
-          "image": "https://shopping.toss.im/live/temp/2026-03-30/9724dd6e-89a2-4d5b-a08e-0c8a2cb9e50f.jpeg",
-          "url": "https://toss.shopping/_m/rrfHkVAa",
-          "_ts": 1798153321.167331,
-          "_flash": true
         }
       ]
     }
