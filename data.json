@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "모스트픽 끈질긴 니트릴 고무장갑, 화이트, 대(L), 2개",
+          "price": "7,500원",
+          "discount_rate": 31,
+          "priceAt": "12.29 14:48",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/328843900855754-6ba52274-cbe3-47eb-943c-0ccb3bea177d.jpg",
+          "url": "https://link.coupang.com/a/jR0N3kv4QC",
+          "_ts": 1798523284.26392
+        },
+        {
           "name": "풀무원 실의 힘 매일아침 순생나또, 49.5g, 12개입, 2개",
           "price": "10,760원",
           "discount_rate": 49,
@@ -1014,24 +1023,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/mtqrb6or/6b4d203203fc457ab0ae4b0eda57e9ed.jpg",
           "url": "https://link.coupang.com/a/jJKEa8EpVs",
           "_ts": 1798093266.984375
-        },
-        {
-          "name": "햇살담은 국간장, 1.7L, 1개",
-          "price": "3,110원",
-          "discount_rate": 60,
-          "priceAt": "12.24 14:38",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/240281534415449-c81c4e37-3d3c-44d7-a1fd-3786403937df.jpg",
-          "url": "https://link.coupang.com/a/jJHyKqZSdU",
-          "_ts": 1798090684.012762
-        },
-        {
-          "name": "오뚜기 오즈키친 참치마요 주먹밥 (냉동), 500g, 2개",
-          "price": "9,980원",
-          "discount_rate": 25,
-          "priceAt": "12.24 14:16",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/21319371343900-a35f7b50-fd0f-4630-93f0-d5533141b97f.jpg",
-          "url": "https://link.coupang.com/a/jJF0OZaYZU",
-          "_ts": 1798089381.957736
         }
       ]
     },
