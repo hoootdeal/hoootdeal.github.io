@@ -996,24 +996,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/f1f2/07024f7b49da5d92a6cda2d91b1c8f75f81c7e478e64cf76d9436140bd3b.jpg",
           "url": "https://link.coupang.com/a/jKbbUxWk5A",
           "_ts": 1798115551.815159
-        },
-        {
-          "name": "고메 딤섬 샤오롱바오 (냉동), 141g, 2개",
-          "price": "4,190원",
-          "discount_rate": 39,
-          "priceAt": "12.24 20:55",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/372866798039711-582b20f0-44dd-4c89-b88f-c020e01043a4.jpg",
-          "url": "https://link.coupang.com/a/jJ8vNkSW0i",
-          "_ts": 1798113303.039716
-        },
-        {
-          "name": "클룹 제로소다 레몬, 250ml, 24개",
-          "price": "9,900원",
-          "discount_rate": 34,
-          "priceAt": "12.24 20:19",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/73935408110729-13e7fbdb-7e50-48bc-a204-3cc62cb99fdd.jpg",
-          "url": "https://link.coupang.com/a/jJ50etJBJc",
-          "_ts": 1798111194.0148742
         }
       ]
     },
@@ -1022,6 +1004,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "한일전자 헤어 드라이기, PD H4300, 2300W, 블랙, 1개",
+          "price": "18,600원",
+          "discount_rate": 33,
+          "priceAt": "12.29 21:09",
+          "image": "https://shopping.toss.im/live/taca/ai/NTcwMjIw/QVBpSmEwYjBnM3JMOEVRODQvZ0J0OVI0NDhjYytNZFBxNGNVLzg3eHd3Zzk.png",
+          "url": "https://toss.shopping/_m/lRN21kmx",
+          "_ts": 1798546144.101086
+        },
         {
           "name": "대박농수산 제주 햇 브로콜리, 특품, 2kg, 1박스",
           "price": "12,150원",
