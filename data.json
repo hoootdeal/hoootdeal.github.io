@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "쏘내추럴 올 데이 타이트 메이크업 세팅 픽서, 35ml, 1개",
+          "price": "5,870원",
+          "discount_rate": 34,
+          "priceAt": "12.29 11:27",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/19d2/46d321328f19e7a35451c8803a308e4471f2005c9010e561897d26747389.jpg",
+          "url": "https://link.coupang.com/a/jRMtWVg6Fw",
+          "_ts": 1798511258.734675
+        },
+        {
           "name": "세브란스케어 구수한맛 미니 완전균형 영양식, 150ml, 24개",
           "price": "19,750원",
           "discount_rate": 30,
@@ -1014,15 +1023,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/4192059531494178-f47b9145-1d8d-41f9-a630-d5183ae7753a.png",
           "url": "https://link.coupang.com/a/jJvmMiz8o0",
           "_ts": 1798080434.893495
-        },
-        {
-          "name": "유한락스 삶은듯 깨끗한 주방, 500ml, 2개",
-          "price": "5,940원",
-          "discount_rate": 36,
-          "priceAt": "12.24 11:12",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2872662175667-6b3f012c-cd7d-488f-b60b-57ed640adbd4.jpg",
-          "url": "https://link.coupang.com/a/jJsRICeCET",
-          "_ts": 1798078334.555587
         }
       ]
     },
@@ -1630,15 +1630,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/MGQ2YzNi/ZjJ5RStEd2FlRjRDOFg4RHdlNjlBL2dCUnZTOUE2dGcxcWY5S1Q0VUFOND0.png",
           "url": "https://toss.shopping/_m/7SDTRCvz",
           "_ts": 1798083177.221985
-        },
-        {
-          "name": "든든한 실속 포기김치, 10kg, 1개",
-          "price": "13,000원",
-          "discount_rate": 35,
-          "priceAt": "12.24 10:59",
-          "image": "https://shopping.toss.im/live/taca/ai/v2/ZDNmNWRi/QUpqTUJJeWFiRERZU2NZekRNTW40d09GSisxam43QUhKM3g0V09ZeCtuRG0.png",
-          "url": "https://toss.shopping/_m/LcMrJ1rA",
-          "_ts": 1798077570.959163
         }
       ]
     }
