@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "롯데웰푸드 빈츠, 204g, 1개",
+          "price": "3,290원",
+          "discount_rate": 29,
+          "priceAt": "12.29 12:33",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/93092816551447-4ca0b559-00a2-44da-9e07-ac17fecb69aa.jpg",
+          "url": "https://link.coupang.com/a/jRRcnFhykC",
+          "_ts": 1798515217.279946
+        },
+        {
           "name": "아키클래식 어반트래커 남녀공용 운동화 AKAIFUW01",
           "price": "36,470원",
           "discount_rate": 39,
@@ -1014,15 +1023,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/7cb2/73d474f83e7662656b1a05a432eaa6a48bdb8394b5c2a17e3c2732a789b2.jpg",
           "url": "https://link.coupang.com/a/jJAGPINmTI",
           "_ts": 1798084905.462545
-        },
-        {
-          "name": "시스맥스 서랍 책꽂이 42300, 화이트",
-          "price": "12,080원",
-          "discount_rate": 32,
-          "priceAt": "12.24 12:14",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/409947111354703-7e1a289a-c6f5-453c-b8f5-68650e1f3323.jpg",
-          "url": "https://link.coupang.com/a/jJxjyiuROe",
-          "_ts": 1798082071.246324
         }
       ]
     },
@@ -1621,15 +1621,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/NDZjY2Vi/QU5Uc1lPdXRLRjZaSWhPZUF6Zk5VRDROb0NVNG5GdUh3Z2tiaGVVWThjRzE.png",
           "url": "https://toss.shopping/_m/HHzgl6Dw",
           "_ts": 1798085746.261836
-        },
-        {
-          "name": "국내산 KF-AD 마스크 비말차단용, 화이트, 100매, 1개",
-          "price": "5,770원",
-          "discount_rate": 55,
-          "priceAt": "12.24 12:32",
-          "image": "https://shopping.toss.im/live/taca/ai/MGQ2YzNi/ZjJ5RStEd2FlRjRDOFg4RHdlNjlBL2dCUnZTOUE2dGcxcWY5S1Q0VUFOND0.png",
-          "url": "https://toss.shopping/_m/7SDTRCvz",
-          "_ts": 1798083177.221985
         }
       ]
     }
