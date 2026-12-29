@@ -1014,42 +1014,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2872662175667-6b3f012c-cd7d-488f-b60b-57ed640adbd4.jpg",
           "url": "https://link.coupang.com/a/jJsRICeCET",
           "_ts": 1798078334.555587
-        },
-        {
-          "name": "오리온 포카칩 어니언맛, 66g, 4개",
-          "price": "3,560원",
-          "discount_rate": 28,
-          "priceAt": "12.24 10:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/496612992731730-fa46e697-3b27-4b3e-8c15-33f10b320b50.jpg",
-          "url": "https://link.coupang.com/a/jJqcG4ly5Q",
-          "_ts": 1798076099.8832252
-        },
-        {
-          "name": "차오차이 시추안 마라탕, 500g, 2개",
-          "price": "6,960원",
-          "discount_rate": 27,
-          "priceAt": "12.24 10:33",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/24358787931093-574a9efe-6919-4c08-bc36-b73e0d790af0.jpg",
-          "url": "https://link.coupang.com/a/jJp30WTnoq",
-          "_ts": 1798075982.6936479
-        },
-        {
-          "name": "바릴라 르네상스 링귀니, 500g, 2개",
-          "price": "5,460원",
-          "discount_rate": 45,
-          "priceAt": "12.24 09:58",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/78f548da-6e61-4a52-bdf5-a7c72316058f7830634112699909903.png",
-          "url": "https://link.coupang.com/a/jJnCAfHra0",
-          "_ts": 1798073933.468367
-        },
-        {
-          "name": "빼빼로 아몬드, 132g, 1개",
-          "price": "3,770원",
-          "discount_rate": 25,
-          "priceAt": "12.24 09:50",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/344467681487377-1a8f49cc-7029-4c54-9535-53ae261704b2.jpg",
-          "url": "https://link.coupang.com/a/jJm1JVxbhY",
-          "_ts": 1798073433.797079
         }
       ]
     },
@@ -1058,6 +1022,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "애슐리 볶음밥, 통새우 230g 4개 + 랍스터 230g 4개 + 버터와규 230g 4개, 12개",
+          "price": "23,700원",
+          "discount_rate": 33,
+          "priceAt": "12.29 10:47",
+          "image": "https://shopping.toss.im/live/temp/2026-06-12/ae825f23-4fe9-4204-816d-f70ef7fdb907.jpeg",
+          "url": "https://toss.shopping/_m/dMHMmSfa",
+          "_ts": 1798508844.643002
+        },
         {
           "name": "GC녹십자웰빙 알파CD 스파클링 제로, 레몬맛, 500ml, 24개",
           "price": "20,900원",
