@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "남성 패딩 베이직 빵빵한 보온 방풍 스탠드칼라 겨울 아우터 베이잉",
+          "price": "9,990원",
+          "discount_rate": 57,
+          "priceAt": "12.29 13:14",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/7cb2/73d474f83e7662656b1a05a432eaa6a48bdb8394b5c2a17e3c2732a789b2.jpg",
+          "url": "https://link.coupang.com/a/jRT7kioDRs",
+          "_ts": 1798517671.1864269
+        },
+        {
           "name": "롯데웰푸드 빈츠, 204g, 1개",
           "price": "3,290원",
           "discount_rate": 29,
@@ -1014,15 +1023,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2707024530054561-70676bf7-9718-4f02-93a9-b4bb564b3d64.jpg",
           "url": "https://link.coupang.com/a/jJDkR8LroG",
           "_ts": 1798087125.1440132
-        },
-        {
-          "name": "남성 패딩 베이직 빵빵한 보온 방풍 스탠드칼라 겨울 아우터 베이잉",
-          "price": "9,990원",
-          "discount_rate": 41,
-          "priceAt": "12.24 13:01",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/7cb2/73d474f83e7662656b1a05a432eaa6a48bdb8394b5c2a17e3c2732a789b2.jpg",
-          "url": "https://link.coupang.com/a/jJAGPINmTI",
-          "_ts": 1798084905.462545
         }
       ]
     },
