@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "올데이키친 싱크대 거름망, 500개입, 1개",
+          "price": "3,400원",
+          "discount_rate": 39,
+          "priceAt": "12.29 15:58",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/22879403727436-4bc349ce-0214-487a-90f5-a0ed3f246bd8.jpg",
+          "url": "https://link.coupang.com/a/jR5Q9UtxG8",
+          "_ts": 1798527536.63627
+        },
+        {
           "name": "롬앤 듀이풀 워터 틴트, 11 라일락 크림, 1개",
           "price": "5,880원",
           "discount_rate": 51,
@@ -1014,15 +1023,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/441157845275010-42562f20-31fd-45a4-9ffc-b659f7c465b8.jpg",
           "url": "https://link.coupang.com/a/jJPD5B6VGe",
           "_ts": 1798097462.590875
-        },
-        {
-          "name": "양지다이어리 금전출납부 Tw 25 랜덤발송, 1개입, 2개",
-          "price": "1,100원",
-          "discount_rate": 80,
-          "priceAt": "12.24 15:55",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/c5b648a1-ae35-4740-a7f8-14c9b1fdd07b7200679079058192048.png",
-          "url": "https://link.coupang.com/a/jJM47rncg8",
-          "_ts": 1798095309.416857
         }
       ]
     },
