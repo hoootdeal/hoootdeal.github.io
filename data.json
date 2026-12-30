@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "도루코 리필 양면날 ST-300, 10개입, 10개",
+          "price": "6,000원",
+          "discount_rate": 53,
+          "priceAt": "12.30 15:01",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/220179773455247-adbe8b86-0d9f-412c-97b5-872b1f7d95f9.jpg",
+          "url": "https://link.coupang.com/a/jTGGKxULqm",
+          "_ts": 1798610507.070244
+        },
+        {
           "name": "마가렛트 구운모카, 352g, 1개",
           "price": "3,450원",
           "discount_rate": 26,
@@ -978,24 +987,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1060257672761382-c556b2ca-bee1-44b6-b698-03d2813d47d7.jpg",
           "url": "https://link.coupang.com/a/jLo0PE4Hca",
           "_ts": 1798179215.6850529
-        },
-        {
-          "name": "모던하우스 포르타 컴팩트 책상 정리함, 아이보리, 1개",
-          "price": "5,000원",
-          "discount_rate": 32,
-          "priceAt": "12.25 14:37",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/2b7e/e2cb0377945c2dcba36d53d7ca65f2c250708446f4408da4035f1c5873c7.jpg",
-          "url": "https://link.coupang.com/a/jLmqJu1cSy",
-          "_ts": 1798177051.757062
-        },
-        {
-          "name": "고바야시 브레스 펄팜 터지는 캡슐 캔디 30개입 프레셔스 플로럴 향, 6개",
-          "price": "11,910원",
-          "discount_rate": 26,
-          "priceAt": "12.25 14:33",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/b122/2ad95b730eea05ebce27206f8a1408337edff656b9310e73af1dfa5b952d.jpg",
-          "url": "https://link.coupang.com/a/jLmaj4Fo7w",
-          "_ts": 1798176825.3337758
         }
       ]
     },
