@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "듀이트리 하이 아미노 올 클렌징 밀크 본품 200ml + 리필 200ml, 1개",
+          "price": "10,190원",
+          "discount_rate": 42,
+          "priceAt": "12.30 17:16",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/10/27/15/2/4cee8b07-0d22-4a7b-b6d0-ddb459761837.jpg",
+          "url": "https://link.coupang.com/a/jTQgH6Kjmu",
+          "_ts": 1798618572.8912902
+        },
+        {
           "name": "닛신 미니즈 컵 5종 세트, 1개",
           "price": "6,600원",
           "discount_rate": 39,
@@ -978,15 +987,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/12d2/c961ae9685642a9cadbd2d6db63ab63d78412212cb5262581c6868000155.jpg",
           "url": "https://link.coupang.com/a/jLzX1ltYab",
           "_ts": 1798188412.0447512
-        },
-        {
-          "name": "JMW BLDC 항공모터 헤어 드라이기 1500W, MG1700, 블랙",
-          "price": "45,350원",
-          "discount_rate": 61,
-          "priceAt": "12.25 17:09",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/bbb9/0f4f409a7315310a860b57d87f0c233d5a24649ba2ceb0af49ef2c3d3b2b.jpg",
-          "url": "https://link.coupang.com/a/jLxh4hlP1U",
-          "_ts": 1798186165.1899111
         }
       ]
     },
