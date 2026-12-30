@@ -996,24 +996,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/548721561247931-060cd3ee-a574-4dc6-81a1-dbb08c2031fe.jpg",
           "url": "https://link.coupang.com/a/jLiL916cyi",
           "_ts": 1798173978.693822
-        },
-        {
-          "name": "석관동떡볶이 국물 떡볶이 (밀떡) (냉동), 4개, 490g",
-          "price": "12,110원",
-          "discount_rate": 52,
-          "priceAt": "12.25 13:05",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/4725739331818-e7fdf150-8743-433f-a788-bcdb9d8770dc.jpg",
-          "url": "https://link.coupang.com/a/jLfTiyKTvw",
-          "_ts": 1798171557.222525
-        },
-        {
-          "name": "프레시지 중식대가 여경래의 짬뽕 2인분 (냉동), 1.46kg, 3개",
-          "price": "18,700원",
-          "discount_rate": 30,
-          "priceAt": "12.25 12:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/565074471023772-90e1e454-8a2a-4dcd-a97a-9cc01d4b6578.jpg",
-          "url": "https://link.coupang.com/a/jLdFvdi9gi",
-          "_ts": 1798169689.29541
         }
       ]
     },
@@ -1022,6 +1004,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "뉴클 N54 맥세이프 그립톡 홀더, 양면자석 링 거치대, 블랙, 2개",
+          "price": "12,850원",
+          "discount_rate": 50,
+          "priceAt": "12.30 13:06",
+          "image": "https://shopping.toss.im/live/temp/2026-10-23/c44dda3f-0a57-46e6-99ca-53f1aa4d3b7c.jpeg",
+          "url": "https://toss.shopping/_m/RKnnYDwA",
+          "_ts": 1798603560.588338
+        },
         {
           "name": "참도깨비 화순무청들깨시래기국, 530g, 4봉",
           "price": "14,782원",
@@ -1630,15 +1621,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-07-01/2b36eac4-436d-472b-b21f-661ed0ccc36e.png",
           "url": "https://toss.shopping/_m/NOvpLVKB",
           "_ts": 1798175155.527592
-        },
-        {
-          "name": "잇츠미 퓨어 생리대, 중형, 12매입, 8팩",
-          "price": "9,900원",
-          "discount_rate": 63,
-          "priceAt": "12.25 12:39",
-          "image": "https://shopping.toss.im/live/temp/2026-06-24/d2850d2d-388e-486e-9601-1361e5d208ed.jpeg",
-          "url": "https://toss.shopping/_m/9Snbb7lj",
-          "_ts": 1798169988.0706282
         }
       ]
     }
