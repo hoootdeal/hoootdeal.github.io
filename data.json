@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "조지아 저당라떼 커피, 470ml, 24개",
+          "price": "18,170원",
+          "discount_rate": 30,
+          "priceAt": "12.30 10:13",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/360462799808449-1163cdb2-7af0-4b8d-913b-1012dbdc2f32.jpg",
+          "url": "https://link.coupang.com/a/jTl4SIfKsC",
+          "_ts": 1798593207.108544
+        },
+        {
           "name": "오리온 핫브레이크 쫀득쿠키바, 30개, 38g",
           "price": "15,620원",
           "discount_rate": 30,
@@ -996,15 +1005,6 @@
           "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/20658933426965-9c6a2737-fde8-4987-873d-f10f62e9e0cd.jpg",
           "url": "https://link.coupang.com/a/jK899MfAKi",
           "_ts": 1798165906.856363
-        },
-        {
-          "name": "카누 다크 로스트 아메리카노 원두커피스틱, 1.6g, 60개입, 1개",
-          "price": "11,400원",
-          "discount_rate": 39,
-          "priceAt": "12.25 10:01",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/48811629394100-2ec18b4b-c314-40dc-af9e-369eacd345cf.jpg",
-          "url": "https://link.coupang.com/a/jK2IT8VQYu",
-          "_ts": 1798160500.045318
         }
       ]
     },
@@ -1630,15 +1630,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-06-24/d2850d2d-388e-486e-9601-1361e5d208ed.jpeg",
           "url": "https://toss.shopping/_m/9Snbb7lj",
           "_ts": 1798169988.0706282
-        },
-        {
-          "name": "생칼국수면, 6인분, 멸치스프 6봉, 1개",
-          "price": "6,990원",
-          "discount_rate": 48,
-          "priceAt": "12.25 10:13",
-          "image": "https://shopping.toss.im/live/taca/ai/OTk2MjAx/TS9MSTJHaHFtQVBvQzJFNE9laFBBbkZ2QmcrVnJjL29QNkQydlp3ZFdsQT0.png",
-          "url": "https://toss.shopping/_m/tJ1Oupek",
-          "_ts": 1798161202.154559
         }
       ]
     }
