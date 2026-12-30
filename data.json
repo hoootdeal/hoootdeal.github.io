@@ -978,15 +978,6 @@
           "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/415626065407355-d0563bdf-b7fe-4df5-a5ba-0669ac0d5378.png",
           "url": "https://link.coupang.com/a/jLuw77Ph7s",
           "_ts": 1798183864.125916
-        },
-        {
-          "name": "강고집 육수한포, 2개, 80g",
-          "price": "7,450원",
-          "discount_rate": 42,
-          "priceAt": "12.25 15:13",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1060257672761382-c556b2ca-bee1-44b6-b698-03d2813d47d7.jpg",
-          "url": "https://link.coupang.com/a/jLo0PE4Hca",
-          "_ts": 1798179215.6850529
         }
       ]
     },
@@ -995,6 +986,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "삼육김 광천 올리브 녹차김 도시락김, 4g, 16봉, 2개",
+          "price": "8,900원",
+          "discount_rate": 44,
+          "priceAt": "12.30 15:41",
+          "image": "https://shopping.toss.im/live/taca/ai/OTZhMDAx/QUxacmVTeXMyLzh6bXRCTk05K05sdGJKTkRiTVduVFMwbXR0S2xaaTFQMHA.png",
+          "url": "https://toss.shopping/_m/hVdbEx8v",
+          "_ts": 1798612874.6380732
+        },
         {
           "name": "뉴클 N54 맥세이프 그립톡 홀더, 양면자석 링 거치대, 블랙, 2개",
           "price": "12,850원",
@@ -1594,15 +1594,6 @@
           "image": "https://shopping.toss.im/live/temp/2025-09-14/bef1eb3f-e5f6-4864-a947-a68a8c3038e1.jpeg",
           "url": "https://toss.shopping/_m/Ld48EBov",
           "_ts": 1798186826.037471
-        },
-        {
-          "name": "양계장사람들 난각번호2번 프리미엄 유정란, 특대란, 60구, 1개",
-          "price": "19,900원",
-          "discount_rate": 50,
-          "priceAt": "12.25 15:34",
-          "image": "https://shopping.toss.im/live/temp/2026-05-26/9539c69b-24ae-47c9-b11e-6f9673332717.png",
-          "url": "https://toss.shopping/_m/v1ku43Z8",
-          "_ts": 1798180473.747413
         }
       ]
     }
