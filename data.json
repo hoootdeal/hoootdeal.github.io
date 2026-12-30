@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "마가렛트 구운모카, 352g, 1개",
+          "price": "3,450원",
+          "discount_rate": 26,
+          "priceAt": "12.30 14:25",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/22a2/0e640a98e0d455be9248626c9dee5c4b41fdd62974a67d7f36414b6a82ef.jpg",
+          "url": "https://link.coupang.com/a/jTD5wmQcsS",
+          "_ts": 1798608323.3052201
+        },
+        {
           "name": "스너글 섬유유연제 햇빛건조향 허거블 선샤인 본품, 4L, 1개",
           "price": "12,900원",
           "discount_rate": 22,
@@ -987,15 +996,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/b122/2ad95b730eea05ebce27206f8a1408337edff656b9310e73af1dfa5b952d.jpg",
           "url": "https://link.coupang.com/a/jLmaj4Fo7w",
           "_ts": 1798176825.3337758
-        },
-        {
-          "name": "콘칲 초당옥수수, 104g, 5개",
-          "price": "6,130원",
-          "discount_rate": 51,
-          "priceAt": "12.25 13:54",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/f5cd1e70-2475-4e7a-8753-f1cc346ae81d14464856623427092160.png",
-          "url": "https://link.coupang.com/a/jLjmG8Ylvo",
-          "_ts": 1798174472.384485
         }
       ]
     },
@@ -1612,15 +1612,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-05-26/9539c69b-24ae-47c9-b11e-6f9673332717.png",
           "url": "https://toss.shopping/_m/v1ku43Z8",
           "_ts": 1798180473.747413
-        },
-        {
-          "name": "셰프초이스 한입 너비아니, 750g, 1개",
-          "price": "7,900원",
-          "discount_rate": 46,
-          "priceAt": "12.25 14:05",
-          "image": "https://shopping.toss.im/live/temp/2026-07-01/2b36eac4-436d-472b-b21f-661ed0ccc36e.png",
-          "url": "https://toss.shopping/_m/NOvpLVKB",
-          "_ts": 1798175155.527592
         }
       ]
     }
