@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "풀무원 얇은피 꽉찬속 김치만두 (냉동), 400g, 2개",
+          "price": "6,230원",
+          "discount_rate": 33,
+          "priceAt": "12.30 23:05",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/386352635708980-963c9798-4527-4c59-99f8-ec2eccf94ed4.jpg",
+          "url": "https://link.coupang.com/a/jTSAPsNSXQ",
+          "_ts": 1798639516.3035169
+        },
+        {
           "name": "듀이트리 하이 아미노 올 클렌징 밀크 본품 200ml + 리필 200ml, 1개",
           "price": "10,190원",
           "discount_rate": 42,
@@ -924,69 +933,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/d11d/bc14b6d33b60ba8d452f02840b3f28c961f620b249f022b8eddfed64a89d.jpg",
           "url": "https://link.coupang.com/a/jMxSSyjSeG",
           "_ts": 1798238720.9130082
-        },
-        {
-          "name": "쉬바 멜티 고양이 파우치 20p, 혼합맛(가다랑어/가다랑어와연어), 240g, 1개",
-          "price": "4,710원",
-          "discount_rate": 36,
-          "priceAt": "12.25 21:49",
-          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/ba49/3e07f0cc5b5e1a01f660eab84f3a535eddbca68e8413931de7d6107b7d8e.jpg",
-          "url": "https://link.coupang.com/a/jLRjy9GXJY",
-          "_ts": 1798202976.499315
-        },
-        {
-          "name": "마루코메 요정의 맛 저염 12개입 201g 12개, 12개",
-          "price": "18,080원",
-          "discount_rate": 30,
-          "priceAt": "12.25 20:22",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/3e2e/2cc63ef391ea9936593baeebc13a35fca7cb835a7c1d3248c42906e8ae50.jpg",
-          "url": "https://link.coupang.com/a/jLK3FPAyLk",
-          "_ts": 1798197725.228406
-        },
-        {
-          "name": "일본 Nissin Yakisoba 닛신 UFO 야키소바 라멘 컵라면 도시락 대용량 167g, 12개",
-          "price": "21,240원",
-          "discount_rate": 53,
-          "priceAt": "12.25 20:16",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/121e/342a632963bb8e6dc8491734f2c8dc5caeead27967db083df7b57ea0e3db.jpg",
-          "url": "https://link.coupang.com/a/jLKGSpB6ZM",
-          "_ts": 1798197416.047495
-        },
-        {
-          "name": "마루짱 거친 한창 때기쓰네 우동108g× 12개",
-          "price": "14,430원",
-          "discount_rate": 29,
-          "priceAt": "12.25 19:36",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/0860/7b3e0aed264f44121a81e70211796154bd2a6e503b77fc9ee580f2e85cd5.jpg",
-          "url": "https://link.coupang.com/a/jLHLFsWuaW",
-          "_ts": 1798194962.976704
-        },
-        {
-          "name": "산토리 교토 이에몬 녹차, 600ml, 24개",
-          "price": "20,720원",
-          "discount_rate": 51,
-          "priceAt": "12.25 18:53",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/1722/f957d9db5661f7477ce81228a716477c07c14cb4e42d35c23ed3b77a2bc9.jpg",
-          "url": "https://link.coupang.com/a/jLEHAqYVGu",
-          "_ts": 1798192388.335165
-        },
-        {
-          "name": "카루비 캇파에비센 26g x 24봉지, 1개",
-          "price": "5,900원",
-          "discount_rate": 41,
-          "priceAt": "12.25 18:16",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/fb16/839b9778819628020d774a94d3bc866c12dbe4df69b7e9e7d5173eb9f192.jpg",
-          "url": "https://link.coupang.com/a/jLB5NRT65I",
-          "_ts": 1798190195.377295
-        },
-        {
-          "name": "로랜텍 L자형 100W 5A C to C PD 초고속충전 케이블, 0.5m, 2개",
-          "price": "4,430원",
-          "discount_rate": 74,
-          "priceAt": "12.25 17:46",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/12d2/c961ae9685642a9cadbd2d6db63ab63d78412212cb5262581c6868000155.jpg",
-          "url": "https://link.coupang.com/a/jLzX1ltYab",
-          "_ts": 1798188412.0447512
         }
       ]
     },
@@ -1585,24 +1531,6 @@
           "url": "https://toss.shopping/_m/H0LDttWe",
           "_ts": 1798239688.977893,
           "_flash": true
-        },
-        {
-          "name": "대한다업 보성에서 자란 블랙보리차, 1.5g, 60개입, 1개",
-          "price": "6,000원",
-          "discount_rate": 30,
-          "priceAt": "12.25 20:18",
-          "image": "https://shopping.toss.im/live/taca/ai/v2/YTc1YTIy/QUttWVlPbmdkT2k4N1dSQzhiR2N1VTVXSmlEV09aNVVOdUJ6Q2ZJYjhyNEo.png",
-          "url": "https://toss.shopping/_m/9opr7Tx7",
-          "_ts": 1798197523.3757749
-        },
-        {
-          "name": "산과들에 원데이발란스 그린라벨, 20g, 50봉",
-          "price": "16,370원",
-          "discount_rate": 31,
-          "priceAt": "12.25 19:34",
-          "image": "https://shopping.toss.im/live/taca/ai/MmNlNjFi/QUszS3g4YldOeXgvK2x4K0ZsOFlzbm1CSEsxclpHUlhvVld4TXBXNkJQVk8.png",
-          "url": "https://toss.shopping/_m/HPknl1qy",
-          "_ts": 1798194870.221029
         }
       ]
     }
