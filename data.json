@@ -951,6 +951,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "크리스찬딘 오데퍼퓸 남성향수, 클린코튼, 50ml, 2개",
+          "price": "14,150원",
+          "discount_rate": 91,
+          "priceAt": "12.31 08:02",
+          "image": "https://shopping.toss.im/live/temp/2026-04-24/64cdbeab-cb8c-471a-b80f-335dd966a714.png",
+          "url": "https://toss.shopping/_m/r3Jsylwl",
+          "_ts": 1798671731.5668328,
+          "_flash": true
+        },
+        {
+          "name": "구첩반찬 양념고추무침, 1kg, 2개",
+          "price": "9,491원",
+          "discount_rate": 31,
+          "priceAt": "12.31 08:02",
+          "image": "https://shopping.toss.im/live/taca/ai/YmMyY2E4/T1o2WTNNem5wa1BtRy9ZNHZra2VRNGVKNDVpWjdPNU9ZbVpnY3VjT2Q2QT0.png",
+          "url": "https://toss.shopping/_m/NZXQPEHD",
+          "_ts": 1798671731.5668118,
+          "_flash": true
+        },
+        {
+          "name": "이지드롭 변기크리너 리필브러쉬, 핸들미포함, 레몬향, 30개, 1세트",
+          "price": "8,900원",
+          "discount_rate": 64,
+          "priceAt": "12.31 08:02",
+          "image": "https://shopping.toss.im/live/temp/2026-12-21/86e1f1cf-dfbd-410d-b668-1e9056b2cf8a.jpeg",
+          "url": "https://toss.shopping/_m/HzkUDBwg",
+          "_ts": 1798671731.566784,
+          "_flash": true
+        },
+        {
           "name": "건어물천국 마른오징어 몸통, 특대, 500g, 1봉",
           "price": "21,765원",
           "discount_rate": 31,
@@ -1510,36 +1540,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/YjcwOWNh/QU1lR3lqeGVKU1UrYUpwM00rRFlqV09lYVBEd0c5Q2FZK1FMSVBmaU11OHE.png",
           "url": "https://toss.shopping/_m/lIliesiv",
           "_ts": 1798248872.336837
-        },
-        {
-          "name": "쏘울너츠 100프로 땅콩버터, 슈퍼 크런치 + 스무스, 1kg, 1세트",
-          "price": "8,800원",
-          "discount_rate": 64,
-          "priceAt": "12.26 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-08-18/ee5c1c02-9eff-448b-9050-c6f463d5ee44.jpeg",
-          "url": "https://toss.shopping/_m/3bsfdYE7",
-          "_ts": 1798239716.500528,
-          "_flash": true
-        },
-        {
-          "name": "밀레의공방 주먹 쑥송편, 녹두, 2kg, 1개",
-          "price": "24,600원",
-          "discount_rate": 33,
-          "priceAt": "12.26 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-09-01/072ae27a-41e3-4e70-9b32-d8940acfaea2.png",
-          "url": "https://toss.shopping/_m/vuCYaeQC",
-          "_ts": 1798239716.5005062,
-          "_flash": true
-        },
-        {
-          "name": "빌트루 진한 보리차 진액 원액, 1kg, 1개",
-          "price": "12,930원",
-          "discount_rate": 63,
-          "priceAt": "12.26 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/Y2VkY2Y4/SFV3RlhjbzdQOE0zL3RFODZ1UDlITGU4Y3NPTUhJcjBjVWtLSjFFSjlkZz0.png",
-          "url": "https://toss.shopping/_m/VJ0ZrrY8",
-          "_ts": 1798239716.5004768,
-          "_flash": true
         }
       ]
     }
