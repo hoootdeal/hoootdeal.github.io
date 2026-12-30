@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "백설 와플믹스, 500g, 2개",
+          "price": "4,980원",
+          "discount_rate": 40,
+          "priceAt": "12.31 07:13",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/4ef343b0-bf87-46ad-ada3-a948ae2762ac6947955055656770480.png",
+          "url": "https://link.coupang.com/a/jUN9fcuTxA",
+          "_ts": 1798668824.678207
+        },
+        {
           "name": "풀무원 얇은피 꽉찬속 김치만두 (냉동), 400g, 2개",
           "price": "6,230원",
           "discount_rate": 33,
