@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "닛신 미니즈 컵 5종 세트, 1개",
+          "price": "6,600원",
+          "discount_rate": 39,
+          "priceAt": "12.30 16:56",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/24e7/f566e3e9f5aa29d29e8d5233281c897c1d6338c123b34e9d2fb5c9a6a38c.jpg",
+          "url": "https://link.coupang.com/a/jTOQzGz8ZE",
+          "_ts": 1798617369.740274
+        },
+        {
           "name": "칼디 포션 커피 무설탕 희석 아이스 핫 커피 10개 × 3봉 일본 액상, 3개, 10개입, 18g",
           "price": "15,550원",
           "discount_rate": 32,
@@ -978,15 +987,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/bbb9/0f4f409a7315310a860b57d87f0c233d5a24649ba2ceb0af49ef2c3d3b2b.jpg",
           "url": "https://link.coupang.com/a/jLxh4hlP1U",
           "_ts": 1798186165.1899111
-        },
-        {
-          "name": "유니레버 썬 식기세척기용 타블렛 세제 베이킹소다 앤 소금 50개입, 500g, 2개",
-          "price": "12,500원",
-          "discount_rate": 33,
-          "priceAt": "12.25 16:31",
-          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/415626065407355-d0563bdf-b7fe-4df5-a5ba-0669ac0d5378.png",
-          "url": "https://link.coupang.com/a/jLuw77Ph7s",
-          "_ts": 1798183864.125916
         }
       ]
     },
