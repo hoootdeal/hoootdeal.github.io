@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오뚜기 토마토 케챂, 300g, 3개",
+          "price": "3,720원",
+          "discount_rate": 32,
+          "priceAt": "12.31 08:45",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/51796946849751-4db89871-b901-4fb6-88a4-557c67d0ec9e.jpg",
+          "url": "https://link.coupang.com/a/jUUFVRLxUy",
+          "_ts": 1798674305.036396
+        },
+        {
           "name": "비비고 얇은피 진한 고기만두 (냉동), 1.12kg, 2개",
           "price": "17,060원",
           "discount_rate": 29,
@@ -942,15 +951,6 @@
           "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/259571698591006-46843dd5-4d2e-4704-b88b-4cda327f5e62.jpg",
           "url": "https://link.coupang.com/a/jMGZVG1u3M",
           "_ts": 1798246373.418389
-        },
-        {
-          "name": "미샤 레이어링 핏 쿠션 세미 글로우 15g, 21 바닐라, 1개",
-          "price": "6,910원",
-          "discount_rate": 43,
-          "priceAt": "12.26 08:25",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/05/16/17/5/402722c3-c9c5-4527-9a60-c7a94d604e25.jpg",
-          "url": "https://link.coupang.com/a/jMAKQN7btk",
-          "_ts": 1798241129.134447
         }
       ]
     },
