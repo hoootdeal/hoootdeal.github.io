@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "롯데카스타드 오리지널, 138g, 3개",
+          "price": "5,230원",
+          "discount_rate": 24,
+          "priceAt": "12.31 19:23",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/168369405093021-38bde4c7-bb97-4dfd-a785-84ba5122604d.jpg",
+          "url": "https://link.coupang.com/a/jVEkbxx1iK",
+          "_ts": 1798712633.732584
+        },
+        {
           "name": "맑은물에 국산콩 맷돌촌두부, 300g, 2개",
           "price": "3,500원",
           "discount_rate": 38,
