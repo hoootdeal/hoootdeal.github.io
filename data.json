@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "남양요구르트, 65ml, 20개입, 4개",
+          "price": "6,780원",
+          "discount_rate": 44,
+          "priceAt": "12.31 21:55",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/271521044254603-04bfaf61-1f7e-4b64-a7f0-100433a01ac9.jpg",
+          "url": "https://link.coupang.com/a/jVO7bUSa9A",
+          "_ts": 1798721712.703392
+        },
+        {
           "name": "상하치즈 까망베르치즈, 100g, 1개입, 2개",
           "price": "7,780원",
           "discount_rate": 41,
@@ -978,15 +987,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/32c1548a-6d17-48d9-a35a-8dae9c26ccad12165274962258949021.png",
           "url": "https://link.coupang.com/a/jNzr43B2pU",
           "_ts": 1798292090.202789
-        },
-        {
-          "name": "예일키즈 아동용 오버핏 세리프 맨투맨 +조거팬츠 세트",
-          "price": "28,700원",
-          "discount_rate": 33,
-          "priceAt": "12.26 21:38",
-          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2024/09/06/20/0/5b481e10-3e95-42ad-9348-fda0e297ec78.jpg",
-          "url": "https://link.coupang.com/a/jNvsDu9qPA",
-          "_ts": 1798288739.6486819
         }
       ]
     },
@@ -1567,15 +1567,6 @@
           "image": "https://shopping.toss.im/3b9/live/product/622923719/3b9c53e5-a2d6-44b3-9045-6d9755f87bb8.png",
           "url": "https://toss.shopping/_m/9vNiWGh4",
           "_ts": 1798289805.210316
-        },
-        {
-          "name": "부광약품 콤팩트케어 칫솔 12입 + 콤팩트헤드 칫솔 12입, 2세트, 24개입",
-          "price": "9,900원",
-          "discount_rate": 44,
-          "priceAt": "12.26 21:19",
-          "image": "https://shopping.toss.im/live/temp/2026-08-26/b28a4ff2-9108-4216-b164-e53a8cf24fe5.jpeg",
-          "url": "https://toss.shopping/_m/dAtoXf0s",
-          "_ts": 1798287572.445157
         }
       ]
     }
