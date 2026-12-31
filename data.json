@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "동원 미니 돈까스 (냉동), 900g, 2개",
+          "price": "9,480원",
+          "discount_rate": 28,
+          "priceAt": "12.31 16:31",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/e36e1e8f-1140-4644-9e20-9b7c6ede9ce78279327640903918834.png",
+          "url": "https://link.coupang.com/a/jVr0ZvAHlY",
+          "_ts": 1798702294.294613
+        },
+        {
           "name": "농심 안성탕면 125g 10p + 신라면 120g 10p, 1세트, 1개",
           "price": "11,000원",
           "discount_rate": 29,
@@ -933,15 +942,6 @@
           "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/960e/54e70acd387da2b0bd20ddcb0e777ad97615522df7e15a067e23011e9dfe.png",
           "url": "https://link.coupang.com/a/jNekJ7gtHw",
           "_ts": 1798274361.572535
-        },
-        {
-          "name": "스타벅스 커피 크래프트 리치 블랙, 2개, 1개입, 260ml",
-          "price": "6,510원",
-          "discount_rate": 32,
-          "priceAt": "12.26 16:26",
-          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/bdedf6ac-85ac-40c7-a80d-059af17ef9a917264213666665607252.png",
-          "url": "https://link.coupang.com/a/jM89pEiHE4",
-          "_ts": 1798270010.164555
         }
       ]
     },
