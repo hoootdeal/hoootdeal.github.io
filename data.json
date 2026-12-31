@@ -1014,6 +1014,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "뉴트리가든 위건강 헬리코박터케어, 600mg, 30정, 3박스",
+          "price": "19,900원",
+          "discount_rate": 66,
+          "priceAt": "01.01 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/MWRiZDU2/ZEY0cmE4ZVVZM3YyOU9sclhMUzluanA0aDlIRGxNUHh3L1FQeVFzVWVMUT0.png",
+          "url": "https://toss.shopping/_m/1EbVOKR1",
+          "_ts": 1798758080.4734972,
+          "_flash": true
+        },
+        {
+          "name": "반할만떡 당면만두, 420g, 4개",
+          "price": "11,700원",
+          "discount_rate": 31,
+          "priceAt": "01.01 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-03-10/ea282bd6-b38e-44fe-9916-b3f864460b0b.jpeg",
+          "url": "https://toss.shopping/_m/JxTO3G1g",
+          "_ts": 1798758080.473474,
+          "_flash": true
+        },
+        {
+          "name": "올네스트 오브제 컵홀더형 차량용 방향제, 퓨어 코튼, 100ml, 2개",
+          "price": "8,070원",
+          "discount_rate": 52,
+          "priceAt": "01.01 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/NWMzMzQy/QU85VUY4bmJKRmJwbjIyTDBmOVVKc0diY0R6dlgybkxQVC9CZkJZMTBLWFc.png",
+          "url": "https://toss.shopping/_m/LfFh1VBa",
+          "_ts": 1798758080.473444,
+          "_flash": true
+        },
+        {
           "name": "1등급이상 한우 다짐육, 냉장, 200g, 1개",
           "price": "8,900원",
           "discount_rate": 36,
