@@ -978,15 +978,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/68485203742116-9f52f8a1-a8b1-4153-906e-295c0541614a.bin",
           "url": "https://link.coupang.com/a/jNp5WhoqHc",
           "_ts": 1798284235.83191
-        },
-        {
-          "name": "다시다 명품골드 조개, 300g, 2개",
-          "price": "8,700원",
-          "discount_rate": 38,
-          "priceAt": "12.26 19:46",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1160713312155446-88ffd5d0-33cf-40de-86e8-fb2534f48766.jpg",
-          "url": "https://link.coupang.com/a/jNnoyHEAE0",
-          "_ts": 1798281969.545755
         }
       ]
     },
@@ -995,6 +986,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "1등급이상 한우 다짐육, 냉장, 200g, 1개",
+          "price": "8,900원",
+          "discount_rate": 36,
+          "priceAt": "12.31 20:20",
+          "image": "https://shopping.toss.im/live/temp/2026-09-09/bc8b0f10-208b-48f6-b2c3-2117bc9a757f.jpg",
+          "url": "https://toss.shopping/_m/XcWiOL23",
+          "_ts": 1798716033.1330402
+        },
         {
           "name": "리르 글루타치온 리포좀 14 앰플, 50ml, 1개",
           "price": "7,120원",
@@ -1567,15 +1567,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-08-26/b28a4ff2-9108-4216-b164-e53a8cf24fe5.jpeg",
           "url": "https://toss.shopping/_m/dAtoXf0s",
           "_ts": 1798287572.445157
-        },
-        {
-          "name": "GAP 실속 사과(부사), 1.3kg, 1개",
-          "price": "6,000원",
-          "discount_rate": 60,
-          "priceAt": "12.26 20:09",
-          "image": "https://shopping.toss.im/live/temp/2026-12-18/70866924-3eb0-40bb-9352-539b00c794b6.jpg",
-          "url": "https://toss.shopping/_m/lOP9Pkng",
-          "_ts": 1798283343.504277
         }
       ]
     }
