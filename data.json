@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "농심 안성탕면 125g 10p + 신라면 120g 10p, 1세트, 1개",
+          "price": "11,000원",
+          "discount_rate": 29,
+          "priceAt": "12.31 15:52",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/404983190519582-f140a5ed-53dd-48bf-9336-22df45cf8d8a.jpg",
+          "url": "https://link.coupang.com/a/jVpcwAzrNY",
+          "_ts": 1798699934.113051
+        },
+        {
           "name": "아로마티카 우든 스칼프 헤어브러쉬 스몰, 우드, 1개",
           "price": "4,500원",
           "discount_rate": 41,
@@ -1531,15 +1540,6 @@
           "image": "https://shopping.toss.im/live/temp/2025-06-16/175dd140-c026-4092-b0fe-83912e77fb2b.png",
           "url": "https://toss.shopping/_m/HHO7iX4b",
           "_ts": 1798271199.761578
-        },
-        {
-          "name": "맛팜 옛고을 찰순대, 400g, 1개 + 푸짐한 내장 모둠, 500g, 1개",
-          "price": "7,565원",
-          "discount_rate": 61,
-          "priceAt": "12.26 15:32",
-          "image": "https://shopping.toss.im/live/taca/ai/OWYwY2Jk/TWVZNkVpblkySkRGcE9CaWZEQlU5bDhFeDQ3ME05d00ra00wTEdJSElmcz0.png",
-          "url": "https://toss.shopping/_m/bxf89B57",
-          "_ts": 1798266720.262249
         }
       ]
     }
