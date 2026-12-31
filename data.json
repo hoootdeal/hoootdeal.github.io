@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "스탠맨 2단변속 열풍기 히팅건 ST-2000, 1개",
+          "price": "11,830원",
+          "discount_rate": 30,
+          "priceAt": "12.31 20:38",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/258714344893047-717bb8df-714c-401b-85ae-73c5de3a1e50.jpg",
+          "url": "https://link.coupang.com/a/jVJEdwbuc8",
+          "_ts": 1798717103.6240819
+        },
+        {
           "name": "롯데카스타드 오리지널, 138g, 3개",
           "price": "5,230원",
           "discount_rate": 24,
@@ -969,15 +978,6 @@
           "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2024/09/06/20/0/5b481e10-3e95-42ad-9348-fda0e297ec78.jpg",
           "url": "https://link.coupang.com/a/jNvsDu9qPA",
           "_ts": 1798288739.6486819
-        },
-        {
-          "name": "모나미 굵은글씨용 네임펜 M, 청색, 12개",
-          "price": "5,600원",
-          "discount_rate": 34,
-          "priceAt": "12.26 20:23",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/68485203742116-9f52f8a1-a8b1-4153-906e-295c0541614a.bin",
-          "url": "https://link.coupang.com/a/jNp5WhoqHc",
-          "_ts": 1798284235.83191
         }
       ]
     },
