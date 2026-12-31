@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "프렌치카페 카페오레 컵커피, 200ml, 10개",
+          "price": "7,120원",
+          "discount_rate": 28,
+          "priceAt": "01.01 07:01",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/99989877471288-451fb673-b4e5-422f-b48e-057e704d22d6.jpg",
+          "url": "https://link.coupang.com/a/jWsbud6M68",
+          "_ts": 1798754496.293727
+        },
+        {
           "name": "바릴라 나폴레타나 스파게티소스, 2개, 400g",
           "price": "6,980원",
           "discount_rate": 37,
