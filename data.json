@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "바릴라 나폴레타나 스파게티소스, 2개, 400g",
+          "price": "6,980원",
+          "discount_rate": 37,
+          "priceAt": "12.31 22:35",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/552082586542623-d5e17b3a-e411-4a88-b728-f8cc6eb7db3d.jpg",
+          "url": "https://link.coupang.com/a/jVR2uaD0RU",
+          "_ts": 1798724159.003535
+        },
+        {
           "name": "남양요구르트, 65ml, 20개입, 4개",
           "price": "6,780원",
           "discount_rate": 44,
@@ -978,15 +987,6 @@
           "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2025/01/15/15/2/6383ce4e-fbc2-4f65-8d75-6e71c8f5caeb.jpg",
           "url": "https://link.coupang.com/a/jOgvDuuUHk",
           "_ts": 1798328316.3129559
-        },
-        {
-          "name": "까페리얼 아메리카노 스위트, 2개, 1.5L",
-          "price": "5,100원",
-          "discount_rate": 33,
-          "priceAt": "12.26 22:34",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/32c1548a-6d17-48d9-a35a-8dae9c26ccad12165274962258949021.png",
-          "url": "https://link.coupang.com/a/jNzr43B2pU",
-          "_ts": 1798292090.202789
         }
       ]
     },
@@ -1558,15 +1558,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/v2/ZGZlNTMz/QUxCTFBSeE52TGJiaHVaSjVUbGJMVHpQcExiYkh0TkpKTEZMdHR0T3RFa2s.png",
           "url": "https://toss.shopping/_m/Jwl8licb",
           "_ts": 1798335598.331331
-        },
-        {
-          "name": "임성근의 특 토종순대국, 600g, 7팩",
-          "price": "16,900원",
-          "discount_rate": 48,
-          "priceAt": "12.26 21:56",
-          "image": "https://shopping.toss.im/3b9/live/product/622923719/3b9c53e5-a2d6-44b3-9045-6d9755f87bb8.png",
-          "url": "https://toss.shopping/_m/9vNiWGh4",
-          "_ts": 1798289805.210316
         }
       ]
     }
