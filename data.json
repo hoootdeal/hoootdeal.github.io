@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "바프 허니버터 아몬드, 40g, 6개",
+          "price": "5,940원",
+          "discount_rate": 35,
+          "priceAt": "12.31 09:55",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/c165/c95efaf39342b85d9eeb061583eeefedf62b1655afb8100057054d9cec18.jpg",
+          "url": "https://link.coupang.com/a/jUZGtcbQiW",
+          "_ts": 1798678510.438285
+        },
+        {
           "name": "해표 양조식초, 1.8L, 2개",
           "price": "2,880원",
           "discount_rate": 34,
@@ -960,15 +969,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/product/image/vendoritem/2018/10/26/3077880219/6a04248e-84ed-4f81-8498-959b359f788f.jpg",
           "url": "https://link.coupang.com/a/jMHUvbYiTA",
           "_ts": 1798247138.929193
-        },
-        {
-          "name": "휠라 방한 귀마개, 화이트, 1개",
-          "price": "4,990원",
-          "discount_rate": 48,
-          "priceAt": "12.26 09:52",
-          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/259571698591006-46843dd5-4d2e-4704-b88b-4cda327f5e62.jpg",
-          "url": "https://link.coupang.com/a/jMGZVG1u3M",
-          "_ts": 1798246373.418389
         }
       ]
     },
