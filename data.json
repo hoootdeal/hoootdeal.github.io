@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "슈가로로 스파클링 복숭아 탄산음료, 350ml, 24개",
+          "price": "11,900원",
+          "discount_rate": 39,
+          "priceAt": "12.31 17:05",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/4148092760870019-1ad4902f-973e-4fc0-abdd-9613d514a0b6.jpg",
+          "url": "https://link.coupang.com/a/jVurwBwpEa",
+          "_ts": 1798704336.725487
+        },
+        {
           "name": "동원 미니 돈까스 (냉동), 900g, 2개",
           "price": "9,480원",
           "discount_rate": 28,
@@ -1540,15 +1549,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-04-09/6b154148-aaef-4741-9e15-ee87766cbb12.jpeg",
           "url": "https://toss.shopping/_m/XskYwoxi",
           "_ts": 1798276784.0486772
-        },
-        {
-          "name": "미미네 오리지널 국물떡볶이, 570g, 4봉",
-          "price": "15,900원",
-          "discount_rate": 31,
-          "priceAt": "12.26 16:46",
-          "image": "https://shopping.toss.im/live/temp/2025-06-16/175dd140-c026-4092-b0fe-83912e77fb2b.png",
-          "url": "https://toss.shopping/_m/HHO7iX4b",
-          "_ts": 1798271199.761578
         }
       ]
     }
