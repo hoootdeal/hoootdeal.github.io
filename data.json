@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "청정원 고소한 마요네즈, 500g, 2개",
+          "price": "5,980원",
+          "discount_rate": 26,
+          "priceAt": "12.31 11:06",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/89568108720531-04cec545-ed5f-4aa5-b42c-6a7652f07181.jpg",
+          "url": "https://link.coupang.com/a/jU4M6JMOiW",
+          "_ts": 1798682803.2385821
+        },
+        {
           "name": "바프 허니버터 아몬드, 40g, 6개",
           "price": "5,940원",
           "discount_rate": 35,
@@ -942,24 +951,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/d177/2d10b655eb85c64eb4afe5fe25e3097d34b8785759f8754a0a7b47ff3d68.jpg",
           "url": "https://link.coupang.com/a/jMNEMDUajY",
           "_ts": 1798251964.091563
-        },
-        {
-          "name": "마이노멀 저당 딸기잼, 320g, 1개",
-          "price": "7,200원",
-          "discount_rate": 30,
-          "priceAt": "12.26 10:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/486567201077385-bb0aa2f9-b302-418a-bd01-fdab32e8ccac.jpg",
-          "url": "https://link.coupang.com/a/jMKjZDJOWO",
-          "_ts": 1798249161.297406
-        },
-        {
-          "name": "1+1 남자 기모 트레이닝바지 스판 긴바지 등산하다 바지 겨울 바람막이바지 남여공용 STOVAXIR-618",
-          "price": "9,900원",
-          "discount_rate": 83,
-          "priceAt": "12.26 10:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/60e2/6b2a325db986228f6f1e300653a519adee49767327c603f9d55049705ed8.jpg",
-          "url": "https://link.coupang.com/a/jMKh3ye5hQ",
-          "_ts": 1798249140.11466
         }
       ]
     },
