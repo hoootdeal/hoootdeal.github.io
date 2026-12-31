@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "폴로랄프로렌 [브랜드인증] 폴로랄프로렌 오 드 뚜왈렛, 125ml, 1개",
+          "price": "58,240원",
+          "discount_rate": 32,
+          "priceAt": "12.31 13:57",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2024/02/02/16/2/ef31b3da-52e2-405a-aa20-a19413528cea.jpg",
+          "url": "https://link.coupang.com/a/jVg2dyOMPA",
+          "_ts": 1798693079.1104698
+        },
+        {
           "name": "바리스타룰스 에스프레소 라떼, 3개, 250ml",
           "price": "3,820원",
           "discount_rate": 24,
@@ -933,24 +942,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/396284755550174-afbe97e9-1600-4371-92e9-2a1bf80529bc.jpg",
           "url": "https://link.coupang.com/a/jM0flQRBka",
           "_ts": 1798262536.057377
-        },
-        {
-          "name": "서울우유 치즈 치즈큐빅 플레인, 5.8g, 2개, 15개입",
-          "price": "5,380원",
-          "discount_rate": 34,
-          "priceAt": "12.26 13:42",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/75096034-d08b-4aeb-b3b8-87fd81104a92151609571324712633.png",
-          "url": "https://link.coupang.com/a/jMXnoD161A",
-          "_ts": 1798260123.897233
-        },
-        {
-          "name": "비비또 실리콘 베이비 타월, 핑크 + 스카이블루, 2개",
-          "price": "9,500원",
-          "discount_rate": 32,
-          "priceAt": "12.26 13:10",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/1025_amir_coupang_oct_80k/5b36/7a3fb35933312994b841cf1163d90c3c2cce6725fd781517f8d1f7a73f36.jpg",
-          "url": "https://link.coupang.com/a/jMU5I6fxvx",
-          "_ts": 1798258203.011042
         }
       ]
     },
@@ -1549,15 +1540,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/OWYwY2Jk/TWVZNkVpblkySkRGcE9CaWZEQlU5bDhFeDQ3ME05d00ra00wTEdJSElmcz0.png",
           "url": "https://toss.shopping/_m/bxf89B57",
           "_ts": 1798266720.262249
-        },
-        {
-          "name": "바이빠세 하이드레이팅 립밤, 무향, 4.8g, 2개입, 2팩",
-          "price": "7,500원",
-          "discount_rate": 45,
-          "priceAt": "12.26 13:32",
-          "image": "https://shopping.toss.im/live/temp/2026-09-17/3848728e-0680-4143-99be-dd29157f3b66.jpeg",
-          "url": "https://toss.shopping/_m/pDm5bdSs",
-          "_ts": 1798259545.1149068
         }
       ]
     }
