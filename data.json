@@ -1014,6 +1014,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "리스코 손목긴 니트릴장갑, 블랙, S, 100매, 1개",
+          "price": "9,900원",
+          "discount_rate": 57,
+          "priceAt": "01.01 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/v2/YmYwMmZh/TGZFWC9ndnhJVE53dm5MVXYwSFpnNnowM2xyc0k0WW5BemJCbWVITjUvWT0.png",
+          "url": "https://toss.shopping/_m/HBjuIVQl",
+          "_ts": 1798758108.563296,
+          "_flash": true
+        },
+        {
+          "name": "한울 정성가득 비빔밥용 나물세트, 125g, 10개",
+          "price": "26,900원",
+          "discount_rate": 39,
+          "priceAt": "01.01 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/NDhjNDZl/UnRqd2NwOXIwNE5wTmo3ZXBQYk5pUnJENDNabVdEdUo4YXl5bkY2RlRYQT0.png",
+          "url": "https://toss.shopping/_m/J2TOVeGj",
+          "_ts": 1798758108.5632799,
+          "_flash": true
+        },
+        {
+          "name": "앙쥬 24K골드 주름미백 남성 올인원 에센스, 200ml, 1개",
+          "price": "9,500원",
+          "discount_rate": 82,
+          "priceAt": "01.01 08:01",
+          "image": "https://shopping.toss.im/live/temp/2025-11-12/de3de645-45a3-41a4-abc8-8d1c4322cc76.jpeg",
+          "url": "https://toss.shopping/_m/ZDUm3gt",
+          "_ts": 1798758108.5632598,
+          "_flash": true
+        },
+        {
           "name": "뉴트리가든 위건강 헬리코박터케어, 600mg, 30정, 3박스",
           "price": "19,900원",
           "discount_rate": 66,
