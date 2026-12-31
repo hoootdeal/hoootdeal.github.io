@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "태양의식후비법W차, 500ml, 24개",
+          "price": "13,900원",
+          "discount_rate": 23,
+          "priceAt": "12.31 11:43",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/32392355917862-7d938b0f-6d89-4776-bd76-b29efe6c4cee.jpg",
+          "url": "https://link.coupang.com/a/jU7o5B4Ik8",
+          "_ts": 1798684989.430681
+        },
+        {
           "name": "청정원 고소한 마요네즈, 500g, 2개",
           "price": "5,980원",
           "discount_rate": 26,
@@ -942,15 +951,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/06/16/11/8/44b47e4a-3f61-4b13-8ee4-12d3f894b411.jpg",
           "url": "https://link.coupang.com/a/jMPimngICq",
           "_ts": 1798253338.663765
-        },
-        {
-          "name": "이치란 라멘 치지레면 특제 빨간 비법 가루 포함 133g, 5개",
-          "price": "14,810원",
-          "discount_rate": 25,
-          "priceAt": "12.26 11:26",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/d177/2d10b655eb85c64eb4afe5fe25e3097d34b8785759f8754a0a7b47ff3d68.jpg",
-          "url": "https://link.coupang.com/a/jMNEMDUajY",
-          "_ts": 1798251964.091563
         }
       ]
     },
