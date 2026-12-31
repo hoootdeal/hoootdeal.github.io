@@ -987,15 +987,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1160713312155446-88ffd5d0-33cf-40de-86e8-fb2534f48766.jpg",
           "url": "https://link.coupang.com/a/jNnoyHEAE0",
           "_ts": 1798281969.545755
-        },
-        {
-          "name": "기본에 이런 2겹 식빵수세미, 6개입, 1개",
-          "price": "5,950원",
-          "discount_rate": 38,
-          "priceAt": "12.26 19:25",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/tvr44k1o/a6d304e451764183a89494d0e01f8680.png",
-          "url": "https://link.coupang.com/a/jNlVxdBOSa",
-          "_ts": 1798280736.214529
         }
       ]
     },
@@ -1004,6 +995,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "리르 글루타치온 리포좀 14 앰플, 50ml, 1개",
+          "price": "7,120원",
+          "discount_rate": 85,
+          "priceAt": "12.31 19:30",
+          "image": "https://shopping.toss.im/live/taca/ai/ZGYwNGVk/QU5tOE1FV21OaG00MWxkcVBsblVRZ1B5L0ZuZG9xcFZmUW1LNW5SVitJS3I.png",
+          "url": "https://toss.shopping/_m/97zSLxMk",
+          "_ts": 1798713013.7279308
+        },
         {
           "name": "소소락 우리쌀 일반미 쌀떡국떡, 1kg, 3개",
           "price": "9,980원",
