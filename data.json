@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "에스앤비골든 카레 매운맛, 220g, 2개",
+          "price": "4,980원",
+          "discount_rate": 28,
+          "priceAt": "12.31 17:52",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/241175676590658-aafcf41a-50ab-4f04-bcc5-852e98efa483.jpg",
+          "url": "https://link.coupang.com/a/jVxO44gtKS",
+          "_ts": 1798707175.661203
+        },
+        {
           "name": "바브키즈 주니어 아동용 주노 코듀로이 팬츠",
           "price": "14,960원",
           "discount_rate": 46,
@@ -960,15 +969,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/tvr44k1o/a6d304e451764183a89494d0e01f8680.png",
           "url": "https://link.coupang.com/a/jNlVxdBOSa",
           "_ts": 1798280736.214529
-        },
-        {
-          "name": "홈럭스 때타올 TPU 샤워장갑 목욕 때밀이 각질관리 고탄성 샤워글러브, 1개, 1개입, 민트 그린",
-          "price": "11,900원",
-          "discount_rate": 47,
-          "priceAt": "12.26 17:39",
-          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/960e/54e70acd387da2b0bd20ddcb0e777ad97615522df7e15a067e23011e9dfe.png",
-          "url": "https://link.coupang.com/a/jNekJ7gtHw",
-          "_ts": 1798274361.572535
         }
       ]
     },
