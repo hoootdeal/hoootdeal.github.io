@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "바브키즈 주니어 아동용 주노 코듀로이 팬츠",
+          "price": "14,960원",
+          "discount_rate": 46,
+          "priceAt": "12.31 17:37",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/rs_quotation_api/8ujkkxib/c1da058cbc164ccc843a06351d7c92ab.jpg",
+          "url": "https://link.coupang.com/a/jVwHN1tmBU",
+          "_ts": 1798706236.215712
+        },
+        {
           "name": "짜파게티 만능소스, 280g, 2개",
           "price": "5,200원",
           "discount_rate": 23,
