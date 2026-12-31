@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "맑은물에 국산콩 맷돌촌두부, 300g, 2개",
+          "price": "3,500원",
+          "discount_rate": 38,
+          "priceAt": "12.31 19:07",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/697d55e7-2232-4207-bf00-46c69bcc776e7531038465539973477.png",
+          "url": "https://link.coupang.com/a/jVC7FVz3T2",
+          "_ts": 1798711623.436805
+        },
+        {
           "name": "올곧 바바김밥 매콤제육김밥 (냉동), 230g, 2개",
           "price": "3,990원",
           "discount_rate": 33,
@@ -1558,15 +1567,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-12-18/70866924-3eb0-40bb-9352-539b00c794b6.jpg",
           "url": "https://toss.shopping/_m/lOP9Pkng",
           "_ts": 1798283343.504277
-        },
-        {
-          "name": "코주부 밀가루 없는 3분 어묵탕, 210g, 4팩",
-          "price": "11,800원",
-          "discount_rate": 40,
-          "priceAt": "12.26 18:48",
-          "image": "https://shopping.toss.im/live/temp/2026-11-30/5c93b3a9-001d-4459-9b78-c7eaded540d5.png",
-          "url": "https://toss.shopping/_m/3WGv2DDs",
-          "_ts": 1798278528.2702441
         }
       ]
     }
