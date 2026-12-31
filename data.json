@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "짜파게티 만능소스, 280g, 2개",
+          "price": "5,200원",
+          "discount_rate": 23,
+          "priceAt": "12.31 17:16",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/57033425107423-782d43e7-846d-4fb5-8e4d-1e3c8b2c3df6.jpg",
+          "url": "https://link.coupang.com/a/jVveAGaSey",
+          "_ts": 1798705001.260177
+        },
+        {
           "name": "슈가로로 스파클링 복숭아 탄산음료, 350ml, 24개",
           "price": "11,900원",
           "discount_rate": 39,
