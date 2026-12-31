@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "고향만두 종로 할머니도 모르는 고추지짐 맛의 비밀 만두 (냉동), 370g, 4개",
+          "price": "9,780원",
+          "discount_rate": 40,
+          "priceAt": "01.01 08:55",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/97053955985961-9d236bae-1357-4880-8bd1-19482c34e61e.jpg",
+          "url": "https://link.coupang.com/a/jWAkxVEJhI",
+          "_ts": 1798761336.71991
+        },
+        {
           "name": "오뚜기 스위트콘, 340g, 3개",
           "price": "3,870원",
           "discount_rate": 31,
@@ -1005,15 +1014,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/171080620938390-b65e0130-e1d7-40df-998b-e2716fd2ba2e.jpg",
           "url": "https://link.coupang.com/a/jOjaluebF6",
           "_ts": 1798330474.311638
-        },
-        {
-          "name": "웅진 카무트 현미차, 500ml, 20개",
-          "price": "11,540원",
-          "discount_rate": 23,
-          "priceAt": "12.27 08:38",
-          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2025/01/15/15/2/6383ce4e-fbc2-4f65-8d75-6e71c8f5caeb.jpg",
-          "url": "https://link.coupang.com/a/jOgvDuuUHk",
-          "_ts": 1798328316.3129559
         }
       ]
     },
