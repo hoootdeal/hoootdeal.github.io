@@ -960,15 +960,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/60e2/6b2a325db986228f6f1e300653a519adee49767327c603f9d55049705ed8.jpg",
           "url": "https://link.coupang.com/a/jMKh3ye5hQ",
           "_ts": 1798249140.11466
-        },
-        {
-          "name": "롯데웰푸드 빅 크런키, 82g, 8개",
-          "price": "13,600원",
-          "discount_rate": 26,
-          "priceAt": "12.26 10:05",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/product/image/vendoritem/2018/10/26/3077880219/6a04248e-84ed-4f81-8498-959b359f788f.jpg",
-          "url": "https://link.coupang.com/a/jMHUvbYiTA",
-          "_ts": 1798247138.929193
         }
       ]
     },
@@ -977,6 +968,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "맛꾼 뼈없는 한돈 양념갈비, 300g, 5팩",
+          "price": "21,800원",
+          "discount_rate": 48,
+          "priceAt": "12.31 10:38",
+          "image": "https://shopping.toss.im/live/taca/ai/OWQ0OTE5/Wkh0K2FiSlFPMFpnZFBybFJlVnBLYzNKT01hdTF1cXlueGV2c1ZVYTVjaz0.png",
+          "url": "https://toss.shopping/_m/rIwdblm1",
+          "_ts": 1798681080.890475
+        },
         {
           "name": "크리스찬딘 오데퍼퓸 남성향수, 클린코튼, 50ml, 2개",
           "price": "14,150원",
@@ -1558,15 +1558,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-09-17/3848728e-0680-4143-99be-dd29157f3b66.jpeg",
           "url": "https://toss.shopping/_m/pDm5bdSs",
           "_ts": 1798259545.1149068
-        },
-        {
-          "name": "쵱선생 국내산 돼지 내장 부속, 허파 염통 울대, 1kg, 1팩",
-          "price": "9,200원",
-          "discount_rate": 61,
-          "priceAt": "12.26 10:34",
-          "image": "https://shopping.toss.im/live/taca/ai/YjcwOWNh/QU1lR3lqeGVKU1UrYUpwM00rRFlqV09lYVBEd0c5Q2FZK1FMSVBmaU11OHE.png",
-          "url": "https://toss.shopping/_m/lIliesiv",
-          "_ts": 1798248872.336837
         }
       ]
     }
