@@ -1023,6 +1023,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "정담식 임성근의 특 키로갈비탕, 1kg, 5개",
+          "price": "19,900원",
+          "discount_rate": 60,
+          "priceAt": "01.01 21:06",
+          "image": "https://shopping.toss.im/548/live/product/859190011/548e6340-18dd-4ff4-9a44-c4c2ecbc1b6e.jpg",
+          "url": "https://toss.shopping/_m/hKiu9c6s",
+          "_ts": 1798805185.607873
+        },
+        {
           "name": "모즈온 프로6 오픈형 블루투스 무선 이어폰, 화이트, 1개",
           "price": "7,125원",
           "discount_rate": 44,
