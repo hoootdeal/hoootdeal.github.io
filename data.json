@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "삼진어묵 오동통 모듬어묵 + 스프, 700g, 2개",
+          "price": "10,680원",
+          "discount_rate": 37,
+          "priceAt": "01.01 09:34",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/58511800989889-fcc14110-b465-4c0c-aceb-e8c6388210f6.jpg",
+          "url": "https://link.coupang.com/a/jWC6Jd93ls",
+          "_ts": 1798763669.485492
+        },
+        {
           "name": "고향만두 종로 할머니도 모르는 고추지짐 맛의 비밀 만두 (냉동), 370g, 4개",
           "price": "9,780원",
           "discount_rate": 40,
@@ -1005,15 +1014,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/45193b1d-71bb-4fe7-a99d-2638e4f6124713389933891859127429.png",
           "url": "https://link.coupang.com/a/jOmeTAmY0a",
           "_ts": 1798333054.768764
-        },
-        {
-          "name": "머지 더 퍼스트 슬림 젤 아이라이너 0.05g, GS3브론즈오팔, 1개",
-          "price": "3,840원",
-          "discount_rate": 43,
-          "priceAt": "12.27 09:14",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/171080620938390-b65e0130-e1d7-40df-998b-e2716fd2ba2e.jpg",
-          "url": "https://link.coupang.com/a/jOjaluebF6",
-          "_ts": 1798330474.311638
         }
       ]
     },
