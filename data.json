@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "[27년 신형] 한일의료기 전자파없는 프리미엄 탄소매트 EMF 두툼한 안심 전기요, 더블(140x200), 샌드베이지(크래커)",
+          "price": "69,000원",
+          "discount_rate": 39,
+          "priceAt": "01.01 14:15",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/dceb/c977d9c69beaaef9c5c090b96515ae0785441c93aec201ffaa6e3495798b.jpg",
+          "url": "https://link.coupang.com/a/jWXbXqAmPs",
+          "_ts": 1798780530.515508
+        },
+        {
           "name": "스카치브라이트 3M 망사 수세미, 1개입, 4개",
           "price": "3,980원",
           "discount_rate": 72,
@@ -1005,15 +1014,6 @@
           "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/rs_quotation_api/eh3h8a4b/0030cda6ae3644f2838f79065a90e64a.jpg",
           "url": "https://link.coupang.com/a/jOIwaUhJbo",
           "_ts": 1798351764.6908422
-        },
-        {
-          "name": "한일 활성탄 자동차 에어컨필터, c179, 2개",
-          "price": "6,800원",
-          "discount_rate": 34,
-          "priceAt": "12.27 13:42",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/5a7a99f5-68e5-40b0-ba37-f2cb479824604271549227700018559.png",
-          "url": "https://link.coupang.com/a/jOCiprfrtA",
-          "_ts": 1798346536.084912
         }
       ]
     },
@@ -1654,15 +1654,6 @@
           "image": "https://shopping.toss.im/live/temp/2025-03-14/0d308d6d-f977-4091-befe-b0fdef7d011c.png",
           "url": "https://toss.shopping/_m/jqH2Scld",
           "_ts": 1798350298.261585
-        },
-        {
-          "name": "닥터방기원 랩 탈모샴푸, 1L, 2개",
-          "price": "16,900원",
-          "discount_rate": 57,
-          "priceAt": "12.27 13:48",
-          "image": "https://shopping.toss.im/live/temp/2026-12-23/ac96c732-9948-4e7d-8b45-d5778b834b91.png",
-          "url": "https://toss.shopping/_m/Jr8fWpHf",
-          "_ts": 1798346937.805346
         }
       ]
     }
