@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "로아커 웨하스 미니스 3종 믹스, 1개",
+          "price": "11,090원",
+          "discount_rate": 32,
+          "priceAt": "01.02 08:43",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/150210649043834-e21eaa84-9c4c-4cdb-9caf-58150eee1d2a.jpg",
+          "url": "https://link.coupang.com/a/jYeoWaAg2K",
+          "_ts": 1798847035.751094
+        },
+        {
           "name": "청정원 갈릭치즈 마요소스, 300g, 2개",
           "price": "3,980원",
           "discount_rate": 49,
@@ -1032,15 +1041,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/c24f/7ab2a7fdb1d13655cd80d22d4d720c947a3ecf586a5ce87bba39e80f1f6d.jpg",
           "url": "https://link.coupang.com/a/jPZLEcBZCK",
           "_ts": 1798418299.538881
-        },
-        {
-          "name": "청우 참소라형 과자, 120g, 8개",
-          "price": "5,400원",
-          "discount_rate": 36,
-          "priceAt": "12.28 08:41",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/824a/a7012626e0295967f9bd13ed28053d4805c18c0f711b8d246e2702e29c65.jpg",
-          "url": "https://link.coupang.com/a/jPVIKNuFvE",
-          "_ts": 1798414905.3557189
         }
       ]
     },
