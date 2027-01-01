@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "풀무원 얇은피 꽉찬속 고기만두(냉동), 1kg, 2개",
+          "price": "15,590원",
+          "discount_rate": 30,
+          "priceAt": "01.01 12:48",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/fef63123-d7ca-4c84-9b9a-0b9ace4fd8693009788688719057234.png",
+          "url": "https://link.coupang.com/a/jWQYNJY79o",
+          "_ts": 1798775314.885053
+        },
+        {
           "name": "노블코리안 등산조끼 단체조끼 아웃도어 빅사이즈 작업복 안전복 근무복조끼",
           "price": "9,900원",
           "discount_rate": 70,
