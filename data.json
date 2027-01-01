@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "청정원 갈릭치즈 마요소스, 300g, 2개",
+          "price": "3,980원",
+          "discount_rate": 49,
+          "priceAt": "01.02 08:08",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/30783177840638-d914d26b-ed34-4a1c-938d-2d67042af306.png",
+          "url": "https://link.coupang.com/a/jYbTS0IvD2",
+          "_ts": 1798844937.565599
+        },
+        {
           "name": "너즈 구미 클러스터 레인보우, 226g, 4개",
           "price": "16,350원",
           "discount_rate": 44,
@@ -1032,15 +1041,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/824a/a7012626e0295967f9bd13ed28053d4805c18c0f711b8d246e2702e29c65.jpg",
           "url": "https://link.coupang.com/a/jPVIKNuFvE",
           "_ts": 1798414905.3557189
-        },
-        {
-          "name": "포카칩 오리온 황치즈, 60g, 10개",
-          "price": "10,260원",
-          "discount_rate": 49,
-          "priceAt": "12.28 08:07",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/5982287418683-353a13c3-e3a2-46bf-9b4a-7ef879e9eb7c.jpg",
-          "url": "https://link.coupang.com/a/jPTfwtq4ES",
-          "_ts": 1798412828.2759302
         }
       ]
     },
