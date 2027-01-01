@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "즐거운동행 국산콩 촌두부, 380g, 2개",
+          "price": "3,980원",
+          "discount_rate": 47,
+          "priceAt": "01.01 10:14",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1703761755106787-0550dfea-d151-440b-87cf-a50cf14bc2b6.jpg",
+          "url": "https://link.coupang.com/a/jWFXq3Qhy0",
+          "_ts": 1798766085.376852
+        },
+        {
           "name": "삼진어묵 오동통 모듬어묵 + 스프, 700g, 2개",
           "price": "10,680원",
           "discount_rate": 37,
@@ -996,24 +1005,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/57417870998040-62fec83c-a901-4d1c-8c1d-5a6affe183c4.png",
           "url": "https://link.coupang.com/a/jOpdnS79Jk",
           "_ts": 1798335553.020225
-        },
-        {
-          "name": "롯데웰푸드 초코파이 빅사이즈 실속팩 24p, 960g, 1개",
-          "price": "5,220원",
-          "discount_rate": 24,
-          "priceAt": "12.27 10:01",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/167976141584588-2c817dbc-62d5-4ab8-bb09-c767b27db5ae.jpg",
-          "url": "https://link.coupang.com/a/jOmuVnIXEy",
-          "_ts": 1798333270.464444
-        },
-        {
-          "name": "모윰 소프트 윙 쪽쪽이 + 케이스 세트, 2단계, 미드나잇 오렌지, 2세트",
-          "price": "19,110원",
-          "discount_rate": 55,
-          "priceAt": "12.27 09:57",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/45193b1d-71bb-4fe7-a99d-2638e4f6124713389933891859127429.png",
-          "url": "https://link.coupang.com/a/jOmeTAmY0a",
-          "_ts": 1798333054.768764
         }
       ]
     },
