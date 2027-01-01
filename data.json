@@ -1014,15 +1014,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/287056175069873-a7ed18f4-cdb7-48a9-a263-dd6e384c1751.jpg",
           "url": "https://link.coupang.com/a/jON1IgEORg",
           "_ts": 1798356386.169389
-        },
-        {
-          "name": "파모빗 당근 착즙 주스 100%, 4개, 1L",
-          "price": "19,900원",
-          "discount_rate": 27,
-          "priceAt": "12.27 15:48",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/84108847891799-750097c2-6099-4730-bc89-7dc9eab2786b.png",
-          "url": "https://link.coupang.com/a/jOLhxl8os8",
-          "_ts": 1798354080.7932742
         }
       ]
     },
@@ -1031,6 +1022,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "제주 삼다수, 라벨 랜덤, 2L, 12병",
+          "price": "12,960원",
+          "discount_rate": 23,
+          "priceAt": "01.01 16:12",
+          "image": "https://shopping.toss.im/live/temp/2026-07-23/986f1161-88cc-437e-91e2-f389fbb30351.jpeg",
+          "url": "https://toss.shopping/_m/RHfz6Q1g",
+          "_ts": 1798787543.8519611
+        },
         {
           "name": "달구벌 돼지 생막창 세트, 500g, 2봉",
           "price": "12,400원",
