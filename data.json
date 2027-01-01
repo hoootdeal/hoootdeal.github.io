@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "아이캔디 볼륨 S 패들 헤어브러쉬, 블랙, 1개",
+          "price": "5,750원",
+          "discount_rate": 39,
+          "priceAt": "01.01 21:13",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/3014/f8c618105f0c9cd62e3aed01ed99dd9c8c524bf002000554030b171102c8.jpg",
+          "url": "https://link.coupang.com/a/jXq3fek7qK",
+          "_ts": 1798805603.487318
+        },
+        {
           "name": "AHC 마스터즈 아이시 쿨링 젤리 선스틱 SPF44 PA+++, 14g, 1개",
           "price": "5,520원",
           "discount_rate": 54,
@@ -1645,15 +1654,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-11-02/144dca74-2d4e-4d62-8198-80af8df2003a.jpeg",
           "url": "https://toss.shopping/_m/jXVRhfwg",
           "_ts": 1798374773.904265
-        },
-        {
-          "name": "하이뮨 프로틴 밸런스 액티브 제로, 밤티라미수, 250ml, 18개",
-          "price": "19,900원",
-          "discount_rate": 64,
-          "priceAt": "12.27 21:09",
-          "image": "https://shopping.toss.im/live/temp/2025-07-28/0c4bf6fe-c2e8-40ee-aeb6-ce062de0c2ce.jpeg",
-          "url": "https://toss.shopping/_m/FounK7Ie",
-          "_ts": 1798373341.600946
         }
       ]
     }
