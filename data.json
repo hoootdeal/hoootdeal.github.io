@@ -1050,6 +1050,36 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "푸드앳홈 냉동 블루베리 실속형, 1kg, 4팩",
+          "price": "24,786원",
+          "discount_rate": 39,
+          "priceAt": "01.02 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-04-28/665d6355-0bf8-462a-afb0-a8d58155e74f.jpeg",
+          "url": "https://toss.shopping/_m/P82BqCa5",
+          "_ts": 1798844505.823083,
+          "_flash": true
+        },
+        {
+          "name": "햇 호풍미 꿀고구마, 특상, 3kg, 1박스",
+          "price": "10,350원",
+          "discount_rate": 47,
+          "priceAt": "01.02 08:01",
+          "image": "https://shopping.toss.im/live/temp/2026-08-24/5c022388-7edf-493c-9f16-3f8fb796d46a.jpeg",
+          "url": "https://toss.shopping/_m/f8pyvxJ8",
+          "_ts": 1798844505.823062,
+          "_flash": true
+        },
+        {
+          "name": "삼천포 건홍합, 500g, 1개",
+          "price": "15,490원",
+          "discount_rate": 46,
+          "priceAt": "01.02 08:01",
+          "image": "https://shopping.toss.im/live/taca/ai/NWZmNjIw/QVBQRTFQQ2JCaVRlRDl1Y1l1UDgrV04zTjliYnBKeEw0TWVzL1FxWWREUWw.png",
+          "url": "https://toss.shopping/_m/bv4leY1p",
+          "_ts": 1798844505.823034,
+          "_flash": true
+        },
+        {
           "name": "해담옥 우삼겹, 냉동, 200g, 3팩",
           "price": "13,200원",
           "discount_rate": 69,
@@ -1633,36 +1663,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/YmViYTM0/TDJ4Q0JxeG1BRGUzUEM5eUJPMnA0Z0M5WjI3U3NjRnZINE51cFFjT1ZxVT0.png",
           "url": "https://toss.shopping/_m/rvyPB33w",
           "_ts": 1798421840.210635
-        },
-        {
-          "name": "앞다리 통 미니족발, 3kg, 10팩",
-          "price": "28,500원",
-          "discount_rate": 25,
-          "priceAt": "12.28 08:01",
-          "image": "https://shopping.toss.im/live/temp/2026-10-19/c4fbcb1a-c1a8-4b7d-ada3-f8cf19b8f559.jpeg",
-          "url": "https://toss.shopping/_m/zbOepwlp",
-          "_ts": 1798412502.108238,
-          "_flash": true
-        },
-        {
-          "name": "한미사이언스 완전두유 더진한 국산콩 무가당, 190ml, 64팩",
-          "price": "26,100원",
-          "discount_rate": 59,
-          "priceAt": "12.28 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/MmY4ZTcw/SGpNT2VJWk1oTTU1enVtajVybG1MWjgyT2xJOGR0clc2Y1R0V05iVUZhVT0.png",
-          "url": "https://toss.shopping/_m/FhLK33lz",
-          "_ts": 1798412502.108212,
-          "_flash": true
-        },
-        {
-          "name": "올바른 파로 효소 골드, 3g, 30포, 3박스",
-          "price": "14,400원",
-          "discount_rate": 62,
-          "priceAt": "12.28 08:01",
-          "image": "https://shopping.toss.im/live/taca/ai/M2JmODRj/ZHA3YnRQcVdaYXZ6RG16THlXbUcxRXo1dW5SbmFmTkptY2w4cjNyVWhmST0.png",
-          "url": "https://toss.shopping/_m/52aLPxL1",
-          "_ts": 1798412502.108168,
-          "_flash": true
         }
       ]
     }
