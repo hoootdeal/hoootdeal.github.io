@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "바리스타룰스 로어슈거 에스프레소 라떼, 2개, 250ml",
+          "price": "2,540원",
+          "discount_rate": 41,
+          "priceAt": "01.01 17:35",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/324044438217702-7f319517-13f3-4656-9919-0a7c8f032467.jpg",
+          "url": "https://link.coupang.com/a/jXbt8KdQke",
+          "_ts": 1798792531.41195
+        },
+        {
           "name": "피죤 스프레이 섬유탈취제 블루비앙카 본품, 490ml, 4개",
           "price": "8,920원",
           "discount_rate": 36,
@@ -1645,15 +1654,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-12-20/d83cfed4-814c-4ecb-b256-05b56b27a16d.jpeg",
           "url": "https://toss.shopping/_m/lre5ufz7",
           "_ts": 1798362524.939806
-        },
-        {
-          "name": "란센 무선 전동식 발각질제거기, BPL-03, 1개",
-          "price": "8,900원",
-          "discount_rate": 81,
-          "priceAt": "12.27 17:15",
-          "image": "https://shopping.toss.im/live/temp/2026-09-10/c8124045-d20e-49c3-8aa8-3f301d24ef90.jpeg",
-          "url": "https://toss.shopping/_m/V7IWiNQC",
-          "_ts": 1798359358.386134
         }
       ]
     }
