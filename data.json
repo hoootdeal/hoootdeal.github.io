@@ -1023,6 +1023,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "모즈온 프로6 오픈형 블루투스 무선 이어폰, 화이트, 1개",
+          "price": "7,125원",
+          "discount_rate": 44,
+          "priceAt": "01.01 20:00",
+          "image": "https://shopping.toss.im/live/taca/ai/MjY1MWEy/QU9XR3NZMHk4ZTR3Mk00eHppYzV6bkZ4bVhIRWpNWTVIdmE4ekdOTE1YT2M.png",
+          "url": "https://toss.shopping/_m/9GzpYTcu",
+          "_ts": 1798801207.1318998
+        },
+        {
           "name": "못난이 모짜렐라치즈, 1kg, 1개",
           "price": "15,741원",
           "discount_rate": 39,
@@ -1636,15 +1645,6 @@
           "image": "https://shopping.toss.im/live/temp/2025-07-28/0c4bf6fe-c2e8-40ee-aeb6-ce062de0c2ce.jpeg",
           "url": "https://toss.shopping/_m/FounK7Ie",
           "_ts": 1798373341.600946
-        },
-        {
-          "name": "애슐리 딥디쉬 피자 시카고, 406g, 1개 + 고구마, 388g, 1개 + 치즈포테이토, 441g, 1개",
-          "price": "22,600원",
-          "discount_rate": 35,
-          "priceAt": "12.27 19:59",
-          "image": "https://shopping.toss.im/live/temp/2026-11-26/ab3086da-f211-4788-a3a1-73318ae7e7c9.jpeg",
-          "url": "https://toss.shopping/_m/dwKusupb",
-          "_ts": 1798369164.570806
         }
       ]
     }
