@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "하늘처럼 얇고 바삭한 세겹 초코틴인틴 9p, 200g, 2개",
+          "price": "4,290원",
+          "discount_rate": 29,
+          "priceAt": "01.01 11:22",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/b1389973-594f-4433-b193-8a7f8c3381707629032946077931508.png",
+          "url": "https://link.coupang.com/a/jWKOwWEdWe",
+          "_ts": 1798770139.712843
+        },
+        {
           "name": "백설 핫케익믹스, 500g, 2개",
           "price": "2,980원",
           "discount_rate": 32,
@@ -996,15 +1005,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/175685549242979-55a45ea5-80f0-40c0-978c-95b289e58109.jpg",
           "url": "https://link.coupang.com/a/jOu8cQMd0S",
           "_ts": 1798340526.338166
-        },
-        {
-          "name": "팔도 아리 모던누들 트러플불고기 130g, 4개",
-          "price": "2,600원",
-          "discount_rate": 50,
-          "priceAt": "12.27 11:19",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/06/01/9/7/16d9bae8-e6df-46bd-9252-e67d10e8b10a.png",
-          "url": "https://link.coupang.com/a/jOr7PSpZGm",
-          "_ts": 1798337996.9289641
         }
       ]
     },
