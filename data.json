@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "에디슨 국산 프리미엄 실리콘 트레이닝 컵, 민트, 2개, 150ml",
+          "price": "14,400원",
+          "discount_rate": 72,
+          "priceAt": "01.01 21:56",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/c1374a59-195c-4119-bb36-a3339222c68d10483083894034817048.png",
+          "url": "https://link.coupang.com/a/jXt83H2BBk",
+          "_ts": 1798808199.120236
+        },
+        {
           "name": "크라운 밤양갱 4p + 팥양갱 4p, 400g, 10세트",
           "price": "21,150원",
           "discount_rate": 29,
@@ -1023,15 +1032,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2861737344915-4c8047fb-1e66-4d93-8eb6-216402c9ba8f.jpg",
           "url": "https://link.coupang.com/a/jPQKynwlJ6",
           "_ts": 1798410728.897435
-        },
-        {
-          "name": "테팔 에센셜 2IN1 긴뒤집개, 혼합색상, 1개",
-          "price": "3,950원",
-          "discount_rate": 35,
-          "priceAt": "12.27 21:50",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2024/06/19/18/2/7d392ea2-d817-4356-a5d1-564215bece8e.jpg",
-          "url": "https://link.coupang.com/a/jPbdiTfyF2",
-          "_ts": 1798375854.169733
         }
       ]
     },
@@ -1654,15 +1654,6 @@
           "url": "https://toss.shopping/_m/JmngKU89",
           "_ts": 1798412473.205017,
           "_flash": true
-        },
-        {
-          "name": "자연이란 동물복지유정란, 20구, 1개",
-          "price": "8,800원",
-          "discount_rate": 26,
-          "priceAt": "12.27 21:32",
-          "image": "https://shopping.toss.im/live/temp/2026-11-02/144dca74-2d4e-4d62-8198-80af8df2003a.jpeg",
-          "url": "https://toss.shopping/_m/jXVRhfwg",
-          "_ts": 1798374773.904265
         }
       ]
     }
