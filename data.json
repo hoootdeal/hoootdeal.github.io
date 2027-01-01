@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "테이크얼라이브 망고 멸균, 200ml, 24개",
+          "price": "7,850원",
+          "discount_rate": 23,
+          "priceAt": "01.02 08:48",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/07/20/17/0/c05541a1-35a6-47fa-b3ae-4db233c50277.png",
+          "url": "https://link.coupang.com/a/jYeHba15cO",
+          "_ts": 1798847283.8093262
+        },
+        {
           "name": "로아커 웨하스 미니스 3종 믹스, 1개",
           "price": "11,090원",
           "discount_rate": 32,
