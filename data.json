@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "카밀 핸드크림 인텐시브 알로에, 100ml, 1개",
+          "price": "3,420원",
+          "discount_rate": 57,
+          "priceAt": "01.01 15:36",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2026/10/28/15/4/0f1d46fb-a6b2-420f-9ac6-0c827288e726.jpg",
+          "url": "https://link.coupang.com/a/jW2YsBnu6D",
+          "_ts": 1798785387.57988
+        },
+        {
           "name": "청정원순창 초고추장, 300g, 2개",
           "price": "3,800원",
           "discount_rate": 36,
@@ -1014,15 +1023,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/84108847891799-750097c2-6099-4730-bc89-7dc9eab2786b.png",
           "url": "https://link.coupang.com/a/jOLhxl8os8",
           "_ts": 1798354080.7932742
-        },
-        {
-          "name": "아웃도어프로덕츠 플리스 방한 귀마개, 브라운, 1개",
-          "price": "4,990원",
-          "discount_rate": 53,
-          "priceAt": "12.27 15:09",
-          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/rs_quotation_api/eh3h8a4b/0030cda6ae3644f2838f79065a90e64a.jpg",
-          "url": "https://link.coupang.com/a/jOIwaUhJbo",
-          "_ts": 1798351764.6908422
         }
       ]
     },
@@ -1645,15 +1645,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-09-10/c8124045-d20e-49c3-8aa8-3f301d24ef90.jpeg",
           "url": "https://toss.shopping/_m/V7IWiNQC",
           "_ts": 1798359358.386134
-        },
-        {
-          "name": "농심 신신너짜, 신라면, 10봉 + 너구리, 5봉 + 짜파게티, 5봉, 1세트",
-          "price": "17,500원",
-          "discount_rate": 37,
-          "priceAt": "12.27 15:05",
-          "image": "https://shopping.toss.im/live/temp/2026-09-29/2d91e29f-a9fc-4963-b306-3fb4480a055f.png",
-          "url": "https://toss.shopping/_m/RLKl2KE2",
-          "_ts": 1798351531.982837
         }
       ]
     }
