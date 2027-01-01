@@ -1005,24 +1005,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/5a7a99f5-68e5-40b0-ba37-f2cb479824604271549227700018559.png",
           "url": "https://link.coupang.com/a/jOCiprfrtA",
           "_ts": 1798346536.084912
-        },
-        {
-          "name": "천하장사 오리지날 간식 소시지, 990g, 2개",
-          "price": "14,770원",
-          "discount_rate": 26,
-          "priceAt": "12.27 12:57",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/943613165637595-524848df-5a7f-442d-8744-eaeed64bf360.png",
-          "url": "https://link.coupang.com/a/jOy6COkJ2W",
-          "_ts": 1798343857.332285
-        },
-        {
-          "name": "트리플 슈레드 치즈, 1kg, 1개입, 1개",
-          "price": "7,950원",
-          "discount_rate": 45,
-          "priceAt": "12.27 12:56",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2725944584854785-ce6ab25a-6a52-420b-8cd2-66d75d4d3e42.jpg",
-          "url": "https://link.coupang.com/a/jOyZw4dx6W",
-          "_ts": 1798343763.074781
         }
       ]
     },
@@ -1031,6 +1013,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "히알루론산 모이스처라이징 앰플, 30ml, 4개",
+          "price": "10,500원",
+          "discount_rate": 89,
+          "priceAt": "01.01 13:06",
+          "image": "https://shopping.toss.im/live/temp/2026-08-06/080a5610-cb4f-45a4-87e4-1ab1238a44d3.jpeg",
+          "url": "https://toss.shopping/_m/FD18PVaz",
+          "_ts": 1798776411.20512
+        },
         {
           "name": "배추 겉절이 김치, 3kg, 1개",
           "price": "12,900원",
