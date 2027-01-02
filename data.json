@@ -1032,6 +1032,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오즈랜드 리얼 생감자 스틱, 20g, 18봉, 1박스",
+          "price": "8,900원",
+          "discount_rate": 44,
+          "priceAt": "01.02 21:37",
+          "image": "https://shopping.toss.im/live/temp/2026-07-31/b0d16d16-39b3-4b77-876d-63264a53ce0a.jpeg",
+          "url": "https://toss.shopping/_m/jfNYgEU7",
+          "_ts": 1798893431.885302
+        },
+        {
           "name": "올챌린지 제습제, 520ml, 24개입, 1개",
           "price": "16,900원",
           "discount_rate": 57,
