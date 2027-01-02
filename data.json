@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "서울우유 저지밀크푸딩, 80g, 8개, 1개입",
+          "price": "9,570원",
+          "discount_rate": 27,
+          "priceAt": "01.02 15:33",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1d30cb19-81e1-45c4-bd26-b3674153277a136068558670509895.png",
+          "url": "https://link.coupang.com/a/jYHFvMaDgy",
+          "_ts": 1798871611.340445
+        },
+        {
           "name": "템테이션 고양이 스낵, 부드러운 우유맛, 160g, 9개",
           "price": "32,460원",
           "discount_rate": 80,
@@ -1023,15 +1032,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/197881251582981-e3ca5cd8-dac3-41bb-90fc-1efc44382e6b.jpg",
           "url": "https://link.coupang.com/a/jQrwORs2uW",
           "_ts": 1798441609.111419
-        },
-        {
-          "name": "민지네 샤워기 헤드 고압 3단조절 360도 각도조절, 실버+화이트, 1개",
-          "price": "3,900원",
-          "discount_rate": 47,
-          "priceAt": "12.28 15:26",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/96c2/f87e6825dc4d9a99892184cb5778688f7670f3a69358a1f048ac57730545.png",
-          "url": "https://link.coupang.com/a/jQoCAw3jEW",
-          "_ts": 1798439166.5505989
         }
       ]
     },
@@ -1654,15 +1654,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/NDE5NTlk/SE53WHhQclVlTFFMRlBIVXVWeVB4RGdjK0R4bm1XZWI4am53T1kvRG5PYz0.png",
           "url": "https://toss.shopping/_m/fv2BoqnD",
           "_ts": 1798442074.891124
-        },
-        {
-          "name": "신세계푸드 냉동 크로와상 생지, 2.25kg, 1개",
-          "price": "14,850원",
-          "discount_rate": 53,
-          "priceAt": "12.28 15:21",
-          "image": "https://shopping.toss.im/live/taca/ai/ZGFjYzcx/UXpRR0Q1a3h5TzJ5emg1OHk1cnlCQ1J3T0V6RENKYjg3eHhpUnh6RDFRcz0.png",
-          "url": "https://toss.shopping/_m/VOdm0ibv",
-          "_ts": 1798438914.8777559
         }
       ]
     }
