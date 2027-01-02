@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "오뚜기3분 3일 숙성카레 순한맛, 200g, 2개",
+          "price": "3,380원",
+          "discount_rate": 40,
+          "priceAt": "01.02 18:40",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/1310695264808732-ee91d275-e7d5-4d13-b7ee-3491015bc7be.jpg",
+          "url": "https://link.coupang.com/a/jYU2lBN3Fk",
+          "_ts": 1798882835.368717
+        },
+        {
           "name": "클리프타운 슈팅스타 캐치티니핑 시즌5 어린이 흔드는 핫팩, 40개",
           "price": "12,780원",
           "discount_rate": 33,
@@ -1005,15 +1014,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/3ce6/386335b1689590646193428a0384243bc363e3d4f7d477244855cfe916ff.png",
           "url": "https://link.coupang.com/a/jQFiBos0Oq",
           "_ts": 1798453173.279327
-        },
-        {
-          "name": "노르디코 유모차걸이, 블랙, 2개",
-          "price": "4,450원",
-          "discount_rate": 36,
-          "priceAt": "12.28 18:36",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/787d/0f016192cf46a31ce747435c0a60d379fc73203de407b54a27b05c43ca63.jpg",
-          "url": "https://link.coupang.com/a/jQCcVR7BaC",
-          "_ts": 1798450575.756004
         }
       ]
     },
@@ -1627,15 +1627,6 @@
           "image": "https://shopping.toss.im/live/temp/2026-12-23/2f82e8fb-d30b-45ab-b175-661595d3016e.jpg",
           "url": "https://toss.shopping/_m/LaVZn5va",
           "_ts": 1798460927.1716669
-        },
-        {
-          "name": "오리온 초코파이 정, 39g, 48개입, 1박스",
-          "price": "16,189원",
-          "discount_rate": 30,
-          "priceAt": "12.28 18:19",
-          "image": "https://shopping.toss.im/829/live/product/413920687/8292b723-f460-4199-bd5e-dedde013846c.jpg",
-          "url": "https://toss.shopping/_m/jim4C3i",
-          "_ts": 1798449564.7784781
         }
       ]
     }
