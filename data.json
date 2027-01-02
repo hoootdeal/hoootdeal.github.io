@@ -1005,15 +1005,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2030976216828981-30aa2823-6087-466e-86a4-72d4db6b46f9.jpg",
           "url": "https://link.coupang.com/a/jQPOnBe9Bs",
           "_ts": 1798461997.537547
-        },
-        {
-          "name": "서울우유 요구르트, 4개, 1개입, 1700ml",
-          "price": "9,810원",
-          "discount_rate": 35,
-          "priceAt": "12.28 20:43",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2f8276d3-62d5-4911-a46b-163f85e627721880587405854312161.png",
-          "url": "https://link.coupang.com/a/jQLjBFPkya",
-          "_ts": 1798458220.866601
         }
       ]
     },
@@ -1022,6 +1013,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "올챌린지 제습제, 520ml, 24개입, 1개",
+          "price": "16,900원",
+          "discount_rate": 57,
+          "priceAt": "01.02 20:49",
+          "image": "https://shopping.toss.im/live/taca/ai/NTNhNDY3/QUk0ZUdITWNjelI1Y01uTStYT080NWJEakI1T2p4NDhmQmh4NFpGdzRSNXU.png",
+          "url": "https://toss.shopping/_m/bO1DDZg",
+          "_ts": 1798890563.872054
+        },
         {
           "name": "샘트리 맛병아리콩 오리지널, 20g, 20개",
           "price": "11,900원",
