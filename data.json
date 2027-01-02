@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "화이트 제로필 생리대 날개형, 대형, 18개입, 2개",
+          "price": "5,900원",
+          "discount_rate": 36,
+          "priceAt": "01.02 16:43",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/943721477525011-4e9e4e64-d1cc-4acd-a144-3e549d4c75ef.jpg",
+          "url": "https://link.coupang.com/a/jYMGugl7Bc",
+          "_ts": 1798875822.13245
+        },
+        {
           "name": "서울우유 저지밀크푸딩, 80g, 8개, 1개입",
           "price": "9,570원",
           "discount_rate": 27,
@@ -1023,15 +1032,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/d291/57098922feb091466adeb5237983a8c939bd18a573150a74a1559260e210.jpg",
           "url": "https://link.coupang.com/a/jQuaI1Ujnw",
           "_ts": 1798443827.647818
-        },
-        {
-          "name": "움트리 양념 초장, 1kg, 3개",
-          "price": "9,500원",
-          "discount_rate": 32,
-          "priceAt": "12.28 16:06",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/197881251582981-e3ca5cd8-dac3-41bb-90fc-1efc44382e6b.jpg",
-          "url": "https://link.coupang.com/a/jQrwORs2uW",
-          "_ts": 1798441609.111419
         }
       ]
     },
@@ -1645,15 +1645,6 @@
           "image": "https://shopping.toss.im/829/live/product/413920687/8292b723-f460-4199-bd5e-dedde013846c.jpg",
           "url": "https://toss.shopping/_m/jim4C3i",
           "_ts": 1798449564.7784781
-        },
-        {
-          "name": "ACRO 스마트 디지털 체중계, ibody-100, 화이트, 1개",
-          "price": "12,190원",
-          "discount_rate": 65,
-          "priceAt": "12.28 16:14",
-          "image": "https://shopping.toss.im/live/taca/ai/NDE5NTlk/SE53WHhQclVlTFFMRlBIVXVWeVB4RGdjK0R4bm1XZWI4am53T1kvRG5PYz0.png",
-          "url": "https://toss.shopping/_m/fv2BoqnD",
-          "_ts": 1798442074.891124
         }
       ]
     }
