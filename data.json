@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "곰곰 핫케익 믹스, 1kg, 2개",
+          "price": "4,900원",
+          "discount_rate": 57,
+          "priceAt": "01.02 12:23",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2db57f1e-58a4-49b3-ac38-a0b896a075be7002395871741964609.png",
+          "url": "https://link.coupang.com/a/jYt6ZQJ2aa",
+          "_ts": 1798860228.729277
+        },
+        {
           "name": "이가자연면 투움바 파스타, 179.5g, 3개",
           "price": "5,450원",
           "discount_rate": 43,
@@ -1032,15 +1041,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/1700/12d6e16fcc0f0cc9381abba93692c749b1a8f0115cfa832f3354e4f53af7.png",
           "url": "https://link.coupang.com/a/jQbCrP2bxQ",
           "_ts": 1798428250.511022
-        },
-        {
-          "name": "에자키글리코 쵸콧토풋친푸린 커스터드 미니푸딩 120gx[2개묶음], 120g, 2개",
-          "price": "5,590원",
-          "discount_rate": 54,
-          "priceAt": "12.28 12:14",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/8af7/2a2167a1609cc7bb7ed48ca3b15427a871480b902842d37db5eb7a6faccb.jpg",
-          "url": "https://link.coupang.com/a/jQaUZQ4Jb2",
-          "_ts": 1798427681.537077
         }
       ]
     },
@@ -1654,15 +1654,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/MzBlYzQ0/WC9VT3ZSem9RVFNjRy9pcHg1bzhlWkdOV0dLTFZJUHRobkowUlgwNDF0WT0.png",
           "url": "https://toss.shopping/_m/rUOhHiJ5",
           "_ts": 1798436881.592063
-        },
-        {
-          "name": "김정문알로에 큐어 안티에이징 크림 S, 50g, 2개",
-          "price": "17,900원",
-          "discount_rate": 83,
-          "priceAt": "12.28 12:03",
-          "image": "https://shopping.toss.im/live/taca/ai/MGY0MTNm/QVAvN2N6TzJNOXpNR016dTVwekhtOHpiRE83MzJjem01bk04UHpsekxIczU.png",
-          "url": "https://toss.shopping/_m/X7uGQchk",
-          "_ts": 1798426980.416563
         }
       ]
     }
