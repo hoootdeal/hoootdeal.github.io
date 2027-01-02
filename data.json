@@ -1023,24 +1023,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/96c2/f87e6825dc4d9a99892184cb5778688f7670f3a69358a1f048ac57730545.png",
           "url": "https://link.coupang.com/a/jQoCAw3jEW",
           "_ts": 1798439166.5505989
-        },
-        {
-          "name": "풀무원 국내산 콩 신선한 네모 두부, 340g, 1개",
-          "price": "2,850원",
-          "discount_rate": 38,
-          "priceAt": "12.28 14:56",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/441819956384335-03094d7e-4242-4a73-8ff9-b3e7164d503a.jpg",
-          "url": "https://link.coupang.com/a/jQmuaH6pgq",
-          "_ts": 1798437374.72283
-        },
-        {
-          "name": "[일본정품]칼디 시칠리안 레모네이드 베이스 캡슐 8개입 4515996943638, 128g, 2개, 2개, 128ml, 16g",
-          "price": "6,490원",
-          "discount_rate": 62,
-          "priceAt": "12.28 14:21",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/9017/2299678280ab1401083842e2a402c3867c49c9f1ca8e82620009a451bce9.jpg",
-          "url": "https://link.coupang.com/a/jQj1WJ7r0m",
-          "_ts": 1798435312.6335201
         }
       ]
     },
@@ -1049,6 +1031,15 @@
       "name": "토스 모아보기",
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
+        {
+          "name": "명식품 파래김 대포장 구워 쌈싸먹는김, 225g, 100매, 1개",
+          "price": "12,900원",
+          "discount_rate": 57,
+          "priceAt": "01.02 14:57",
+          "image": "https://shopping.toss.im/live/temp/2026-12-02/7b2bfec1-3ab2-43ee-9ee3-62a73e5a8d4c.png",
+          "url": "https://toss.shopping/_m/dTjTpAY2",
+          "_ts": 1798869452.634403
+        },
         {
           "name": "JHP 아르간 헤어 에센스 오일, 120ml, 2개",
           "price": "17,200원",
@@ -1654,15 +1645,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/ZGFjYzcx/UXpRR0Q1a3h5TzJ5emg1OHk1cnlCQ1J3T0V6RENKYjg3eHhpUnh6RDFRcz0.png",
           "url": "https://toss.shopping/_m/VOdm0ibv",
           "_ts": 1798438914.8777559
-        },
-        {
-          "name": "광양 돼지 왕구이, 600g, 2팩",
-          "price": "12,500원",
-          "discount_rate": 45,
-          "priceAt": "12.28 14:48",
-          "image": "https://shopping.toss.im/live/taca/ai/MzBlYzQ0/WC9VT3ZSem9RVFNjRy9pcHg1bzhlWkdOV0dLTFZJUHRobkowUlgwNDF0WT0.png",
-          "url": "https://toss.shopping/_m/rUOhHiJ5",
-          "_ts": 1798436881.592063
         }
       ]
     }
