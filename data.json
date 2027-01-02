@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "풀무원 평양왕만두 (냉동), 490g, 4개",
+          "price": "12,810원",
+          "discount_rate": 32,
+          "priceAt": "01.02 13:40",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/276b1dff-54e2-442f-90c8-6fe1ecf6e9865670448264995113320.png",
+          "url": "https://link.coupang.com/a/jYzzI1FxhA",
+          "_ts": 1798864818.5583649
+        },
+        {
           "name": "백설 찹쌀호떡믹스 400G, 2개",
           "price": "3,980원",
           "discount_rate": 29,
@@ -1023,24 +1032,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/9017/2299678280ab1401083842e2a402c3867c49c9f1ca8e82620009a451bce9.jpg",
           "url": "https://link.coupang.com/a/jQj1WJ7r0m",
           "_ts": 1798435312.6335201
-        },
-        {
-          "name": "비비드키친 저칼로리 머스타드 소스, 3개, 280g",
-          "price": "5,910원",
-          "discount_rate": 51,
-          "priceAt": "12.28 13:39",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/56843076628652-12cbcacb-4c46-41b1-b965-3fd17eecbfc3.jpg",
-          "url": "https://link.coupang.com/a/jQgY9yydY4",
-          "_ts": 1798432755.3099442
-        },
-        {
-          "name": "일본 기꼬만 진한 국물 혼쯔유 간장, 1L, 3개",
-          "price": "9,800원",
-          "discount_rate": 52,
-          "priceAt": "12.28 13:03",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/ac65/545014a7fcf2cc4ed8fdc7172fe5d9b5f932c8353251ef0ae10a98abac37.png",
-          "url": "https://link.coupang.com/a/jQerjuZJ0u",
-          "_ts": 1798430619.4917
         }
       ]
     },
