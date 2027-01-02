@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "예일키즈 아동용 아플리케 후디 집업",
+          "price": "25,900원",
+          "discount_rate": 33,
+          "priceAt": "01.02 21:30",
+          "image": "http://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2024/10/14/9/4/74073243-ed1c-4f9d-a113-176083d3506f.jpg",
+          "url": "https://link.coupang.com/a/jY7cE2H6ZM",
+          "_ts": 1798893050.412315
+        },
+        {
           "name": "연화삼월 316 스테인리스 보온도시락통 전자레인지 적용 2단 3단 4단 직장인 수능 보온도시락 가방포함, 1세트, 2080ML  4단 베이지",
           "price": "14,600원",
           "discount_rate": 35,
@@ -1636,15 +1645,6 @@
           "url": "https://toss.shopping/_m/JzpXBFwu",
           "_ts": 1798498877.434813,
           "_flash": true
-        },
-        {
-          "name": "GAP 제주 노지감귤, 중대과, 2.5kg, 1개",
-          "price": "8,900원",
-          "discount_rate": 36,
-          "priceAt": "12.28 21:28",
-          "image": "https://shopping.toss.im/live/temp/2026-12-23/2f82e8fb-d30b-45ab-b175-661595d3016e.jpg",
-          "url": "https://toss.shopping/_m/LaVZn5va",
-          "_ts": 1798460927.1716669
         }
       ]
     }
