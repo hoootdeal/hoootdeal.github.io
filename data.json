@@ -1050,6 +1050,15 @@
       "disclosure": "• 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "어묵채 쫄우동, 290g, 4개",
+          "price": "12,900원",
+          "discount_rate": 46,
+          "priceAt": "01.02 10:52",
+          "image": "https://shopping.toss.im/live/taca/ai/YTU5Yjcx/QUo1dWFoWW15QlRJVWpkK1oxVmlzMHdVditrN2FNV21UT0hDRXpTcWpHNTM.png",
+          "url": "https://toss.shopping/_m/HuZmw0xr",
+          "_ts": 1798854769.005902
+        },
+        {
           "name": "푸드앳홈 냉동 블루베리 실속형, 1kg, 4팩",
           "price": "24,786원",
           "discount_rate": 39,
@@ -1654,15 +1663,6 @@
           "image": "https://shopping.toss.im/live/taca/ai/MGY0MTNm/QVAvN2N6TzJNOXpNR016dTVwekhtOHpiRE83MzJjem01bk04UHpsekxIczU.png",
           "url": "https://toss.shopping/_m/X7uGQchk",
           "_ts": 1798426980.416563
-        },
-        {
-          "name": "이씨네김치 이씨네 전라도 포기김치, 5kg, 1개",
-          "price": "18,890원",
-          "discount_rate": 58,
-          "priceAt": "12.28 10:37",
-          "image": "https://shopping.toss.im/live/taca/ai/YmViYTM0/TDJ4Q0JxeG1BRGUzUEM5eUJPMnA0Z0M5WjI3U3NjRnZINE51cFFjT1ZxVT0.png",
-          "url": "https://toss.shopping/_m/rvyPB33w",
-          "_ts": 1798421840.210635
         }
       ]
     }
