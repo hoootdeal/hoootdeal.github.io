@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "네니아 우리밀로 만든 또띠아 (냉동), 20g, 10개입, 1개",
+          "price": "5,500원",
+          "discount_rate": 25,
+          "priceAt": "01.02 11:09",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2020/11/10/18/1/88ccd6ae-f202-4701-824d-613bfab314fc.jpg",
+          "url": "https://link.coupang.com/a/jYoPNzaMge",
+          "_ts": 1798855797.0564322
+        },
+        {
           "name": "에델코첸 통3중 이지프리즘 스텐 웍팬 + 뚜껑, 24cm, 1세트",
           "price": "22,900원",
           "discount_rate": 42,
@@ -1032,15 +1041,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/21790575370264-a476b8e2-166e-41bd-8007-aef363d52a97.jpg",
           "url": "https://link.coupang.com/a/jP79wtEmVV",
           "_ts": 1798425343.1141691
-        },
-        {
-          "name": "담다비닐 쓰레기 비닐봉투 투명 100p, 20L, 2개",
-          "price": "8,440원",
-          "discount_rate": 30,
-          "priceAt": "12.28 10:53",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/6ff2dfed-5094-4c66-bbcc-2eabaebb53d48856853185680719085.png",
-          "url": "https://link.coupang.com/a/jP48swXX4u",
-          "_ts": 1798422804.599089
         }
       ]
     },
