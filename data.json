@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "이가자연면 투움바 파스타, 179.5g, 3개",
+          "price": "5,450원",
+          "discount_rate": 43,
+          "priceAt": "01.02 11:47",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/629991928079208-6d82792c-f3a0-4c70-94d5-93d679675c19.jpg",
+          "url": "https://link.coupang.com/a/jYrusVvHuC",
+          "_ts": 1798858028.227054
+        },
+        {
           "name": "네니아 우리밀로 만든 또띠아 (냉동), 20g, 10개입, 1개",
           "price": "5,500원",
           "discount_rate": 25,
@@ -1032,15 +1041,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/8af7/2a2167a1609cc7bb7ed48ca3b15427a871480b902842d37db5eb7a6faccb.jpg",
           "url": "https://link.coupang.com/a/jQaUZQ4Jb2",
           "_ts": 1798427681.537077
-        },
-        {
-          "name": "양키캔들 오리지널 자캔들 라지자, 라벤더바닐라, 623.7g, 1개",
-          "price": "19,900원",
-          "discount_rate": 33,
-          "priceAt": "12.28 11:35",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/21790575370264-a476b8e2-166e-41bd-8007-aef363d52a97.jpg",
-          "url": "https://link.coupang.com/a/jP79wtEmVV",
-          "_ts": 1798425343.1141691
         }
       ]
     },
