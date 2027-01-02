@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "클리프타운 슈팅스타 캐치티니핑 시즌5 어린이 흔드는 핫팩, 40개",
+          "price": "12,780원",
+          "discount_rate": 33,
+          "priceAt": "01.02 17:28",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/9bc7/a1b167168e85d8bf6447687770fb30f4bdbef1fa9330c2c38d205189166f.png",
+          "url": "https://link.coupang.com/a/jYPQTpBrnE",
+          "_ts": 1798878483.473384
+        },
+        {
           "name": "화이트 제로필 생리대 날개형, 대형, 18개입, 2개",
           "price": "5,900원",
           "discount_rate": 36,
@@ -1014,24 +1023,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/750b/47f2ea30241fa657521edd4b2f10d6e79a12aba39b52b87b42ff9c5dc2bf.jpg",
           "url": "https://link.coupang.com/a/jQzLFIOPkW",
           "_ts": 1798448527.687181
-        },
-        {
-          "name": "스토리빙 멀티탭 보관함, 1개, 화이트",
-          "price": "2,860원",
-          "discount_rate": 46,
-          "priceAt": "12.28 17:17",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/image_audit/advertiser/1753172074640/9b1985cb-61e1-4c35-8253-07bbad0a8fb5.jpg",
-          "url": "https://link.coupang.com/a/jQwB80Yxlk",
-          "_ts": 1798445878.896169
-        },
-        {
-          "name": "에스앤비 골든 카레 리치한 단 맛, 198g, 5개",
-          "price": "11,260원",
-          "discount_rate": 51,
-          "priceAt": "12.28 16:43",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/d291/57098922feb091466adeb5237983a8c939bd18a573150a74a1559260e210.jpg",
-          "url": "https://link.coupang.com/a/jQuaI1Ujnw",
-          "_ts": 1798443827.647818
         }
       ]
     },
