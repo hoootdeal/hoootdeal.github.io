@@ -26,6 +26,15 @@
       "disclosure": "• 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n• 와우회원 카드할인/쿠폰적용가 기준입니다.\n• 가격이 다르면 구매를 권하지 않습니다.",
       "products": [
         {
+          "name": "에스쁘아 꾸뛰르 립틴트 피팅 블러, 06 세레나데, 1개",
+          "price": "7,760원",
+          "discount_rate": 36,
+          "priceAt": "01.02 19:32",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/2025/03/17/11/6/526c7ee2-c014-4431-b782-d895929dac8d.jpg",
+          "url": "https://link.coupang.com/a/jYYIAEHXHM",
+          "_ts": 1798885926.8956969
+        },
+        {
           "name": "오뚜기3분 3일 숙성카레 순한맛, 200g, 2개",
           "price": "3,380원",
           "discount_rate": 40,
@@ -1005,15 +1014,6 @@
           "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/retail/images/196036248030830-5f33a5a2-3d53-4952-bc5a-26b8d64996cb.jpg",
           "url": "https://link.coupang.com/a/jQIa09ElwG",
           "_ts": 1798455588.5447402
-        },
-        {
-          "name": "어반우즈 초경량 EVA 클로그 슬리퍼",
-          "price": "3,800원",
-          "discount_rate": 49,
-          "priceAt": "12.28 19:19",
-          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/320x320ex/image/vendor_inventory/3ce6/386335b1689590646193428a0384243bc363e3d4f7d477244855cfe916ff.png",
-          "url": "https://link.coupang.com/a/jQFiBos0Oq",
-          "_ts": 1798453173.279327
         }
       ]
     },
